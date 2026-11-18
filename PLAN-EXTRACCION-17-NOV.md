@@ -78,10 +78,10 @@ Se hace junto con la traducción de cada mod (mismo commit).
 De más grande a más chico, con su glosario:
 
 - [ ] RimPacts — 992 (`GLOSARIO-RIMPACTS.md`)
-- [ ] Custom Weapons Expanded — 445 (`GLOSARIO-CWE.md`)
-- [ ] Hegemony — 404 (`GLOSARIO-HEGEMONY.md`)
-- [ ] The Generic Ammo Experience — 248 (glosarios de Combat Extended)
-- [ ] [KCB] Mini Expeditions — 234 (`GLOSARIO-MINI-EXPEDITIONS.md`)
+- [x] Custom Weapons Expanded — 445 (`GLOSARIO-CWE.md`) ✅ 10275777
+- [x] Hegemony — 404 (`GLOSARIO-HEGEMONY.md`) ✅ e570d7d6
+- [x] The Generic Ammo Experience — 248 (glosarios de Combat Extended) ✅ efd8d237
+- [x] [KCB] Mini Expeditions — 234 (`GLOSARIO-MINI-EXPEDITIONS.md`) ✅ 3ab6dbf4
 - [x] DMS Expedition — 194 (`GLOSARIO-EXPEDITION.md`) ✅ 14dcbd3e
 - [x] SimpleBabyCarry — 166, recuperadas del UNUSED ✅ 8b9a693a
 - [x] VQE Deadlife — 104 ✅ fdc60a8a
