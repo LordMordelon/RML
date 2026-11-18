@@ -100,6 +100,24 @@
   <APM_PulseWaveBlind.label>cegado por destello</APM_PulseWaveBlind.label>
   <!-- EN: An intense flash and pressure spike have overwhelmed this pawn&apos;s sensors, sharply reducing sight for a short time. -->
   <APM_PulseWaveBlind.description>Un destello intenso y un pico de presión han saturado los sentidos de este individuo y reducen drásticamente su visión durante un breve lapso.</APM_PulseWaveBlind.description>
+  <!-- EN: melee cooldown factor from low health -->
+  <APM_StatFactor_MeleeCooldownFactor.label>factor de enfriamiento cuerpo a cuerpo por poca salud</APM_StatFactor_MeleeCooldownFactor.label>
+  <!-- EN: This mechanoid&apos;s melee cooldown factor is affected by its health condition. -->
+  <APM_StatFactor_MeleeCooldownFactor.description>El factor de enfriamiento cuerpo a cuerpo de este meca depende de su estado de salud.</APM_StatFactor_MeleeCooldownFactor.description>
+  <!-- EN: health affected -->
+  <APM_StatFactor_MeleeCooldownFactor.stages.0.label>afectado por la salud</APM_StatFactor_MeleeCooldownFactor.stages.0.label>
+  <!-- EN: ranged cooldown factor from low health -->
+  <APM_StatFactor_RangedCooldownFactor.label>factor de enfriamiento a distancia por poca salud</APM_StatFactor_RangedCooldownFactor.label>
+  <!-- EN: This mechanoid&apos;s ranged cooldown factor is affected by its health condition. -->
+  <APM_StatFactor_RangedCooldownFactor.description>El factor de enfriamiento a distancia de este meca depende de su estado de salud.</APM_StatFactor_RangedCooldownFactor.description>
+  <!-- EN: health affected -->
+  <APM_StatFactor_RangedCooldownFactor.stages.0.label>afectado por la salud</APM_StatFactor_RangedCooldownFactor.stages.0.label>
+  <!-- EN: aiming delay factor from low health -->
+  <APM_StatFactor_AimingDelayFactor.label>factor de demora de apuntado por poca salud</APM_StatFactor_AimingDelayFactor.label>
+  <!-- EN: This mechanoid&apos;s aiming delay factor is affected by its health condition. -->
+  <APM_StatFactor_AimingDelayFactor.description>El factor de demora de apuntado de este meca depende de su estado de salud.</APM_StatFactor_AimingDelayFactor.description>
+  <!-- EN: health affected -->
+  <APM_StatFactor_AimingDelayFactor.stages.0.label>afectado por la salud</APM_StatFactor_AimingDelayFactor.stages.0.label>
   <!-- EN: mech command casket boost -->
   <APM_MechCommandCasketBoost.label>impulso del sarcófago de mando de mecas</APM_MechCommandCasketBoost.label>
   <!-- EN: This mechanitors bandwidth is increased while inside the command casket. -->
