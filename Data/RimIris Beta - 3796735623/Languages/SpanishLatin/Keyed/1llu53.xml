@@ -1282,4 +1282,30 @@ The path is resolved from the mod&apos;s actual install location. -->
   <RimIris_Alert_Failover>Modo de renderizado de respaldo</RimIris_Alert_Failover>
   <!-- EN: RimIris is currently outputting the frame through its own composite pipeline instead of the engine&apos;s native render chain — either the engine&apos;s chain failed its self-check, or a heavier feature is on (god rays, scenario pack pre/post passes). The picture is normal, but this mode costs some extra performance.\n\nThis notice clears itself once the engine&apos;s native chain resumes; if a heavier feature is the reason, turning it off returns you to the high-performance mode. -->
   <RimIris_Alert_Failover_Desc>RimIris está entregando la imagen por su propio proceso de mezcla final en lugar de la cadena de renderizado propia del motor: o la cadena del motor no pasó su autocomprobación, o hay activado un efecto más pesado (rayos de sol, pasadas previas o posteriores de un paquete de escena). La imagen se ve normal, pero este modo cuesta algo más de rendimiento.\n\nEste aviso desaparece solo cuando vuelve la cadena propia del motor; si la causa es un efecto más pesado, al apagarlo vuelves al modo de alto rendimiento.</RimIris_Alert_Failover_Desc>
+  <!-- EN: Rain flood (Odyssey) -->
+  <RimIris_Scn_CheatFlood>Inundación por lluvia (Odyssey)</RimIris_Scn_CheatFlood>
+  <!-- EN: Raise -->
+  <RimIris_Scn_CheatFloodOn>Subir</RimIris_Scn_CheatFloodOn>
+  <!-- EN: Remove event -->
+  <RimIris_Scn_CheatFloodOff>Quitar el evento</RimIris_Scn_CheatFloodOff>
+  <!-- EN: Clear now -->
+  <RimIris_Scn_CheatFloodFlush>Vaciar ahora</RimIris_Scn_CheatFloodFlush>
+  <!-- EN: events {0} · raised {1}/{2} · flooded {3} -->
+  <RimIris_Scn_CheatFloodStatus>eventos {0} · subida {1}/{2} · inundadas {3}</RimIris_Scn_CheatFloodStatus>
+  <!-- EN: Needs Odyssey + unroofed fresh water (salt-only or fully roofed bodies never flood); the torrential-rain weather with &quot;use transition&quot; runs the vanilla path. -->
+  <RimIris_Scn_CheatFloodHint>Necesita Odyssey y agua dulce sin techo (las masas solo de agua salada o techadas por completo nunca se inundan); el clima de lluvia torrencial con &quot;usar transición&quot; sigue el camino del juego base.</RimIris_Scn_CheatFloodHint>
+  <!-- EN: Step -->
+  <RimIris_Scn_CheatFloodStep>Paso</RimIris_Scn_CheatFloodStep>
+  <!-- EN: Rain flood unavailable: Odyssey is not installed -->
+  <RimIris_Scn_CheatFloodNoOdyssey>Inundación por lluvia no disponible: Odyssey no está instalado</RimIris_Scn_CheatFloodNoOdyssey>
+  <!-- EN: Rain flood already running (start delay skipped) -->
+  <RimIris_Scn_CheatFloodAlready>La inundación por lluvia ya está en curso (se saltó la espera inicial)</RimIris_Scn_CheatFloodAlready>
+  <!-- EN: Rain flood did not start: no eligible unroofed fresh water on this map (salt only / fully roofed / no land edge) -->
+  <RimIris_Scn_CheatFloodBlocked>La inundación por lluvia no empezó: no hay agua dulce sin techo que sirva en este mapa (solo salada, techada por completo o sin borde de tierra)</RimIris_Scn_CheatFloodBlocked>
+  <!-- EN: Rain flood started: ~{0} cells expected (start delay skipped) -->
+  <RimIris_Scn_CheatFloodStarted>Empezó la inundación por lluvia: se esperan ~{0} celdas (se saltó la espera inicial)</RimIris_Scn_CheatFloodStarted>
+  <!-- EN: Step failed: Flood.SpreadFlood not found in this version -->
+  <RimIris_Scn_CheatFloodStepMissing>Falló el paso: Flood.SpreadFlood no existe en esta versión</RimIris_Scn_CheatFloodStepMissing>
+  <!-- EN: Step: no cell can take water (surrounded or at the edge) -->
+  <RimIris_Scn_CheatFloodStepNoCell>Paso: ninguna celda puede recibir agua (rodeada o en el borde)</RimIris_Scn_CheatFloodStepNoCell>
 </LanguageData>
