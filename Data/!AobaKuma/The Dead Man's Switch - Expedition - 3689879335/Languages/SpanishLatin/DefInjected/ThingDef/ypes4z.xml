@@ -24,6 +24,8 @@
   <DMSE_Incoming_Sparrow.label>misil tierra-aire avanzado (llegando)</DMSE_Incoming_Sparrow.label>
   <!-- EN: supersonic anti-ship missile (incoming) -->
   <DMSE_Incoming_Moskit.label>misil antibuque supersónico (llegando)</DMSE_Incoming_Moskit.label>
+  <!-- EN: advanced anti-ship cruise missile (incoming) -->
+  <DMSE_Incoming_Oniks.label>misil antibuque de crucero avanzado (llegando)</DMSE_Incoming_Oniks.label>
   <!-- EN: hypersonic anti-ship missile (incoming) -->
   <DMSE_Incoming_Yj.label>misil antibuque hipersónico (llegando)</DMSE_Incoming_Yj.label>
   <!-- EN: tactical ballistic missile (incoming) -->
@@ -56,6 +58,8 @@
   <DMSE_Launch_Sparrow.label>misil tierra-aire avanzado (en lanzamiento)</DMSE_Launch_Sparrow.label>
   <!-- EN: supersonic anti-ship missile (launching) -->
   <DMSE_Launch_Moskit.label>misil antibuque supersónico (en lanzamiento)</DMSE_Launch_Moskit.label>
+  <!-- EN: advanced anti-ship cruise missile (launching) -->
+  <DMSE_Launch_Oniks.label>misil antibuque de crucero avanzado (en lanzamiento)</DMSE_Launch_Oniks.label>
   <!-- EN: hypersonic anti-ship missile (launching) -->
   <DMSE_Launch_Yj.label>misil antibuque hipersónico (en lanzamiento)</DMSE_Launch_Yj.label>
   <!-- EN: tactical ballistic missile (launching) -->
@@ -90,6 +94,18 @@
   <DMSE_EarlyFireControlRadar.label>radar de control de tiro temprano</DMSE_EarlyFireControlRadar.label>
   <!-- EN: An early fire-control radar, aimed by hand with handwheels and an optical sight. It can guide only one interceptor at a time, locks on slowly and is not very accurate.\n\nRequires an operator. -->
   <DMSE_EarlyFireControlRadar.description>Un radar de control de tiro temprano, que se apunta a mano con volantes de mano y una mira óptica. Solo puede guiar un interceptor a la vez, tarda en fijar y no es muy preciso.\n\nNecesita un operador.</DMSE_EarlyFireControlRadar.description>
+  <!-- EN: war room console -->
+  <DMSE_WarRoomConsole.label>consola de la sala de guerra</DMSE_WarRoomConsole.label>
+  <!-- EN: A command console for this map&apos;s air defense. It sets rules of engagement for both local and world-map interception, and remotely switches and throttles every radar and jammer on the map, including one-touch emissions silence. None of that needs a crew.\n\nAn operator adds a skill bonus while seated: Intellectual extends radar search range, Shooting shortens missile launcher cooldown. Operators at several consoles add their skill levels together, up to a total of 40.\n\nThe rules only apply while a console stands on the map. -->
+  <DMSE_WarRoomConsole.description>Una consola de mando para la defensa antiaérea de este mapa. Fija las reglas de enfrentamiento para la intercepción local y la del mapa del mundo, y enciende, apaga y regula a distancia todos los radares e inhibidores del mapa, incluido el silencio de emisiones con un solo botón. Nada de eso necesita dotación.\n\nUn operador sentado suma una bonificación según su habilidad: Intelectual alarga el alcance de búsqueda de los radares y Disparo acorta la recarga de los lanzadores de misiles. Los operadores de varias consolas suman sus niveles de habilidad, hasta un total de 40.\n\nLas reglas solo se aplican mientras haya una consola en el mapa.</DMSE_WarRoomConsole.description>
+  <!-- EN: electronic jammer station -->
+  <DMSE_JammerStation.label>estación de interferencia electrónica</DMSE_JammerStation.label>
+  <!-- EN: A high-power ground jammer. While transmitting it projects a red ring on the world map, 8 tiles around this colony&apos;s tile. A hostile missile entering the ring is rolled once: its seeker may be knocked out, and it then either vanishes off-map or falls on inertial guidance alone. Anti-radiation and inertial missiles are immune. Enemy radars inside the ring also lose range and lock speed.\n\nComms consoles on this map stop working while it transmits, with no exceptions. It draws 6000 W at full power and 600 W on standby, fails at once when the power fails, and anti-radiation missiles home on it. -->
+  <DMSE_JammerStation.description>Un inhibidor terrestre de alta potencia. Mientras transmite, proyecta un anillo rojo en el mapa del mundo, a 8 celdas alrededor de la celda de esta colonia. A cada misil hostil que entra en el anillo se le tira una vez: su buscador puede quedar inutilizado, y entonces o desaparece fuera del mapa o cae solo con guiado inercial. Los misiles antirradiación y los inerciales son inmunes. Los radares enemigos dentro del anillo también pierden alcance y velocidad de fijado.\n\nMientras transmite, las consolas de comunicaciones de este mapa dejan de funcionar, sin excepción. Consume 6000 W a plena potencia y 600 W en espera, falla en el acto si se corta la energía, y los misiles antirradiación se dirigen a él.</DMSE_JammerStation.description>
+  <!-- EN: long-range warning radar -->
+  <DMSE_OTHWarningRadar.label>radar de alerta de largo alcance</DMSE_OTHWarningRadar.label>
+  <!-- EN: A huge over-the-horizon array that bounces signals off the ionosphere to spot incoming threats up to 40 world tiles away. Its resolution is poor: small targets shrink out of its range, and it has no fire-control channels at all. It buys decision time, not interceptions.\n\nDraws 12000 W at full power. -->
+  <DMSE_OTHWarningRadar.description>Una enorme antena sobre el horizonte que hace rebotar señales en la ionosfera para detectar amenazas entrantes a hasta 40 celdas del mundo. Su resolución es mala: los objetivos pequeños se le escapan antes, y no tiene ningún canal de control de tiro. Da tiempo para decidir, no intercepciones.\n\nConsume 12000 W a plena potencia.</DMSE_OTHWarningRadar.description>
   <!-- EN: structural frame -->
   <DMSE_StructuralFrame_Section.label>armazón estructural</DMSE_StructuralFrame_Section.label>
   <!-- EN: No description....yet. -->
@@ -288,6 +304,24 @@
   <DMSE_NuclearThruster.label>propulsor térmico nuclear</DMSE_NuclearThruster.label>
   <!-- EN: A heavy nuclear-thermal rocket thruster that generates thrust by heating liquid hydrogen through nuclear Fusion. Its specific impulse is more than twice that of conventional chemical rockets. These high-thrust engines are commonly used on interstellar tugs to perform major orbital transfers for massive platforms. Because launch operation produces substantial radioactive contamination, this engine is designed for non-atmospheric use only.\n\nBefore the Tanaka-Johnson drive was introduced, humanity used this class of thruster to accelerate the first sublight ship to the Alpha Centauri system to 20% of light speed, and received the first selfie from outside the Solar System ten years later.\n\nTransfer engine: very high thrust and low fuel use, but it needs support from a working fusion reactor on the same ship (one reactor supports two thrusters). -->
   <DMSE_NuclearThruster.description>Un pesado propulsor cohete térmico nuclear que genera empuje calentando hidrógeno líquido por fusión nuclear. Su impulso específico es más del doble que el de los cohetes químicos convencionales. Estos motores de gran empuje son comunes en los remolcadores interestelares que hacen las grandes transferencias orbitales de plataformas enormes. Como al funcionar en el lanzamiento produce mucha contaminación radiactiva, está diseñado para usarse solo fuera de la atmósfera.\n\nAntes de que llegara la conducción Tanaka-Johnson, la humanidad usó esta clase de propulsor para acelerar la primera nave sublumínica rumbo al sistema de Alfa Centauri hasta el 20 % de la velocidad de la luz, y diez años después recibió la primera selfi tomada fuera del sistema solar.\n\nMotor de transferencia: empuje muy alto y poco consumo de combustible, pero necesita el apoyo de un reactor de fusión en funcionamiento en la misma nave (un reactor sostiene dos propulsores).</DMSE_NuclearThruster.description>
+  <!-- EN: heavy mortar -->
+  <DMSE_Turret_HeavyMortar.label>mortero pesado</DMSE_Turret_HeavyMortar.label>
+  <!-- EN: A towed heavy mortar on a wheeled carriage. A gunner loads any mortar shell from the stockpile and the crew can also shell targets on the world map: whatever shell is loaded becomes the long-range round. Switch the stockpile filter to change shell types. While a world mission is running the tube stays on the world bearing and the crew does not engage local targets. -->
+  <DMSE_Turret_HeavyMortar.description>Un mortero pesado remolcado sobre una cureña con ruedas. Un artillero carga cualquier obús de mortero del almacén, y la dotación también puede bombardear objetivos en el mapa del mundo: el obús que esté cargado pasa a ser el proyectil de largo alcance. Cambia el filtro del almacén para cambiar el tipo de obús. Mientras corre una misión en el mundo, el tubo queda apuntado hacia el mundo y la dotación no ataca objetivos locales.</DMSE_Turret_HeavyMortar.description>
+  <!-- EN: Shots until barrel change -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>Tiros hasta el cambio de cañón</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>
+  <!-- EN: Barrel durability -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>Durabilidad del cañón</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Needs new reinforced barrel -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>Necesita cañón reforzado nuevo</DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>
+  <!-- EN: heavy mortar tube -->
+  <DMSE_Gun_HeavyMortar.label>tubo de mortero pesado</DMSE_Gun_HeavyMortar.label>
+  <!-- EN: The tube of a heavy mortar. It fires whatever shell the gunner has loaded, at local targets or - through the fire-control crew - across the world map. -->
+  <DMSE_Gun_HeavyMortar.description>El tubo de un mortero pesado. Dispara el obús que el artillero haya cargado, contra objetivos locales o, gracias a la dotación de control de tiro, a través del mapa del mundo.</DMSE_Gun_HeavyMortar.description>
+  <!-- EN: heavy mortar tube -->
+  <DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>tubo de mortero pesado</DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>
+  <!-- EN: departing mortar shell -->
+  <DMSE_ArtilleryDeparture_HeavyMortar.label>obús de mortero saliendo</DMSE_ArtilleryDeparture_HeavyMortar.label>
   <!-- EN: light missile (leaving) -->
   <DMSE_SkyFaller_LightMissile.label>misil ligero (saliendo)</DMSE_SkyFaller_LightMissile.label>
   <!-- EN: light missile (incoming) -->
@@ -310,8 +344,8 @@
   <DMSE_Building_LoiteringLauncher.description>Un riel inclinado simple para una sola munición merodeadora. No necesita energía y es tan barato que se puede llenar un perímetro con ellos, pero un solo impacto lo destruye.\n\nLas municiones de ataque se lanzan contra objetivos más allá del mapa. Las municiones interceptoras las dispara sola la red de control de tiro.</DMSE_Building_LoiteringLauncher.description>
   <!-- EN: long-range cannon -->
   <DMSE_Turret_Empero.label>cañón de largo alcance</DMSE_Turret_Empero.label>
-  <!-- EN: The NK-30 &quot;Empero&quot; is a heavy long-range cannon with an extremely high muzzle velocity. It shells distant targets with precision, suppressing enemy fire and destroying installations. At close range it fires reduced charges at low velocity for plunging fire, still with very high accuracy. When shelling a target on the world map, it keeps firing until stopped, out of power, or out of shells. Each shot uses one high-explosive mortar shell.\n\nUnguided shells scatter widely at long range and only land near the middle of the target area. If a fire-control radar that supports artillery guidance has a free channel when the gun fires, the shell is radar-guided onto enemy turrets, powered buildings or people in the area, and lands much closer to them. Each guided shell holds one channel for a while.\n\nCannot strike targets in high orbit across layers. -->
-  <DMSE_Turret_Empero.description>El NK-30 «Empero» es un cañón pesado de largo alcance con una velocidad de boca altísima. Bombardea con precisión objetivos lejanos, suprime el fuego enemigo y destruye instalaciones. A corta distancia dispara cargas reducidas a baja velocidad para hacer tiro curvo, también con una precisión muy alta. Cuando bombardea un objetivo en el mapa del mundo, sigue disparando hasta que lo detengan o se quede sin energía o sin obuses. Cada disparo gasta un obús explosivo.\n\nLos obuses sin guiado se dispersan mucho a gran distancia y solo caen cerca del centro de la zona objetivo. Si un radar de control de tiro compatible con el guiado de artillería tiene un canal libre cuando el cañón dispara, el obús se guía por radar hacia las torretas enemigas, los edificios con energía o las personas de la zona, y cae mucho más cerca de ellos. Cada obús guiado ocupa un canal durante un rato.\n\nNo puede atacar objetivos en órbita alta a través de capas.</DMSE_Turret_Empero.description>
+  <!-- EN: The NK-30 &quot;Empero&quot; is a heavy long-range cannon with an extremely high muzzle velocity. It shells distant targets with precision, suppressing enemy fire and destroying installations. At close range it fires reduced charges at low velocity for plunging fire, still with very high accuracy. When shelling a target on the world map, it keeps firing until stopped, out of power, or out of shells. Each shot uses one high-explosive mortar shell.\n\nUnguided shells scatter widely at long range and only land near the middle of the target area. If a fire-control radar that supports artillery guidance has a free channel when the gun fires, the shell is radar-guided onto enemy turrets, powered buildings or people in the area, and lands much closer to them. Each guided shell holds one channel for a while.\n\nFire mode toggle: ranging shells scatter around the middle of the target area and log each impact; fire for effect shells scatter around the last logged impact on that map (every friendly gun shelling it shares that point) and tighten their scatter by a quarter of the base scatter per shot.\n\nCannot strike targets in high orbit across layers. -->
+  <DMSE_Turret_Empero.description>El NK-30 «Empero» es un cañón pesado de largo alcance con una velocidad de boca altísima. Bombardea con precisión objetivos lejanos, suprime el fuego enemigo y destruye instalaciones. A corta distancia dispara cargas reducidas a baja velocidad para hacer tiro curvo, también con una precisión muy alta. Cuando bombardea un objetivo en el mapa del mundo, sigue disparando hasta que lo detengan o se quede sin energía o sin obuses. Cada disparo gasta un obús explosivo.\n\nLos obuses sin guiado se dispersan mucho a gran distancia y solo caen cerca del centro de la zona objetivo. Si un radar de control de tiro compatible con el guiado de artillería tiene un canal libre cuando el cañón dispara, el obús se guía por radar hacia las torretas enemigas, los edificios con energía o las personas de la zona, y cae mucho más cerca de ellos. Cada obús guiado ocupa un canal durante un rato.\n\nCambio de modo de fuego: los obuses de reglaje se dispersan alrededor del centro de la zona objetivo y registran cada impacto; los de eficacia se dispersan alrededor del último impacto registrado en ese mapa (todos los cañones aliados que lo bombardean comparten ese punto) y reducen su dispersión en un cuarto de la dispersión base con cada disparo.\n\nNo puede atacar objetivos en órbita alta a través de capas.</DMSE_Turret_Empero.description>
   <!-- EN: Shells -->
   <DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>Obuses</DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>
   <!-- EN: Shells -->
@@ -370,6 +404,10 @@
   <DMSE_MicrogravityFacility.label>centro de fabricación de precisión</DMSE_MicrogravityFacility.label>
   <!-- EN: An extremely sophisticated additive manufacturing machine designed for nanoscale processing while also meeting the demands of extreme and demanding production environments. It can produce with exceptional precision even in conditions such as microgravity, vacuum, ultra-high pressure, and extreme temperatures. -->
   <DMSE_MicrogravityFacility.description>Una máquina de fabricación aditiva sumamente sofisticada, diseñada para procesar a escala nanométrica y a la vez soportar entornos de producción extremos y exigentes. Puede fabricar con una precisión excepcional incluso en condiciones de microgravedad, vacío, presión ultraalta y temperaturas extremas.</DMSE_MicrogravityFacility.description>
+  <!-- EN: grav isolator -->
+  <DMSE_GravIsolator.label>aislador grav</DMSE_GravIsolator.label>
+  <!-- EN: An ultratech device built around a gravcore. It wraps the work area of a linked production building in a sealed graviton null-field, holding the workpiece in simulated microgravity and hard vacuum regardless of the surrounding environment.\n\nWhile powered, linked production buildings ignore the vacuum and microgravity requirements of their recipes and gain +10% work speed. Each production building can link to one grav isolator. -->
+  <DMSE_GravIsolator.description>Un dispositivo de ultratecnología construido alrededor de un gravinúcleo. Envuelve la zona de trabajo de un edificio de producción vinculado en un campo nulo de gravitones sellado, que mantiene la pieza en microgravedad simulada y vacío absoluto, sea cual sea el entorno.\n\nCon energía, los edificios de producción vinculados ignoran los requisitos de vacío y microgravedad de sus recetas y ganan un +10 % de velocidad de trabajo. Cada edificio de producción puede vincularse a un solo aislador grav.</DMSE_GravIsolator.description>
   <!-- EN: Graphene bio-reactor -->
   <DMSE_GrapheneBioreactor.label>biorreactor de grafeno</DMSE_GrapheneBioreactor.label>
   <!-- EN: A stationary carbon-electric bioreactor. It uses carbon dioxide to synthesize various carbohydrates, a biological nutrient source. Requires graphene as a catalytic carrier during the reaction, operating in an environment of constant temperature and electricity to improve reaction efficiency. -->
@@ -530,6 +568,10 @@
   <DMSE_Missile_Sparrow.label>misil tierra-aire avanzado</DMSE_Missile_Sparrow.label>
   <!-- EN: A medium-range anti-air missile with semi-active radar homing. It is faster, longer-ranged and more accurate than light anti-air missiles, but a fire-control radar must keep the target illuminated until impact. -->
   <DMSE_Missile_Sparrow.description>Un misil antiaéreo de alcance medio con guiado por radar semiactivo. Es más rápido, de mayor alcance y más preciso que los misiles antiaéreos ligeros, pero un radar de control de tiro tiene que mantener iluminado el objetivo hasta el impacto.</DMSE_Missile_Sparrow.description>
+  <!-- EN: advanced anti-ship cruise missile -->
+  <DMSE_Missile_Oniks.label>misil antibuque de crucero avanzado</DMSE_Missile_Oniks.label>
+  <!-- EN: An advanced ramjet-powered anti-ship cruise missile. It is faster, harder to detect and longer-ranged than older supersonic designs, hits about twice as hard, and fires from inclined launchers and vertical launch silos alike. It is expensive, though far cheaper than a hypersonic missile. -->
+  <DMSE_Missile_Oniks.description>Un misil antibuque de crucero avanzado, impulsado por estatorreactor. Es más rápido, más difícil de detectar y de mayor alcance que los diseños supersónicos más antiguos, golpea con el doble de fuerza aproximadamente y se dispara tanto desde lanzadores inclinados como desde silos de lanzamiento vertical. Es caro, aunque mucho más barato que un misil hipersónico.</DMSE_Missile_Oniks.description>
   <!-- EN: hypersonic anti-ship missile -->
   <DMSE_Missile_Yj.label>misil antibuque hipersónico</DMSE_Missile_Yj.label>
   <!-- EN: A hypersonic anti-ship missile with a rocket booster and a ramjet cruise stage. Its very low, very fast final approach gives defenders little time to respond. It is extremely expensive. -->
@@ -732,6 +774,16 @@
   <Bullet_5x50mmCaseless_HE_LV.label>bala 5x50mm sin vaina (AP-HE)</Bullet_5x50mmCaseless_HE_LV.label>
   <!-- EN: 5x50mm Caseless bullet (AP-HE) -->
   <Bullet_5x50mmCaseless_HE_HV.label>bala 5x50mm sin vaina (AP-HE)</Bullet_5x50mmCaseless_HE_HV.label>
+  <!-- EN: Large cannon shell used by howitzers. -->
+  <Ammo_155mmHowitzerShell_Cluster.description>Obús de cañón grande, usado en obuseros.</Ammo_155mmHowitzerShell_Cluster.description>
+  <!-- EN: 155mm Howitzer shell (Cluster) -->
+  <Ammo_155mmHowitzerShell_Cluster.label>obús de obusero 155mm (racimo)</Ammo_155mmHowitzerShell_Cluster.label>
+  <!-- EN: 155mm Howitzer shell (Cluster) -->
+  <Bullet_155mmHowitzerShell_Cluster.label>obús de obusero 155mm (racimo)</Bullet_155mmHowitzerShell_Cluster.label>
+  <!-- EN: Bomblet -->
+  <Bullet_Bomblet_I.label>submunición</Bullet_Bomblet_I.label>
+  <!-- EN: Bomblet -->
+  <Bullet_Bomblet_II.label>submunición</Bullet_Bomblet_II.label>
   <!-- EN: 20x102mm NATO bullet (AP) -->
   <DMSE_Bullet_20x102mmNATO_AP_HV.label>bala 20x102mm NATO (AP)</DMSE_Bullet_20x102mmNATO_AP_HV.label>
   <!-- EN: 20x102mm NATO bullet (AP-I) -->

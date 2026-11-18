@@ -320,6 +320,27 @@ Los `ThingDef` de los misiles y los lanzadores tienen que repetir estos nombres.
 | firefoam / goodwill / berserk | **espuma cortafuego** / **buena voluntad** / **frenético** | oficial | |
 | [designator], [body], [warhead]… (reglas de nombre de misil) | **sin traducir** | — | Las palabras las pone el código en inglés (`designWord`, `designator`): las reglas quedan como en el inglés |
 
+## Guerra electrónica, sala de guerra y mortero pesado (actualización del mod, 17-nov-2026)
+
+| Inglés | Español | Origen | Notas |
+|---|---|---|---|
+| electronic warfare / electronic attack | **guerra electrónica** / **ataque electrónico** | propuesta | |
+| jammer / jamming / electronic jammer station | **inhibidor** / **interferencia** / **estación de interferencia electrónica** | propuesta | «Comunicaciones interferidas»; *jamming strength* sigue «potencia de interferencia» |
+| war room / war room console | **sala de guerra** / **consola de la sala de guerra** | propuesta | La pestaña se llama «Sala de guerra» |
+| rules of engagement / engagement scope | **reglas de enfrentamiento** / **alcance del enfrentamiento** | propuesta | «Enfrentamiento automático», «Autodefensa» |
+| emissions silence | **silencio de emisiones** | propuesta | |
+| remote control / operator / standby | **control a distancia** / **operador** / **en espera** | propuesta | |
+| track (de un radar) | **traza** | propuesta | «cubriendo {2} trazas hostiles» |
+| over-the-horizon / long-range warning radar | **sobre el horizonte** / **radar de alerta de largo alcance** | propuesta | |
+| Ranging / Fire for effect (modo de fuego) | **reglaje** / **eficacia** | propuesta | «Modo de fuego: reglaje», «tiro de reglaje», «punto de eficacia» |
+| heavy mortar / heavy mortar tube | **mortero pesado** / **tubo de mortero pesado** | propuesta | |
+| crude missile position / acoustic mirror / pulsejet | **posición de misiles rudimentaria** / **espejo acústico** / **pulsorreactor** | propuesta | «puesto de alerta acústica» |
+| crew quarters | **alojamientos de la dotación** | propuesta | Decía «camarotes de la tripulación»; *crew* es «dotación» |
+| advanced anti-ship cruise missile | **misil antibuque de crucero avanzado** | propuesta | El Oniks |
+| grav isolator / gravcore | **aislador grav** / **gravinúcleo** | oficial (gravinúcleo) | |
+| Landfill / Reopen | **Rellenar** / **Reabrir** | propuesta | Como «entrada rellena» |
+| Cluster (munición de CE) / bomblet | **racimo** / **submunición** | propuesta | «obús de obusero 155mm (racimo)» |
+
 ## Para revisar en contexto
 
 - **`(TODO) blablabla, anyway {0} need you dead.`** es un texto provisional del autor en `Keyed`. Se

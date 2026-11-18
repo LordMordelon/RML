@@ -254,6 +254,156 @@
   <DMSE.Blockade.TransferHitLabel>Nave de transferencia alcanzada</DMSE.Blockade.TransferHitLabel>
   <!-- EN: {0} was hit by {1}&apos;s air defense while flying through its blockade. Explosions tore through {2} spots aboard. -->
   <DMSE.Blockade.TransferHitText>La defensa aérea de {1} alcanzó a {0} mientras cruzaba su bloqueo. Las explosiones arrasaron {2} puntos a bordo.</DMSE.Blockade.TransferHitText>
+  <!-- EN: Flight altitude: {0} -->
+  <DMSE.BVR.World.TrackAltitude>Altitud de vuelo: {0}</DMSE.BVR.World.TrackAltitude>
+  <!-- EN: Outside intercept altitude -->
+  <DMSE.BVR.World.AltitudeDenied>Fuera de la altitud de intercepción</DMSE.BVR.World.AltitudeDenied>
+  <!-- EN: Intercept altitude: {0} – {1} -->
+  <DMSE.BVR.FireControlAltitude>Altitud de intercepción: {0} – {1}</DMSE.BVR.FireControlAltitude>
+  <!-- EN: War room -->
+  <DMSE.EW.Tab>Sala de guerra</DMSE.EW.Tab>
+  <!-- EN: Standby -->
+  <DMSE.EW.Throttle.Standby>En espera</DMSE.EW.Throttle.Standby>
+  <!-- EN: Power level: {0} ({1} W) -->
+  <DMSE.EW.Throttle.Inspect>Nivel de potencia: {0} ({1} W)</DMSE.EW.Throttle.Inspect>
+  <!-- EN: Power: {0} -->
+  <DMSE.EW.Throttle.Gizmo>Potencia: {0}</DMSE.EW.Throttle.Gizmo>
+  <!-- EN: Set the power level. Lower power shortens range and weakens the effect but draws less and is harder for anti-radiation missiles to pick. Standby stops the device completely and still draws idle power. -->
+  <DMSE.EW.Throttle.GizmoDesc>Fija el nivel de potencia. Menos potencia acorta el alcance y debilita el efecto, pero consume menos y a los misiles antirradiación les cuesta más encontrarlo. En espera detiene el dispositivo por completo, que igual consume energía en reposo.</DMSE.EW.Throttle.GizmoDesc>
+  <!-- EN: Jamming radius {0} world tiles, strength {1}, covering {2} hostile tracks -->
+  <DMSE.EW.Jammer.Inspect>Radio de interferencia {0} celdas del mundo, potencia {1}, cubriendo {2} trazas hostiles</DMSE.EW.Jammer.Inspect>
+  <!-- EN: Comms consoles on this map are disabled while jamming. -->
+  <DMSE.EW.Jammer.CommsBlocked>Las consolas de comunicaciones de este mapa quedan desactivadas mientras haya interferencia.</DMSE.EW.Jammer.CommsBlocked>
+  <!-- EN: comms are being jammed -->
+  <DMSE.EW.Jammer.CommsBlockedReason>las comunicaciones están interferidas</DMSE.EW.Jammer.CommsBlockedReason>
+  <!-- EN: A jammer is transmitting: comms consoles on this map are disabled. -->
+  <DMSE.EW.Jammer.CommsBlockedMessage>Hay un inhibidor transmitiendo: las consolas de comunicaciones de este mapa están desactivadas.</DMSE.EW.Jammer.CommsBlockedMessage>
+  <!-- EN: Show jamming ring -->
+  <DMSE.EW.Jammer.ShowRing>Mostrar el anillo de interferencia</DMSE.EW.Jammer.ShowRing>
+  <!-- EN: Jamming radius {0} tiles (red ring on the world map). Jump to this colony on the world map. -->
+  <DMSE.EW.Jammer.ShowRingDesc>Radio de interferencia de {0} celdas (anillo rojo en el mapa del mundo). Ir a esta colonia en el mapa del mundo.</DMSE.EW.Jammer.ShowRingDesc>
+  <!-- EN: {0} lost its seeker to jamming and will fall on inertial guidance. -->
+  <DMSE.EW.Jammer.GuidanceDenied>{0} perdió su buscador por la interferencia y caerá con guiado inercial.</DMSE.EW.Jammer.GuidanceDenied>
+  <!-- EN: {0} lost guidance to {1}&apos;s jamming and went down off-map. -->
+  <DMSE.EW.Jammer.JammedOut>{0} perdió el guiado por la interferencia de {1} y cayó fuera del mapa.</DMSE.EW.Jammer.JammedOut>
+  <!-- EN: Seeker jammed: the missile is falling on inertial guidance. -->
+  <DMSE.EW.Jammer.ArrivedInertial>Buscador interferido: el misil cae con guiado inercial.</DMSE.EW.Jammer.ArrivedInertial>
+  <!-- EN: Comms jammed -->
+  <DMSE.EW.Alert.CommsJammed>Comunicaciones interferidas</DMSE.EW.Alert.CommsJammed>
+  <!-- EN: A jammer is transmitting on this map, so its comms consoles cannot be used. Set the jammer to standby or switch it off to restore comms. -->
+  <DMSE.EW.Alert.CommsJammedDesc>Hay un inhibidor transmitiendo en este mapa, así que sus consolas de comunicaciones no se pueden usar. Pon el inhibidor en espera o apágalo para recuperar las comunicaciones.</DMSE.EW.Alert.CommsJammedDesc>
+  <!-- EN: No operator: no skill bonus -->
+  <DMSE.EW.Console.NoOperator>Sin operador: sin bonificación de habilidad</DMSE.EW.Console.NoOperator>
+  <!-- EN: Operator: {0} -->
+  <DMSE.EW.Console.Operator>Operador: {0}</DMSE.EW.Console.Operator>
+  <!-- EN: No power: remote control and rules cannot be changed. The current rules stay in effect. -->
+  <DMSE.EW.Tab.NoPower>Sin energía: no se puede usar el control a distancia ni cambiar las reglas. Las reglas actuales siguen vigentes.</DMSE.EW.Tab.NoPower>
+  <!-- EN: Radars online -->
+  <DMSE.EW.Tab.RadarsOnline>Radares encendidos</DMSE.EW.Tab.RadarsOnline>
+  <!-- EN: strength {0}, covering {1} tracks -->
+  <DMSE.EW.Tab.JammerRow>potencia {0}, cubriendo {1} trazas</DMSE.EW.Tab.JammerRow>
+  <!-- EN: Enemy jamming -->
+  <DMSE.EW.Tab.LocalJam>Interferencia enemiga</DMSE.EW.Tab.LocalJam>
+  <!-- EN: base {0} × power {1} × operator {2} -->
+  <DMSE.EW.Tab.RadarRow>base {0} × potencia {1} × operador {2}</DMSE.EW.Tab.RadarRow>
+  <!-- EN: Emissions silence is on: radars and jammers are off. -->
+  <DMSE.EW.Tab.SilencedWarning>El silencio de emisiones está activo: los radares y los inhibidores están apagados.</DMSE.EW.Tab.SilencedWarning>
+  <!-- EN: Remote control -->
+  <DMSE.EW.Tab.Remote>Control a distancia</DMSE.EW.Tab.Remote>
+  <!-- EN: On -->
+  <DMSE.EW.Tab.PowerOn>Encendido</DMSE.EW.Tab.PowerOn>
+  <!-- EN: Off -->
+  <DMSE.EW.Tab.PowerOff>Apagado</DMSE.EW.Tab.PowerOff>
+  <!-- EN: Emissions silence -->
+  <DMSE.EW.Tab.Silence>Silencio de emisiones</DMSE.EW.Tab.Silence>
+  <!-- EN: End silence -->
+  <DMSE.EW.Tab.Restore>Terminar el silencio</DMSE.EW.Tab.Restore>
+  <!-- EN: Rules of engagement -->
+  <DMSE.EW.Tab.Roe>Reglas de enfrentamiento</DMSE.EW.Tab.Roe>
+  <!-- EN: Operator bonus -->
+  <DMSE.EW.Tab.Operator>Bonificación del operador</DMSE.EW.Tab.Operator>
+  <!-- EN: Intellectual total {0}/{1}: radar range × {2} -->
+  <DMSE.EW.Tab.OperatorRange>Intelectual total {0}/{1}: alcance de los radares × {2}</DMSE.EW.Tab.OperatorRange>
+  <!-- EN: Shooting total {0}/{1}: launcher cooldown × {2} -->
+  <DMSE.EW.Tab.OperatorCooldown>Disparo total {0}/{1}: recarga de los lanzadores × {2}</DMSE.EW.Tab.OperatorCooldown>
+  <!-- EN: Jammers -->
+  <DMSE.EW.Group.Jammers>Inhibidores</DMSE.EW.Group.Jammers>
+  <!-- EN: Search radars -->
+  <DMSE.EW.Group.SearchRadars>Radares de búsqueda</DMSE.EW.Group.SearchRadars>
+  <!-- EN: Fire-control radars -->
+  <DMSE.EW.Group.FireControlRadars>Radares de control de tiro</DMSE.EW.Group.FireControlRadars>
+  <!-- EN: All -->
+  <DMSE.EW.Group.All>Todos</DMSE.EW.Group.All>
+  <!-- EN: Automatic engagement -->
+  <DMSE.EW.Roe.AutoEngage>Enfrentamiento automático</DMSE.EW.Roe.AutoEngage>
+  <!-- EN: When off, targets are still detected and alerts still fire, but interceptors are not launched. Close-in weapons keep firing. -->
+  <DMSE.EW.Roe.AutoEngageDesc>Desactivado, los objetivos se siguen detectando y las alertas siguen saltando, pero no se lanzan interceptores. Las armas de defensa cercana siguen disparando.</DMSE.EW.Roe.AutoEngageDesc>
+  <!-- EN: All -->
+  <DMSE.EW.Roe.PolicyAll>Todos</DMSE.EW.Roe.PolicyAll>
+  <!-- EN: Fire on neutral factions -->
+  <DMSE.EW.Roe.Neutral>Disparar contra facciones neutrales</DMSE.EW.Roe.Neutral>
+  <!-- EN: Air-defense channel limit -->
+  <DMSE.EW.Roe.ChannelCap>Límite de canales de defensa antiaérea</DMSE.EW.Roe.ChannelCap>
+  <!-- EN: No limit -->
+  <DMSE.EW.Roe.CapUnlimited>Sin límite</DMSE.EW.Roe.CapUnlimited>
+  <!-- EN: Loitering munitions -->
+  <DMSE.EW.Roe.Class.Loitering>Municiones merodeadoras</DMSE.EW.Roe.Class.Loitering>
+  <!-- EN: Drop pods -->
+  <DMSE.EW.Roe.Class.DropPod>Cápsulas de escape</DMSE.EW.Roe.Class.DropPod>
+  <!-- EN: Ballistic missiles -->
+  <DMSE.EW.Roe.Class.Ballistic>Misiles balísticos</DMSE.EW.Roe.Class.Ballistic>
+  <!-- EN: Air defense -->
+  <DMSE.EW.Tab.StateLabel>Defensa antiaérea</DMSE.EW.Tab.StateLabel>
+  <!-- EN: Auto, self-defense -->
+  <DMSE.EW.Tab.StateSelfDefense>Automática, autodefensa</DMSE.EW.Tab.StateSelfDefense>
+  <!-- EN: Auto, all targets -->
+  <DMSE.EW.Tab.StateAll>Automática, todos los objetivos</DMSE.EW.Tab.StateAll>
+  <!-- EN: Emissions silence -->
+  <DMSE.EW.Tab.StateSilenced>Silencio de emisiones</DMSE.EW.Tab.StateSilenced>
+  <!-- EN: Holding interceptors -->
+  <DMSE.EW.Tab.StateHold>Interceptores retenidos</DMSE.EW.Tab.StateHold>
+  <!-- EN: No radar online -->
+  <DMSE.EW.Tab.StateNoRadar>Ningún radar encendido</DMSE.EW.Tab.StateNoRadar>
+  <!-- EN: AD channels -->
+  <DMSE.EW.Tab.Channels>Canales AA</DMSE.EW.Tab.Channels>
+  <!-- EN: Channels air defense is using / channels it can use now. The second number excludes channels held by artillery and strike guidance and applies the channel limit. -->
+  <DMSE.EW.Tab.ChannelsDesc>Canales que usa la defensa antiaérea / canales que puede usar ahora. El segundo número no cuenta los canales que ocupan la artillería y el guiado de ataque, y aplica el límite de canales.</DMSE.EW.Tab.ChannelsDesc>
+  <!-- EN: Device performance -->
+  <DMSE.EW.Tab.Performance>Rendimiento de los dispositivos</DMSE.EW.Tab.Performance>
+  <!-- EN: {0} tiles -->
+  <DMSE.EW.Tab.RadarRange>{0} celdas</DMSE.EW.Tab.RadarRange>
+  <!-- EN: {0}/{1} on -->
+  <DMSE.EW.Tab.GroupStatus>{0}/{1} encendidos</DMSE.EW.Tab.GroupStatus>
+  <!-- EN: Not deployed -->
+  <DMSE.EW.Tab.NotDeployed>No desplegado</DMSE.EW.Tab.NotDeployed>
+  <!-- EN: Mixed -->
+  <DMSE.EW.Tab.ThrottleMixed>Mixta</DMSE.EW.Tab.ThrottleMixed>
+  <!-- EN: Switch off every radar and jammer that is on. You can restore them in one click. -->
+  <DMSE.EW.Tab.SilenceDesc>Apaga todos los radares e inhibidores encendidos. Puedes volver a encenderlos con un clic.</DMSE.EW.Tab.SilenceDesc>
+  <!-- EN: Switch back on the devices that were on before silence. -->
+  <DMSE.EW.Tab.RestoreDesc>Vuelve a encender los dispositivos que estaban encendidos antes del silencio.</DMSE.EW.Tab.RestoreDesc>
+  <!-- EN: bonus -->
+  <DMSE.EW.Tab.OperatorBonus>bonificación</DMSE.EW.Tab.OperatorBonus>
+  <!-- EN: penalty -->
+  <DMSE.EW.Tab.OperatorPenalty>penalización</DMSE.EW.Tab.OperatorPenalty>
+  <!-- EN: Engagement scope -->
+  <DMSE.EW.Roe.Policy>Alcance del enfrentamiento</DMSE.EW.Roe.Policy>
+  <!-- EN: Self-defense -->
+  <DMSE.EW.Roe.PolicySelfDefense>Autodefensa</DMSE.EW.Roe.PolicySelfDefense>
+  <!-- EN: Self-defense only engages missiles aimed at this colony or an ally and leaves passing missiles alone. All also intercepts passing missiles. -->
+  <DMSE.EW.Roe.PolicyDesc>Autodefensa solo ataca los misiles dirigidos contra esta colonia o un aliado y deja pasar los demás. Todos también intercepta los misiles de paso.</DMSE.EW.Roe.PolicyDesc>
+  <!-- EN: Target priority -->
+  <DMSE.EW.Roe.Priority>Prioridad de objetivos</DMSE.EW.Roe.Priority>
+  <!-- EN: First come -->
+  <DMSE.EW.Roe.PriorityFirstCome>El primero en llegar</DMSE.EW.Roe.PriorityFirstCome>
+  <!-- EN: Largest -->
+  <DMSE.EW.Roe.PriorityLargest>El más grande</DMSE.EW.Roe.PriorityLargest>
+  <!-- EN: When channels run short, engage the soonest arrival first, or the largest radar signature first. -->
+  <DMSE.EW.Roe.PriorityDesc>Cuando faltan canales, atacar primero lo que llega antes, o primero la mayor firma de radar.</DMSE.EW.Roe.PriorityDesc>
+  <!-- EN: Limits how many fire-control channels air defense may hold, leaving the rest for artillery and strike guidance. At 0, no interceptors are launched. -->
+  <DMSE.EW.Roe.ChannelCapDesc>Limita cuántos canales de control de tiro puede ocupar la defensa antiaérea, y deja el resto para la artillería y el guiado de ataque. En 0, no se lanza ningún interceptor.</DMSE.EW.Roe.ChannelCapDesc>
+  <!-- EN: Intercept -->
+  <DMSE.EW.Roe.Intercept>Interceptar</DMSE.EW.Roe.Intercept>
   <!-- EN: fire SAM -->
   <DMSE.ManPortableSAM.Fire>disparar SAM</DMSE.ManPortableSAM.Fire>
   <!-- EN: Lock onto an incoming threat that your radar network is tracking on this map and fire a light surface-to-air missile at it. The wielder stands still while locking on; no fire-control channel is used.\n\nMissiles loaded: {0} -->
@@ -354,10 +504,10 @@
   <DMSE.Card.NoGuidance>Sin guiado</DMSE.Card.NoGuidance>
   <!-- EN: With terminal guidance, how many times the missile can correct its impact point to the target&apos;s new position in flight (body base count plus seeker bonus). When they run out, it flies to the last known position and misses if the target has left. -->
   <DMSE.Card.TerminalUpdatesDesc>Con guiado terminal, cuántas veces el misil puede corregir en vuelo su punto de impacto hacia la nueva posición del objetivo (la cantidad base del cuerpo más la bonificación del buscador). Cuando se agotan, vuela a la última posición conocida y falla si el objetivo se fue.</DMSE.Card.TerminalUpdatesDesc>
-  <!-- EN: Fire-control channels the missile occupies for the whole flight. Only radio command and fire-control radar guidance need continuous ground support. Autonomous seekers and preset guidance use none. Ballistic missiles use 2 channels each, others use 1. -->
-  <DMSE.Card.ChannelsDesc>Canales de control de tiro que el misil ocupa durante todo el vuelo. Solo el guiado por mando de radio y el guiado por radar de control de tiro necesitan apoyo continuo desde tierra. Los buscadores autónomos y el guiado preprogramado no usan ninguno. Los misiles balísticos usan 2 canales cada uno; los demás, 1.</DMSE.Card.ChannelsDesc>
-  <!-- EN: 1 per missile (2 ballistic) -->
-  <DMSE.Card.ChannelsPerMissile>1 por misil (2 los balísticos)</DMSE.Card.ChannelsPerMissile>
+  <!-- EN: Fire-control channels the missile occupies for the whole flight. Only radio command, fire-control radar and TV guidance need continuous ground support. Autonomous seekers and preset guidance use none. Ballistic missiles use 2 channels each, others use 1; TV guidance adds 1 more. -->
+  <DMSE.Card.ChannelsDesc>Canales de control de tiro que el misil ocupa durante todo el vuelo. Solo el guiado por mando de radio, el guiado por radar de control de tiro y el guiado por TV necesitan apoyo continuo desde tierra. Los buscadores autónomos y el guiado preprogramado no usan ninguno. Los misiles balísticos usan 2 canales cada uno; los demás, 1; el guiado por TV suma 1 más.</DMSE.Card.ChannelsDesc>
+  <!-- EN: 1 per missile (2 ballistic, TV +1) -->
+  <DMSE.Card.ChannelsPerMissile>1 por misil (2 los balísticos, TV +1)</DMSE.Card.ChannelsPerMissile>
   <!-- EN: While loitering, the seeker searches again every {0}. Terminal defenses can still engage it during this time. -->
   <DMSE.Card.LoiterRetry>Mientras merodea, el buscador vuelve a buscar cada {0}. Las defensas terminales pueden atacarlo igual durante ese tiempo.</DMSE.Card.LoiterRetry>
   <!-- EN: Only loitering munitions can loiter. Other bodies with this part do not. -->
@@ -790,6 +940,18 @@ Enable research work for a colonist on that map. -->
   <DMSE.UI.RangeChange>Alcance</DMSE.UI.RangeChange>
   <!-- EN: Currently active → after assembly -->
   <DMSE.UI.Comparison>Activa ahora → tras el montaje</DMSE.UI.Comparison>
+  <!-- EN: Landfill -->
+  <DMSE.Landfill.Fill>Rellenar</DMSE.Landfill.Fill>
+  <!-- EN: Mark this entrance to be filled in, then right-click it with a colonist to start.\n\nFilling destroys the sealed room. Anyone and anything still inside is lost. The filled entrance can be deconstructed or reopened as a new, empty room. -->
+  <DMSE.Landfill.FillDesc>Marca esta entrada para rellenarla y después haz clic derecho sobre ella con un colono para empezar.\n\nRellenar destruye la sala sellada. Todo lo que siga adentro, personas incluidas, se pierde. La entrada rellena se puede desarmar o volver a abrir como una sala nueva y vacía.</DMSE.Landfill.FillDesc>
+  <!-- EN: Reopen -->
+  <DMSE.Landfill.Reopen>Reabrir</DMSE.Landfill.Reopen>
+  <!-- EN: Mark this filled entrance to be dug out again, then right-click it with a colonist to start. The room behind it will be new and empty. -->
+  <DMSE.Landfill.ReopenDesc>Marca esta entrada rellena para volver a excavarla y después haz clic derecho sobre ella con un colono para empezar. La sala de detrás será nueva y estará vacía.</DMSE.Landfill.ReopenDesc>
+  <!-- EN: Cancel -->
+  <DMSE.Landfill.Cancel>Cancelar</DMSE.Landfill.Cancel>
+  <!-- EN: Remove the mark. -->
+  <DMSE.Landfill.CancelDesc>Quitar la marca.</DMSE.Landfill.CancelDesc>
   <!-- EN: Next missile strike in: {0} -->
   <DMSE.MissileBase.NextFireIn>Próximo ataque con misiles en: {0}</DMSE.MissileBase.NextFireIn>
   <!-- EN: Position detected (local map under observation) -->
@@ -802,24 +964,40 @@ Enable research work for a colonist on that map. -->
   <DMSE.MissileBase.RelocatedDesc>Una posición enemiga de lanzamiento de misiles completó su misión de ataque y se reubicó para evitar un contraataque.</DMSE.MissileBase.RelocatedDesc>
   <!-- EN: Missile position destroyed -->
   <DMSE.MissileBase.Destroyed>Posición de misiles destruida</DMSE.MissileBase.Destroyed>
-  <!-- EN: Your colonists have destroyed all radars and launch facilities at the enemy missile position. The missile threat from this position has been neutralized. -->
-  <DMSE.MissileBase.DestroyedDesc>Tus colonos destruyeron todos los radares y las instalaciones de lanzamiento de la posición enemiga de misiles. La amenaza de misiles de esa posición quedó neutralizada.</DMSE.MissileBase.DestroyedDesc>
+  <!-- EN: Your colonists have destroyed every fire-control radar at the enemy missile position. Without fire control it can no longer launch, and the missile threat from this position has been neutralized. -->
+  <DMSE.MissileBase.DestroyedDesc>Tus colonos destruyeron todos los radares de control de tiro de la posición enemiga de misiles. Sin control de tiro ya no puede lanzar, y la amenaza de misiles de esa posición quedó neutralizada.</DMSE.MissileBase.DestroyedDesc>
   <!-- EN: Ground access denied: enemy regrouping ({0}) -->
   <DMSE.MissileBase.ReentryBlockedIn>Acceso terrestre denegado: el enemigo se está reagrupando ({0})</DMSE.MissileBase.ReentryBlockedIn>
   <!-- EN: Access denied: enemy regrouping ({0}) -->
   <DMSE.MissileBase.ReentryBlocked>Acceso denegado: el enemigo se está reagrupando ({0})</DMSE.MissileBase.ReentryBlocked>
-  <!-- EN: Your pawns have arrived at a missile launch position. The enemy has deployed fire control radars and launch vehicles here, continuously striking nearby colonies. Destroying all radars will neutralize their strike capability. -->
-  <DMSE.MissileBase.ArrivedLetter>Tu gente llegó a una posición de lanzamiento de misiles. El enemigo desplegó aquí radares de control de tiro y vehículos lanzadores, y ataca sin pausa a las colonias cercanas. Destruir todos los radares neutralizará su capacidad de ataque.</DMSE.MissileBase.ArrivedLetter>
+  <!-- EN: {0}: its fire-control radars still stand and the enemy is regrouping. Ground access is blocked for {1}; the position will be fully rebuilt. -->
+  <DMSE.MissileBase.ReentryBlockStarted>{0}: sus radares de control de tiro siguen en pie y el enemigo se está reagrupando. El acceso por tierra queda bloqueado durante {1}; la posición se reconstruirá por completo.</DMSE.MissileBase.ReentryBlockStarted>
+  <!-- EN: Missile position: {0} fire-control radars left -->
+  <DMSE.MissileBase.ObjectivesAlert>Posición de misiles: quedan {0} radares de control de tiro</DMSE.MissileBase.ObjectivesAlert>
+  <!-- EN: Destroy every fire-control radar to neutralize this position ({0} left). Launchers and search radars do not need to be destroyed.
+
+If you withdraw while a fire-control radar still stands, the enemy regroups: the position stays on the world map and keeps firing, your return is blocked for a while, and it is fully rebuilt on your next visit.
+
+Click to cycle through the remaining targets. -->
+  <DMSE.MissileBase.ObjectivesAlertDesc>Destruye todos los radares de control de tiro para neutralizar esta posición (quedan {0}). No hace falta destruir los lanzadores ni los radares de búsqueda.\n\nSi te retiras mientras quede en pie un radar de control de tiro, el enemigo se reagrupa: la posición sigue en el mapa del mundo y sigue disparando, tu regreso queda bloqueado durante un tiempo y se reconstruye por completo en tu próxima visita.\n\nHaz clic para recorrer los objetivos que quedan.</DMSE.MissileBase.ObjectivesAlertDesc>
+  <!-- EN: Your pawns have arrived at a missile launch position. The enemy has deployed fire control radars and launch vehicles here, continuously striking nearby colonies. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
+  <DMSE.MissileBase.ArrivedLetter>Tu gente llegó a una posición de lanzamiento de misiles. El enemigo desplegó aquí radares de control de tiro y vehículos lanzadores, y ataca sin pausa a las colonias cercanas. Destruye todos los radares de control de tiro para neutralizar la posición; si te retiras mientras quede en pie un radar de control de tiro, el enemigo se reagrupa y bloquea tu regreso durante un tiempo.</DMSE.MissileBase.ArrivedLetter>
   <!-- EN: A mobile tactical ballistic missile launch position equipped with fire control radar and missile launchers. The position will relocate after completing its mission. -->
   <DMSE.MissileBase.SiteDesc>Una posición móvil de lanzamiento de misiles balísticos tácticos, equipada con radar de control de tiro y lanzadores de misiles. La posición se reubicará al completar su misión.</DMSE.MissileBase.SiteDesc>
   <!-- EN: Enemy supply drop: {0} ×{1} -->
   <DMSE.MissileBase.SupplyDrop>Suministros enemigos lanzados: {0} ×{1}</DMSE.MissileBase.SupplyDrop>
-  <!-- EN: Enemy missile resupply: {1} missiles dropped for {0} empty launchers. The crew will load them shortly. -->
-  <DMSE.MissileBase.RackResupply>Reabastecimiento enemigo de misiles: se lanzaron {1} misiles para {0} lanzadores vacíos. La dotación los cargará en breve.</DMSE.MissileBase.RackResupply>
-  <!-- EN: Your pawns have arrived at an enemy field launch position. A search radar sits at its centre, with launch positions, ammunition carriers and crew shelters spread around it. Supply pods keep the garrison fed while any radar is operational; destroying all launchers neutralizes the position. -->
-  <DMSE.FieldLaunchSite.ArrivedLetter>Tus colonos llegaron a una posición enemiga de lanzamiento de campaña. En el centro hay un radar de búsqueda, con posiciones de lanzamiento, transportes de munición y refugios para la dotación repartidos alrededor. Las cápsulas de suministros mantienen abastecida a la guarnición mientras algún radar funcione; destruir todos los lanzadores neutraliza la posición.</DMSE.FieldLaunchSite.ArrivedLetter>
-  <!-- EN: {0} has deployed a field missile launch position {3} tiles {2} of {1}. Its launchers can strike your colony; supply pods will keep its garrison fed while its radars run.\n\nDestroy every launcher to neutralize it, or knock out its radars to cut off its supplies. -->
-  <DMSE.FieldLaunchSite.SpawnedLetter>{0} desplegó una posición de lanzamiento de misiles de campaña a {3} celdas al {2} de {1}. Sus lanzadores pueden atacar tu colonia; las cápsulas de suministros mantendrán abastecida a su guarnición mientras sus radares funcionen.\n\nDestruye todos los lanzadores para neutralizarla, o inutiliza sus radares para cortarle los suministros.</DMSE.FieldLaunchSite.SpawnedLetter>
+  <!-- EN: Enemy missile airdrop: {1} missiles -->
+  <DMSE.MissileBase.RackResupply>Lanzamiento enemigo de misiles: {1} misiles</DMSE.MissileBase.RackResupply>
+  <!-- EN: Enemy ammo airdrop: {1} ×{0} -->
+  <DMSE.MissileBase.TurretAmmoDrop>Lanzamiento enemigo de munición: {1} ×{0}</DMSE.MissileBase.TurretAmmoDrop>
+  <!-- EN: Your pawns have arrived at an enemy field launch position. A search radar sits at its centre, with launch positions, ammunition carriers and crew shelters spread around it. Supply pods keep the garrison fed while any radar is operational. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
+  <DMSE.FieldLaunchSite.ArrivedLetter>Tus colonos llegaron a una posición enemiga de lanzamiento de campaña. En el centro hay un radar de búsqueda, con posiciones de lanzamiento, transportes de munición y refugios para la dotación repartidos alrededor. Las cápsulas de suministros mantienen abastecida a la guarnición mientras algún radar funcione. Destruye todos los radares de control de tiro para neutralizar la posición; si te retiras mientras quede en pie un radar de control de tiro, el enemigo se reagrupa y bloquea tu regreso durante un tiempo.</DMSE.FieldLaunchSite.ArrivedLetter>
+  <!-- EN: {0} has deployed a field missile launch position {3} tiles {2} of {1}. Its launchers can strike your colony; supply pods will keep its garrison fed while its radars run.\n\nDestroy every fire-control radar to neutralize it; knocking out all its radars also cuts off its supplies. -->
+  <DMSE.FieldLaunchSite.SpawnedLetter>{0} desplegó una posición de lanzamiento de misiles de campaña a {3} celdas al {2} de {1}. Sus lanzadores pueden atacar tu colonia; las cápsulas de suministros mantendrán abastecida a su guarnición mientras sus radares funcionen.\n\nDestruye todos los radares de control de tiro para neutralizarla; inutilizar todos sus radares también le corta los suministros.</DMSE.FieldLaunchSite.SpawnedLetter>
+  <!-- EN: Your pawns have arrived at an enemy missile position. Acoustic mirrors listen for aircraft while a hand-aimed fire-control radar and launch rails send out slow pulsejet loitering munitions. Destroy its fire-control radar to neutralize it; the radar stops firing if its crew or its wood-fired generators are lost. If you retreat with a fire-control radar still standing, the enemy will rebuild its defenses and you cannot return for a while. -->
+  <DMSE.EarlyLaunchSite.ArrivedLetter>Tu gente llegó a una posición enemiga de misiles. Unos espejos acústicos escuchan si vienen aeronaves, mientras un radar de control de tiro apuntado a mano y unos rieles de lanzamiento envían municiones merodeadoras lentas con pulsorreactor. Destruye su radar de control de tiro para neutralizarla; el radar deja de disparar si se pierden su dotación o sus generadores a leña. Si te retiras con un radar de control de tiro todavía en pie, el enemigo reconstruirá sus defensas y no podrás volver durante un tiempo.</DMSE.EarlyLaunchSite.ArrivedLetter>
+  <!-- EN: {0} has set up a missile position {3} tiles {2} of {1}. Its slow pulsejet loitering munitions can strike your colony, and it has no interceptors of its own.\n\nDestroy its fire-control radar to neutralize it. -->
+  <DMSE.EarlyLaunchSite.SpawnedLetter>{0} instaló una posición de misiles a {3} celdas al {2} de {1}. Sus municiones merodeadoras lentas con pulsorreactor pueden atacar tu colonia, y no tiene interceptores propios.\n\nDestruye su radar de control de tiro para neutralizarla.</DMSE.EarlyLaunchSite.SpawnedLetter>
   <!-- EN: Launch Missile -->
   <ScorerLaunch>Lanzar misil</ScorerLaunch>
   <!-- EN: Launch the loaded tactical missile at a target beyond this map. The target map stays visible for 2 days to assess damage; launching again resets the timer. -->
@@ -984,6 +1162,10 @@ Enable research work for a colonist on that map. -->
   <DMSE.BVR.Settings.InterceptFxDensity>Densidad de los efectos de intercepción</DMSE.BVR.Settings.InterceptFxDensity>
   <!-- EN: How many fragments, smoke puffs and trail puffs an interception makes. Lower it if large salvos slow the game down. Large debris still lands at every setting. -->
   <DMSE.BVR.Settings.InterceptFxDensityDesc>Cuántos fragmentos y nubes de humo, sueltas y del rastro, deja una intercepción. Bájala si las salvas grandes hacen más lento el juego. Los restos grandes caen igual con cualquier valor.</DMSE.BVR.Settings.InterceptFxDensityDesc>
+  <!-- EN: CIWS intercept rate: {0} -->
+  <DMSE.BVR.Settings.CiwsInterceptMultiplier>Tasa de intercepción del CIWS: {0}</DMSE.BVR.Settings.CiwsInterceptMultiplier>
+  <!-- EN: Scales the hit chance of every close-in defense turret (CIWS). 100% keeps each turret&apos;s own rate; 0% means they never shoot anything down. Ballistic missiles stay very hard to hit whatever this is set to. -->
+  <DMSE.BVR.Settings.CiwsInterceptMultiplierDesc>Ajusta la probabilidad de impacto de todas las torretas de defensa cercana (CIWS). Con 100 %, cada torreta mantiene su propia tasa; con 0 %, nunca derriban nada. Los misiles balísticos siguen siendo muy difíciles de alcanzar con cualquier valor.</DMSE.BVR.Settings.CiwsInterceptMultiplierDesc>
   <!-- EN: Low -->
   <DMSE.BVR.Settings.InterceptFxDensity0>Baja</DMSE.BVR.Settings.InterceptFxDensity0>
   <!-- EN: Medium -->
@@ -1160,6 +1342,14 @@ Enable research work for a colonist on that map. -->
   <DMSE.Artillery.Stop>Dejar de disparar</DMSE.Artillery.Stop>
   <!-- EN: Halt sustained fire. Current status: {0} -->
   <DMSE.Artillery.StopDesc>Detiene el fuego sostenido. Estado actual: {0}</DMSE.Artillery.StopDesc>
+  <!-- EN: Fire mode: Ranging -->
+  <DMSE.Artillery.ModeRanging>Modo de fuego: reglaje</DMSE.Artillery.ModeRanging>
+  <!-- EN: Fire mode: Fire for effect -->
+  <DMSE.Artillery.ModeEffect>Modo de fuego: eficacia</DMSE.Artillery.ModeEffect>
+  <!-- EN: Switch fire mode. Ranging: scatter around the centre of the target map; every impact is logged as that map&apos;s fire-for-effect point. Fire for effect: scatter around the last logged ranging impact on that map, shared by every gun of the same faction shelling it; each shot tightens the scatter by a quarter of the base scatter (per gun, minimum 1 cell) and radar guidance is not used. -->
+  <DMSE.Artillery.ModeDesc>Cambia el modo de fuego. Reglaje: dispersión alrededor del centro del mapa objetivo; cada impacto queda registrado como el punto de eficacia de ese mapa. Eficacia: dispersión alrededor del último impacto de reglaje registrado en ese mapa, compartido por todos los cañones de la misma facción que lo bombardean; cada disparo reduce la dispersión en un cuarto de la dispersión base (por cañón, mínimo 1 celda) y no se usa el guiado por radar.</DMSE.Artillery.ModeDesc>
+  <!-- EN: Impact point ({0}, {1}), next shot scatters {2} cells -->
+  <DMSE.Artillery.EffectPoint>Punto de impacto ({0}, {1}), el próximo disparo se dispersa {2} celdas</DMSE.Artillery.EffectPoint>
   <!-- EN: Target is too close: minimum range is {0} cells. -->
   <DMSE.Artillery.TooClose>El objetivo está demasiado cerca: el alcance mínimo es de {0} celdas.</DMSE.Artillery.TooClose>
   <!-- EN: No fire control radar with a free guidance channel available. -->
@@ -1176,6 +1366,16 @@ Enable research work for a colonist on that map. -->
   <DMSE.Artillery.TargetIsHome>No puedes bombardear tu propia celda del mapa.</DMSE.Artillery.TargetIsHome>
   <!-- EN: Target is beyond gun range ({0} tiles). -->
   <DMSE.Artillery.OutOfRange>El objetivo está más allá del alcance del cañón ({0} celdas).</DMSE.Artillery.OutOfRange>
+  <!-- EN: The target map is not loaded. Artillery can only shell a map that is currently active. -->
+  <DMSE.Artillery.MapNotSpawned>El mapa objetivo no está cargado. La artillería solo puede bombardear un mapa que esté activo.</DMSE.Artillery.MapNotSpawned>
+  <!-- EN: Needs a gunner: right-click the mortar and order a pawn to man it; the gunner loads shells automatically. -->
+  <DMSE.Artillery.NoCrew>Necesita un artillero: haz clic derecho en el mortero y ordena a un personaje que lo maneje; el artillero carga los obuses solo.</DMSE.Artillery.NoCrew>
+  <!-- EN: No shell loaded: have a gunner load a mortar shell before firing. -->
+  <DMSE.Artillery.NoLoadedShell>No hay obús cargado: haz que un artillero cargue un obús de mortero antes de disparar.</DMSE.Artillery.NoLoadedShell>
+  <!-- EN: Waiting for the gunner to reload: the mission is paused. -->
+  <DMSE.Artillery.WaitingForShell>Esperando que el artillero recargue: la misión está en pausa.</DMSE.Artillery.WaitingForShell>
+  <!-- EN: No ranging impact has been logged on this map: fire a ranging shot first. -->
+  <DMSE.Artillery.NoRegistration>No hay ningún impacto de reglaje registrado en este mapa: dispara primero un tiro de reglaje.</DMSE.Artillery.NoRegistration>
   <!-- EN: Device is inactive (no power, broken down, or switched off). -->
   <DMSE.BVR.DeviceInactive>El dispositivo está inactivo (sin energía, averiado o apagado).</DMSE.BVR.DeviceInactive>
   <!-- EN: reloading, {0} remaining -->
