@@ -120,6 +120,18 @@
   <UltratechAutomate.label>Ultratecnología</UltratechAutomate.label>
   <!-- EN: Ultratech automation systems. -->
   <UltratechAutomate.description>Sistemas de automatización ultratecnológicos.</UltratechAutomate.description>
+  <!-- EN: Netcast -->
+  <Ferny_Netcast.label>Netcast</Ferny_Netcast.label>
+  <!-- EN: Build netcast harmonizers, tuners, and transmitters. -->
+  <Ferny_Netcast.description>Construye armonizadores, sintonizadores y transmisores de netcast.</Ferny_Netcast.description>
+  <!-- EN: Ultrawatt -->
+  <Ferny_Ultrawatt.label>Ultrawatt</Ferny_Ultrawatt.label>
+  <!-- EN: Build UltraWatt conduits, switches, batteries, converters, and transformers. -->
+  <Ferny_Ultrawatt.description>Construye conductos, interruptores, baterías, convertidores y transformadores UltraWatt.</Ferny_Ultrawatt.description>
+  <!-- EN: Waste -->
+  <Ferny_WasteStorage.label>Desechos</Ferny_WasteStorage.label>
+  <!-- EN: Store trash and waste. -->
+  <Ferny_WasteStorage.description>Guarda basura y desechos.</Ferny_WasteStorage.description>
   <!-- EN: Colony -->
   <Ferny_Colony.label>Gestionar</Ferny_Colony.label>
   <!-- EN: Manage the colony. -->
@@ -208,18 +220,6 @@
   <Ferny_ProductionInfrastructure.label>Infraestructura</Ferny_ProductionInfrastructure.label>
   <!-- EN: Managing production. -->
   <Ferny_ProductionInfrastructure.description>Gestión de la producción.</Ferny_ProductionInfrastructure.description>
-  <!-- EN: Generation -->
-  <Ferny_PowerGeneration.label>Generación</Ferny_PowerGeneration.label>
-  <!-- EN: Things that help you generate your power. -->
-  <Ferny_PowerGeneration.description>Cosas que te ayudan a generar energía.</Ferny_PowerGeneration.description>
-  <!-- EN: Storage -->
-  <Ferny_PowerStorage.label>Almacenamiento</Ferny_PowerStorage.label>
-  <!-- EN: Things that help you store power. -->
-  <Ferny_PowerStorage.description>Cosas que te ayudan a almacenar energía.</Ferny_PowerStorage.description>
-  <!-- EN: Infrastructure -->
-  <Ferny_PowerManagement.label>Infraestructura</Ferny_PowerManagement.label>
-  <!-- EN: Things that help you manage your power. -->
-  <Ferny_PowerManagement.description>Cosas que te ayudan a gestionar tu energía.</Ferny_PowerManagement.description>
   <!-- EN: Animals -->
   <Ferny_Animals.label>Animales</Ferny_Animals.label>
   <!-- EN: Things that relate to animals. -->
@@ -312,8 +312,8 @@
   <Ferny_Terraforming.label>Terraformación</Ferny_Terraforming.label>
   <!-- EN: Manage the area environment. -->
   <Ferny_Terraforming.description>Gestionar el entorno del área.</Ferny_Terraforming.description>
-  <!-- EN: People -->
-  <Ferny_Life.label>Vida</Ferny_Life.label>
+  <!-- EN: Population -->
+  <Ferny_Life.label>Población</Ferny_Life.label>
   <!-- EN: Manage colonists. -->
   <Ferny_Life.description>Gestionar colonos.</Ferny_Life.description>
   <!-- EN: Prisoners -->
@@ -444,10 +444,6 @@
   <Ferny_AmmunitionNetwork.label>Munición</Ferny_AmmunitionNetwork.label>
   <!-- EN: Manage ammunition. -->
   <Ferny_AmmunitionNetwork.description>Gestionar munición.</Ferny_AmmunitionNetwork.description>
-  <!-- EN: World -->
-  <Ferny_World.label>Mundo</Ferny_World.label>
-  <!-- EN: Manage the world. -->
-  <Ferny_World.description>Gestionar el mundo.</Ferny_World.description>
   <!-- EN: Outreach -->
   <Ferny_Outreach.label>Alcance</Ferny_Outreach.label>
   <!-- EN: Things that reach out into the world. -->
@@ -464,8 +460,8 @@
   <Ferny_Automation.label>Automatizar</Ferny_Automation.label>
   <!-- EN: Things that automate stuff. -->
   <Ferny_Automation.description>Cosas que automatizan tareas.</Ferny_Automation.description>
-  <!-- EN: Entertain -->
-  <Ferny_Hosting.label>Alojamiento</Ferny_Hosting.label>
+  <!-- EN: Activities -->
+  <Ferny_Hosting.label>Actividades</Ferny_Hosting.label>
   <!-- EN: Market -->
   <Ferny_Market.label>Mercado</Ferny_Market.label>
   <!-- EN: Museum -->
@@ -508,10 +504,16 @@
   <Intelligences.label>Inteligencia</Intelligences.label>
   <!-- EN: Surveillance, intelligence, and early warning systems. -->
   <Intelligences.description>Sistemas de vigilancia, inteligencia y alerta temprana.</Intelligences.description>
+  <!-- EN: World -->
+  <Ferny_World.label>Mundo</Ferny_World.label>
+  <!-- EN: Manage the world. -->
+  <Ferny_World.description>Gestionar el mundo.</Ferny_World.description>
   <!-- EN: Culture -->
   <Ideology.label>Cultura</Ideology.label>
   <!-- EN: More -->
   <Odyssey.label>Más</Odyssey.label>
+  <!-- EN: Electricity -->
+  <Power.label>Electricidad</Power.label>
   <!-- EN: Fight -->
   <Security.label>Combate</Security.label>
   <!-- EN: Build -->
@@ -520,8 +522,8 @@
   <Production.label>Fabricar</Production.label>
   <!-- EN: Furnish -->
   <Furniture.label>Mobiliario</Furniture.label>
-  <!-- EN: More -->
-  <Misc.label>Más</Misc.label>
+  <!-- EN: Miscellaneous -->
+  <Misc.label>Varios</Misc.label>
   <!-- EN: Area -->
   <Temperature.label>Área</Temperature.label>
   <!-- EN: Interstellar -->
