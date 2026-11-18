@@ -42,6 +42,32 @@
   <FFF_ExportTool_ManTurret.label>Herramienta de torreta tripulada</FFF_ExportTool_ManTurret.label>
   <!-- EN: flare shell -->
   <FFF_FlareShell.label>proyectil de bengala</FFF_FlareShell.label>
+  <!-- EN: armor-piercing turret bullet -->
+  <FFF_Example_Bullet_TurretAP.label>bala perforante de torreta</FFF_Example_Bullet_TurretAP.label>
+  <!-- EN: turret buckshot -->
+  <FFF_Example_Bullet_TurretShot.label>perdigones de torreta</FFF_Example_Bullet_TurretShot.label>
+  <!-- EN: ammo-switch turret gun -->
+  <FFF_Example_Gun_AmmoSwitchTurret.label>arma de torreta con cambio de munición</FFF_Example_Gun_AmmoSwitchTurret.label>
+  <!-- EN: Example turret gun with switchable ammunition. -->
+  <FFF_Example_Gun_AmmoSwitchTurret.description>Arma de torreta de ejemplo con munición intercambiable.</FFF_Example_Gun_AmmoSwitchTurret.description>
+  <!-- EN: ammo-switch turret gun -->
+  <FFF_Example_Gun_AmmoSwitchTurret.verbs.Verb_LaunchProjectile_AmmoSwitch.label>arma de torreta con cambio de munición</FFF_Example_Gun_AmmoSwitchTurret.verbs.Verb_LaunchProjectile_AmmoSwitch.label>
+  <!-- EN: AP -->
+  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.label>AP</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.label>
+  <!-- EN: Armor-piercing rounds. Longer reach, tighter grouping. -->
+  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.description>Proyectiles perforantes. Más alcance y menos dispersión.</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.description>
+  <!-- EN: buckshot -->
+  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.label>perdigones</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.label>
+  <!-- EN: Heavy close-range rounds. Short reach, slow to line up. -->
+  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.description>Proyectiles pesados de corto alcance. Poco alcance y lentos para apuntar.</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.description>
+  <!-- EN: EMP -->
+  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.label>PEM</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.label>
+  <!-- EN: Vanilla EMP rounds. -->
+  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.description>Proyectiles PEM del juego base.</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.description>
+  <!-- EN: ammo-switch turret (example) -->
+  <FFF_Example_Turret_AmmoSwitch.label>torreta con cambio de munición (ejemplo)</FFF_Example_Turret_AmmoSwitch.label>
+  <!-- EN: Example turret whose gun can switch between ammunition types. Dev-spawn only. -->
+  <FFF_Example_Turret_AmmoSwitch.description>Torreta de ejemplo cuya arma puede cambiar entre tipos de munición. Solo se puede generar en modo desarrollador.</FFF_Example_Turret_AmmoSwitch.description>
   <!-- EN: facility interior wall -->
   <FFF_Wall_A.label>muro interior de instalación</FFF_Wall_A.label>
   <!-- EN: A reinforced concrete structural wall with a composite coating, commonly found in underground facilities. It was built to carry the structure around it, and is effectively indestructible. -->
@@ -66,4 +92,28 @@
   <FFF_RCdoor.label>puerta de instalación</FFF_RCdoor.label>
   <!-- EN: A door that divides rooms. People pass through it without slowing down. -->
   <FFF_RCdoor.description>Una puerta que separa habitaciones. La gente la atraviesa sin reducir la velocidad.</FFF_RCdoor.description>
+  <!-- EN: beveled wall corner -->
+  <FFF_WallStructure_Corner.label>esquina de muro biselada</FFF_WallStructure_Corner.label>
+  <!-- EN: A beveled block that fills the corner where two walls meet, softening the right angle into a clean diagonal. Impassable, like the walls it joins. -->
+  <FFF_WallStructure_Corner.description>Un bloque biselado que llena la esquina donde se juntan dos muros y suaviza el ángulo recto en una diagonal limpia. Infranqueable, como los muros que une.</FFF_WallStructure_Corner.description>
+  <!-- EN: curved wall corner (left) -->
+  <FFF_WallStructure_CurveCornerL.label>esquina de muro curva (izquierda)</FFF_WallStructure_CurveCornerL.label>
+  <!-- EN: A sweeping curved block that rounds off a wall corner, turning to the left. Impassable, like the walls it joins. -->
+  <FFF_WallStructure_CurveCornerL.description>Un bloque de curva amplia que redondea la esquina de un muro, girando hacia la izquierda. Infranqueable, como los muros que une.</FFF_WallStructure_CurveCornerL.description>
+  <!-- EN: curved wall corner (right) -->
+  <FFF_WallStructure_CurveCornerR.label>esquina de muro curva (derecha)</FFF_WallStructure_CurveCornerR.label>
+  <!-- EN: A sweeping curved block that rounds off a wall corner, turning to the right. Impassable, like the walls it joins. -->
+  <FFF_WallStructure_CurveCornerR.description>Un bloque de curva amplia que redondea la esquina de un muro, girando hacia la derecha. Infranqueable, como los muros que une.</FFF_WallStructure_CurveCornerR.description>
+  <!-- EN: octagonal wall end -->
+  <FFF_WallStructure_OctaEnd.label>remate de muro octogonal</FFF_WallStructure_OctaEnd.label>
+  <!-- EN: A broad, chamfered cap that finishes the end of a wall with an octagonal profile. Impassable, like the walls it joins. -->
+  <FFF_WallStructure_OctaEnd.description>Un remate ancho y achaflanado que termina el extremo de un muro con un perfil octogonal. Infranqueable, como los muros que une.</FFF_WallStructure_OctaEnd.description>
+  <!-- EN: tapered wall end -->
+  <FFF_WallStructure_SpikeEnd.label>remate de muro en punta</FFF_WallStructure_SpikeEnd.label>
+  <!-- EN: A tapered cap that finishes the end of a wall with a narrowing point. Impassable, like the walls it joins. -->
+  <FFF_WallStructure_SpikeEnd.description>Un remate que se estrecha y termina el extremo de un muro en punta. Infranqueable, como los muros que une.</FFF_WallStructure_SpikeEnd.description>
+  <!-- EN: wide tapered wall end -->
+  <FFF_WallStructure_SpikeWideEnd.label>remate de muro en punta ancho</FFF_WallStructure_SpikeWideEnd.label>
+  <!-- EN: A two-wide tapered cap that finishes the end of a double wall with a narrowing point. Impassable, like the walls it joins. -->
+  <FFF_WallStructure_SpikeWideEnd.description>Un remate de dos celdas de ancho que se estrecha y termina el extremo de un muro doble en punta. Infranqueable, como los muros que une.</FFF_WallStructure_SpikeWideEnd.description>
 </LanguageData>
