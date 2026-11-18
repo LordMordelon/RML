@@ -86,9 +86,9 @@ De más grande a más chico, con su glosario:
 - [x] SimpleBabyCarry — 166, recuperadas del UNUSED ✅ 8b9a693a
 - [x] VQE Deadlife — 104 ✅ fdc60a8a
 - [x] VRE Archon — 104 ✅ e2f86f0c
-- [ ] IsoRim Waylith — 92
+- [x] IsoRim Waylith — 92 ✅ cd38552d
 - [x] DMS II — 77 (`GLOSARIO-DMS.md`) ✅ d60698fa
-- [ ] Atmosphere Overhaul — 61 (`GLOSARIO-ATMOSPHERE.md`)
+- [x] Atmosphere Overhaul — 61 (`GLOSARIO-ATMOSPHERE.md`) ✅ ea97a969
 - [x] VQE Ancients — 54 ✅ bbeb4359
 - [x] Ascension Megacorp — 51 (`GLOSARIO-USAC.md`) ✅ 9e1b5667
 - [x] Manipulator Beam Emitter — 47 ✅ 008a4952
@@ -114,7 +114,7 @@ De más grande a más chico, con su glosario:
       Medicines+, VBE, VPE, Puppeteer, PMP2, Noble and Psycaster Furniture, Progression Scenarios, Cinders, Nice
       Inventory Tab, VFE Insectoids 2, VRE Android y VRE Insector: solo finales de línea, nada que commitear.
 
-**Para retomar:** quedan IsoRim Waylith, Atmosphere Overhaul, [KCB] Mini Expeditions, The Generic Ammo
+**Para retomar:** quedan [KCB] Mini Expeditions, The Generic Ammo
 Experience, Hegemony, Custom Weapons Expanded y RimPacts, y después los Alpha. Herramientas de esta tarea: una tabla
 por mod con `traducir.py tabla <id>` (usar el número del Workshop: el nombre falla con «[qsx]» y otros), `aplicar`, y
 `corregir` para el inglés cambiado (una fila por clave). Ojo con las listas de reglas: si el mod mete reglas en medio,
@@ -144,3 +144,44 @@ Ascension (15). Siguen en sus propios planes.
 1. `dotnet run --project Source/LoadFoldersBuilder -c Release -- -build` y las cinco comprobaciones limpias.
 2. Preguntarle a Angel antes del push.
 3. Borrar este plan en un commit aparte.
+
+## Próxima sesión (17-nov-2026)
+
+**Objetivo:** terminar el paso 2 (los cinco mods grandes que quedan) y después empezar los Alpha (paso 3).
+
+**Estado:** rama `master` de RML, sin push, último commit `ea97a969` (más el de esta nota). 44 mods hechos, un commit por
+mod. Sin commitear quedan solo los 5 mods de abajo, los 4 Alpha, el borrado de Alpha Mechs: Re-Examined y los
+generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`), que se rehacen al final con `-build`.
+
+**Al empezar (Claude):**
+1. Correr `python -I Herramientas/traducir.py comprobar > <temporal>/comprobar.txt` una vez para tener el inglés cambiado.
+2. Los cinco que faltan, de chico a grande (contados el 17-nov):
+   - [KCB] Mini Expeditions: 234 `TODO` (2509 palabras) y 6 con el inglés cambiado.
+   - The Generic Ammo Experience: 248 `TODO` (2028 palabras), casi todos en `Patches/ax78pc.xml` (parches nuevos para
+     otros mods), con los glosarios de Combat Extended. 0 con el inglés cambiado.
+   - Custom Weapons Expanded: 445 `TODO` (2005 palabras) y 8 con el inglés cambiado; `GLOSARIO-CWE.md`.
+   - Hegemony: 404 `TODO` (4022 palabras) y 45 con el inglés cambiado; `GLOSARIO-HEGEMONY.md`. Mirar primero si alguna
+     lista de reglas quedó corrida (si el «EN antes» y el «EN ahora» son reglas distintas, es eso).
+   - RimPacts: 992 `TODO` (11.353 palabras) y 14 con el inglés cambiado; `GLOSARIO-RIMPACTS.md`. Solo este ya ocupa
+     una sesión entera, en tandas de ~1500 palabras.
+   Lo más probable es que entren Mini Expeditions, Generic Ammo, CWE y Hegemony en una sesión, y RimPacts en otra.
+3. Paso 3, los Alpha (~8.000 textos, ~85.000 palabras): varias sesiones. Primero un `GLOSARIO-<MOD>.md` en la carpeta
+   de cada uno, y una tanda de ~1500 palabras a la vez.
+4. Al final: `dotnet run --project Source/LoadFoldersBuilder -c Release -- -build`, las cinco comprobaciones, commit de
+   los generados, preguntarle a Angel por el push y borrar este plan (y la carpeta de ayudantes).
+
+**Ayudantes de esta tarea** (fuera del repo, en `Traducciones RimWorld/ayudantes-extraccion-17-nov/`; se borran con el
+plan): `dif4.py <comprobar.txt> <mod> [-v]` muestra solo qué palabras cambiaron en el inglés; `corr.py <id> <tsv>` es
+`corregir` con varias filas por clave; `realinear.py <xml> <clave de la lista>` reordena una lista de reglas corrida;
+`fem.py <carpeta>` lista los títulos femeninos pendientes con su masculino; `aplica.sh <carpeta>` aplica `<id>.tsv` y
+corrige `<id>-c.tsv`; `cm.sh <id> <título> [líneas]` commitea solo la carpeta del mod. Se corren desde `RML/`.
+
+**Decisiones de Angel:** ninguna pendiente. Para mirar cuando pruebe en el juego: en Atmosphere Overhaul, «pawn» va
+como «peón», como dice su glosario («El viento arrastra a los peones»); en Vanilla Arsenal, la «tommy gun» quedó como
+«subfusil Thompson».
+
+**Guías:** `traspaso` al cerrar la próxima sesión si no termina.
+
+**Dónde leer:** este plan; `RML/AGENTS.md` («Editar XML de traducción» y «Antes de commitear»); `git log --oneline` desde
+`8b9a693a` para lo hecho.
+
