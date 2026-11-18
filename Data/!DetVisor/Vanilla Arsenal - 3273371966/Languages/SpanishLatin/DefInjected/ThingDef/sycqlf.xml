@@ -1,5 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!-- EN: tommy gun bullet -->
+  <DV_Bullet_TommyGun.label>bala de subfusil Thompson</DV_Bullet_TommyGun.label>
+  <!-- EN: stun grenade -->
+  <DV_Proj_LauncherGrenadeStun.label>granada de aturdimiento</DV_Proj_LauncherGrenadeStun.label>
   <!-- EN: frag grenade -->
   <DV_Proj_LauncherFrag.label>granada de fragmentación</DV_Proj_LauncherFrag.label>
   <!-- EN: thermobaric bullet -->
@@ -74,8 +78,8 @@
   <DV_Gun_Chaingun.tools.0.label>cañones</DV_Gun_Chaingun.tools.0.label>
   <!-- EN: stun grenades -->
   <DV_Weapon_StunGrenades.label>granadas de aturdimiento</DV_Weapon_StunGrenades.label>
-  <!-- EN: Non-lethal explosive devices for stunning. After being thrown, they detonate, producing a loud deafening noise and an extremely bright blinding light which stuns targets. -->
-  <DV_Weapon_StunGrenades.description>Dispositivos explosivos no letales para aturdir. Después de ser lanzados, detonan, produciendo un ruido fuerte y ensordecedor y una luz cegadora extremadamente brillante que aturde a los objetivos.</DV_Weapon_StunGrenades.description>
+  <!-- EN: Non-lethal explosive devices for stunning. After being thrown, they detonate, producing a loud deafening noise and an extremely bright blinding light which disorients targets. -->
+  <DV_Weapon_StunGrenades.description>Dispositivos explosivos no letales para aturdir. Después de ser lanzados, detonan, produciendo un ruido fuerte y ensordecedor y una luz cegadora extremadamente brillante que desorienta a los objetivos.</DV_Weapon_StunGrenades.description>
   <!-- EN: throw stun grenade -->
   <DV_Weapon_StunGrenades.verbs.Verb_LaunchProjectile.label>lanzar granada de aturdimiento</DV_Weapon_StunGrenades.verbs.Verb_LaunchProjectile.label>
   <!-- EN: thermorifle -->
@@ -98,4 +102,26 @@
   <DV_Gun_GrenadeLauncher.tools.0.label>culata</DV_Gun_GrenadeLauncher.tools.0.label>
   <!-- EN: barrel -->
   <DV_Gun_GrenadeLauncher.tools.1.label>cañón</DV_Gun_GrenadeLauncher.tools.1.label>
+  <!-- EN: peacekeeper shotgun -->
+  <DV_Gun_PeacekeeperShotgun.label>escopeta pacificadora</DV_Gun_PeacekeeperShotgun.label>
+  <!-- EN: A modern suppression weapon, equipped with a barrel-mounted stun grenade launcher. Commonly used by urbworld security. -->
+  <DV_Gun_PeacekeeperShotgun.description>Un arma moderna de control de multitudes, con un lanzagranadas de aturdimiento montado en el cañón. La usa a menudo la seguridad de los mundourbanos.</DV_Gun_PeacekeeperShotgun.description>
+  <!-- EN: peacekeeper shotgun -->
+  <DV_Gun_PeacekeeperShotgun.verbs.Verb_Shoot.label>escopeta pacificadora</DV_Gun_PeacekeeperShotgun.verbs.Verb_Shoot.label>
+  <!-- EN: stock -->
+  <DV_Gun_PeacekeeperShotgun.tools.0.label>culata</DV_Gun_PeacekeeperShotgun.tools.0.label>
+  <!-- EN: barrel -->
+  <DV_Gun_PeacekeeperShotgun.tools.1.label>cañón</DV_Gun_PeacekeeperShotgun.tools.1.label>
+  <!-- EN: stun charge -->
+  <DV_Gun_PeacekeeperShotgun.comps.CompEquippableAbilityReloadable.chargeNoun>carga aturdidora</DV_Gun_PeacekeeperShotgun.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: tommy gun -->
+  <DV_Gun_TommyGun.label>subfusil Thompson</DV_Gun_TommyGun.label>
+  <!-- EN: A blowback-operated submachine gun with a drum magazine. It has good range, but its lacking accuracy makes it inferior to more precise rifle. A staple of the old Earth gangster archetype. -->
+  <DV_Gun_TommyGun.description>Un subfusil de retroceso directo con cargador de tambor. Tiene buen alcance, pero su falta de precisión lo deja por debajo de un fusil más preciso. Un clásico del arquetipo del gánster de la vieja Tierra.</DV_Gun_TommyGun.description>
+  <!-- EN: tommy gun -->
+  <DV_Gun_TommyGun.verbs.Verb_Shoot.label>subfusil Thompson</DV_Gun_TommyGun.verbs.Verb_Shoot.label>
+  <!-- EN: stock -->
+  <DV_Gun_TommyGun.tools.0.label>culata</DV_Gun_TommyGun.tools.0.label>
+  <!-- EN: barrel -->
+  <DV_Gun_TommyGun.tools.1.label>cañón</DV_Gun_TommyGun.tools.1.label>
 </LanguageData>
