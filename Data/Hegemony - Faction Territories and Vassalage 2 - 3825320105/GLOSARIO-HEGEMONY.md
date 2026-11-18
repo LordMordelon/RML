@@ -152,3 +152,22 @@ Guarderías, valor especializado por categoría, liberar esclavos y comerciantes
 | supervisor | **supervisor** | |
 | Site effects overlay | **capa de efectos del sitio** | |
 | Debug actions (menú) | **Debug actions** | queda en inglés, como en el juego |
+
+## Términos de la actualización (17-nov-2026)
+
+Cría de animales e insectos, crisis de la reina insecto y conteos de criaturas.
+
+| Inglés | Español |
+|---|---|
+| breeding / breeding share | **cría** / **parte de cría** |
+| brood / brood chamber (small, war, siege) | **cría** / **cámara de cría** (**pequeña**, **de guerra**, **de asedio**) |
+| animal housing points / paddock | **puntos de alojamiento animal** / **corral** |
+| hive core / hive galleries / fungus beds | **núcleo de colmena** / **galerías de colmena** / **lechos de hongos** |
+| ordinary insect jelly / royal jelly | **jalea de insecto común** / **jalea real** |
+| insect workforce | **mano de obra de insectos** |
+| queen brood / Queen's Swarm | **cría de la reina** / **Enjambre de la Reina** |
+| endgame crises / crisis rumour / reroll | **crisis del final de la partida** / **rumor de crisis** / **cambiar** (la crisis) |
+| creatures / combat animals | **criaturas** / **animales de combate** |
+| People (pestaña y conteos) | **Personas** (decía «Población» o «Residentes» donde el inglés cambió) |
+| reconciliation / handoff | **conciliación** / **entrega** |
+| Military (pestaña) | **Militar** |

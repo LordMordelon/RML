@@ -47,6 +47,266 @@
   <Hegemony_AgreementPanels_Details>Detalles de la relación y de la valoración</Hegemony_AgreementPanels_Details>
   <!-- EN: Why? -->
   <Hegemony_AgreementPanels_Why>¿Por qué?</Hegemony_AgreementPanels_Why>
+  <!-- EN: Choose animal species and breeding shares -->
+  <Hegemony_AnimalAssault_ChooseSpecies>Elegir especies animales y partes de cría</Hegemony_AnimalAssault_ChooseSpecies>
+  <!-- EN: Combat animals / insectoids -->
+  <Hegemony_AnimalAssault_Label>Animales de combate / insectoides</Hegemony_AnimalAssault_Label>
+  <!-- EN: No animals -->
+  <Hegemony_AnimalAssault_None>Sin animales</Hegemony_AnimalAssault_None>
+  <!-- EN: Preparing assault animals; an uncertain handoff keeps its original animals and provisions for review. -->
+  <Hegemony_AnimalAssault_Pending>Preparando los animales de asalto; una entrega incierta conserva sus animales y provisiones originales para revisarla.</Hegemony_AnimalAssault_Pending>
+  <!-- EN: Animals need an adult or mech, compatible journey food and room in the troop limit. -->
+  <Hegemony_AnimalAssault_Requirements>Los animales necesitan un adulto o un meca, comida de viaje compatible y lugar en el límite de tropas.</Hegemony_AnimalAssault_Requirements>
+  <!-- EN: Select assault animals -->
+  <Hegemony_AnimalAssault_Select>Elegir animales de asalto</Hegemony_AnimalAssault_Select>
+  <!-- EN: Combat animals / insectoids: {0} -->
+  <Hegemony_AnimalAssault_Report>Animales de combate / insectoides: {0}</Hegemony_AnimalAssault_Report>
+  <!-- EN: Show this settlement&apos;s animal selection -->
+  <Hegemony_AnimalAssault_Reveal>Mostrar la selección de animales de este asentamiento</Hegemony_AnimalAssault_Reveal>
+  <!-- EN: No mature supported animals at home. Choose breeding species in Buildings and wait for output. -->
+  <Hegemony_AnimalAssault_NoStock>No hay animales adultos admitidos en casa. Elige especies de cría en Edificios y espera la producción.</Hegemony_AnimalAssault_NoStock>
+  <!-- EN: {0}: {1} {2}. Extra animal food estimate: {3} units; full route rechecked before payment. -->
+  <Hegemony_AnimalAssault_Review>{0}: {1} {2}. Estimación de comida extra para los animales: {3} unidades; la ruta completa se vuelve a revisar antes de pagar.</Hegemony_AnimalAssault_Review>
+  <!-- EN: Add species -->
+  <Hegemony_Breed_Add>Agregar especie</Hegemony_Breed_Add>
+  <!-- EN: Review and apply -->
+  <Hegemony_Breed_Apply>Revisar y aplicar</Hegemony_Breed_Apply>
+  <!-- EN: Apply or discard roster edits before reviewing a batch. -->
+  <Hegemony_Breed_ApplyFirst>Aplica o descarta los cambios de la plantilla antes de revisar una tanda.</Hegemony_Breed_ApplyFirst>
+  <!-- EN: Save this town&apos;s breeding shares and automatic-production preference?
+- Paid work and existing animals stay unchanged.
+- Future output needs operating production and housing.
+- A share of 0 pauses that species. -->
+  <Hegemony_Breed_ApplyReview>¿Guardar las partes de cría y la preferencia de producción automática de esta ciudad?\n- El trabajo pagado y los animales que ya hay no cambian.\n- La producción futura necesita producción en marcha y alojamiento.\n- Una parte de 0 pausa esa especie.</Hegemony_Breed_ApplyReview>
+  <!-- EN: Choose each species once, with a share from 0 to 1,000. -->
+  <Hegemony_Breed_BadDraft>Elige cada especie una sola vez, con una parte de 0 a 1.000.</Hegemony_Breed_BadDraft>
+  <!-- EN: The saved roster changed. Reopen the editor to review it. -->
+  <Hegemony_Breed_ChangedDraft>La plantilla guardada cambió. Vuelve a abrir el editor para revisarla.</Hegemony_Breed_ChangedDraft>
+  <!-- EN: Enable settlement simulation and select a completed, unloaded town you control. -->
+  <Hegemony_Breed_Context>Activa la simulación de los asentamientos y elige una ciudad terminada, sin cargar, que controles.</Hegemony_Breed_Context>
+  <!-- EN: Adult value {0}; age {1} years; {2} housing points.
+New adult: {3} prosperity + {4} nutrition ({5}). -->
+  <Hegemony_Breed_CostSummary>Valor del adulto {0}; edad {1} años; {2} puntos de alojamiento.\nAdulto nuevo: {3} de prosperidad + {4} de nutrición ({5}).</Hegemony_Breed_CostSummary>
+  <!-- EN: This batch already uses the current quote. -->
+  <Hegemony_Breed_CurrentQuote>Esta tanda ya usa el presupuesto actual.</Hegemony_Breed_CurrentQuote>
+  <!-- EN: Discard these unapplied breeding-plan edits? -->
+  <Hegemony_Breed_Discard>¿Descartar estos cambios del plan de cría sin aplicar?</Hegemony_Breed_Discard>
+  <!-- EN: No species selected. Add one to plan production. -->
+  <Hegemony_Breed_Empty>No hay especies elegidas. Agrega una para planificar la producción.</Hegemony_Breed_Empty>
+  <!-- EN: Automatic breeding -->
+  <Hegemony_Breed_Enable>Cría automática</Hegemony_Breed_Enable>
+  <!-- EN: Saving this preference permits timed production. Mature pawns are created only when a physical operation needs them. -->
+  <Hegemony_Breed_EnableHelp>Guardar esta preferencia permite la producción con el tiempo. Los personajes adultos solo se crean cuando una operación física los necesita.</Hegemony_Breed_EnableHelp>
+  <!-- EN: {0} food-stock units -->
+  <Hegemony_Breed_FoodUnits>{0} unidades de existencias de comida</Hegemony_Breed_FoodUnits>
+  <!-- EN: Animal housing -->
+  <Hegemony_Breed_Housing>Alojamiento animal</Hegemony_Breed_Housing>
+  <!-- EN: New output is blocked by unavailable or insufficient housing. Existing animals and paid work remain. -->
+  <Hegemony_Breed_HousingBlocked>La producción nueva está bloqueada por falta de alojamiento. Los animales que ya hay y el trabajo pagado se conservan.</Hegemony_Breed_HousingBlocked>
+  <!-- EN: {0} home + {1} returning + {2} reserved / {3} capacity points -->
+  <Hegemony_Breed_HousingCounts>{0} en casa + {1} regresando + {2} reservados / {3} puntos de capacidad</Hegemony_Breed_HousingCounts>
+  <!-- EN: - Shares divide the matching breeding budget. A share of 0 pauses a species.
+- Time per adult scales with market value. Stock stays abstract until used.
+- Apply at the bottom to save edits; paid work stays with its species. -->
+  <Hegemony_Breed_Intro>- Las partes dividen el presupuesto de cría correspondiente. Una parte de 0 pausa una especie.\n- El tiempo por adulto depende del valor de mercado. Las existencias quedan abstractas hasta que se usan.\n- Aplica abajo para guardar los cambios; el trabajo pagado se queda con su especie.</Hegemony_Breed_Intro>
+  <!-- EN: The saved quote cannot be renewed safely. -->
+  <Hegemony_Breed_InvalidBatch>El presupuesto guardado no se puede renovar sin riesgo.</Hegemony_Breed_InvalidBatch>
+  <!-- EN: Compatible food or its conversion rate is unavailable. -->
+  <Hegemony_Breed_MissingFeed>La comida compatible o su tasa de conversión no están disponibles.</Hegemony_Breed_MissingFeed>
+  <!-- EN: Unavailable species -->
+  <Hegemony_Breed_MissingSpecies>Especies no disponibles</Hegemony_Breed_MissingSpecies>
+  <!-- EN: Choose at least one species with a positive share. -->
+  <Hegemony_Breed_NoActive>Elige al menos una especie con una parte positiva.</Hegemony_Breed_NoActive>
+  <!-- EN: There is no matching pending batch to review. -->
+  <Hegemony_Breed_NoBatch>No hay ninguna tanda pendiente que coincida para revisar.</Hegemony_Breed_NoBatch>
+  <!-- EN: No additional supported species match this search. -->
+  <Hegemony_Breed_NoChoices>Ninguna otra especie admitida coincide con esta búsqueda.</Hegemony_Breed_NoChoices>
+  <!-- EN: An operating breeding facility is required. -->
+  <Hegemony_Breed_NoFacility>Se necesita una instalación de cría en funcionamiento.</Hegemony_Breed_NoFacility>
+  <!-- EN: No spare compatible local feed. Home food remains protected. -->
+  <Hegemony_Breed_NoFeed>No hay alimento local compatible de sobra. La comida de casa queda protegida.</Hegemony_Breed_NoFeed>
+  <!-- EN: No species match this search. Clear it to show all plans. -->
+  <Hegemony_Breed_NoMatches>Ninguna especie coincide con esta búsqueda. Bórrala para ver todos los planes.</Hegemony_Breed_NoMatches>
+  <!-- EN: This batch belongs to another owner. Its original paid work is preserved. -->
+  <Hegemony_Breed_OtherOwner>Esta tanda es de otro dueño. Su trabajo pagado original se conserva.</Hegemony_Breed_OtherOwner>
+  <!-- EN: Paid work stays with this species. Set its share to zero to pause it. -->
+  <Hegemony_Breed_PaidLocked>El trabajo pagado se queda con esta especie. Pon su parte en cero para pausarla.</Hegemony_Breed_PaidLocked>
+  <!-- EN: Paid progress: {0} / {1} adult value. -->
+  <Hegemony_Breed_PaidProgress>Avance pagado: {0} / {1} de valor de adulto.</Hegemony_Breed_PaidProgress>
+  <!-- EN: Species information is unavailable. Existing animals and paid work are preserved. -->
+  <Hegemony_Breed_PreviewFailed>La información de la especie no está disponible. Los animales y el trabajo pagado se conservan.</Hegemony_Breed_PreviewFailed>
+  <!-- EN: Remove plan -->
+  <Hegemony_Breed_Remove>Quitar plan</Hegemony_Breed_Remove>
+  <!-- EN: Renew this one batch&apos;s quote?
+- Keep {0} paid value; the batch still produces one adult.
+- Remaining: {1} prosperity + {2} nutrition ({3} food-stock units).
+- Old payments are not refunded. A cheaper price does not erase earlier work.
+- No resource is spent by this review. -->
+  <Hegemony_Breed_RenewReview>¿Renovar el presupuesto de esta tanda?\n- Se conservan {0} de valor pagado; la tanda sigue produciendo un adulto.\n- Falta: {1} de prosperidad + {2} de nutrición ({3} unidades de existencias de comida).\n- Los pagos anteriores no se devuelven. Un precio más bajo no borra el trabajo hecho.\n- Esta revisión no gasta ningún recurso.</Hegemony_Breed_RenewReview>
+  <!-- EN: Review changed quote -->
+  <Hegemony_Breed_Review>Revisar el presupuesto cambiado</Hegemony_Breed_Review>
+  <!-- EN: Generation or admission has started, or its outcome is uncertain. Keep the original receipt for review. -->
+  <Hegemony_Breed_ReviewUnsafe>La generación o la admisión ya empezaron, o su resultado es incierto. Conserva el recibo original para revisarlo.</Hegemony_Breed_ReviewUnsafe>
+  <!-- EN: Use no more than 64 species entries. -->
+  <Hegemony_Breed_RowLimit>Usa como máximo 64 especies.</Hegemony_Breed_RowLimit>
+  <!-- EN: Search species... -->
+  <Hegemony_Breed_Search>Buscar especies...</Hegemony_Breed_Search>
+  <!-- EN: Share: {0}% of its breeding budget. Enter 0 to pause. -->
+  <Hegemony_Breed_Share>Parte: {0} % de su presupuesto de cría. Pon 0 para pausarla.</Hegemony_Breed_Share>
+  <!-- EN: The reviewed context changed. Reopen the editor and review the current plans. -->
+  <Hegemony_Breed_Stale>El contexto revisado cambió. Vuelve a abrir el editor y revisa los planes actuales.</Hegemony_Breed_Stale>
+  <!-- EN: Animal breeding - {0} -->
+  <Hegemony_Breed_Title>Cría de animales: {0}</Hegemony_Breed_Title>
+  <!-- EN: A callback needs review. Its payment and generation will not be repeated. -->
+  <Hegemony_Breed_Uncertain>Una llamada necesita revisión. Su pago y su generación no se repetirán.</Hegemony_Breed_Uncertain>
+  <!-- EN: food-stock conversion unavailable -->
+  <Hegemony_Breed_UnknownConversion>conversión a existencias de comida no disponible</Hegemony_Breed_UnknownConversion>
+  <!-- EN: Housing could not be verified; existing animals and reservations remain. -->
+  <Hegemony_Breed_UnknownHousing>No se pudo verificar el alojamiento; los animales y las reservas se conservan.</Hegemony_Breed_UnknownHousing>
+  <!-- EN: This species or its components need a supported breeding adapter. -->
+  <Hegemony_Breed_Unsupported>Esta especie o sus componentes necesitan un adaptador de cría admitido.</Hegemony_Breed_Unsupported>
+  <!-- EN: The selected town or owner changed. Close this editor and reopen it from the current town. -->
+  <Hegemony_Breed_WindowChanged>La ciudad elegida o su dueño cambiaron. Cierra este editor y vuelve a abrirlo desde la ciudad actual.</Hegemony_Breed_WindowChanged>
+  <!-- EN: Work stays with this species. Set its share to zero to pause it. -->
+  <Hegemony_Breed_ProgressLocked>El trabajo se queda con esta especie. Pon su parte en cero para pausarla.</Hegemony_Breed_ProgressLocked>
+  <!-- EN: {0} in stock; {1} housing points per adult.
+Next adult: {2} / {3} work value. Work days at current rate: {4} (update and output limits apply). -->
+  <Hegemony_Breed_TimedSummary>{0} en existencia; {1} puntos de alojamiento por adulto.\nPróximo adulto: {2} / {3} de valor de trabajo. Días de trabajo al ritmo actual: {4} (se aplican los límites de actualización y de producción).</Hegemony_Breed_TimedSummary>
+  <!-- EN: Paused -->
+  <Hegemony_Breed_Paused>En pausa</Hegemony_Breed_Paused>
+  <!-- EN: - Ordinary animal buildings need Neolithic technology, not a crisis win.
+- Build a breeding enclosure in a free slot. Add paddocks for more animal space.
+- Use Choose animal species and breeding shares in Military, after loadouts and mech selection, or above the Buildings grid.
+- Add a species, choose shares, enable breeding and review Apply. -->
+  <Hegemony_AnimalBuildings_Lesson>- Los edificios comunes para animales necesitan tecnología neolítica, no ganar una crisis.\n- Construye un recinto de cría en un espacio libre. Agrega corrales para tener más espacio para los animales.\n- Usa Elegir especies animales y partes de cría en Militar, después de los equipamientos y la elección de mecas, o arriba de la cuadrícula de Edificios.\n- Agrega una especie, elige las partes, activa la cría y revisa Aplicar.</Hegemony_AnimalBuildings_Lesson>
+  <!-- EN: - Higher-value adults take longer; shares divide the same work budget.
+- Local compatible food feeds stock after people. Unfed animals can die.
+- Full housing pauses output. Town hall limits still apply.
+- Resource caravans can send animal stock to towns or a colony.
+- Assault review: choose one species and its count per town.
+- Add an adult or mech supervisor; compatible journey food is paid separately.
+- Paid animal rations are placed on the battle map. Flying and grounded survivors return as the same animals. No free combat training.
+- Only insect facilities require their separate crisis unlock. -->
+  <Hegemony_AnimalBuildings_Details>- Los adultos de más valor tardan más; las partes dividen el mismo presupuesto de trabajo.\n- La comida local compatible alimenta a las existencias después de las personas. Los animales sin comida pueden morir.\n- Con el alojamiento lleno, la producción se pausa. Los límites del ayuntamiento siguen valiendo.\n- Las caravanas de recursos pueden mandar existencias de animales a ciudades o a una colonia.\n- Revisión del asalto: elige una especie y su cantidad por ciudad.\n- Agrega un adulto o un meca como supervisor; la comida de viaje compatible se paga aparte.\n- Las raciones pagadas de los animales se ponen en el mapa de batalla. Los sobrevivientes que vuelan o caminan regresan como los mismos animales. No hay adiestramiento de combate gratis.\n- Solo las instalaciones de insectos requieren su desbloqueo de crisis aparte.</Hegemony_AnimalBuildings_Details>
+  <!-- EN: Breed and house animals -->
+  <Hegemony_AnimalBuildings_LessonTitle>Criar y alojar animales</Hegemony_AnimalBuildings_LessonTitle>
+  <!-- EN: Find animal buildings -->
+  <Hegemony_AnimalBuildings_Find>Buscar edificios para animales</Hegemony_AnimalBuildings_Find>
+  <!-- EN: Animal breeding and housing -->
+  <Hegemony_AnimalBuildings_Manage>Cría y alojamiento de animales</Hegemony_AnimalBuildings_Manage>
+  <!-- EN: - Use Show lesson control to reveal the next real control.
+- Add a species; its share sets part of the work budget.
+- Check shares, enable breeding, then review Apply.
+- No tutorial action buys a building or saves a roster automatically. -->
+  <Hegemony_AnimalBuildings_Guidance>- Usa Mostrar el control de la lección para mostrar el siguiente control real.\n- Agrega una especie; su parte fija una porción del presupuesto de trabajo.\n- Revisa las partes, activa la cría y después revisa Aplicar.\n- Ninguna acción del tutorial compra un edificio ni guarda una plantilla sola.</Hegemony_AnimalBuildings_Guidance>
+  <!-- EN: Show lesson control -->
+  <Hegemony_AnimalBuildings_Reveal>Mostrar el control de la lección</Hegemony_AnimalBuildings_Reveal>
+  <!-- EN: Clear search or add a species so this control is available. -->
+  <Hegemony_AnimalBuildings_Wait>Borra la búsqueda o agrega una especie para que este control esté disponible.</Hegemony_AnimalBuildings_Wait>
+  <!-- EN: Animal housing points -->
+  <Hegemony_AnimalBuildings_Housing>Puntos de alojamiento animal</Hegemony_AnimalBuildings_Housing>
+  <!-- EN: Animal breeding work value -->
+  <Hegemony_AnimalBuildings_Work>Valor de trabajo de cría de animales</Hegemony_AnimalBuildings_Work>
+  <!-- EN: Animal stock food -->
+  <Hegemony_AnimalBuildings_Food>Comida de las existencias de animales</Hegemony_AnimalBuildings_Food>
+  <!-- EN: Find animals in Military -->
+  <Hegemony_AnimalBuildings_Military>Buscar animales en Militar</Hegemony_AnimalBuildings_Military>
+  <!-- EN: Find insects in Military -->
+  <Hegemony_InsectIndustry_Military>Buscar insectos en Militar</Hegemony_InsectIndustry_Military>
+  <!-- EN: - Open the highlighted breeding control for this town.
+- Military and Buildings edit the same plan. Review Apply before saving.
+- Use Find animals in Military or Find insects in Military again if the control is hidden. -->
+  <Hegemony_AnimalBuildings_MilitaryGuidance>- Abre el control de cría resaltado de esta ciudad.\n- Militar y Edificios editan el mismo plan. Revisa Aplicar antes de guardar.\n- Usa otra vez Buscar animales en Militar o Buscar insectos en Militar si el control está oculto.</Hegemony_AnimalBuildings_MilitaryGuidance>
+  <!-- EN: Build an insect facility first to reveal its Military breeding control. -->
+  <Hegemony_InsectIndustry_MilitaryNeedsFacility>Construye primero una instalación de insectos para que aparezca su control de cría en Militar.</Hegemony_InsectIndustry_MilitaryNeedsFacility>
+  <!-- EN: Automatic care uses suitable local or carried food. -->
+  <Hegemony_AnimalCare_Automatic>El cuidado automático usa comida local o llevada que sirva.</Hegemony_AnimalCare_Automatic>
+  <!-- EN: Feed availability changed; the animal and existing cargo are preserved. -->
+  <Hegemony_AnimalCare_ChangedFeed>La disponibilidad de alimento cambió; el animal y la carga que ya había se conservan.</Hegemony_AnimalCare_ChangedFeed>
+  <!-- EN: Automatic settlement care is unavailable in this custody. Native maps, caravans and external providers retain their own handling. -->
+  <Hegemony_AnimalCare_CustodyUnavailable>El cuidado automático del asentamiento no está disponible bajo esta custodia. Los mapas del juego, las caravanas y los proveedores externos mantienen su propio manejo.</Hegemony_AnimalCare_CustodyUnavailable>
+  <!-- EN: - Resident and party reports show nutrition needed per day and care blockers. Long rows scroll; Send applies to humans.
+- No compatible feed means hunger; a full human ration pool cannot replace the right food.
+- Old saved journeys keep their original ration rules until return.
+- Switching off Hegemony restores native care rules.
+- Loaded maps, vanilla caravans and external providers keep their own care.
+- This does not breed animals or generate grazing food. -->
+  <Hegemony_AnimalCare_Details>- Los informes de residentes y de grupos muestran la nutrición diaria necesaria y los impedimentos del cuidado. Las filas largas se desplazan; Enviar se aplica a los humanos.\n- Sin alimento compatible hay hambre; una reserva de raciones humanas llena no reemplaza la comida correcta.\n- Los viajes guardados antiguos conservan sus reglas de raciones originales hasta volver.\n- Apagar Hegemony devuelve las reglas de cuidado del juego.\n- Los mapas cargados, las caravanas de Vanilla y los proveedores externos mantienen su propio cuidado.\n- Esto no cría animales ni genera comida de pastoreo.</Hegemony_AnimalCare_Details>
+  <!-- EN: Conflicting care receipts need review; no hunger or payment is replayed. -->
+  <Hegemony_AnimalCare_Duplicate>Hay recibos de cuidado en conflicto que necesitan revisión; no se repite ningún hambre ni pago.</Hegemony_AnimalCare_Duplicate>
+  <!-- EN: The stored feed is no longer suitable; its actual item is preserved. -->
+  <Hegemony_AnimalCare_FeedChanged>El alimento guardado ya no sirve; el objeto real se conserva.</Hegemony_AnimalCare_FeedChanged>
+  <!-- EN: Feed custody needs review; the animal and pending feed are preserved. -->
+  <Hegemony_AnimalCare_FeedCustody>La custodia del alimento necesita revisión; el animal y el alimento pendiente se conservan.</Hegemony_AnimalCare_FeedCustody>
+  <!-- EN: This species does not eat food; any other native or provider needs remain separate. -->
+  <Hegemony_AnimalCare_Foodless>Esta especie no come; cualquier otra necesidad del juego o del proveedor sigue aparte.</Hegemony_AnimalCare_Foodless>
+  <!-- EN: Feed funding paused after an uncertain callback; no payment is replayed. -->
+  <Hegemony_AnimalCare_FundingPaused>La financiación del alimento se pausó tras una llamada incierta; no se repite ningún pago.</Hegemony_AnimalCare_FundingPaused>
+  <!-- EN: Feeding paused after an uncertain native bite; payment and effects will not repeat. -->
+  <Hegemony_AnimalCare_IngestionPaused>La alimentación se pausó tras un bocado incierto del juego; el pago y los efectos no se repetirán.</Hegemony_AnimalCare_IngestionPaused>
+  <!-- EN: This legacy journey retains its saved ration rules until the animal actually returns. -->
+  <Hegemony_AnimalCare_LegacyJourney>Este viaje antiguo conserva sus reglas de raciones guardadas hasta que el animal regrese de verdad.</Hegemony_AnimalCare_LegacyJourney>
+  <!-- EN: - Open People, then inspect retained residents.
+- Animals need food their species can eat.
+- At home, suitable local food pays for whole feed portions.
+- Travellers need actual food carried with them. -->
+  <Hegemony_AnimalCare_Lesson>- Abre Personas y revisa los residentes retenidos.\n- Los animales necesitan comida que su especie pueda comer.\n- En casa, la comida local adecuada paga porciones de alimento enteras.\n- Los que viajan necesitan comida real que lleven con ellos.</Hegemony_AnimalCare_Lesson>
+  <!-- EN: Optional: animal feeding -->
+  <Hegemony_AnimalCare_LessonLink>Opcional: alimentación de los animales</Hegemony_AnimalCare_LessonLink>
+  <!-- EN: Feed settlement animals -->
+  <Hegemony_AnimalCare_LessonTitle>Alimentar a los animales del asentamiento</Hegemony_AnimalCare_LessonTitle>
+  <!-- EN: {0} more animals travelling with this party. -->
+  <Hegemony_AnimalCare_More>{0} animales más viajan con este grupo.</Hegemony_AnimalCare_More>
+  <!-- EN: Native care paused after an uncertain callback; the original animal and feed are preserved. -->
+  <Hegemony_AnimalCare_NativePaused>El cuidado del juego se pausó tras una llamada incierta; el animal y el alimento originales se conservan.</Hegemony_AnimalCare_NativePaused>
+  <!-- EN: No compatible feed. Local animals use local food; travelling animals need actual carried feed. -->
+  <Hegemony_AnimalCare_NoFeed>No hay alimento compatible. Los animales locales usan comida local; los que viajan necesitan alimento real llevado.</Hegemony_AnimalCare_NoFeed>
+  <!-- EN: Paid feed transfer is pending; the original food remains saved. -->
+  <Hegemony_AnimalCare_PendingFeed>Hay una transferencia de alimento pagada pendiente; la comida original sigue guardada.</Hegemony_AnimalCare_PendingFeed>
+  <!-- EN: Care registration pending; existing custody is preserved. -->
+  <Hegemony_AnimalCare_Registration>Registro de cuidado pendiente; la custodia actual se conserva.</Hegemony_AnimalCare_Registration>
+  <!-- EN: Feed: {0} nutrition/day. {1} -->
+  <Hegemony_AnimalCare_Status>Alimento: {0} de nutrición/día. {1}</Hegemony_AnimalCare_Status>
+  <!-- EN: Native hunger is unavailable; provider care is required. -->
+  <Hegemony_AnimalCare_UnsupportedNeed>El hambre del juego no está disponible; se necesita el cuidado del proveedor.</Hegemony_AnimalCare_UnsupportedNeed>
+  <!-- EN: Send... -->
+  <Hegemony_NamedResident_Send>Enviar...</Hegemony_NamedResident_Send>
+  <!-- EN: Hegemony is disabled; automatic settlement animal care is unavailable. -->
+  <Hegemony_AnimalCare_Disabled>Hegemony está desactivado; el cuidado automático de los animales del asentamiento no está disponible.</Hegemony_AnimalCare_Disabled>
+  <!-- EN: Purchased animals (cargo) -->
+  <Hegemony_AnimalCargo_Label>Animales comprados (carga)</Hegemony_AnimalCargo_Label>
+  <!-- EN: Animal trade custody changed or needs reconciliation. Close trade; the original animals and receipts are preserved. -->
+  <Hegemony_AnimalMarket_Pending>La custodia del comercio de animales cambió o necesita conciliarse. Cierra el comercio; los animales y los recibos originales se conservan.</Hegemony_AnimalMarket_Pending>
+  <!-- EN: A valid animal count, diet, route and food conversion are required. -->
+  <Hegemony_AnimalFeed_QuoteUnavailable>Se necesita una cantidad de animales, una dieta, una ruta y una conversión de comida válidas.</Hegemony_AnimalFeed_QuoteUnavailable>
+  <!-- EN: Not enough compatible local animal provisions after protected home rations. -->
+  <Hegemony_AnimalFeed_Insufficient>No hay suficientes provisiones locales compatibles para los animales después de las raciones protegidas de casa.</Hegemony_AnimalFeed_Insufficient>
+  <!-- EN: Animal handoff is pending. Original animals, rations and receipts are preserved. -->
+  <Hegemony_AnimalRoute_Pending>Entrega de animales pendiente. Los animales, las raciones y los recibos originales se conservan.</Hegemony_AnimalRoute_Pending>
+  <!-- EN: Planning an animal convoy route. -->
+  <Hegemony_AnimalRoute_Planning>Planificando la ruta de un convoy de animales.</Hegemony_AnimalRoute_Planning>
+  <!-- EN: No usable animal convoy route within civilian range. -->
+  <Hegemony_AnimalRoute_NoRoute>No hay ninguna ruta de convoy de animales que sirva dentro del alcance civil.</Hegemony_AnimalRoute_NoRoute>
+  <!-- EN: No supported uncommitted animals remain above the selected reserve. -->
+  <Hegemony_AnimalRoute_NoStock>No quedan animales admitidos sin comprometer por encima de la reserva elegida.</Hegemony_AnimalRoute_NoStock>
+  <!-- EN: No funded supervised escort can leave while protecting home residents. -->
+  <Hegemony_AnimalRoute_NoCrew>No puede salir ninguna escolta supervisada financiada sin desproteger a los residentes de casa.</Hegemony_AnimalRoute_NoCrew>
+  <!-- EN: Travelling with {0} {1}; separate animal and escort provisions are funded. -->
+  <Hegemony_AnimalRoute_Travelling>Viajando con {0} {1}; las provisiones de los animales y de la escolta están financiadas aparte.</Hegemony_AnimalRoute_Travelling>
+  <!-- EN: Destination changed; animals and unused rations are returning. -->
+  <Hegemony_AnimalRoute_Returning>El destino cambió; los animales y las raciones sin usar están regresando.</Hegemony_AnimalRoute_Returning>
+  <!-- EN: Animals delivered; escorts and unused rations are returning. -->
+  <Hegemony_AnimalRoute_Delivered>Animales entregados; la escolta y las raciones sin usar están regresando.</Hegemony_AnimalRoute_Delivered>
+  <!-- EN: {0} - {1} animals -->
+  <Hegemony_AnimalRoute_Choice>{0}: {1} animales</Hegemony_AnimalRoute_Choice>
+  <!-- EN: {0} {1}; {2} supervised escorts. Full route planning checks separate compatible animal rations, escort provisions and receiving housing before dispatch. -->
+  <Hegemony_AnimalRoute_Preview>{0} {1}; {2} escoltas supervisadas. La planificación de la ruta completa revisa por separado las raciones compatibles de los animales, las provisiones de la escolta y el alojamiento de destino antes de salir.</Hegemony_AnimalRoute_Preview>
+  <!-- EN: Animal source, destination or convoy capacity is unavailable. -->
+  <Hegemony_AnimalRoute_Unavailable>El origen, el destino o la capacidad del convoy de animales no están disponibles.</Hegemony_AnimalRoute_Unavailable>
+  <!-- EN: The reviewed animal route or source changed during planning. -->
+  <Hegemony_AnimalRoute_Changed>La ruta o el origen de animales revisados cambiaron durante la planificación.</Hegemony_AnimalRoute_Changed>
+  <!-- EN: The receiving town needs free animal housing. Capacity is checked again on arrival. -->
+  <Hegemony_AnimalRoute_Housing>La ciudad de destino necesita alojamiento animal libre. La capacidad se vuelve a revisar al llegar.</Hegemony_AnimalRoute_Housing>
   <!-- EN: Battle ended. -->
   <Hegemony_BattleViewEnded>La batalla terminó.</Hegemony_BattleViewEnded>
   <!-- EN: Active battle. Use Overview for sides, Forces for recorded troops and Support for the normal participation review. -->
@@ -94,11 +354,11 @@
   <!-- EN: Chassis counts do not provide a damage or repair ledger. Health is unknown here. -->
   <Hegemony_BattleViewMechUnknown>El recuento de chasis no lleva un registro de daños ni de reparaciones. Aquí la salud es desconocida.</Hegemony_BattleViewMechUnknown>
   <!-- EN: - Selecting a skirmish opens Overview for its sides and recorded stage.
-- Forces separates adults, slaves, mechs and fleshbeasts.
+- Forces separates adults, slaves, mechanoids, combat animals, insectoids and fleshbeasts.
 - Human wounds are separate; missing mech damage stays unknown.
 - Support explains participation blockers and opens the existing review.
 - These lesson links only open information; they never send troops. -->
-  <Hegemony_BattleViewBody>- Al seleccionar una escaramuza se abre Resumen, con sus bandos y la etapa registrada.\n- Fuerzas separa a los adultos, los esclavos, los mecas y las carnibestias.\n- Las heridas humanas van aparte; el daño de los mecas que falta sigue siendo desconocido.\n- Apoyo explica lo que impide participar y abre la revisión existente.\n- Estos enlaces de la lección solo abren información; nunca envían tropas.</Hegemony_BattleViewBody>
+  <Hegemony_BattleViewBody>- Al seleccionar una escaramuza se abre Resumen, con sus bandos y la etapa registrada.\n- Fuerzas separa a los adultos, los esclavos, los mecanoides, los animales de combate, los insectoides y las carnibestias.\n- Las heridas humanas van aparte; el daño de los mecas que falta sigue siendo desconocido.\n- Apoyo explica lo que impide participar y abre la revisión existente.\n- Estos enlaces de la lección solo abren información; nunca envían tropas.</Hegemony_BattleViewBody>
   <!-- EN: - Most Hegemony dialogs can grow and remember their size.
 - Reopened windows stay within the current screen.
 - Detail labels and values wrap; wide summaries use two columns. Tabs use a separate navigation style.
@@ -185,6 +445,16 @@
   <Hegemony_ArrangeFixedCopy>El ayuntamiento y las grandes construcciones quedan en sus posiciones fijas. Abre esta lección desde un edificio común o desde la ciudad.</Hegemony_ArrangeFixedCopy>
   <!-- EN: Select a built regular copy, or open this lesson from the town. -->
   <Hegemony_ArrangeNeedsCopy>Selecciona una copia construida de un edificio común, o abre esta lección desde la ciudad.</Hegemony_ArrangeNeedsCopy>
+  <!-- EN: Building at a glance -->
+  <Hegemony_BuildingOverview_Title>El edificio de un vistazo</Hegemony_BuildingOverview_Title>
+  <!-- EN: Base effects at this level -->
+  <Hegemony_BuildingOverview_Effects>Efectos base en este nivel</Hegemony_BuildingOverview_Effects>
+  <!-- EN: Base effects are before local productivity, terrain and taxes. Read the full details below for specialist capacities, inputs, upkeep and completion limits. -->
+  <Hegemony_BuildingOverview_Limits>Los efectos base son antes de la productividad local, el terreno y los impuestos. Lee todos los detalles abajo para ver las capacidades de especialistas, los insumos, el mantenimiento y los límites para terminarlo.</Hegemony_BuildingOverview_Limits>
+  <!-- EN: Construction blocked -->
+  <Hegemony_BuildingOverview_Blocked>Construcción bloqueada</Hegemony_BuildingOverview_Blocked>
+  <!-- EN: Build from the selected slot. The normal checks and payment run again when you choose Build; this review reserves nothing. -->
+  <Hegemony_BuildingOverview_Recheck>Construye desde el espacio elegido. Las comprobaciones normales y el pago se vuelven a hacer al elegir Construir; esta revisión no reserva nada.</Hegemony_BuildingOverview_Recheck>
   <!-- EN: {0} people, {1} mechs, {2} animals; {3} cargo stacks -->
   <Hegemony_PopWholeCounts>{0} personas, {1} mecas, {2} animales; {3} pilas de carga</Hegemony_PopWholeCounts>
   <!-- EN: You chose No for whole caravans. Use Change whole-caravan answer. -->
@@ -278,10 +548,10 @@
 - Check the route, food and equipment quote, then confirm if wanted.
 - Troops travel to the selected map and assist for up to two days, returning sooner after a defence.
 - Recall reinforcements on the party or destination sends survivors home.
-- Deployed troops need food on the destination map.
+- Deployed troops need food on the destination map. Friendly reinforcements do not loot your colony.
 - They stay with their town. Lost troops and equipment are not refunded.
 - Sending troops does not transfer the site or declare a new war. -->
-  <Hegemony_ColonyReinforcements_Guide>- Abre Enviar refuerzos en una ciudad o en cualquier mapa cargado.\n- Elige los dos lugares y la cantidad de tropas. Enviar adultos libres deja a dos adultos sanos en casa.\n- Revisa la ruta y el presupuesto de comida y equipamiento, y confirma si quieres.\n- Las tropas viajan al mapa elegido y ayudan hasta dos días, y vuelven antes si termina una defensa.\n- Retirar refuerzos, en el grupo o en el destino, manda a los sobrevivientes a casa.\n- Las tropas desplegadas necesitan comida en el mapa de destino.\n- Siguen perteneciendo a su ciudad. Las tropas y el equipamiento perdidos no se reembolsan.\n- Enviar tropas no transfiere el sitio ni declara una guerra nueva.</Hegemony_ColonyReinforcements_Guide>
+  <Hegemony_ColonyReinforcements_Guide>- Abre Enviar refuerzos en una ciudad o en cualquier mapa cargado.\n- Elige los dos lugares y la cantidad de tropas. Enviar adultos libres deja a dos adultos sanos en casa.\n- Revisa la ruta y el presupuesto de comida y equipamiento, y confirma si quieres.\n- Las tropas viajan al mapa elegido y ayudan hasta dos días, y vuelven antes si termina una defensa.\n- Retirar refuerzos, en el grupo o en el destino, manda a los sobrevivientes a casa.\n- Las tropas desplegadas necesitan comida en el mapa de destino. Los refuerzos amigos no saquean tu colonia.\n- Siguen perteneciendo a su ciudad. Las tropas y el equipamiento perdidos no se reembolsan.\n- Enviar tropas no transfiere el sitio ni declara una guerra nueva.</Hegemony_ColonyReinforcements_Guide>
   <!-- EN: Reinforcement lesson -->
   <Hegemony_ColonyReinforcements_Lesson>Lección de refuerzos</Hegemony_ColonyReinforcements_Lesson>
   <!-- EN: Six reinforcement parties are already committed. Wait for a return. -->
@@ -373,8 +643,9 @@ Equipment debit from local/shared stocks: up to {7} weapons value and {8} armour
 - Vanilla arrival letters and trading use the real funded visitors.
 - The shop includes their actual carried goods; protected provisions stay off sale.
 - Survivors and remaining goods return home.
+- Bought animals travel home with their own belongings. Trader inspection lists them as cargo, separately from soldiers.
 - Native WD2 participation, cooldowns and walking limits still apply to WD2 traders. -->
-  <Hegemony_ColonyTrader_Details>- Los orígenes necesitan adultos, equipamiento, bienes y comida de sobra. Los objetos guardados o reservados para diezmos se quedan en casa.\n- Las cartas de llegada y el comercio de Vanilla usan a los visitantes financiados reales.\n- La tienda incluye los bienes que de verdad llevan; las provisiones protegidas no se venden.\n- Los sobrevivientes y los bienes que quedan vuelven a casa.\n- La participación propia de WD2, los tiempos de espera y los límites de caminata se siguen aplicando a los comerciantes de WD2.</Hegemony_ColonyTrader_Details>
+  <Hegemony_ColonyTrader_Details>- Los orígenes necesitan adultos, equipamiento, bienes y comida de sobra. Los objetos guardados o reservados para diezmos se quedan en casa.\n- Las cartas de llegada y el comercio de Vanilla usan a los visitantes financiados reales.\n- La tienda incluye los bienes que de verdad llevan; las provisiones protegidas no se venden.\n- Los sobrevivientes y los bienes que quedan vuelven a casa.\n- Los animales comprados viajan a casa con sus propias pertenencias. La revisión del comerciante los muestra como carga, aparte de los soldados.\n- La participación propia de WD2, los tiempos de espera y los límites de caminata se siguen aplicando a los comerciantes de WD2.</Hegemony_ColonyTrader_Details>
   <!-- EN: Open Diplomacy -->
   <Hegemony_ColonyTrader_OpenDiplomacy>Abrir Diplomacia</Hegemony_ColonyTrader_OpenDiplomacy>
   <!-- EN: This settlement no longer has a pending conquest outcome. -->
@@ -488,6 +759,52 @@ Equipment debit from local/shared stocks: up to {7} weapons value and {8} armour
   <Hegemony_CoreLessonManual>Primero elige Mejoras de edificios y luego usa el control del núcleo resaltado. Abrir esta página no activa ninguna mejora.</Hegemony_CoreLessonManual>
   <!-- EN: AI core building upgrades -->
   <Hegemony_CoreLessonLink>Mejoras de edificios con el núcleo de IA</Hegemony_CoreLessonLink>
+  <!-- EN: This threat cannot appear here right now. -->
+  <Hegemony_Crisis_Unavailable>Esta amenaza no puede aparecer aquí por ahora.</Hegemony_Crisis_Unavailable>
+  <!-- EN: This threat is already unfolding, or its arrival is still on hold. -->
+  <Hegemony_Crisis_AlreadyActive>Esta amenaza ya se está desatando, o su llegada todavía está en espera.</Hegemony_Crisis_AlreadyActive>
+  <!-- EN: This threat has already passed. -->
+  <Hegemony_Crisis_Finished>Esta amenaza ya pasó.</Hegemony_Crisis_Finished>
+  <!-- EN: These rumours are no longer current. -->
+  <Hegemony_Crisis_Stale>Estos rumores ya no están vigentes.</Hegemony_Crisis_Stale>
+  <!-- EN: Settlement activity is paused. -->
+  <Hegemony_Crisis_Paused>La actividad de los asentamientos está en pausa.</Hegemony_Crisis_Paused>
+  <!-- EN: There are no other rumours to follow right now. -->
+  <Hegemony_Crisis_NoAlternative>No hay otros rumores que seguir por ahora.</Hegemony_Crisis_NoAlternative>
+  <!-- EN: This threat&apos;s arrival was interrupted. It is on hold and cannot be started again. -->
+  <Hegemony_Crisis_StartUncertain>La llegada de esta amenaza se interrumpió. Está en espera y no se puede volver a empezar.</Hegemony_Crisis_StartUncertain>
+  <!-- EN: We should prepare (start the crisis) -->
+  <Hegemony_Crisis_Accept>Deberíamos prepararnos (empezar la crisis)</Hegemony_Crisis_Accept>
+  <!-- EN: Perhaps there&apos;s another tale (reroll crisis) -->
+  <Hegemony_Crisis_Reroll>Quizás haya otra historia (cambiar la crisis)</Hegemony_Crisis_Reroll>
+  <!-- EN: They&apos;re just rumours (it&apos;s not endgame yet) -->
+  <Hegemony_Crisis_Defer>Solo son rumores (todavía no es el final de la partida)</Hegemony_Crisis_Defer>
+  <!-- EN: No pending crisis rumour. This lesson does not create or accept a crisis. -->
+  <Hegemony_Crisis_NoRumour>No hay ningún rumor de crisis pendiente. Esta lección no crea ni acepta ninguna crisis.</Hegemony_Crisis_NoRumour>
+  <!-- EN: - Crisis rumours arrive yearly by default. Read the offered threat first.
+- Choose start the crisis to begin, or it&apos;s not endgame yet to postpone it.
+- Reroll crisis asks for a different threat. It needs another available rumour.
+- Different types can overlap; the same type cannot start twice at once.
+- New crisis types are one-off after completion. Existing mech endings keep their rules. -->
+  <Hegemony_Crisis_Tutorial>- Los rumores de crisis llegan cada año por defecto. Lee primero la amenaza que se ofrece.\n- Elige empezar la crisis para comenzar, o todavía no es el final de la partida para postergarla.\n- Cambiar la crisis pide una amenaza distinta. Necesita que haya otro rumor disponible.\n- Distintos tipos se pueden superponer; el mismo tipo no puede empezar dos veces a la vez.\n- Los tipos de crisis nuevos son de una sola vez después de completarse. Los finales mecanoides que ya existen conservan sus reglas.</Hegemony_Crisis_Tutorial>
+  <!-- EN: Review crisis rumours -->
+  <Hegemony_Crisis_TutorialTitle>Revisar los rumores de crisis</Hegemony_Crisis_TutorialTitle>
+  <!-- EN: Review the start choice -->
+  <Hegemony_Crisis_InspectAccept>Revisar la opción de empezar</Hegemony_Crisis_InspectAccept>
+  <!-- EN: Review a different rumour -->
+  <Hegemony_Crisis_InspectReroll>Revisar un rumor distinto</Hegemony_Crisis_InspectReroll>
+  <!-- EN: Review postponement -->
+  <Hegemony_Crisis_InspectDefer>Revisar la postergación</Hegemony_Crisis_InspectDefer>
+  <!-- EN: Read and choose the native letter option yourself. The tutorial spends nothing and starts nothing. -->
+  <Hegemony_Crisis_Manual>Lee y elige tú mismo la opción de la carta del juego. El tutorial no gasta nada ni empieza nada.</Hegemony_Crisis_Manual>
+  <!-- EN: Crisis rumour interval (days) -->
+  <Hegemony_Crisis_OfferDays>Intervalo de los rumores de crisis (días)</Hegemony_Crisis_OfferDays>
+  <!-- EN: Time between shared crisis rumour offers. Different types may be active together; each type can have only one active crisis. -->
+  <Hegemony_Crisis_OfferDaysHelp>Tiempo entre las ofertas de rumores de crisis compartidas. Puede haber distintos tipos activos a la vez; cada tipo solo puede tener una crisis activa.</Hegemony_Crisis_OfferDaysHelp>
+  <!-- EN: Pending crisis rumour -->
+  <Hegemony_Crisis_Recovered>Rumor de crisis pendiente</Hegemony_Crisis_Recovered>
+  <!-- EN: a vast mechanoid fortress -->
+  <Hegemony_Crisis_MechFortress>una inmensa fortaleza mecanoide</Hegemony_Crisis_MechFortress>
   <!-- EN: Settlement trade simulation is unavailable. -->
   <Hegemony_DevTrader_Unavailable>La simulación del comercio de los asentamientos no está disponible.</Hegemony_DevTrader_Unavailable>
   <!-- EN: Enable Hegemony and travelling parties first. -->
@@ -552,6 +869,8 @@ Equipment debit from local/shared stocks: up to {7} weapons value and {8} armour
 - Reset tab resets ALL factions after confirmation, even when filtered.
 - This page explains configuration; it has no required action. -->
   <Hegemony_FactionSettings_Details>- La tecnología inicial y la cantidad de asentamientos afectan solo a los mundos nuevos.\n- Las bonificaciones de los asentamientos se aplican en vivo a las ciudades de la facción que los controla.\n- Se siguen aplicando los límites normales de comida, vivienda, tecnología y efectos.\n- Los objetos especializados y la producción de componentes no tienen ajustes extra aquí.\n- Restablecer la pestaña restablece TODAS las facciones después de confirmar, aunque haya un filtro.\n- Esta página explica la configuración; no requiere ninguna acción.</Hegemony_FactionSettings_Details>
+  <!-- EN: The submitting faction needs a surviving colony or settlement. -->
+  <Hegemony_Fealty_NoSubjectHome>La facción que se somete necesita una colonia o un asentamiento que sobreviva.</Hegemony_Fealty_NoSubjectHome>
   <!-- EN: Next level costs {0} material units. -->
   <Hegemony_FeatureCost_Total>El siguiente nivel cuesta {0} unidades de materiales.</Hegemony_FeatureCost_Total>
   <!-- EN: Use any mix of wood, stone, metal or components. Spent in that order, with lower-tier components first. -->
@@ -612,6 +931,50 @@ Equipment debit from local/shared stocks: up to {7} weapons value and {8} armour
   <Hegemony_FieldAssault_Approaching>Ejército de campaña acercándose</Hegemony_FieldAssault_Approaching>
   <!-- EN: {0}&apos;s field army is marching on {1} with {2} combatants. Select the settlement or army to inspect the attack. -->
   <Hegemony_FieldAssault_Warning>El ejército de campaña de {0} marcha sobre {1} con {2} combatientes. Selecciona el asentamiento o el ejército para inspeccionar el ataque.</Hegemony_FieldAssault_Warning>
+  <!-- EN: Local food condition -->
+  <Hegemony_FoodDiagnosis_Condition>Estado de la comida local</Hegemony_FoodDiagnosis_Condition>
+  <!-- EN: Stored now -->
+  <Hegemony_FoodDiagnosis_Stock>Guardado ahora</Hegemony_FoodDiagnosis_Stock>
+  <!-- EN: {0} food units -->
+  <Hegemony_FoodDiagnosis_Units>{0} unidades de comida</Hegemony_FoodDiagnosis_Units>
+  <!-- EN: Current operation -->
+  <Hegemony_FoodDiagnosis_Operation>Operación actual</Hegemony_FoodDiagnosis_Operation>
+  <!-- EN: No completed food sample yet. Empty stores alone do not show whether people went hungry. -->
+  <Hegemony_FoodDiagnosis_Waiting>Todavía no hay ninguna muestra de comida completa. Los almacenes vacíos por sí solos no muestran si la gente pasó hambre.</Hegemony_FoodDiagnosis_Waiting>
+  <!-- EN: The figures below describe the last recorded economy step, not a forecast. Purchases and shipments outside that step are excluded. -->
+  <Hegemony_FoodDiagnosis_Sample>Las cifras de abajo describen el último paso de la economía registrado, no un pronóstico. Las compras y los envíos fuera de ese paso no se cuentan.</Hegemony_FoodDiagnosis_Sample>
+  <!-- EN: Last sampled net change -->
+  <Hegemony_FoodDiagnosis_Net>Último cambio neto de la muestra</Hegemony_FoodDiagnosis_Net>
+  <!-- EN: {0} food units/day -->
+  <Hegemony_FoodDiagnosis_PerDay>{0} unidades de comida/día</Hegemony_FoodDiagnosis_PerDay>
+  <!-- EN: Last sampled unmet rations -->
+  <Hegemony_FoodDiagnosis_Unmet>Últimas raciones no cubiertas de la muestra</Hegemony_FoodDiagnosis_Unmet>
+  <!-- EN: People went short of rations in that step. Check recorded food use and production below before choosing a remedy. -->
+  <Hegemony_FoodDiagnosis_Hungry>A la gente le faltaron raciones en ese paso. Revisa abajo el uso y la producción de comida registrados antes de elegir una solución.</Hegemony_FoodDiagnosis_Hungry>
+  <!-- EN: No unmet rations were recorded in that step. This does not guarantee enough food for the next step or a departure. -->
+  <Hegemony_FoodDiagnosis_NoShortfall>No se registraron raciones sin cubrir en ese paso. Esto no garantiza comida suficiente para el próximo paso ni para una salida.</Hegemony_FoodDiagnosis_NoShortfall>
+  <!-- EN: Review your options -->
+  <Hegemony_FoodDiagnosis_Next>Revisa tus opciones</Hegemony_FoodDiagnosis_Next>
+  <!-- EN: Use the controls below to inspect producers, review taxes or arrange supplies. Review existing shipments before ordering more. Opening a control does not buy or dispatch anything. -->
+  <Hegemony_FoodDiagnosis_Options>Usa los controles de abajo para revisar los productores, revisar los impuestos u organizar suministros. Revisa los envíos que ya hay antes de pedir más. Abrir un control no compra ni manda nada.</Hegemony_FoodDiagnosis_Options>
+  <!-- EN: Unavailable -->
+  <Hegemony_FoodDiagnosis_Unknown>No disponible</Hegemony_FoodDiagnosis_Unknown>
+  <!-- EN: Review food supply options -->
+  <Hegemony_FoodTutorial_SupplyAction>Revisar las opciones de suministro de comida</Hegemony_FoodTutorial_SupplyAction>
+  <!-- EN: Inspect food -->
+  <Hegemony_FoodTutorial_InspectAction>Revisar la comida</Hegemony_FoodTutorial_InspectAction>
+  <!-- EN: - Read current food stock and last sampled unmet rations.
+- Inspect producers and upgrades opens food buildings.
+- For imports, choose Review food supply options in this lesson. -->
+  <Hegemony_FoodTutorial_Producers>- Lee las existencias de comida actuales y las últimas raciones no cubiertas de la muestra.\n- Revisar los productores y las mejoras abre los edificios de comida.\n- Para importar, elige Revisar las opciones de suministro de comida en esta lección.</Hegemony_FoodTutorial_Producers>
+  <!-- EN: - Read the food report first.
+- Open the highlighted supply control to inspect existing shipments.
+- Review destination, goods, escorts and payment before ordering. -->
+  <Hegemony_FoodTutorial_Supplies>- Lee primero el informe de comida.\n- Abre el control de suministro resaltado para revisar los envíos que ya hay.\n- Revisa el destino, los bienes, la escolta y el pago antes de pedir.</Hegemony_FoodTutorial_Supplies>
+  <!-- EN: - Review producers or existing shipments before changing anything.
+- Costs and normal confirmations still apply.
+- Reopen Inspect food to check the next recorded sample. -->
+  <Hegemony_FoodTutorial_AfterReport>- Revisa los productores o los envíos que ya hay antes de cambiar nada.\n- Los costos y las confirmaciones normales siguen valiendo.\n- Vuelve a abrir Revisar la comida para ver la próxima muestra registrada.</Hegemony_FoodTutorial_AfterReport>
   <!-- EN: Requires at least one capable free adult or active mech supervisor. Slaves and controlled beasts cannot lead a force. -->
   <Hegemony_Supervision_Required>Requiere al menos un adulto libre capaz o un meca supervisor activo. Los esclavos y las bestias controladas no pueden dirigir una fuerza.</Hegemony_Supervision_Required>
   <!-- EN: Keep a supervisor with your troops -->
@@ -620,8 +983,8 @@ Equipment debit from local/shared stocks: up to {7} weapons value and {8} armour
 - Slaves and controlled beasts cannot lead it.
 - When all its adults and mechs fall, it stops fighting.
 - Slaves and livestock need not die before settlement victory; use the normal liberation choice.
-- Independent insect and fleshbeast outbreaks keep fighting. -->
-  <Hegemony_Supervision_Lesson>- Manda al menos un adulto libre capaz o un meca activo con cada ejército.\n- Los esclavos y las bestias controladas no pueden dirigirlo.\n- Cuando caen todos sus adultos y mecas, deja de combatir.\n- No hace falta que los esclavos y el ganado mueran para ganar en un asentamiento; usa la opción normal de liberación.\n- Los brotes independientes de insectos y de carnibestias siguen combatiendo.</Hegemony_Supervision_Lesson>
+- Independent insect crises and fleshbeast outbreaks need no supervisor. -->
+  <Hegemony_Supervision_Lesson>- Manda al menos un adulto libre capaz o un meca activo con cada ejército.\n- Los esclavos y las bestias controladas no pueden dirigirlo.\n- Cuando caen todos sus adultos y mecas, deja de combatir.\n- No hace falta que los esclavos y el ganado mueran para ganar en un asentamiento; usa la opción normal de liberación.\n- Las crisis de insectos independientes y los brotes de carnibestias no necesitan supervisor.</Hegemony_Supervision_Lesson>
   <!-- EN: - Equipment, people, provisions and home reserves still need normal funding.
 - Slaves alone cannot be selected for departure; changed crews must be reviewed.
 - Arrivals and surviving people keep their existing physical return rules.
@@ -760,6 +1123,172 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Camp_FactionRate>Multiplicador de influencia nueva de la facción por los campos: {0} (población del momento).</Hegemony_Camp_FactionRate>
   <!-- EN: Target new-influence multiplier from camps: {0} (population snapshot). -->
   <Hegemony_Camp_TargetRate>Multiplicador de influencia nueva del objetivo por los campos: {0} (población del momento).</Hegemony_Camp_TargetRate>
+  <!-- EN: - The breeding editor shows each species in stock.
+- Stash keeps it out of automatic exports. Tithe sends it to your chosen colony by a paid resource caravan.
+- Both off allows trade. Funded traders can take 5% of a species in stock when breeding is active. Existing paid journeys keep their animals.
+- Animal tithes need eligible escorts, a route and separate compatible food. Shortages wait; they do not create free people or rations.
+- Use Resource caravans for manual deliveries, including stashed animals. -->
+  <Hegemony_AnimalStock_Lesson>- El editor de cría muestra cada especie en existencia.\n- Guardar la deja fuera de las exportaciones automáticas. Diezmo la manda a la colonia que elijas en una caravana de recursos pagada.\n- Con las dos apagadas se permite el comercio. Los comerciantes financiados pueden llevarse el 5 % de una especie en existencia cuando la cría está activa. Los viajes pagados que ya hay conservan sus animales.\n- Los diezmos de animales necesitan escoltas que cumplan los requisitos, una ruta y comida compatible aparte. Si algo falta, esperan; no crean personas ni raciones gratis.\n- Usa Caravanas de recursos para las entregas manuales, incluidos los animales guardados.</Hegemony_AnimalStock_Lesson>
+  <!-- EN: Stash, tithe or trade animals -->
+  <Hegemony_AnimalStock_LessonTitle>Guardar, pagar como diezmo o comerciar animales</Hegemony_AnimalStock_LessonTitle>
+  <!-- EN: Stash and Tithe are mutually exclusive. Both off allows trade. Local use and manual deliveries remain possible. Paid journeys keep their original animals. -->
+  <Hegemony_AnimalStock_PolicyHelp>Guardar y Diezmo se excluyen entre sí. Con las dos apagadas se permite el comercio. El uso local y las entregas manuales siguen siendo posibles. Los viajes pagados conservan sus animales originales.</Hegemony_AnimalStock_PolicyHelp>
+  <!-- EN: {0}: {1} in stock -->
+  <Hegemony_AnimalStock_Row>{0}: {1} en existencia</Hegemony_AnimalStock_Row>
+  <!-- EN: Stash - keep out of automatic exports -->
+  <Hegemony_AnimalStock_Stash>Guardar: dejar fuera de las exportaciones automáticas</Hegemony_AnimalStock_Stash>
+  <!-- EN: Tithe - send by funded resource caravan -->
+  <Hegemony_AnimalStock_Tithe>Diezmo: mandar en una caravana de recursos financiada</Hegemony_AnimalStock_Tithe>
+  <!-- EN: Queen&apos;s Brood -->
+  <Hegemony_InsectCrisis_Capital>Cría de la Reina</Hegemony_InsectCrisis_Capital>
+  <!-- EN: Enable Offer insect endgame crisis in settings for new rumours. -->
+  <Hegemony_InsectCrisis_Disabled>Activa Ofrecer la crisis final de los insectos en la configuración para que haya rumores nuevos.</Hegemony_InsectCrisis_Disabled>
+  <!-- EN: Offer insect endgame crisis -->
+  <Hegemony_InsectCrisis_Enabled>Ofrecer la crisis final de los insectos</Hegemony_InsectCrisis_Enabled>
+  <!-- EN: Allows new annual insect-crisis rumours when a supported queen, species and funded starting capital are available. Existing accepted crises and paid journeys continue when disabled. Vanilla insects are used without VFE Insectoids 2; supported VFE species are selected when installed. -->
+  <Hegemony_InsectCrisis_EnabledHelp>Permite rumores anuales nuevos de una crisis de insectos cuando hay una reina, una especie y una capital inicial financiada que se admitan. Las crisis ya aceptadas y los viajes pagados siguen aunque se desactive. Sin VFE Insectoids 2 se usan los insectos de Vanilla; con él instalado se eligen las especies de VFE admitidas.</Hegemony_InsectCrisis_EnabledHelp>
+  <!-- EN: The insect queen is dead -->
+  <Hegemony_InsectCrisis_Ended>La reina insecto murió</Hegemony_InsectCrisis_Ended>
+  <!-- EN: Insect crisis ended -->
+  <Hegemony_InsectCrisis_EndedReason>Terminó la crisis de los insectos</Hegemony_InsectCrisis_EndedReason>
+  <!-- EN: - Review the annual crisis rumour before accepting. Requires a supported queen from Odyssey or VFE Insectoids 2.
+- The swarm uses vanilla insects, or supported VFE species when installed.
+- Its capital starts fully upgraded, with all insect facilities and usable housing filled. No human or mech supervisor is needed. The defending brood fights alongside its queen.
+- Kill the original queen. Capture, disappearance and capital loss do not count.
+- Victory unlocks insect facilities once; survivors return without deleting unrelated insects. -->
+  <Hegemony_InsectCrisis_Lesson>- Revisa el rumor de crisis anual antes de aceptarlo. Requiere una reina admitida de Odyssey o de VFE Insectoids 2.\n- El enjambre usa los insectos de Vanilla, o las especies de VFE admitidas si está instalado.\n- Su capital empieza mejorada al máximo, con todas las instalaciones de insectos y el alojamiento disponible lleno. No necesita supervisor humano ni meca. La cría defensora pelea junto a su reina.\n- Mata a la reina original. Capturarla, que desaparezca o perder la capital no cuentan.\n- La victoria desbloquea las instalaciones de insectos una vez; los sobrevivientes regresan sin borrar insectos ajenos.</Hegemony_InsectCrisis_Lesson>
+  <!-- EN: Face the insect queen -->
+  <Hegemony_InsectCrisis_LessonTitle>Enfrentar a la reina insecto</Hegemony_InsectCrisis_LessonTitle>
+  <!-- EN: No free surface site is available for the insect capital. -->
+  <Hegemony_InsectCrisis_NoSite>No hay ningún sitio de superficie libre para la capital de los insectos.</Hegemony_InsectCrisis_NoSite>
+  <!-- EN: The swarm has established a funded brood capital. Kill its original queen to end this crisis. Watching or entering a battle remains your choice. -->
+  <Hegemony_InsectCrisis_Objective>El enjambre estableció una capital de cría financiada. Mata a su reina original para terminar esta crisis. Mirar o entrar en una batalla sigue siendo decisión tuya.</Hegemony_InsectCrisis_Objective>
+  <!-- EN: The active insect provider&apos;s supported adult castes are unavailable. -->
+  <Hegemony_InsectCrisis_ProviderMissing>Las castas adultas admitidas del proveedor de insectos activo no están disponibles.</Hegemony_InsectCrisis_ProviderMissing>
+  <!-- EN: A supported queen requires Odyssey or Vanilla Factions Expanded - Insectoids 2. -->
+  <Hegemony_InsectCrisis_QueenMissing>Una reina admitida requiere Odyssey o Vanilla Factions Expanded - Insectoids 2.</Hegemony_InsectCrisis_QueenMissing>
+  <!-- EN: Travellers bring troubling tales from the wilds. Beneath a distant stretch of earth, a queen has gathered a vast brood, and new nests are spreading around her.
+
+If she awakens, her swarms will pour across the land. No settlement will be safe.
+
+The queen herself is the heart of this threat. Taking her nest will not be enough while she lives. Slay her, and we may learn the secrets of her brood.
+
+Are we ready for what is coming? -->
+  <Hegemony_InsectCrisis_Rumour>Los viajeros traen historias inquietantes de las tierras salvajes. Bajo un lejano tramo de tierra, una reina reunió una cría inmensa, y nuevos nidos se extienden a su alrededor.\n\nSi despierta, sus enjambres se derramarán por la región. Ningún asentamiento estará a salvo.\n\nLa reina misma es el corazón de esta amenaza. Tomar su nido no alcanzará mientras viva. Mátala, y quizás conozcamos los secretos de su cría.\n\n¿Estamos listos para lo que se viene?</Hegemony_InsectCrisis_Rumour>
+  <!-- EN: The insect queen awakens -->
+  <Hegemony_InsectCrisis_Started>La reina insecto despierta</Hegemony_InsectCrisis_Started>
+  <!-- EN: The insect crisis needs Industrial or higher settlement technology enabled. -->
+  <Hegemony_InsectCrisis_TechMissing>La crisis de los insectos necesita que esté activada la tecnología de asentamientos industrial o superior.</Hegemony_InsectCrisis_TechMissing>
+  <!-- EN: Insect crisis start is awaiting reconciliation. Its original capital, queen and stocks are preserved. -->
+  <Hegemony_InsectCrisis_Uncertain>El inicio de la crisis de los insectos espera conciliarse. Su capital, su reina y sus existencias originales se conservan.</Hegemony_InsectCrisis_Uncertain>
+  <!-- EN: This insect crisis has ended. Its surviving expeditions withdraw physically. Insect brood chambers, hive galleries and jelly culture are unlocked; construction still needs actual ordinary jelly. -->
+  <Hegemony_InsectCrisis_Unlock>Esta crisis de insectos terminó. Sus expediciones sobrevivientes se retiran físicamente. Se desbloquean las cámaras de cría, las galerías de colmena y el cultivo de jalea; construirlos todavía necesita jalea común de verdad.</Hegemony_InsectCrisis_Unlock>
+  <!-- EN: Additional local material units: {0} -->
+  <Hegemony_InsectIndustry_AdditionalMaterials>Unidades de material local adicionales: {0}</Hegemony_InsectIndustry_AdditionalMaterials>
+  <!-- EN: Ordinary insect jelly: {0} available / {1} required. Local stock only. -->
+  <Hegemony_InsectIndustry_Bill>Jalea de insecto común: {0} disponibles / {1} necesarias. Solo existencias locales.</Hegemony_InsectIndustry_Bill>
+  <!-- EN: - VFE Insectoids 2 supplies supported species when installed; otherwise use vanilla insects. Existing stock is never replaced.
+- Small, war and siege chambers have separate technology and species families.
+- Add species, set shares, enable breeding and review Apply.
+- Adults stay abstract until a physical journey or battle needs them.
+- Native hives use fungus beds; other towns can use farms or deliveries. Jelly and prosperity fund the facilities.
+- Insect space is separate from people, mechs and ordinary animal housing. -->
+  <Hegemony_InsectIndustry_Details>- VFE Insectoids 2 aporta las especies admitidas si está instalado; si no, se usan los insectos de Vanilla. Las existencias que ya hay nunca se reemplazan.\n- Las cámaras pequeñas, de guerra y de asedio tienen tecnología y familias de especies aparte.\n- Agrega especies, fija las partes, activa la cría y revisa Aplicar.\n- Los adultos quedan abstractos hasta que un viaje o una batalla física los necesita.\n- Las colmenas propias usan lechos de hongos; las otras ciudades pueden usar granjas o entregas. La jalea y la prosperidad financian las instalaciones.\n- El espacio de los insectos va aparte del de las personas, los mecas y el alojamiento animal común.</Hegemony_InsectIndustry_Details>
+  <!-- EN: {0} {1} - kept as actual goods -->
+  <Hegemony_InsectIndustry_ExactCredit>{0} {1}: se guardan como bienes reales</Hegemony_InsectIndustry_ExactCredit>
+  <!-- EN: Build the matching brood chamber before enabling this species. -->
+  <Hegemony_InsectIndustry_Family>Construye la cámara de cría que corresponda antes de activar esta especie.</Hegemony_InsectIndustry_Family>
+  <!-- EN: Find insect buildings -->
+  <Hegemony_InsectIndustry_Find>Buscar edificios de insectos</Hegemony_InsectIndustry_Find>
+  <!-- EN: Insect housing points -->
+  <Hegemony_InsectIndustry_Housing>Puntos de alojamiento de insectos</Hegemony_InsectIndustry_Housing>
+  <!-- EN: Needs {0} local ordinary insect jelly. Generic resources and royal jelly cannot replace it. -->
+  <Hegemony_InsectIndustry_JellyCost>Necesita {0} de jalea de insecto común local. Ni los recursos genéricos ni la jalea real la reemplazan.</Hegemony_InsectIndustry_JellyCost>
+  <!-- EN: Ordinary insect jelly -->
+  <Hegemony_InsectIndustry_JellyOutput>Jalea de insecto común</Hegemony_InsectIndustry_JellyOutput>
+  <!-- EN: Insect facilities -->
+  <Hegemony_InsectIndustry_Ledger>Instalaciones de insectos</Hegemony_InsectIndustry_Ledger>
+  <!-- EN: - Insect factions already have brood access. Human settlements unlock it by defeating the crisis queen.
+- Obtain ordinary insect jelly through real trade or loot. The unlock gives no free jelly.
+- Build a jelly culture and a brood chamber. Add hive galleries for more space.
+- Open Choose insect species and breeding shares in Military or Buildings once an insect facility is built. -->
+  <Hegemony_InsectIndustry_Lesson>- Las facciones de insectos ya tienen acceso a la cría. Los asentamientos humanos lo desbloquean al vencer a la reina de la crisis.\n- Consigue jalea de insecto común con comercio o botín reales. El desbloqueo no da jalea gratis.\n- Construye un cultivo de jalea y una cámara de cría. Agrega galerías de colmena para tener más espacio.\n- Abre Elegir especies de insectos y partes de cría en Militar o en Edificios una vez construida una instalación de insectos.</Hegemony_InsectIndustry_Lesson>
+  <!-- EN: Build an insect brood -->
+  <Hegemony_InsectIndustry_LessonTitle>Construir una cría de insectos</Hegemony_InsectIndustry_LessonTitle>
+  <!-- EN: Defeat the insect crisis&apos;s original queen to unlock insect facilities. -->
+  <Hegemony_InsectIndustry_Locked>Vence a la reina original de la crisis de insectos para desbloquear las instalaciones de insectos.</Hegemony_InsectIndustry_Locked>
+  <!-- EN: Choose insect species and breeding shares -->
+  <Hegemony_InsectIndustry_Manage>Elegir especies de insectos y partes de cría</Hegemony_InsectIndustry_Manage>
+  <!-- EN: Brood work needs compatible food, ordinary jelly, housing and funded workers. Jelly culture costs one nutrition and 20 prosperity per level daily; output is five jelly. Hungry stock stops working. -->
+  <Hegemony_InsectIndustry_Operating>El trabajo de cría necesita comida compatible, jalea común, alojamiento y trabajadores financiados. El cultivo de jalea cuesta uno de nutrición y 20 de prosperidad por nivel al día, y produce cinco de jalea. Las existencias con hambre dejan de trabajar.</Hegemony_InsectIndustry_Operating>
+  <!-- EN: Not enough actual prosperity for this insect facility. -->
+  <Hegemony_InsectIndustry_Prosperity>No hay suficiente prosperidad real para esta instalación de insectos.</Hegemony_InsectIndustry_Prosperity>
+  <!-- EN: New species use the active insect provider. Existing species and paid progress are preserved. -->
+  <Hegemony_InsectIndustry_ProviderSelection>Las especies nuevas usan el proveedor de insectos activo. Las especies y el avance pagado que ya hay se conservan.</Hegemony_InsectIndustry_ProviderSelection>
+  <!-- EN: Insect breeding - {0} -->
+  <Hegemony_InsectIndustry_Title>Cría de insectos: {0}</Hegemony_InsectIndustry_Title>
+  <!-- EN: {0} ordinary insect jelly + {1} prosperity -->
+  <Hegemony_InsectIndustry_TotalBill>{0} de jalea de insecto común + {1} de prosperidad</Hegemony_InsectIndustry_TotalBill>
+  <!-- EN: This insect needs a supported adult/control adapter. Queens and product insects are excluded. -->
+  <Hegemony_InsectIndustry_Unsupported>Este insecto necesita un adaptador de adulto o de control admitido. Las reinas y los insectos que dan productos quedan fuera.</Hegemony_InsectIndustry_Unsupported>
+  <!-- EN: Brood work value -->
+  <Hegemony_InsectIndustry_Work>Valor de trabajo de la cría</Hegemony_InsectIndustry_Work>
+  <!-- EN: No stock matches. Produce or deliver animals, or clear the search. -->
+  <Hegemony_AnimalStock_Empty>Ninguna existencia coincide. Produce o entrega animales, o borra la búsqueda.</Hegemony_AnimalStock_Empty>
+  <!-- EN: Insect hive initialization needs reconciliation; its original assets are preserved. -->
+  <Hegemony_InsectPolity_Paused>El inicio de la colmena de insectos necesita conciliarse; sus bienes originales se conservan.</Hegemony_InsectPolity_Paused>
+  <!-- EN: This hive can use insect buildings only. -->
+  <Hegemony_InsectPolity_OnlyBuildings>Esta colmena solo puede usar edificios de insectos.</Hegemony_InsectPolity_OnlyBuildings>
+  <!-- EN: This infrastructure belongs to the VFE insect faction. -->
+  <Hegemony_InsectPolity_NativeBuilding>Esta infraestructura pertenece a la facción de insectos de VFE.</Hegemony_InsectPolity_NativeBuilding>
+  <!-- EN: - With VFE Insectoids 2, its Insect faction starts as a funded hive. No crisis win or special queen is required.
+- Hive cores, fungus beds, digestion and foraging support the brood. Ordinary buildings cannot operate or be built there.
+- Jelly, compatible food, prosperity and housing limit growth. Native hives keep half their roster home, including already committed troops.
+- The hive attacks existing enemies on the normal invasion schedule; it does not start crisis annihilation wars.
+- Existing outside buildings are saved inactive and return when ownership allows them.
+- Default local hive development uses the available maximum tier. Saved faction starting-tech choices and the global maximum still apply. -->
+  <Hegemony_InsectPolity_Lesson>- Con VFE Insectoids 2, su facción de insectos empieza como una colmena financiada. No requiere ganar una crisis ni una reina especial.\n- Los núcleos de colmena, los lechos de hongos, la digestión y el forrajeo sostienen la cría. Ahí no se pueden construir ni hacer funcionar edificios comunes.\n- La jalea, la comida compatible, la prosperidad y el alojamiento limitan el crecimiento. Las colmenas propias dejan en casa la mitad de su plantilla, incluidas las tropas ya comprometidas.\n- La colmena ataca a los enemigos que ya tiene según el calendario normal de invasiones; no empieza guerras de aniquilación de crisis.\n- Los edificios de afuera que ya había se guardan inactivos y vuelven cuando la propiedad lo permite.\n- Por defecto, el desarrollo local de la colmena usa la etapa máxima disponible. Las elecciones de tecnología inicial guardadas de la facción y el máximo global siguen valiendo.</Hegemony_InsectPolity_Lesson>
+  <!-- EN: VFE insect settlements -->
+  <Hegemony_InsectPolity_LessonTitle>Asentamientos de insectos de VFE</Hegemony_InsectPolity_LessonTitle>
+  <!-- EN: - Food reports show insect workers and a separate brood-food ledger entry.
+- Real animals keep their normal animal care; abstract broods spend actual local food after people eat. They never pay both.
+- Previous funded feed supports the next production step; prolonged hunger can kill stock.
+- Queens are not ordinary workers. Native VFE hives need no crisis objective; the separate crisis still requires its original queen to die. -->
+  <Hegemony_InsectEconomy_Details>- Los informes de comida muestran los trabajadores insectos y una entrada aparte de comida de la cría en el registro.\n- Los animales reales mantienen su cuidado normal; las crías abstractas gastan comida local real después de que comen las personas. Nunca pagan las dos cosas.\n- El alimento financiado antes sostiene el siguiente paso de producción; el hambre prolongada puede matar a las existencias.\n- Las reinas no son trabajadoras comunes. Las colmenas propias de VFE no necesitan objetivo de crisis; la crisis aparte sigue requiriendo que muera su reina original.</Hegemony_InsectEconomy_Details>
+  <!-- EN: Insect brood food -->
+  <Hegemony_InsectEconomy_Food>Comida de la cría de insectos</Hegemony_InsectEconomy_Food>
+  <!-- EN: Open the food lesson -->
+  <Hegemony_InsectEconomy_FoodLesson>Abrir la lección de comida</Hegemony_InsectEconomy_FoodLesson>
+  <!-- EN: - Fed adult insects provide workers. Native VFE hives use insect buildings only; other towns can use them in farms and workshops.
+- They add their own workforce; human and mech counts stay unchanged.
+- Feed them compatible food. Hungry, downed or away insects do not work.
+- Use fungus beds in native hives, or farms and food deliveries in other towns, before expanding. -->
+  <Hegemony_InsectEconomy_Lesson>- Los insectos adultos alimentados dan trabajadores. Las colmenas propias de VFE solo usan edificios de insectos; las otras ciudades pueden usarlos en granjas y talleres.\n- Suman su propia mano de obra; las cantidades de humanos y de mecas no cambian.\n- Dales comida compatible. Los insectos con hambre, derribados o fuera no trabajan.\n- Usa lechos de hongos en las colmenas propias, o granjas y entregas de comida en las otras ciudades, antes de expandirte.</Hegemony_InsectEconomy_Lesson>
+  <!-- EN: Insect work paused: funded food or verified home care is unavailable. Existing stock is preserved; prolonged hunger can kill it. -->
+  <Hegemony_InsectEconomy_Paused>Trabajo de los insectos en pausa: no hay comida financiada o cuidado en casa verificado. Las existencias se conservan; el hambre prolongada puede matarlas.</Hegemony_InsectEconomy_Paused>
+  <!-- EN: Feed an insect workforce -->
+  <Hegemony_InsectEconomy_Title>Alimentar a una mano de obra de insectos</Hegemony_InsectEconomy_Title>
+  <!-- EN: Fed insect workers: {0}. Separate from people and mechs. -->
+  <Hegemony_InsectEconomy_Workers>Insectos trabajadores alimentados: {0}. Aparte de las personas y los mecas.</Hegemony_InsectEconomy_Workers>
+  <!-- EN: Needs {0} supplied adult insectoids of one supported species, while keeping the hive&apos;s defence reserve at home. -->
+  <Hegemony_InsectFounding_Brood>Necesita {0} insectoides adultos abastecidos de una especie admitida, sin tocar la reserva de defensa que la colmena deja en casa.</Hegemony_InsectFounding_Brood>
+  <!-- EN: Needs {0} local ordinary insect jelly. Royal jelly and generic materials cannot replace it. -->
+  <Hegemony_InsectFounding_Jelly>Necesita {0} de jalea de insecto común local. Ni la jalea real ni los materiales genéricos la reemplazan.</Hegemony_InsectFounding_Jelly>
+  <!-- EN: - Insect hives can found new hives through normal expansion. No human or mech supervisor is needed.
+- Keep supplied adult insectoids of one supported species and ordinary insect jelly at the source. Royal jelly is not a substitute.
+- Founders also pay prosperity and compatible food for travel, construction and the starting reserve.
+- The old hive keeps its defence reserve. Founders travel and become the new hive&apos;s residents; there is no free replacement brood. -->
+  <Hegemony_InsectFounding_Lesson>- Las colmenas de insectos pueden fundar colmenas nuevas con la expansión normal. No necesitan supervisor humano ni meca.\n- Ten en el origen insectoides adultos abastecidos de una especie admitida y jalea de insecto común. La jalea real no sirve.\n- Los fundadores también pagan prosperidad y comida compatible para el viaje, la construcción y la reserva inicial.\n- La colmena vieja conserva su reserva de defensa. Los fundadores viajan y pasan a ser los residentes de la colmena nueva; no hay cría de reemplazo gratis.</Hegemony_InsectFounding_Lesson>
+  <!-- EN: - Insectoid founders: {0}
+- Ordinary insect jelly: {1}
+- Prosperity: {2}
+- Construction: {3} days
+- Compatible food for the actual route, construction and starting reserve is checked before departure. The old hive keeps its defence reserve. No supervisor is needed. -->
+  <Hegemony_InsectFounding_Preview>- Fundadores insectoides: {0}\n- Jalea de insecto común: {1}\n- Prosperidad: {2}\n- Construcción: {3} días\n- Antes de salir se revisa la comida compatible para la ruta real, la construcción y la reserva inicial. La colmena vieja conserva su reserva de defensa. No necesita supervisor.</Hegemony_InsectFounding_Preview>
+  <!-- EN: Expand an insect hive -->
+  <Hegemony_InsectFounding_Title>Expandir una colmena de insectos</Hegemony_InsectFounding_Title>
+  <!-- EN: Hive founding is unavailable while the brood or its facilities need reconciliation. -->
+  <Hegemony_InsectFounding_Unavailable>La fundación de colmenas no está disponible mientras la cría o sus instalaciones necesitan conciliarse.</Hegemony_InsectFounding_Unavailable>
   <!-- EN: IRBM integration -->
   <Hegemony_IRBM_Title>Integración con IRBM</Hegemony_IRBM_Title>
   <!-- EN: Requires IRBM loaded. Unsupported compatibility hooks are reported in the log. -->
@@ -823,14 +1352,24 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_AIWar_99F44F415F>Guerra de la IA</Hegemony_Label_AIWar_99F44F415F>
   <!-- EN: Academy -->
   <Hegemony_Label_Academy_B2A5911A63>Academia</Hegemony_Label_Academy_B2A5911A63>
+  <!-- EN: Acting Faction -->
+  <Hegemony_Label_ActingFaction_191E9319F5>Facción que actúa</Hegemony_Label_ActingFaction_191E9319F5>
   <!-- EN: Active Expedition -->
   <Hegemony_Label_ActiveExpedition_79EBD49EBB>Expedición activa</Hegemony_Label_ActiveExpedition_79EBD49EBB>
   <!-- EN: Active -->
   <Hegemony_Label_Active_9234069589>Activo</Hegemony_Label_Active_9234069589>
+  <!-- EN: Admission Uncertain -->
+  <Hegemony_Label_AdmissionUncertain_D415748715>Admisión incierta</Hegemony_Label_AdmissionUncertain_D415748715>
   <!-- EN: Adult -->
   <Hegemony_Label_Adult_AD08DEFCBF>Adulto</Hegemony_Label_Adult_AD08DEFCBF>
   <!-- EN: Adults -->
   <Hegemony_Label_Adults_C8A7592805>Adultos</Hegemony_Label_Adults_C8A7592805>
+  <!-- EN: Agreement Changed -->
+  <Hegemony_Label_AgreementChanged_6B32C8C47D>Acuerdo cambiado</Hegemony_Label_AgreementChanged_6B32C8C47D>
+  <!-- EN: Agreement Ended -->
+  <Hegemony_Label_AgreementEnded_6E2D61D8B0>Acuerdo terminado</Hegemony_Label_AgreementEnded_6E2D61D8B0>
+  <!-- EN: Agreement Started -->
+  <Hegemony_Label_AgreementStarted_5F9FE933EF>Acuerdo iniciado</Hegemony_Label_AgreementStarted_5F9FE933EF>
   <!-- EN: Agreements -->
   <Hegemony_Label_Agreements_FA5FDA3796>Acuerdos</Hegemony_Label_Agreements_FA5FDA3796>
   <!-- EN: Alcohol and drugs -->
@@ -839,6 +1378,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_All_A52ACE420F>Todos</Hegemony_Label_All_A52ACE420F>
   <!-- EN: Alliance -->
   <Hegemony_Label_Alliance_AFE3C1947D>Alianza</Hegemony_Label_Alliance_AFE3C1947D>
+  <!-- EN: Already Non Hostile -->
+  <Hegemony_Label_AlreadyNonHostile_20280DE139>Ya no es hostil</Hegemony_Label_AlreadyNonHostile_20280DE139>
   <!-- EN: Animal -->
   <Hegemony_Label_Animal_3F257E684A>Animal</Hegemony_Label_Animal_3F257E684A>
   <!-- EN: Annihilation War -->
@@ -869,6 +1410,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Arms_F831A06B4F>Armas</Hegemony_Label_Arms_F831A06B4F>
   <!-- EN: Army World Raids -->
   <Hegemony_Label_ArmyWorldRaids_109590833F>Asaltos de ejércitos en el mundo</Hegemony_Label_ArmyWorldRaids_109590833F>
+  <!-- EN: Army -->
+  <Hegemony_Label_Army_99B3C46652>Ejército</Hegemony_Label_Army_99B3C46652>
   <!-- EN: Army logistics -->
   <Hegemony_Label_Army_logistics_C4C9D9EFE8>Logística del ejército</Hegemony_Label_Army_logistics_C4C9D9EFE8>
   <!-- EN: Assault Population -->
@@ -877,14 +1420,20 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_AttackSettlement_D0C449D0AE>Atacar un asentamiento</Hegemony_Label_AttackSettlement_D0C449D0AE>
   <!-- EN: Attack World Object -->
   <Hegemony_Label_AttackWorldObject_4988CAB2DF>Atacar un objeto del mundo</Hegemony_Label_AttackWorldObject_4988CAB2DF>
+  <!-- EN: Attacker -->
+  <Hegemony_Label_Attacker_2969C65933>Atacante</Hegemony_Label_Attacker_2969C65933>
   <!-- EN: Automatic -->
   <Hegemony_Label_Automatic_D461A493A3>Automático</Hegemony_Label_Automatic_D461A493A3>
   <!-- EN: Automation -->
   <Hegemony_Label_Automation_D909750B1B>Automatización</Hegemony_Label_Automation_D909750B1B>
+  <!-- EN: Awaiting Choice -->
+  <Hegemony_Label_AwaitingChoice_E00B88F2D9>Esperando la elección</Hegemony_Label_AwaitingChoice_E00B88F2D9>
   <!-- EN: Bank Cargo -->
   <Hegemony_Label_BankCargo_BCC377FAF4>Carga del banco</Hegemony_Label_BankCargo_BCC377FAF4>
   <!-- EN: Battle Aid -->
   <Hegemony_Label_BattleAid_653D6ADD35>Ayuda en batalla</Hegemony_Label_BattleAid_653D6ADD35>
+  <!-- EN: Battle -->
+  <Hegemony_Label_Battle_1B18EBBC3F>Batalla</Hegemony_Label_Battle_1B18EBBC3F>
   <!-- EN: Biolab -->
   <Hegemony_Label_Biolab_406D939C83>Biolaboratorio</Hegemony_Label_Biolab_406D939C83>
   <!-- EN: Bionics -->
@@ -895,6 +1444,10 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Brewery_9357D15119>Cervecería</Hegemony_Label_Brewery_9357D15119>
   <!-- EN: Buildings -->
   <Hegemony_Label_Buildings_4E0445C4BD>Edificios</Hegemony_Label_Buildings_4E0445C4BD>
+  <!-- EN: Candidate -->
+  <Hegemony_Label_Candidate_B2452D1EBA>Candidato</Hegemony_Label_Candidate_B2452D1EBA>
+  <!-- EN: Capacity -->
+  <Hegemony_Label_Capacity_AE65D09655>Capacidad</Hegemony_Label_Capacity_AE65D09655>
   <!-- EN: Capital Lost -->
   <Hegemony_Label_CapitalLost_B026F6C7A4>Capital perdida</Hegemony_Label_CapitalLost_B026F6C7A4>
   <!-- EN: Capitals -->
@@ -915,8 +1468,12 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Cargo_FC09B38F35>Carga</Hegemony_Label_Cargo_FC09B38F35>
   <!-- EN: Carriers -->
   <Hegemony_Label_Carriers_2DFBED90B2>Porteadores</Hegemony_Label_Carriers_2DFBED90B2>
+  <!-- EN: Challenge -->
+  <Hegemony_Label_Challenge_27CF1792F7>Desafío</Hegemony_Label_Challenge_27CF1792F7>
   <!-- EN: Chancery -->
   <Hegemony_Label_Chancery_2C6AE33711>Cancillería</Hegemony_Label_Chancery_2C6AE33711>
+  <!-- EN: Changed Quote -->
+  <Hegemony_Label_ChangedQuote_A2DB5A1D97>Presupuesto cambiado</Hegemony_Label_ChangedQuote_A2DB5A1D97>
   <!-- EN: Child -->
   <Hegemony_Label_Child_8053321281>Niño</Hegemony_Label_Child_8053321281>
   <!-- EN: Civil War -->
@@ -935,6 +1492,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Completed_22A970D2E5>Completado</Hegemony_Label_Completed_22A970D2E5>
   <!-- EN: Completing -->
   <Hegemony_Label_Completing_29E501284E>Completando</Hegemony_Label_Completing_29E501284E>
+  <!-- EN: Conflicts -->
+  <Hegemony_Label_Conflicts_9F5EA35DC7>Conflictos</Hegemony_Label_Conflicts_9F5EA35DC7>
   <!-- EN: Conquest -->
   <Hegemony_Label_Conquest_1927E126C6>Conquista</Hegemony_Label_Conquest_1927E126C6>
   <!-- EN: Conquest loot -->
@@ -961,6 +1520,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Defence_53746849D1>Defensa</Hegemony_Label_Defence_53746849D1>
   <!-- EN: Defender Gear -->
   <Hegemony_Label_DefenderGear_E46C4B11DF>Equipamiento de los defensores</Hegemony_Label_DefenderGear_E46C4B11DF>
+  <!-- EN: Defender -->
+  <Hegemony_Label_Defender_157DDC59B5>Defensor</Hegemony_Label_Defender_157DDC59B5>
   <!-- EN: Deliveries -->
   <Hegemony_Label_Deliveries_2EB75B5144>Entregas</Hegemony_Label_Deliveries_2EB75B5144>
   <!-- EN: Demilitarised Zone -->
@@ -999,6 +1560,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_EndRoadAccess_F53923E677>Terminar el acceso por caminos</Hegemony_Label_EndRoadAccess_F53923E677>
   <!-- EN: End Trade Agreement -->
   <Hegemony_Label_EndTradeAgreement_04A60B1634>Terminar el acuerdo comercial</Hegemony_Label_EndTradeAgreement_04A60B1634>
+  <!-- EN: Endgame crises -->
+  <Hegemony_Label_Endgame_crises_CF3ADDD9A4>Crisis del final de la partida</Hegemony_Label_Endgame_crises_CF3ADDD9A4>
   <!-- EN: Envoy Killed -->
   <Hegemony_Label_EnvoyKilled_4A0ADAF553>Enviado asesinado</Hegemony_Label_EnvoyKilled_4A0ADAF553>
   <!-- EN: Envoy -->
@@ -1027,8 +1590,16 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Factions_AEAEEE06AC>Facciones</Hegemony_Label_Factions_AEAEEE06AC>
   <!-- EN: Farming -->
   <Hegemony_Label_Farming_A61ABD5D17>Agricultura</Hegemony_Label_Farming_A61ABD5D17>
+  <!-- EN: Fealty Broken -->
+  <Hegemony_Label_FealtyBroken_7DB5C4DEE6>Lealtad rota</Hegemony_Label_FealtyBroken_7DB5C4DEE6>
+  <!-- EN: Fealty -->
+  <Hegemony_Label_Fealty_7055BB3C0F>Lealtad</Hegemony_Label_Fealty_7055BB3C0F>
   <!-- EN: Features -->
   <Hegemony_Label_Features_5697D03DAE>Características</Hegemony_Label_Features_5697D03DAE>
+  <!-- EN: Fighting -->
+  <Hegemony_Label_Fighting_21E2E5C54B>Combatiendo</Hegemony_Label_Fighting_21E2E5C54B>
+  <!-- EN: First Side -->
+  <Hegemony_Label_FirstSide_A469D0E582>Primer bando</Hegemony_Label_FirstSide_A469D0E582>
   <!-- EN: Fish -->
   <Hegemony_Label_Fish_3F3F8BAAD0>Pescado</Hegemony_Label_Fish_3F3F8BAAD0>
   <!-- EN: Flat -->
@@ -1043,20 +1614,30 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Food_E4EB18069D>Comida</Hegemony_Label_Food_E4EB18069D>
   <!-- EN: Formal -->
   <Hegemony_Label_Formal_E3E7D94030>Formal</Hegemony_Label_Formal_E3E7D94030>
+  <!-- EN: Founder -->
+  <Hegemony_Label_Founder_23AE45F425>Fundador</Hegemony_Label_Founder_23AE45F425>
   <!-- EN: Founding -->
   <Hegemony_Label_Founding_801CA6BD2B>Fundación</Hegemony_Label_Founding_801CA6BD2B>
   <!-- EN: Frontier Outposts -->
   <Hegemony_Label_FrontierOutposts_C06EBEDE9B>Puestos de avanzada fronterizos</Hegemony_Label_FrontierOutposts_C06EBEDE9B>
+  <!-- EN: Funding Uncertain -->
+  <Hegemony_Label_FundingUncertain_34C9AC30E6>Financiación incierta</Hegemony_Label_FundingUncertain_34C9AC30E6>
   <!-- EN: Furniture -->
   <Hegemony_Label_Furniture_C50440E0E4>Mobiliario</Hegemony_Label_Furniture_C50440E0E4>
   <!-- EN: Gene Bank -->
   <Hegemony_Label_GeneBank_19DA3F3D13>Banco de genes</Hegemony_Label_GeneBank_19DA3F3D13>
   <!-- EN: Gene Supplies -->
   <Hegemony_Label_GeneSupplies_D786FF77CD>Suministros genéticos</Hegemony_Label_GeneSupplies_D786FF77CD>
+  <!-- EN: Generation Uncertain -->
+  <Hegemony_Label_GenerationUncertain_077975F070>Generación incierta</Hegemony_Label_GenerationUncertain_077975F070>
   <!-- EN: Genetics -->
   <Hegemony_Label_Genetics_1960156C36>Genética</Hegemony_Label_Genetics_1960156C36>
+  <!-- EN: Goods -->
+  <Hegemony_Label_Goods_36574FCCE3>Bienes</Hegemony_Label_Goods_36574FCCE3>
   <!-- EN: Goodwill Gift -->
   <Hegemony_Label_GoodwillGift_43BCF303D6>Regalo de buena voluntad</Hegemony_Label_GoodwillGift_43BCF303D6>
+  <!-- EN: Goodwill -->
+  <Hegemony_Label_Goodwill_1202AC7E4B>Buena voluntad</Hegemony_Label_Goodwill_1202AC7E4B>
   <!-- EN: Granary -->
   <Hegemony_Label_Granary_1D61F39796>Granero</Hegemony_Label_Granary_1D61F39796>
   <!-- EN: Grand Observatory -->
@@ -1077,6 +1658,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_GrowthVats_162F6CBC7B>Tanques de crecimiento</Hegemony_Label_GrowthVats_162F6CBC7B>
   <!-- EN: Holding -->
   <Hegemony_Label_Holding_D5CEBCE2D3>Manteniendo</Hegemony_Label_Holding_D5CEBCE2D3>
+  <!-- EN: Home -->
+  <Hegemony_Label_Home_3A78695388>Casa</Hegemony_Label_Home_3A78695388>
   <!-- EN: Honour -->
   <Hegemony_Label_Honour_9FF19AE48E>Honor</Hegemony_Label_Honour_9FF19AE48E>
   <!-- EN: Hospital -->
@@ -1097,6 +1680,10 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_IncitedRebellion_C937993918>Rebelión incitada</Hegemony_Label_IncitedRebellion_C937993918>
   <!-- EN: Inciting -->
   <Hegemony_Label_Inciting_AD9DAC1D1E>Incitando</Hegemony_Label_Inciting_AD9DAC1D1E>
+  <!-- EN: Independence -->
+  <Hegemony_Label_Independence_6A1CFDF599>Independencia</Hegemony_Label_Independence_6A1CFDF599>
+  <!-- EN: Independent Claimant -->
+  <Hegemony_Label_IndependentClaimant_2D3005E0F5>Pretendiente independiente</Hegemony_Label_IndependentClaimant_2D3005E0F5>
   <!-- EN: Indoctrination -->
   <Hegemony_Label_Indoctrination_2675A76B33>Adoctrinamiento</Hegemony_Label_Indoctrination_2675A76B33>
   <!-- EN: Industrial components -->
@@ -1107,12 +1694,18 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Industrial_B60CAE5339>Industrial</Hegemony_Label_Industrial_B60CAE5339>
   <!-- EN: Industry -->
   <Hegemony_Label_Industry_B44484A0FA>Industria</Hegemony_Label_Industry_B44484A0FA>
+  <!-- EN: Inputs -->
+  <Hegemony_Label_Inputs_7ABC49DFA8>Insumos</Hegemony_Label_Inputs_7ABC49DFA8>
+  <!-- EN: Insect crisis -->
+  <Hegemony_Label_Insect_crisis_B53F3AE476>Crisis de los insectos</Hegemony_Label_Insect_crisis_B53F3AE476>
   <!-- EN: Institutions -->
   <Hegemony_Label_Institutions_52AFCCC9BD>Instituciones</Hegemony_Label_Institutions_52AFCCC9BD>
   <!-- EN: Integrations -->
   <Hegemony_Label_Integrations_090512D93F>Integraciones</Hegemony_Label_Integrations_090512D93F>
   <!-- EN: Interception -->
   <Hegemony_Label_Interception_BD5864EB8C>Intercepción</Hegemony_Label_Interception_BD5864EB8C>
+  <!-- EN: Invalid Target -->
+  <Hegemony_Label_InvalidTarget_EF1535218F>Objetivo no válido</Hegemony_Label_InvalidTarget_EF1535218F>
   <!-- EN: Invasion Arrived -->
   <Hegemony_Label_InvasionArrived_4EB59037E1>Invasión llegada</Hegemony_Label_InvasionArrived_4EB59037E1>
   <!-- EN: Invasion Departed -->
@@ -1211,6 +1804,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Mountainous_E74FE00CB9>Montañoso</Hegemony_Label_Mountainous_E74FE00CB9>
   <!-- EN: Move -->
   <Hegemony_Label_Move_6ECC3DF6BF>Mover</Hegemony_Label_Move_6ECC3DF6BF>
+  <!-- EN: Movement -->
+  <Hegemony_Label_Movement_49BA63E89A>Movimiento</Hegemony_Label_Movement_49BA63E89A>
   <!-- EN: Moving City -->
   <Hegemony_Label_MovingCity_E77A2E523D>Ciudad móvil</Hegemony_Label_MovingCity_E77A2E523D>
   <!-- EN: Native Retention -->
@@ -1255,12 +1850,16 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Outposts_33E85B75FF>Puestos de avanzada</Hegemony_Label_Outposts_33E85B75FF>
   <!-- EN: Overview -->
   <Hegemony_Label_Overview_D4B1EA5708>Resumen</Hegemony_Label_Overview_D4B1EA5708>
+  <!-- EN: Owner -->
+  <Hegemony_Label_Owner_4B1B8AA360>Dueño</Hegemony_Label_Owner_4B1B8AA360>
   <!-- EN: Ownership Changed -->
   <Hegemony_Label_OwnershipChanged_F54CD5BC8E>Cambio de dueño</Hegemony_Label_OwnershipChanged_F54CD5BC8E>
   <!-- EN: Palace -->
   <Hegemony_Label_Palace_940D74B51D>Palacio</Hegemony_Label_Palace_940D74B51D>
   <!-- EN: Passengers -->
   <Hegemony_Label_Passengers_AE3BFF5011>Pasajeros</Hegemony_Label_Passengers_AE3BFF5011>
+  <!-- EN: Paused -->
+  <Hegemony_Label_Paused_E159B06187>En pausa</Hegemony_Label_Paused_E159B06187>
   <!-- EN: Peace -->
   <Hegemony_Label_Peace_9FAF7E5A6D>Paz</Hegemony_Label_Peace_9FAF7E5A6D>
   <!-- EN: Pending -->
@@ -1269,10 +1868,16 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_People_7DB2089705>Personas</Hegemony_Label_People_7DB2089705>
   <!-- EN: Performance -->
   <Hegemony_Label_Performance_442ADED87A>Rendimiento</Hegemony_Label_Performance_442ADED87A>
+  <!-- EN: Personal -->
+  <Hegemony_Label_Personal_845F928640>Personal</Hegemony_Label_Personal_845F928640>
+  <!-- EN: Physical -->
+  <Hegemony_Label_Physical_A89383F1A4>Físico</Hegemony_Label_Physical_A89383F1A4>
   <!-- EN: Pilgrimage -->
   <Hegemony_Label_Pilgrimage_0F3C2CD48E>Peregrinación</Hegemony_Label_Pilgrimage_0F3C2CD48E>
   <!-- EN: Planning Route -->
   <Hegemony_Label_PlanningRoute_E59B080677>Planificando la ruta</Hegemony_Label_PlanningRoute_E59B080677>
+  <!-- EN: Planning -->
+  <Hegemony_Label_Planning_21CC305095>Planificando</Hegemony_Label_Planning_21CC305095>
   <!-- EN: Player Assaults -->
   <Hegemony_Label_PlayerAssaults_0C921362B5>Asaltos del jugador</Hegemony_Label_PlayerAssaults_0C921362B5>
   <!-- EN: Player Founding -->
@@ -1299,6 +1904,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Prosperity_F4369F9B87>Prosperidad</Hegemony_Label_Prosperity_F4369F9B87>
   <!-- EN: Prosthetics -->
   <Hegemony_Label_Prosthetics_951D89CB1A>Prótesis</Hegemony_Label_Prosthetics_951D89CB1A>
+  <!-- EN: Protected Resident -->
+  <Hegemony_Label_ProtectedResident_79C94E37A5>Residente protegido</Hegemony_Label_ProtectedResident_79C94E37A5>
   <!-- EN: Provider -->
   <Hegemony_Label_Provider_472590AE97>Proveedor</Hegemony_Label_Provider_472590AE97>
   <!-- EN: Provisions -->
@@ -1327,6 +1934,10 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Recreation_2AE5D6E88E>Recreación</Hegemony_Label_Recreation_2AE5D6E88E>
   <!-- EN: Recruitment -->
   <Hegemony_Label_Recruitment_9396ED8F29>Reclutamiento</Hegemony_Label_Recruitment_9396ED8F29>
+  <!-- EN: Reinforcement -->
+  <Hegemony_Label_Reinforcement_8F17C1783F>Refuerzo</Hegemony_Label_Reinforcement_8F17C1783F>
+  <!-- EN: Relations -->
+  <Hegemony_Label_Relations_BA39AABE5D>Relaciones</Hegemony_Label_Relations_BA39AABE5D>
   <!-- EN: Release -->
   <Hegemony_Label_Release_E020E3C67B>Liberar</Hegemony_Label_Release_E020E3C67B>
   <!-- EN: Relic Museum -->
@@ -1335,6 +1946,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Reparations_C0FF204E46>Reparaciones</Hegemony_Label_Reparations_C0FF204E46>
   <!-- EN: Research -->
   <Hegemony_Label_Research_979D6300FD>Investigación</Hegemony_Label_Research_979D6300FD>
+  <!-- EN: Reserve -->
+  <Hegemony_Label_Reserve_5AE6F30C29>Reserva</Hegemony_Label_Reserve_5AE6F30C29>
   <!-- EN: Resolved -->
   <Hegemony_Label_Resolved_5BE3C2C835>Resuelto</Hegemony_Label_Resolved_5BE3C2C835>
   <!-- EN: Resource Flow -->
@@ -1359,6 +1972,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_RoadSecond_567709F699>Camino segundo</Hegemony_Label_RoadSecond_567709F699>
   <!-- EN: Roads -->
   <Hegemony_Label_Roads_02E78DB22D>Caminos</Hegemony_Label_Roads_02E78DB22D>
+  <!-- EN: Second Side -->
+  <Hegemony_Label_SecondSide_59CA46A13E>Segundo bando</Hegemony_Label_SecondSide_59CA46A13E>
   <!-- EN: Settings -->
   <Hegemony_Label_Settings_74A883A037>Configuración</Hegemony_Label_Settings_74A883A037>
   <!-- EN: Settlement Founding -->
@@ -1375,6 +1990,10 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Settlers_570EACE58E>Colonos</Hegemony_Label_Settlers_570EACE58E>
   <!-- EN: Shop -->
   <Hegemony_Label_Shop_D00AAE6B7F>Tienda</Hegemony_Label_Shop_D00AAE6B7F>
+  <!-- EN: Siege -->
+  <Hegemony_Label_Siege_58C501D8C3>Asedio</Hegemony_Label_Siege_58C501D8C3>
+  <!-- EN: Sieging -->
+  <Hegemony_Label_Sieging_853D8EF3FB>Asediando</Hegemony_Label_Sieging_853D8EF3FB>
   <!-- EN: Silent -->
   <Hegemony_Label_Silent_DDBCF06726>Silencioso</Hegemony_Label_Silent_DDBCF06726>
   <!-- EN: Site Planning -->
@@ -1409,12 +2028,20 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Special_buildings_DE60904169>Edificios especiales</Hegemony_Label_Special_buildings_DE60904169>
   <!-- EN: Specialisations -->
   <Hegemony_Label_Specialisations_D3B26A555B>Especializaciones</Hegemony_Label_Specialisations_D3B26A555B>
+  <!-- EN: Species -->
+  <Hegemony_Label_Species_56205E12C2>Especie</Hegemony_Label_Species_56205E12C2>
   <!-- EN: Specific Faction -->
   <Hegemony_Label_SpecificFaction_7555734220>Facción específica</Hegemony_Label_SpecificFaction_7555734220>
   <!-- EN: Specific Settlement -->
   <Hegemony_Label_SpecificSettlement_C6743CB3E8>Asentamiento específico</Hegemony_Label_SpecificSettlement_C6743CB3E8>
+  <!-- EN: Stand Down -->
+  <Hegemony_Label_StandDown_7F9EABC6EE>Retirada</Hegemony_Label_StandDown_7F9EABC6EE>
   <!-- EN: Starvation -->
   <Hegemony_Label_Starvation_5E20B9BC5E>Inanición</Hegemony_Label_Starvation_5E20B9BC5E>
+  <!-- EN: Stash -->
+  <Hegemony_Label_Stash_38BDFEAA67>Guardado</Hegemony_Label_Stash_38BDFEAA67>
+  <!-- EN: Stationary -->
+  <Hegemony_Label_Stationary_0B88E5A29A>Estacionario</Hegemony_Label_Stationary_0B88E5A29A>
   <!-- EN: Status -->
   <Hegemony_Label_Status_920E413C7D>Estado</Hegemony_Label_Status_920E413C7D>
   <!-- EN: Stellarch Flagship -->
@@ -1429,10 +2056,22 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Supplies_6BE75605DC>Suministros</Hegemony_Label_Supplies_6BE75605DC>
   <!-- EN: Supply Routes -->
   <Hegemony_Label_SupplyRoutes_2158CF1D34>Rutas de suministro</Hegemony_Label_SupplyRoutes_2158CF1D34>
+  <!-- EN: Supply -->
+  <Hegemony_Label_Supply_BF428D3FF5>Suministro</Hegemony_Label_Supply_BF428D3FF5>
+  <!-- EN: Support First Side -->
+  <Hegemony_Label_SupportFirstSide_BCE6521911>Apoyar al primer bando</Hegemony_Label_SupportFirstSide_BCE6521911>
+  <!-- EN: Support Second Side -->
+  <Hegemony_Label_SupportSecondSide_8BAE25FACD>Apoyar al segundo bando</Hegemony_Label_SupportSecondSide_8BAE25FACD>
+  <!-- EN: Support -->
+  <Hegemony_Label_Support_BE91940B79>Apoyo</Hegemony_Label_Support_BE91940B79>
   <!-- EN: Supporting Battle -->
   <Hegemony_Label_SupportingBattle_752407CCF2>Apoyando una batalla</Hegemony_Label_SupportingBattle_752407CCF2>
+  <!-- EN: Supporting -->
+  <Hegemony_Label_Supporting_1A499C865A>Apoyando</Hegemony_Label_Supporting_1A499C865A>
   <!-- EN: Tailor -->
   <Hegemony_Label_Tailor_7B50347C17>Sastre</Hegemony_Label_Tailor_7B50347C17>
+  <!-- EN: Target Faction -->
+  <Hegemony_Label_TargetFaction_FD7687AE46>Facción objetivo</Hegemony_Label_TargetFaction_FD7687AE46>
   <!-- EN: Tavern -->
   <Hegemony_Label_Tavern_255A70FD8E>Taberna</Hegemony_Label_Tavern_255A70FD8E>
   <!-- EN: Taxes -->
@@ -1461,6 +2100,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Textile_90115AE3FA>Textil</Hegemony_Label_Textile_90115AE3FA>
   <!-- EN: Tissue Culture -->
   <Hegemony_Label_TissueCulture_679E63C9F0>Cultivo de tejidos</Hegemony_Label_TissueCulture_679E63C9F0>
+  <!-- EN: Tithe -->
+  <Hegemony_Label_Tithe_4DDB310A0A>Diezmo</Hegemony_Label_Tithe_4DDB310A0A>
   <!-- EN: Tools -->
   <Hegemony_Label_Tools_EA93D6A262>Herramientas</Hegemony_Label_Tools_EA93D6A262>
   <!-- EN: Toolsmith -->
@@ -1471,6 +2112,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_TradeAgreements_71723B0154>Acuerdos comerciales</Hegemony_Label_TradeAgreements_71723B0154>
   <!-- EN: Trade -->
   <Hegemony_Label_Trade_9709653FC8>Comercio</Hegemony_Label_Trade_9709653FC8>
+  <!-- EN: Trader -->
+  <Hegemony_Label_Trader_907BDF2F55>Comerciante</Hegemony_Label_Trader_907BDF2F55>
   <!-- EN: Transport -->
   <Hegemony_Label_Transport_AAEAD4ABF5>Transporte</Hegemony_Label_Transport_AAEAD4ABF5>
   <!-- EN: Travelling -->
@@ -1487,6 +2130,10 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Ultra_AC364E1AFD>Ultra</Hegemony_Label_Ultra_AC364E1AFD>
   <!-- EN: Unavailable -->
   <Hegemony_Label_Unavailable_CA18449697>No disponible</Hegemony_Label_Unavailable_CA18449697>
+  <!-- EN: Unchanged -->
+  <Hegemony_Label_Unchanged_88B6F7429C>Sin cambios</Hegemony_Label_Unchanged_88B6F7429C>
+  <!-- EN: Undecided -->
+  <Hegemony_Label_Undecided_00CC364FC5>Indeciso</Hegemony_Label_Undecided_00CC364FC5>
   <!-- EN: Undefined -->
   <Hegemony_Label_Undefined_F02DFB7DA8>Indefinido</Hegemony_Label_Undefined_F02DFB7DA8>
   <!-- EN: Unfair Agreement -->
@@ -1543,6 +2190,8 @@ Completion rate per productive workshop level:  -->
   <Hegemony_Label_Wd2Upgrades_5DDA62A84A>WD2: mejoras</Hegemony_Label_Wd2Upgrades_5DDA62A84A>
   <!-- EN: Weapons -->
   <Hegemony_Label_Weapons_AAFC7B0E9B>Armas</Hegemony_Label_Weapons_AAFC7B0E9B>
+  <!-- EN: Withdrawing -->
+  <Hegemony_Label_Withdrawing_BCBBDB0B84>Retirándose</Hegemony_Label_Withdrawing_BCBBDB0B84>
   <!-- EN: Withdrawn -->
   <Hegemony_Label_Withdrawn_00C0B03FCF>Retirado</Hegemony_Label_Withdrawn_00C0B03FCF>
   <!-- EN: Wood -->
@@ -1729,11 +2378,11 @@ Routes and funding are checked before departure. Troops return if the battle end
   <Hegemony_Pilot_IncompleteChassis>Los registros de chasis están incompletos. Se conserva el total de mecas registrado; no se adivinan los tipos que faltan.</Hegemony_Pilot_IncompleteChassis>
   <!-- EN: - Selecting an army opens Overview for its owner and destination.
 - Forces keeps people, human wounds and mech chassis separate.
-- Supplies shows journey food and cargo.
+- Supplies shows journey food and cargo, including purchased animals when present.
 - Field armies also have Orders for committed and queued commands.
 - Open full status report for complete current details.
 - These links only open information; they never send troops. -->
-  <Hegemony_Pilot_InspectionBody>- Al seleccionar un ejército se abre Resumen, con su dueño y su destino.\n- Fuerzas mantiene separadas a las personas, las heridas humanas y los chasis de los mecas.\n- Suministros muestra la comida del viaje y la carga.\n- Los ejércitos de campaña también tienen Órdenes, con las órdenes comprometidas y en cola.\n- Abre el informe de estado completo para ver todos los detalles actuales.\n- Estos enlaces solo abren información; nunca envían tropas.</Hegemony_Pilot_InspectionBody>
+  <Hegemony_Pilot_InspectionBody>- Al seleccionar un ejército se abre Resumen, con su dueño y su destino.\n- Fuerzas mantiene separadas a las personas, las heridas humanas y los chasis de los mecas.\n- Suministros muestra la comida del viaje y la carga, incluidos los animales comprados si los hay.\n- Los ejércitos de campaña también tienen Órdenes, con las órdenes comprometidas y en cola.\n- Abre el informe de estado completo para ver todos los detalles actuales.\n- Estos enlaces solo abren información; nunca envían tropas.</Hegemony_Pilot_InspectionBody>
   <!-- EN: Army inspection lesson -->
   <Hegemony_Pilot_InspectionLesson>Lección para inspeccionar ejércitos</Hegemony_Pilot_InspectionLesson>
   <!-- EN: Read an army&apos;s status -->
@@ -1859,12 +2508,12 @@ Slave wounded: {13}, severely injured: {14}
 Cargo:{12} -->
   <Hegemony_ForceCounts_FullReport>{0}\nAdultos libres: {1}, esclavos: {2}, mecas: {3}{4}\nAdultos libres heridos: {5}, con heridas graves: {6}\nEsclavos heridos: {13}, con heridas graves: {14}\n{7}{8}{9}{10}{11}\nCarga:{12}</Hegemony_ForceCounts_FullReport>
   <!-- EN: - Selecting an army opens Overview for its owner and destination.
-- Forces separates free adults, slaves, human wounds and mech chassis.
-- Supplies shows journey food and cargo.
+- Forces separates free adults, slaves, human wounds, mech chassis and combat animals/insectoids.
+- Supplies shows journey food and cargo, including purchased animals when present.
 - Field armies also have Orders for committed and queued commands.
 - Open full status report for both adult and slave injury counts.
 - These links only open information; they never send troops. -->
-  <Hegemony_ForceCounts_InspectionBody>- Al seleccionar un ejército se abre Resumen, con su dueño y su destino.\n- Fuerzas separa a los adultos libres, los esclavos, las heridas humanas y los chasis de los mecas.\n- Suministros muestra la comida del viaje y la carga.\n- Los ejércitos de campaña también tienen Órdenes, con las órdenes comprometidas y en cola.\n- Abre el informe de estado completo para ver las heridas de los adultos y de los esclavos.\n- Estos enlaces solo abren información; nunca envían tropas.</Hegemony_ForceCounts_InspectionBody>
+  <Hegemony_ForceCounts_InspectionBody>- Al seleccionar un ejército se abre Resumen, con su dueño y su destino.\n- Fuerzas separa a los adultos libres, los esclavos, las heridas humanas, los chasis de los mecas y los animales o insectoides de combate.\n- Suministros muestra la comida del viaje y la carga, incluidos los animales comprados si los hay.\n- Los ejércitos de campaña también tienen Órdenes, con las órdenes comprometidas y en cola.\n- Abre el informe de estado completo para ver las heridas de los adultos y de los esclavos.\n- Estos enlaces solo abren información; nunca envían tropas.</Hegemony_ForceCounts_InspectionBody>
   <!-- EN: - Open troop loadouts.
 - Choose weapon/apparel tags or items and set mix weights.
 - Barracks budget and technology still limit equipment.
@@ -2105,6 +2754,22 @@ Housing, protection and actual participants are checked again on confirmation. C
   <Hegemony_PopContribution_Unavailable>El servicio de ingreso de población no está disponible.</Hegemony_PopContribution_Unavailable>
   <!-- EN: Population intake paused. The saved receipt retains the person and committed population; remaining caravan members were not taken. -->
   <Hegemony_PopContribution_Paused>Ingreso de población en pausa. El comprobante guardado conserva a la persona y la población comprometida; los demás miembros de la caravana no se tomaron.</Hegemony_PopContribution_Paused>
+  <!-- EN: Mechanoids: {0} | Animals: {1} | Insectoids: {2} -->
+  <Hegemony_PopView_Companions>Mecanoides: {0} | Animales: {1} | Insectoides: {2}</Hegemony_PopView_Companions>
+  <!-- EN: Current local creature counts; the selected payload and its own review determine which creatures depart. -->
+  <Hegemony_PopView_DepartureScope>Cantidades locales actuales de criaturas; la carga elegida y su propia revisión deciden qué criaturas salen.</Hegemony_PopView_DepartureScope>
+  <!-- EN: Fleshbeasts: {0} -->
+  <Hegemony_PopView_Flesh>Carnibestias: {0}</Hegemony_PopView_Flesh>
+  <!-- EN: Ordinary animal housing points: {0} / {1}; reserved return points: {2}. Insect housing points: {3} / {4}; reserved return points: {5}. -->
+  <Hegemony_PopView_HousingPoints>Puntos de alojamiento animal común: {0} / {1}; puntos de regreso reservados: {2}. Puntos de alojamiento de insectos: {3} / {4}; puntos de regreso reservados: {5}.</Hegemony_PopView_HousingPoints>
+  <!-- EN: Local mechanoids and creatures -->
+  <Hegemony_PopView_LocalCompanions>Mecanoides y criaturas locales</Hegemony_PopView_LocalCompanions>
+  <!-- EN: People: {0} -->
+  <Hegemony_PopView_People>Personas: {0}</Hegemony_PopView_People>
+  <!-- EN: Local recorded headcounts. Animals, insectoids and fleshbeasts are separate groups; housing uses its own capacity or points. Travelling shipments and reserved return space are not additional residents. Counts do not imply available workers or troops. -->
+  <Hegemony_PopView_Scope>Cantidades locales registradas. Los animales, los insectoides y las carnibestias son grupos aparte; el alojamiento usa su propia capacidad o sus puntos. Los envíos en viaje y el espacio de regreso reservado no son residentes de más. Las cantidades no implican trabajadores ni tropas disponibles.</Hegemony_PopView_Scope>
+  <!-- EN: Recorded animals / insectoids: {0} -->
+  <Hegemony_PopView_ObservedAnimals>Animales / insectoides registrados: {0}</Hegemony_PopView_ObservedAnimals>
   <!-- EN: This choice is no longer current. Reopen the contribution menu. -->
   <Hegemony_PopQuickChanged>Esta opción ya no está vigente. Vuelve a abrir el menú de aportes.</Hegemony_PopQuickChanged>
   <!-- EN: You chose No. Use Change remembered answer. -->
@@ -2279,6 +2944,38 @@ Equipment debit: up to {6} weapons value and {7} armour value.
   <Hegemony_TemporaryForeignConversionResident>Los residentes temporales de otra facción tienen que irse antes de la conversión.</Hegemony_TemporaryForeignConversionResident>
   <!-- EN: Temporary residents from another faction cannot deploy. -->
   <Hegemony_TemporaryForeignResidentDeploy>Los residentes temporales de otra facción no se pueden desplegar.</Hegemony_TemporaryForeignResidentDeploy>
+  <!-- EN: Read resident hostility diagnostics -->
+  <Hegemony_HostilityDiagnostics_Title>Leer el diagnóstico de hostilidad de los residentes</Hegemony_HostilityDiagnostics_Title>
+  <!-- EN: - Verbose logging under Settings &gt; Simulation includes resident hostility checks.\n- Both thing/thing and thing/faction routes have call counts and sampled reasons.\n- Stand-down and protected-resident results explain prevented hostility.\n- This is an optional reference page; no action is required here. -->
+  <Hegemony_HostilityDiagnostics_Body>- El registro detallado de Configuración &gt; Simulación incluye las comprobaciones de hostilidad de los residentes.\n- Las rutas cosa/cosa y cosa/facción tienen cantidades de llamadas y motivos de muestra.\n- Los resultados de retirada y de residente protegido explican la hostilidad evitada.\n- Esta es una página de referencia opcional; no hace falta hacer nada aquí.</Hegemony_HostilityDiagnostics_Body>
+  <!-- EN: - Logging adds overhead and belongs in short diagnostic captures.\n- Every 64th call is timed per route; summaries are at most once per 30 real seconds.\n- Totals accumulate until logging resets or the world changes.\n- Mean and maximum cover sampled handlers, not frame time or TPS.\n- Existing log limits can stop a capture. Turning verbose logging off and on resets it. -->
+  <Hegemony_HostilityDiagnostics_Details>- El registro agrega carga y es para capturas de diagnóstico cortas.\n- Una de cada 64 llamadas se cronometra por ruta; los resúmenes salen como mucho una vez cada 30 segundos reales.\n- Los totales se acumulan hasta que se reinicia el registro o cambia el mundo.\n- La media y el máximo cubren los manejadores muestreados, no el tiempo de fotograma ni los TPS.\n- Los límites de registro que ya hay pueden detener una captura. Apagar y volver a encender el registro detallado lo reinicia.</Hegemony_HostilityDiagnostics_Details>
+  <!-- EN: Current convoy activity is unavailable. -->
+  <Hegemony_ResourceOrder_Unavailable>La actividad actual del convoy no está disponible.</Hegemony_ResourceOrder_Unavailable>
+  <!-- EN: Travelling convoys: {0}. -->
+  <Hegemony_ResourceOrder_Outward>Convoyes en viaje: {0}.</Hegemony_ResourceOrder_Outward>
+  <!-- EN: Returning journeys: {0}. -->
+  <Hegemony_ResourceOrder_Returning>Viajes de regreso: {0}.</Hegemony_ResourceOrder_Returning>
+  <!-- EN: Convoys in encounters or deployment: {0}. -->
+  <Hegemony_ResourceOrder_Encounter>Convoyes en encuentros o despliegue: {0}.</Hegemony_ResourceOrder_Encounter>
+  <!-- EN: Convoys completing handoff: {0}. -->
+  <Hegemony_ResourceOrder_Completing>Convoyes terminando la entrega: {0}.</Hegemony_ResourceOrder_Completing>
+  <!-- EN: Convoys with paused accounting or provider handoff: {0}. -->
+  <Hegemony_ResourceOrder_Paused>Convoyes con la contabilidad o la entrega del proveedor en pausa: {0}.</Hegemony_ResourceOrder_Paused>
+  <!-- EN: Other active convoys: {0}; travel is not confirmed. -->
+  <Hegemony_ResourceOrder_Active>Otros convoyes activos: {0}; el viaje no está confirmado.</Hegemony_ResourceOrder_Active>
+  <!-- EN: No current convoy is recorded. This does not prove an earlier delivery completed. -->
+  <Hegemony_ResourceOrder_NoConvoy>No hay ningún convoy registrado ahora. Esto no prueba que una entrega anterior haya terminado.</Hegemony_ResourceOrder_NoConvoy>
+  <!-- EN: Automatic departures are off. Existing journeys and handoffs keep their normal rules. -->
+  <Hegemony_ResourceOrder_FutureOnly>Las salidas automáticas están apagadas. Los viajes y las entregas que ya hay mantienen sus reglas normales.</Hegemony_ResourceOrder_FutureOnly>
+  <!-- EN: Configured route endpoints apply to future dispatches. Existing convoys keep their committed destinations. -->
+  <Hegemony_ResourceOrder_Committed>Los extremos de ruta configurados se aplican a los envíos futuros. Los convoyes que ya hay conservan sus destinos comprometidos.</Hegemony_ResourceOrder_Committed>
+  <!-- EN: Current activity and last result -->
+  <Hegemony_ResourceOrder_Activity>Actividad actual y último resultado</Hegemony_ResourceOrder_Activity>
+  <!-- EN: This report belongs to another world. Close it and reopen Resources for the current town. -->
+  <Hegemony_ResourceReport_WorldChanged>Este informe es de otro mundo. Ciérralo y vuelve a abrir Recursos para la ciudad actual.</Hegemony_ResourceReport_WorldChanged>
+  <!-- EN: This town&apos;s resource record is unavailable or has changed. Close this report and reopen Resources for the current town. -->
+  <Hegemony_ResourceReport_RecordChanged>El registro de recursos de esta ciudad no está disponible o cambió. Cierra este informe y vuelve a abrir Recursos para la ciudad actual.</Hegemony_ResourceReport_RecordChanged>
   <!-- EN: shop workshops -->
   <Hegemony_ResourceShop_WorkshopQuery>talleres de la tienda</Hegemony_ResourceShop_WorkshopQuery>
   <!-- EN: - Open the resource shop.
@@ -2355,8 +3052,10 @@ Equipment debit: up to {6} weapons value and {7} armour value.
 - Choose source, destination, goods and home reserves.
 - Review escorts and food, then Send now for planning priority.
 - Colony and WD2 routes use the same checks; automatic repeats wait normally.
+- Read current activity separately from the schedule and last result.
+- Automatic departures off does not recall a convoy.
 - After delivery, escorts return home. Completed arrivals leave no empty marker. -->
-  <Hegemony_SendNow_ResourceLesson>- Abre Caravanas de recursos.\n- Elige el origen, el destino, los bienes y las reservas de la ciudad.\n- Revisa las escoltas y la comida, y luego Enviar ahora para tener prioridad en la planificación.\n- Las rutas a colonias y las de WD2 usan las mismas comprobaciones; las repeticiones automáticas esperan como siempre.\n- Después de la entrega, las escoltas vuelven a casa. Las llegadas completadas no dejan ningún marcador vacío.</Hegemony_SendNow_ResourceLesson>
+  <Hegemony_SendNow_ResourceLesson>- Abre Caravanas de recursos.\n- Elige el origen, el destino, los bienes y las reservas de la ciudad.\n- Revisa las escoltas y la comida, y luego Enviar ahora para tener prioridad en la planificación.\n- Las rutas a colonias y las de WD2 usan las mismas comprobaciones; las repeticiones automáticas esperan como siempre.\n- Lee la actividad actual por separado del calendario y del último resultado.\n- Apagar las salidas automáticas no hace volver a un convoy.\n- Después de la entrega, las escoltas vuelven a casa. Las llegadas completadas no dejan ningún marcador vacío.</Hegemony_SendNow_ResourceLesson>
   <!-- EN: - Use People to send residents to a town or colony.
 - Check housing and the transfer quote.
 - Owned quest recruits qualify; temporary foreign guests cannot move.
@@ -2447,13 +3146,13 @@ Equipment debit: up to {6} weapons value and {7} armour value.
   <Hegemony_SettlementInspectIndependent>Independiente de tu reino</Hegemony_SettlementInspectIndependent>
   <!-- EN: Injured / severely injured -->
   <Hegemony_SettlementInspectInjured>Heridos / con heridas graves</Hegemony_SettlementInspectInjured>
-  <!-- EN: - Select your town on the world map. Overview opens automatically.
-- People, Resources, Buildings, Logistics, Military and Diplomacy show quick information.
-- Your vassal describes this town&apos;s control. Its original faction can still be hostile to you.
-- These tabs show existing records; opening them costs nothing. Local stocks and shared reserves stay separate.
-- Open settlement management leads to the same page&apos;s full controls and reports. Orders still use their usual checks and confirmation.
-- You can switch or close a tab; it stays that way until you select another object. -->
-  <Hegemony_SettlementInspectLessonBody>- Selecciona tu ciudad en el mapa del mundo. Resumen se abre solo.\n- Personas, Recursos, Edificios, Logística, Militar y Diplomacia muestran información rápida.\n- Tu vasallo describe quién controla esta ciudad. Su facción original igual puede ser hostil contigo.\n- Estas pestañas muestran registros existentes; abrirlas no cuesta nada. Las reservas locales y las compartidas van por separado.\n- Abrir la gestión del asentamiento lleva a los controles e informes completos de la misma página. Las órdenes siguen usando sus comprobaciones y su confirmación habituales.\n- Puedes cambiar o cerrar una pestaña; queda así hasta que selecciones otro objeto.</Hegemony_SettlementInspectLessonBody>
+  <!-- EN: - Select a town on the world map. Overview opens automatically.
+- Compare people, mechanoids, animals and insectoids in Overview or People. Headcounts are not housing points or ready troops.
+- Resources, Buildings, Logistics, Military and Diplomacy show local records. Shared reserves are separate.
+- Your vassal describes control; its original faction can still be hostile.
+- Open settlement management for the same page&apos;s full controls. Orders keep their normal checks and confirmations.
+- Switching or closing a tab is remembered until you select another object. -->
+  <Hegemony_SettlementInspectLessonBody>- Selecciona una ciudad en el mapa del mundo. Resumen se abre solo.\n- Compara las personas, los mecanoides, los animales y los insectoides en Resumen o en Personas. Las cantidades no son puntos de alojamiento ni tropas listas.\n- Recursos, Edificios, Logística, Militar y Diplomacia muestran los registros locales. Las reservas compartidas van aparte.\n- Tu vasallo describe quién controla; su facción original igual puede ser hostil.\n- Abre la gestión del asentamiento para ver los controles completos de la misma página. Las órdenes mantienen sus comprobaciones y confirmaciones normales.\n- Si cambias o cierras una pestaña, se recuerda hasta que selecciones otro objeto.</Hegemony_SettlementInspectLessonBody>
   <!-- EN: Inspection lesson -->
   <Hegemony_SettlementInspectLessonButton>Lección de inspección</Hegemony_SettlementInspectLessonButton>
   <!-- EN: Inspect a settlement -->
@@ -2484,8 +3183,8 @@ Equipment debit: up to {6} weapons value and {7} armour value.
   <Hegemony_SettlementInspectOwner>Dueño</Hegemony_SettlementInspectOwner>
   <!-- EN: Daily settlement changes are paused while construction, a loaded map or disabled simulation applies. Stored values remain visible. -->
   <Hegemony_SettlementInspectPaused>Los cambios diarios del asentamiento están en pausa mientras haya una construcción, un mapa cargado o la simulación esté desactivada. Los valores guardados siguen visibles.</Hegemony_SettlementInspectPaused>
-  <!-- EN: Residents -->
-  <Hegemony_SettlementInspectPeople>Residentes</Hegemony_SettlementInspectPeople>
+  <!-- EN: People -->
+  <Hegemony_SettlementInspectPeople>Personas</Hegemony_SettlementInspectPeople>
   <!-- EN: Prosperity extraction (%) -->
   <Hegemony_SettlementInspectProsperityTax>Extracción de prosperidad (%)</Hegemony_SettlementInspectProsperityTax>
   <!-- EN:  ({0}/day) -->
@@ -2768,6 +3467,8 @@ Loyal combat power: {2}
   <Hegemony_StartingCounts_Enable>{0}: reemplazar la cantidad de asentamientos iniciales</Hegemony_StartingCounts_Enable>
   <!-- EN: {0} - Starting settlements -->
   <Hegemony_StartingCounts_Value>{0}: asentamientos iniciales</Hegemony_StartingCounts_Value>
+  <!-- EN: Choose stored loot destination -->
+  <Hegemony_StoredLoot_Choose>Elegir el destino del botín guardado</Hegemony_StoredLoot_Choose>
   <!-- EN: Choose a current unloaded loyal town without an unresolved battle. -->
   <Hegemony_SupplyPair_Town>Elige una ciudad leal actual, no cargada y sin una batalla pendiente.</Hegemony_SupplyPair_Town>
   <!-- EN: Bring this player caravan onto the receiving town&apos;s tile first. -->
@@ -3318,14 +4019,13 @@ A successful roll produces one whole item from the highest eligible tier. Higher
   <Hegemony_after_funded_hazard_mitigation_positive_A3D9BF09E4>% después de la mitigación de peligros financiada; los totales netos positivos no cambian.</Hegemony_after_funded_hazard_mitigation_positive_A3D9BF09E4>
   <!-- EN: After the capture/vassalisation roll fails, victors either raze or plunder and carry loot home. -->
   <Hegemony_After_the_capture_vassalisation_roll_949A7DDAA5>Si falla la tirada de captura o de avasallamiento, los vencedores arrasan o saquean y se llevan el botín a casa.</Hegemony_After_the_capture_vassalisation_roll_949A7DDAA5>
-  <!-- EN: - Defeat the standing free adults and mechs; slaves and livestock cannot keep the battle going.
-- Independent insect and fleshbeast outbreaks still fight.
-- Vassalise keeps the town; plunder takes loot; raze destroys it.
-- Review Free slaves or Capture slaves, loot destination and return food before confirming.
-- Winning vassal forces recover their wounded before the choice.
-- Return notices count slave troops plus captives; freed people are listed separately.
-- Interception maps show captured slaves. Rescue or capture changes who travels home. -->
-  <Hegemony_After_winning_read_the_settlement_5BECC9CF34>- Derrota a los adultos libres y los mecas que siguen en pie; los esclavos y el ganado no pueden mantener la batalla.\n- Los brotes independientes de insectos y de carnibestias siguen combatiendo.\n- Avasallar conserva la ciudad; saquear se lleva el botín; arrasar la destruye.\n- Revisa Liberar esclavos o Capturar esclavos, el destino del botín y la comida de regreso antes de confirmar.\n- Las fuerzas vasallas vencedoras recuperan a sus heridos antes de la elección.\n- Los avisos de regreso cuentan las tropas esclavas más los cautivos; las personas liberadas aparecen aparte.\n- Los mapas de intercepción muestran a los esclavos capturados. Rescatarlos o capturarlos cambia quién viaja a casa.</Hegemony_After_winning_read_the_settlement_5BECC9CF34>
+  <!-- EN: - Plunder takes loot; raze destroys the town; vassalise keeps it.
+- Defeat free adults and mechs. Slaves and livestock cannot prolong battle; independent outbreaks can.
+- Review capture/free slaves and return food before confirming.
+- Loot waits in storage: choose Loot shipments - destination in Vassalage. This sends all pending loot.
+- Field armies keep cargo until you order Bank army cargo.
+- Winning forces recover their wounded. Return notices separate freed people from slaves and captives. -->
+  <Hegemony_After_winning_read_the_settlement_5BECC9CF34>- Saquear se lleva el botín; arrasar destruye la ciudad; avasallar la conserva.\n- Derrota a los adultos libres y los mecas. Los esclavos y el ganado no pueden prolongar la batalla; los brotes independientes sí.\n- Revisa capturar o liberar esclavos y la comida de regreso antes de confirmar.\n- El botín espera guardado: elige Envíos de botín - destino en Vasallaje. Así se manda todo el botín pendiente.\n- Los ejércitos de campaña conservan la carga hasta que ordenes Depositar la carga del ejército.\n- Las fuerzas vencedoras recuperan a sus heridos. Los avisos de regreso separan a las personas liberadas de los esclavos y los cautivos.</Hegemony_After_winning_read_the_settlement_5BECC9CF34>
   <!-- EN: , aggregate material quote x -->
   <Hegemony_aggregate_material_quote_x_B74A9C8978>, presupuesto total de materiales ×</Hegemony_aggregate_material_quote_x_B74A9C8978>
   <!-- EN: aggression -->
@@ -4266,8 +4966,9 @@ Battle arrivals: Neolithic/Medieval walk in, Industrial/Spacer arrive in drop po
   <Hegemony_before_housing_staffing_and_payment_C0666B9CC2>{0}{1} (antes de los límites de vivienda, personal y pago).</Hegemony_before_housing_staffing_and_payment_C0666B9CC2>
   <!-- EN: - Check food, unmet rations and housing.
 - Click a problem resource for its report.
+- If the report&apos;s town changed, close it and reopen the current town&apos;s Resources.
 - Check missing shipments in Logistics before ordering again. -->
-  <Hegemony_Before_leaving_your_town_check_00D6B9C647>- Revisa la comida, las raciones no cubiertas y la vivienda.\n- Haz clic en un recurso con problemas para ver su informe.\n- Revisa los envíos que faltan en Logística antes de volver a pedir.</Hegemony_Before_leaving_your_town_check_00D6B9C647>
+  <Hegemony_Before_leaving_your_town_check_00D6B9C647>- Revisa la comida, las raciones no cubiertas y la vivienda.\n- Haz clic en un recurso con problemas para ver su informe.\n- Si la ciudad del informe cambió, ciérralo y vuelve a abrir Recursos de la ciudad actual.\n- Revisa los envíos que faltan en Logística antes de volver a pedir.</Hegemony_Before_leaving_your_town_check_00D6B9C647>
   <!-- EN: - Before departure, review journey food and home reserves.
 - Select a travelling party to check rations, route and destination.
 - Return or resupply before food runs out.
@@ -5195,10 +5896,11 @@ Below Spacer, hub speed applies only on land; water travel uses a harbour. From 
   <!-- EN: Choose another friendly settlement to send residents to your town. -->
   <Hegemony_Choose_another_friendly_settlement_to_26E89492CF>Elige otro asentamiento amistoso que envíe residentes a tu ciudad.</Hegemony_Choose_another_friendly_settlement_to_26E89492CF>
   <!-- EN: - Choose a humanlike faction -&gt; Diplomatic agreements -&gt; Become this faction&apos;s vassal.
+- Both factions need a surviving colony or settlement.
 - Your entire faction joins its realm as an ally and pays tribute.
 - You keep places, people and stocks. Its raiders withdraw.
 - Independence or tribute refusal means permanent betrayal. Read tribute next. -->
-  <Hegemony_Choose_another_humanlike_faction_then_9597A1E291>- Elige una facción humanoide -&gt; Acuerdos diplomáticos -&gt; Volverse vasallo de esta facción.\n- Toda tu facción se une a su reino como aliada y paga tributo.\n- Conservas los lugares, las personas y las existencias. Sus asaltantes se retiran.\n- La independencia o negarse al tributo significa traición permanente. Después, lee sobre el tributo.</Hegemony_Choose_another_humanlike_faction_then_9597A1E291>
+  <Hegemony_Choose_another_humanlike_faction_then_9597A1E291>- Elige una facción humanoide -&gt; Acuerdos diplomáticos -&gt; Volverse vasallo de esta facción.\n- Las dos facciones necesitan una colonia o un asentamiento que sobreviva.\n- Toda tu facción se une a su reino como aliada y paga tributo.\n- Conservas los lugares, las personas y las existencias. Sus asaltantes se retiran.\n- La independencia o negarse al tributo significa traición permanente. Después, lee sobre el tributo.</Hegemony_Choose_another_humanlike_faction_then_9597A1E291>
   <!-- EN: Choose another lesson. -->
   <Hegemony_Choose_another_lesson_527729D6E3>Elige otra lección.</Hegemony_Choose_another_lesson_527729D6E3>
   <!-- EN: Choose another surviving faction. -->
@@ -5415,8 +6117,8 @@ Below Spacer, hub speed applies only on land; water travel uses a harbour. From 
   <Hegemony_Choose_what_happens_after_victory_8B915C873F>Elige qué pasa después de la victoria</Hegemony_Choose_what_happens_after_victory_8B915C873F>
   <!-- EN: Choose what you want to learn. -->
   <Hegemony_Choose_what_you_want_to_1DEC4D3088>Elige qué quieres aprender.</Hegemony_Choose_what_you_want_to_1DEC4D3088>
-  <!-- EN: Choose where to deliver pending loot. -->
-  <Hegemony_Choose_where_to_deliver_pending_1208FA568B>Elige dónde entregar el botín pendiente.</Hegemony_Choose_where_to_deliver_pending_1208FA568B>
+  <!-- EN: Attack loot stays stored until you choose a destination. This sends all pending loot there. -->
+  <Hegemony_Choose_where_to_deliver_pending_1208FA568B>El botín de los ataques queda guardado hasta que elijas un destino. Esto manda ahí todo el botín pendiente.</Hegemony_Choose_where_to_deliver_pending_1208FA568B>
   <!-- EN: Choose which reserve receives daily material output. Does not change percentage bonuses to individual materials. -->
   <Hegemony_Choose_which_reserve_receives_daily_0E1E253BFC>Elige qué reserva recibe la producción diaria de materiales. No cambia las bonificaciones porcentuales de cada material.</Hegemony_Choose_which_reserve_receives_daily_0E1E253BFC>
   <!-- EN: Choose which saved loadout to edit. -->
@@ -5766,8 +6468,8 @@ Complexity budget at this level:  -->
   <Hegemony_concat_59F1F54266>concat({0})</Hegemony_concat_59F1F54266>
   <!-- EN: {0} concluded -->
   <Hegemony_concluded_FC1D42D83E>{0} concluido</Hegemony_concluded_FC1D42D83E>
-  <!-- EN: condition population housing happiness food prosperity problems attention projects injury injured injuries recovery expansion -->
-  <Hegemony_condition_population_housing_happiness_food_17619BF357>estado población vivienda felicidad comida prosperidad problemas atención proyectos herida herido heridas recuperación expansión</Hegemony_condition_population_housing_happiness_food_17619BF357>
+  <!-- EN: condition population housing happiness food prosperity problems attention projects injury injured injuries recovery expansion mechanoids animals insectoids fleshbeasts -->
+  <Hegemony_condition_population_housing_happiness_food_17619BF357>estado población vivienda felicidad comida prosperidad problemas atención proyectos herida herido heridas recuperación expansión mecanoides animales insectoides carnibestias</Hegemony_condition_population_housing_happiness_food_17619BF357>
   <!-- EN: Configured base effects before local conditions -->
   <Hegemony_Configured_base_effects_before_local_A4AD737B9E>Efectos base configurados antes de las condiciones locales</Hegemony_Configured_base_effects_before_local_A4AD737B9E>
   <!-- EN: Configured mayor traits before work-availability checks -->
@@ -6031,8 +6733,8 @@ Contributions add at full precision; rounding can make displayed source amounts 
   <Hegemony_Convert_this_entire_caravan_into_A1E1D7FC58>¿Convertir esta caravana entera en un asentamiento vasallo autónomo? Todos los peones, los animales y los bienes que lleva dejan el control directo de la colonia. La construcción tarda los mismos {0} días que una fundación de la IA. El valor combinado de la madera, la piedra y los metales paga el costo de construcción; el resto de la carga pasa a ser recursos locales del asentamiento. El asentamiento empieza con un ayuntamiento, una granja, explotación forestal, una mina y viviendas de nivel 1. Una caravana más grande puede necesitar viviendas adicionales. Los fundadores conservan su identidad y se unen a tu facción vasalla alineada con el jugador y a su ideología.</Hegemony_Convert_this_entire_caravan_into_A1E1D7FC58>
   <!-- EN: Convert to WD2 outpost -->
   <Hegemony_Convert_to_WD_outpost_E428979319>Convertir en puesto de avanzada de WD2</Hegemony_Convert_to_WD_outpost_E428979319>
-  <!-- EN: Convoy active or departure planning in progress.\n -->
-  <Hegemony_Convoy_active_or_departure_planning_EB3DFDCFA0>Hay un convoy activo o una partida en planificación.\n</Hegemony_Convoy_active_or_departure_planning_EB3DFDCFA0>
+  <!-- EN: Departure route planning is queued or running; no dispatch is confirmed yet. -->
+  <Hegemony_Convoy_active_or_departure_planning_EB3DFDCFA0>La planificación de la ruta de salida está en cola o en curso; todavía no hay ningún envío confirmado.</Hegemony_Convoy_active_or_departure_planning_EB3DFDCFA0>
   <!-- EN: Cooldown -->
   <Hegemony_Cooldown_0924A67116>Tiempo de espera</Hegemony_Cooldown_0924A67116>
   <!-- EN: Cooperative work budget, including source discovery and graph search. -->
@@ -6761,8 +7463,8 @@ Defence at current condition:  -->
   <Hegemony_Direct_yields_are_paused_while_D239735AA4>Los rendimientos directos se pausan mientras el mapa del asentamiento está abierto.</Hegemony_Direct_yields_are_paused_while_D239735AA4>
   <!-- EN: Direct yields are paused while simulation is disabled. -->
   <Hegemony_Direct_yields_are_paused_while_DB543A62E1>Los rendimientos directos se pausan mientras la simulación está desactivada.</Hegemony_Direct_yields_are_paused_while_DB543A62E1>
-  <!-- EN: Direct yields need resident people or mechs. -->
-  <Hegemony_Direct_yields_need_resident_people_0CD812E2B6>Los rendimientos directos necesitan personas o mecas residentes.</Hegemony_Direct_yields_need_resident_people_0CD812E2B6>
+  <!-- EN: Direct yields need people, mechanoids or a funded insect workforce. -->
+  <Hegemony_Direct_yields_need_resident_people_0CD812E2B6>Los rendimientos directos necesitan personas, mecanoides o una mano de obra de insectos financiada.</Hegemony_Direct_yields_need_resident_people_0CD812E2B6>
   <!-- EN: Disable autonomous orders -->
   <Hegemony_Disable_autonomous_orders_785CFF74A1>Desactivar las órdenes autónomas</Hegemony_Disable_autonomous_orders_785CFF74A1>
   <!-- EN: Disable vanilla raids -->
@@ -7179,8 +7881,8 @@ Enables orbital military access when source/destination transit rules are met. -
   <Hegemony_Established_conversion_waiting_source_ownership_86D9842868>Conversión establecida en espera: cambió el dueño del origen; se conservan las personas y los sitios pagados.</Hegemony_Established_conversion_waiting_source_ownership_86D9842868>
   <!-- EN: Established site needs review: {0} -->
   <Hegemony_Established_site_needs_review_162E22B734>El sitio establecido necesita revisión: {0}</Hegemony_Established_site_needs_review_162E22B734>
-  <!-- EN: Estimated healthy troops, active mechs, armed slaves, equipment and technology. This is not a prediction of victory. -->
-  <Hegemony_Estimated_healthy_troops_active_mechs_CD217CCE57>Tropas sanas, mecas activos, esclavos armados, equipamiento y tecnología estimados. No es una predicción de victoria.</Hegemony_Estimated_healthy_troops_active_mechs_CD217CCE57>
+  <!-- EN: People/mech estimate: healthy troops, active mechs, armed slaves, equipment and technology. Creature counts are shown separately; their strength is not included in this diplomatic estimate. This is not a prediction of victory. -->
+  <Hegemony_Estimated_healthy_troops_active_mechs_CD217CCE57>Estimación de personas y mecas: tropas sanas, mecas activos, esclavos armados, equipamiento y tecnología. Las cantidades de criaturas se muestran aparte; su fuerza no entra en esta estimación diplomática. No es una predicción de victoria.</Hegemony_Estimated_healthy_troops_active_mechs_CD217CCE57>
   <!-- EN: ; estimated margin  -->
   <Hegemony_estimated_margin_962C03CBF3>; margen estimado </Hegemony_estimated_margin_962C03CBF3>
   <!-- EN: Estimates reuse the existing building report at each level. They hold other settlement conditions fixed; they do not guarantee future staffing, inputs, funding or retained income. The upgrade action separately checks eligibility and costs. -->
@@ -7218,8 +7920,9 @@ Enables orbital military access when source/destination transit rules are met. -
   <!-- EN: Existing expeditions retain their departure instructions and finish normally. -->
   <Hegemony_Existing_expeditions_retain_their_departure_CAB4B0C791>Las expediciones existentes conservan sus instrucciones de partida y terminan con normalidad.</Hegemony_Existing_expeditions_retain_their_departure_CAB4B0C791>
   <!-- EN: - Already-paid missions keep going.
-- Review the native command if a WD2 feature is unavailable. -->
-  <Hegemony_Existing_paid_missions_retain_their_941F75CE94>- Las misiones ya pagadas siguen adelante.\n- Revisa la orden del juego si una función de WD2 no está disponible.</Hegemony_Existing_paid_missions_retain_their_941F75CE94>
+- Review the native command if a WD2 feature is unavailable.
+- If optional help is unavailable, check the outpost&apos;s live controls. -->
+  <Hegemony_Existing_paid_missions_retain_their_941F75CE94>- Las misiones ya pagadas siguen adelante.\n- Si la ayuda opcional no está disponible, revisa los controles en vivo del puesto de avanzada.\n- Revisa la orden del juego si una función de WD2 no está disponible.</Hegemony_Existing_paid_missions_retain_their_941F75CE94>
   <!-- EN: Existing vassal orders at this battle support a different side. -->
   <Hegemony_Existing_vassal_orders_at_this_36C17E1E0A>Las órdenes de vasallos existentes en esta batalla apoyan a otro bando.</Hegemony_Existing_vassal_orders_at_this_36C17E1E0A>
   <!-- EN: Expand -->
@@ -7850,11 +8553,12 @@ Food output ignores negative terrain, specialisation and food-event modifiers. S
   <!-- EN: - Bring fighters, equipment and food to attack a town.
 - AI chooses an eligible faction first, then a target. More towns give no extra faction weight.
 - Difficulty multiplies your faction weight once; there is no extra admission roll.
+- AI sends the smallest force estimated to win with a safety margin, within its troop limits. Colony difficulty affects that margin. This is no guarantee.
 - After victory, move all player pawns off the battle map and choose Vassalise.
 - A blocked outcome explains who remains or whether defenders are still active.
 - Select the town, then Use selected settlement.
 - Attacking can start a war. -->
-  <Hegemony_Form_a_caravan_with_fighters_8F5760C08D>- Lleva combatientes, equipamiento y comida para atacar una ciudad.\n- La IA elige primero una facción elegible y después un objetivo. Tener más ciudades no le da más peso a una facción.\n- La dificultad multiplica una sola vez el peso de tu facción; no hay una tirada extra de admisión.\n- Después de la victoria, saca a todos los peones del jugador del mapa de batalla y elige Avasallar.\n- Un resultado bloqueado explica quién queda o si todavía hay defensores activos.\n- Selecciona la ciudad y luego Usar el asentamiento seleccionado.\n- Atacar puede empezar una guerra.</Hegemony_Form_a_caravan_with_fighters_8F5760C08D>
+  <Hegemony_Form_a_caravan_with_fighters_8F5760C08D>- Lleva combatientes, equipamiento y comida para atacar una ciudad.\n- La IA elige primero una facción elegible y después un objetivo. Tener más ciudades no le da más peso a una facción.\n- La dificultad multiplica una sola vez el peso de tu facción; no hay una tirada extra de admisión.\n- La IA manda la fuerza más chica que calcula que gana con un margen de seguridad, dentro de sus límites de tropas. La dificultad de la colonia afecta ese margen. No es una garantía.\n- Después de la victoria, saca a todos los peones del jugador del mapa de batalla y elige Avasallar.\n- Un resultado bloqueado explica quién queda o si todavía hay defensores activos.\n- Selecciona la ciudad y luego Usar el asentamiento seleccionado.\n- Atacar puede empezar una guerra.</Hegemony_Form_a_caravan_with_fighters_8F5760C08D>
   <!-- EN: Form an army using this vassal&apos;s available troops and supplies.\n- Give movement, attack, support, interception or incitement orders.\n- The army carries rations and loot between missions. Defeated enemy parties&apos; remaining provisions replenish its rations.\n- Bank cargo at a friendly destination or return home to disband. -->
   <Hegemony_Form_an_army_using_this_A67E798BAE>Forma un ejército con las tropas y los suministros disponibles de este vasallo.\n- Dale órdenes de movimiento, ataque, apoyo, intercepción o incitación.\n- El ejército lleva raciones y botín entre misiones. Las provisiones que les quedan a los grupos enemigos derrotados reponen sus raciones.\n- Guarda la carga en un destino amistoso o vuelve a casa para disolverlo.</Hegemony_Form_an_army_using_this_A67E798BAE>
   <!-- EN: Formal and annihilation wars announce their conclusion with factions, victor when applicable, duration and reason.\n- Player victories use positive letters and defeats negative letters.\n- Annihilation waits for remaining hostile invasion forces.\n- AI-only formal conclusions use top-left messages; annihilation and civil-war conclusions remain neutral letters. Notification switches still apply. -->
@@ -8721,8 +9425,8 @@ Housing growth multiplier: x -->
   <Hegemony_How_the_town_hall_limits_14D7C88369>Cómo limita el ayuntamiento a los edificios</Hegemony_How_the_town_hall_limits_14D7C88369>
   <!-- EN: - Stored mechs may be inactive.
 - Check control capacity and service blockers.
-- Mech founding and food needs differ from human routes. -->
-  <Hegemony_Human_and_mech_founding_food_C801D9EB18>- Los mecas guardados pueden estar inactivos.\n- Revisa la capacidad de control y los impedimentos del servicio.\n- La fundación con mecas y las necesidades de comida difieren de las vías humanas.</Hegemony_Human_and_mech_founding_food_C801D9EB18>
+- Mech founding needs active mechs, metal and prosperity, but no adult supervisor or food. -->
+  <Hegemony_Human_and_mech_founding_food_C801D9EB18>- Los mecas guardados pueden estar inactivos.\n- Revisa la capacidad de control y los impedimentos del servicio.\n- La fundación con mecas necesita mecas activos, metal y prosperidad, pero no un supervisor adulto ni comida.</Hegemony_Human_and_mech_founding_food_C801D9EB18>
   <!-- EN: Human-populated player and AI settlements below this adjusted happiness threshold can secede during their saved daily check. Risk rises linearly to its full value at zero happiness. A zero threshold permits risk only at zero happiness. Slave uprising risk is separate. -->
   <Hegemony_Human_populated_player_and_AI_B4C9A7BBA0>Los asentamientos con población humana del jugador y de la IA por debajo de este umbral de felicidad ajustado pueden separarse durante su comprobación diaria guardada. El riesgo sube en línea recta hasta su valor completo con felicidad cero. Un umbral de cero permite el riesgo solo con felicidad cero. El riesgo de levantamiento de esclavos va aparte.</Hegemony_Human_populated_player_and_AI_B4C9A7BBA0>
   <!-- EN: Human population eliminated -->
@@ -9202,8 +9906,8 @@ Housing growth multiplier: x -->
   <Hegemony_Inspect_the_next_location_of_417323160C>Revisa la siguiente ubicación de este tipo.</Hegemony_Inspect_the_next_location_of_417323160C>
   <!-- EN: - Planning, travelling and waiting to unload are different stages.
 - Read the current message.
-- A waiting party still carries its people and goods. -->
-  <Hegemony_Inspect_the_normal_report_before_6953C5C3A7>- Planificar, viajar y esperar para descargar son etapas distintas.\n- Lee el mensaje actual.\n- Un grupo que espera sigue llevando a su gente y sus bienes.</Hegemony_Inspect_the_normal_report_before_6953C5C3A7>
+- A waiting party still carries its people and goods.\n- Report sections start open; your collapse choices are remembered.\n- Refresh updates a report without issuing an order. -->
+  <Hegemony_Inspect_the_normal_report_before_6953C5C3A7>- Planificar, viajar y esperar para descargar son etapas distintas.\n- Lee el mensaje actual.\n- Un grupo que espera sigue llevando a su gente y sus bienes.\n- Las secciones del informe empiezan abiertas; se recuerda cuáles cierras.\n- Actualizar renueva un informe sin dar ninguna orden.</Hegemony_Inspect_the_normal_report_before_6953C5C3A7>
   <!-- EN: Inspect the previous location of this type. -->
   <Hegemony_Inspect_the_previous_location_of_3ECCA7A1D9>Revisa la ubicación anterior de este tipo.</Hegemony_Inspect_the_previous_location_of_3ECCA7A1D9>
   <!-- EN: Inspect the recorded population -->
@@ -9357,8 +10061,8 @@ Institution services use the strongest copy, not one payment per copy. -->
   <Hegemony_Irrigation_requires_safe_local_river_B55B1F1AD2>El riego requiere agua dulce segura de un río o un lago local; la costa, el océano y el agua tóxica no sirven.</Hegemony_Irrigation_requires_safe_local_river_B55B1F1AD2>
   <!-- EN: {0} is dead or no longer available. -->
   <Hegemony_is_dead_or_no_longer_F3CD1D83C8>{0} murió o ya no está disponible.</Hegemony_is_dead_or_no_longer_F3CD1D83C8>
-  <!-- EN: {0} is marching on {1} with {2} troops (adults, slaves and mechs). {3}You can join the battle at the settlement. -->
-  <Hegemony_is_marching_on_with_troops_1014AB851C>{0} marcha sobre {1} con {2} tropas (adultos, esclavos y mecas). {3}Puedes unirte a la batalla en el asentamiento.</Hegemony_is_marching_on_with_troops_1014AB851C>
+  <!-- EN: {0} is marching on {1} with {2} combatants (people, mechanoids and creatures). {3}You can join the battle at the settlement. -->
+  <Hegemony_is_marching_on_with_troops_1014AB851C>{0} marcha sobre {1} con {2} combatientes (personas, mecanoides y criaturas). {3}Puedes unirte a la batalla en el asentamiento.</Hegemony_is_marching_on_with_troops_1014AB851C>
   <!-- EN: {0} is now a vassal state of {1}. Their territory contributes to the overlord&apos;s realm while local ownership and economies remain intact. They are allies. Tribute uses the territorial-tax income rate and collection rules throughout the subject&apos;s realm, replacing geographic territorial tax. Declaring independence is permanent alliance betrayal. -->
   <Hegemony_is_now_a_vassal_state_8C89217AF4>{0} ahora es un estado vasallo de {1}. Su territorio aporta al reino del señor, mientras la propiedad local y las economías quedan intactas. Son aliados. El tributo usa la tasa de ingresos y las reglas de recaudación del impuesto territorial en todo el reino súbdito, y reemplaza el impuesto territorial geográfico. Declarar la independencia es una traición permanente de la alianza.</Hegemony_is_now_a_vassal_state_8C89217AF4>
   <!-- EN: {0} is now an autonomous vassal settlement. Its former map has been removed; future visits generate a new map. -->
@@ -10307,8 +11011,8 @@ Mech hives and non-human factions do not acquire slaves. -->
   <Hegemony_Mech_hives_ignore_pollution_and_0880EB381B>Las mecacolmenas ignoran las penalizaciones por contaminación y desechos. La recuperación está inactiva.</Hegemony_Mech_hives_ignore_pollution_and_0880EB381B>
   <!-- EN: Mech maintenance and genetics -->
   <Hegemony_Mech_maintenance_and_genetics_FF284763DE>Mantenimiento de mecas y genética</Hegemony_Mech_maintenance_and_genetics_FF284763DE>
-  <!-- EN: Mech population / bandwidth: {0} / {1} -->
-  <Hegemony_Mech_population_bandwidth_277D1879DB>Población de mecas / banda ancha: {0} / {1}</Hegemony_Mech_population_bandwidth_277D1879DB>
+  <!-- EN: Recorded mechanoids: {0}; used / total bandwidth: {1} / {2} -->
+  <Hegemony_Mech_population_bandwidth_277D1879DB>Mecanoides registrados: {0}; banda ancha usada / total: {1} / {2}</Hegemony_Mech_population_bandwidth_277D1879DB>
   <!-- EN: Mech population / bandwidth: -->
   <Hegemony_Mech_population_bandwidth_E3D82EA62E>Población de mecas / banda ancha:</Hegemony_Mech_population_bandwidth_E3D82EA62E>
   <!-- EN: Mech population bandwidth workers kill off human population purge customise vassal xenotype genes -->
@@ -10643,8 +11347,8 @@ Mitigates landmark hazards and discounts landmark improvements; native terrain/w
   <Hegemony_Named_resident_transfer_is_unavailable_0C309C6B8C>El traslado de residentes con nombre no está disponible.</Hegemony_Named_resident_transfer_is_unavailable_0C309C6B8C>
   <!-- EN: Named residents -->
   <Hegemony_Named_residents_68FBFB34BF>Residentes con nombre</Hegemony_Named_residents_68FBFB34BF>
-  <!-- EN: Named residents - {0} -->
-  <Hegemony_Named_residents_D3E6BD493C>Residentes con nombre: {0}</Hegemony_Named_residents_D3E6BD493C>
+  <!-- EN: Residents and animals - {0} -->
+  <Hegemony_Named_residents_D3E6BD493C>Residentes y animales: {0}</Hegemony_Named_residents_D3E6BD493C>
   <!-- EN: Named residents pawns send colony settlement psycaster people transfer -->
   <Hegemony_Named_residents_pawns_send_colony_084A3D7528>Residentes con nombre peones enviar colonia asentamiento psicoemisor personas traslado</Hegemony_Named_residents_pawns_send_colony_084A3D7528>
   <!-- EN: named settlement -->
@@ -11232,8 +11936,8 @@ Next adult:  -->
   <!-- EN: 
 - No regular slots are free: upgrade the town hall to make room. -->
   <Hegemony_No_regular_slots_are_free_A12AF2B6BB>\n- No hay espacios comunes libres: mejora el ayuntamiento para hacer lugar.</Hegemony_No_regular_slots_are_free_A12AF2B6BB>
-  <!-- EN: No resident people or mechs. Direct site yields require residents; no daily-flow forecast is available. -->
-  <Hegemony_No_resident_people_or_mechs_8886695A1C>No hay personas ni mecas residentes. Los rendimientos directos del sitio requieren residentes; no hay pronóstico del flujo diario disponible.</Hegemony_No_resident_people_or_mechs_8886695A1C>
+  <!-- EN: No people, mechanoids or insect workforce are recorded here. Ordinary animals alone do not run the settlement economy. -->
+  <Hegemony_No_resident_people_or_mechs_8886695A1C>Aquí no hay registradas personas, mecanoides ni mano de obra de insectos. Los animales comunes por sí solos no mueven la economía del asentamiento.</Hegemony_No_resident_people_or_mechs_8886695A1C>
   <!-- EN: No resource caravan routes. -->
   <Hegemony_No_resource_caravan_routes_C695739254>No hay rutas de caravanas de recursos.</Hegemony_No_resource_caravan_routes_C695739254>
   <!-- EN: No result or blocker recorded yet. -->
@@ -11672,10 +12376,11 @@ Only the strongest nursery care and cloning services operate; copies do not stac
   <Hegemony_Open_Buildings_filtered_to_this_50F513CC46>Abre Edificios filtrado por este recurso. Borra la búsqueda para ver todos los edificios. Los efectos del terreno, del alcalde y de la facción aparecen en sus textos emergentes.</Hegemony_Open_Buildings_filtered_to_this_50F513CC46>
   <!-- EN: - Open Buildings.
 - Missing food or housing? Choose an empty slot to open the building menu on the right.
-- Each choice shows its payment bill; the i icon opens the full explanation.
-- Check price and upkeep.
+- The i icon opens a building overview and full details.
+- Compare purpose, base effects, requirements and the current bill.
+- Read specialist inputs and upkeep in the details before building.
 {0} -->
-  <Hegemony_Open_Buildings_to_find_food_FD909214C9>- Abre Edificios.\n- ¿Falta comida o vivienda? Elige un espacio vacío para abrir el menú de edificios a la derecha.\n- Cada opción muestra su costo; el ícono i abre la explicación completa.\n- Revisa el precio y el mantenimiento.\n{0}</Hegemony_Open_Buildings_to_find_food_FD909214C9>
+  <Hegemony_Open_Buildings_to_find_food_FD909214C9>- Abre Edificios.\n- ¿Falta comida o vivienda? Elige un espacio vacío para abrir el menú de edificios a la derecha.\n- El ícono i abre un resumen del edificio y todos los detalles.\n- Compara el propósito, los efectos base, los requisitos y el costo actual.\n- Lee los insumos de especialistas y el mantenimiento en los detalles antes de construir.\n{0}</Hegemony_Open_Buildings_to_find_food_FD909214C9>
   <!-- EN: - Open Buildings for food and housing.
 - Existing copies are highlighted.
 - Missing one? Choose a highlighted empty slot and review the cost. -->
@@ -11800,10 +12505,10 @@ Only the strongest nursery care and cloning services operate; copies do not stac
   <Hegemony_Open_mayor_controls_and_choose_8BC220ACBA>- Abre los controles del alcalde -&gt; Asignar un alcalde residente o de una caravana.\n- Elige a un adulto libre elegible; no hace falta estudiar en la academia.\n- Los reclutas de misiones propios pueden ir; los prisioneros, no. Los infiltrados recapturados tienen que ser reclutados.\n- Revisa las bonificaciones antes de nombrar.\n- El liderazgo de la facción usa un botón aparte.</Hegemony_Open_mayor_controls_and_choose_8BC220ACBA>
   <!-- EN: Open mayor controls -->
   <Hegemony_Open_mayor_controls_F10749991E>Abrir los controles del alcalde</Hegemony_Open_mayor_controls_F10749991E>
-  <!-- EN: - Open settings -&gt; Mechanoid crisis to review timing.
+  <!-- EN: - Open settings -&gt; Endgame crises for rumour timing. Mechanoid crisis tunes the threat.
 - When it begins, prepare supplied forces and protect towns.
 - Taking or destroying its original capital ends it. -->
-  <Hegemony_Open_mod_settings_and_read_BACDCE10F2>- Abre la configuración -&gt; Crisis mecanoide para revisar los tiempos.\n- Cuando empiece, prepara fuerzas abastecidas y protege las ciudades.\n- Tomar o destruir su capital original la termina.</Hegemony_Open_mod_settings_and_read_BACDCE10F2>
+  <Hegemony_Open_mod_settings_and_read_BACDCE10F2>- Abre la configuración -&gt; Crisis del final de la partida para los tiempos de los rumores. Crisis mecanoide ajusta la amenaza.\n- Cuando empiece, prepara fuerzas abastecidas y protege las ciudades.\n- Tomar o destruir su capital original la termina.</Hegemony_Open_mod_settings_and_read_BACDCE10F2>
   <!-- EN: Open mod settings -->
   <Hegemony_Open_mod_settings_D7B52BAE7F>Abrir la configuración del mod</Hegemony_Open_mod_settings_D7B52BAE7F>
   <!-- EN: Open one useful suggestion for this controlled town. Review my settlement shows partial food, housing, operating, happiness and order information. Selected buildings share their normal operating report: an absent upkeep result may mean idle/unrequested service or unavailable inputs, not proven material shortage. Unsampled or paused data remain unknown. Actions open normal reports or confirmations; no purchase, dispatch or repair happens just by opening help. Requires Jaeger Utility Framework 1.5.0. -->
@@ -11849,12 +12554,12 @@ Only the strongest nursery care and cloning services operate; copies do not stac
   <Hegemony_Open_Resources_370A34D64C>Abrir Recursos</Hegemony_Open_Resources_370A34D64C>
   <!-- EN: Open Resources from the supply lesson. It first highlights that tab, then low or falling local reserve rows, including exhausted reserves with real current needs. It clears an old resource search once at initial reveal; later manual searches remain yours. Unused empty pools are not shortages, and only total food is marked rather than every category. Shared faction spending is not treated as a local shortage. Read the report before adding production or arranging imports; guidance is not a full input audit or starvation forecast. -->
   <Hegemony_Open_Resources_from_the_supply_0164FED0BE>Abre Recursos desde la lección de suministros. Primero resalta esa pestaña y luego las filas de reservas locales bajas o en baja, incluidas las reservas agotadas con necesidades actuales reales. Borra una búsqueda de recursos vieja una vez, al mostrarse por primera vez; las búsquedas manuales posteriores son tuyas. Las reservas vacías sin usar no son escasez, y solo se marca la comida total, no cada categoría. El gasto compartido de la facción no se toma como una escasez local. Lee el informe antes de sumar producción u organizar importaciones; la guía no es una auditoría completa de insumos ni un pronóstico de inanición.</Hegemony_Open_Resources_from_the_supply_0164FED0BE>
-  <!-- EN: - Open Resources and find a shortage.
-- Farms grow vegetables; fisheries and hatcheries supply fish.
-- Ranches, wildlife sites and jelly farms supply animal food.
-- Add its producer in Buildings and supply its inputs.
-- A delivery can help while construction finishes. -->
-  <Hegemony_Open_Resources_to_find_shortages_6548756843>- Abre Recursos y busca una escasez.\n- Las granjas cultivan vegetales; las pesquerías y los criaderos dan pescado.\n- Los ranchos, los sitios de fauna y las granjas de gelatina dan comida animal.\n- Agrega su productor en Edificios y abastece sus insumos.\n- Una entrega puede ayudar mientras termina la construcción.</Hegemony_Open_Resources_to_find_shortages_6548756843>
+  <!-- EN: - Open Resources, then click Food or choose Inspect food.
+- Compare stored food with the last sampled change and unmet rations.
+- Paused or missing samples cannot show current production.
+- Inspect producers opens food buildings; Review food supply options guides imports.
+- Check existing shipments before ordering more; review costs before confirming. -->
+  <Hegemony_Open_Resources_to_find_shortages_6548756843>- Abre Recursos y haz clic en Comida o elige Revisar la comida.\n- Compara la comida guardada con el último cambio de la muestra y las raciones no cubiertas.\n- Las muestras en pausa o que faltan no pueden mostrar la producción actual.\n- Revisar los productores abre los edificios de comida; Revisar las opciones de suministro de comida guía las importaciones.\n- Revisa los envíos que ya hay antes de pedir más; revisa los costos antes de confirmar.</Hegemony_Open_Resources_to_find_shortages_6548756843>
   <!-- EN: Open Resources to inspect this town&apos;s stocks and daily changes. -->
   <Hegemony_Open_Resources_to_inspect_this_11EE7003C8>Abre Recursos para revisar las existencias y los cambios diarios de esta ciudad.</Hegemony_Open_Resources_to_inspect_this_11EE7003C8>
   <!-- EN: Open source settlement buildings -->
@@ -12336,8 +13041,8 @@ Parties already travelling keep the travel profile saved at departure. Upgrading
   <Hegemony_people_housing_capacity_Read_the_C6B8665B0F>{0} personas / {1} de capacidad de vivienda. Lee los informes de Personas y de Edificios antes de sumar población.</Hegemony_people_housing_capacity_Read_the_C6B8665B0F>
   <!-- EN: People keep their existing identities and health. Recovery depends on actual settlement conditions; this view does not invent a completion date. -->
   <Hegemony_People_keep_their_existing_identities_B6EB216A69>Las personas conservan su identidad y su salud existentes. La recuperación depende de las condiciones reales del asentamiento; esta vista no inventa una fecha de finalización.</Hegemony_People_keep_their_existing_identities_B6EB216A69>
-  <!-- EN: people population adults slaves children injuries injured severe recovery housing -->
-  <Hegemony_people_population_adults_slaves_children_DCD07328F6>personas población adultos esclavos niños heridas heridos graves recuperación vivienda</Hegemony_people_population_adults_slaves_children_DCD07328F6>
+  <!-- EN: people population adults slaves children injuries injured severe recovery housing mechanoids animals insectoids fleshbeasts -->
+  <Hegemony_people_population_adults_slaves_children_DCD07328F6>personas población adultos esclavos niños heridas heridos graves recuperación vivienda mecanoides animales insectoides carnibestias</Hegemony_people_population_adults_slaves_children_DCD07328F6>
   <!-- EN: {0} people were admitted by the latest confirmed resident-transfer receipt. Review current food and housing separately. This records a completed handoff, not a claim that population growth or a tutorial action caused immigration. -->
   <Hegemony_people_were_admitted_by_the_3D6D65871E>El último comprobante confirmado de traslado de residentes admitió a {0} personas. Revisa aparte la comida y la vivienda actuales. Esto registra una entrega completada, no afirma que el crecimiento de la población o una acción del tutorial causaran la inmigración.</Hegemony_people_were_admitted_by_the_3D6D65871E>
   <!-- EN:  per adult; adds to other barracks -->
@@ -12594,8 +13299,10 @@ Parties already travelling keep the travel profile saved at departure. Upgrading
   <Hegemony_Poor_Normal_Good_Excellent_Masterwork_07DF140436> (1 mediocre, 2 normal, 3 buena, 4 excelente, 5 magistral)</Hegemony_Poor_Normal_Good_Excellent_Masterwork_07DF140436>
   <!-- EN: Population -->
   <Hegemony_Population_5B828861AE>Población</Hegemony_Population_5B828861AE>
-  <!-- EN: \n- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\nPopulation:  -->
-  <Hegemony_Population_8195D68435>\n- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -\nPoblación: </Hegemony_Population_8195D68435>
+  <!-- EN: 
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+People:  -->
+  <Hegemony_Population_8195D68435>Personas: </Hegemony_Population_8195D68435>
   <!-- EN: Population added to  -->
   <Hegemony_Population_added_to_6A6822E2D7>Población sumada a </Hegemony_Population_added_to_6A6822E2D7>
   <!-- EN: Population and economy -->
@@ -12608,20 +13315,21 @@ Parties already travelling keep the travel profile saved at departure. Upgrading
   <Hegemony_Population_contributions_are_disabled_54F2EFDB7D>Los aportes de población están desactivados.</Hegemony_Population_contributions_are_disabled_54F2EFDB7D>
   <!-- EN: Population: -->
   <Hegemony_Population_EC4784671D>Población:</Hegemony_Population_EC4784671D>
-  <!-- EN: Population economy housing happiness prosperity food materials components weapons armour armor tools clothing luxuries goods resources production consumption culture ideology dissent rebellion injuries market needs -->
-  <Hegemony_Population_economy_housing_happiness_prosperity_C3EE5A0145>Población economía vivienda felicidad prosperidad comida materiales componentes armas armaduras herramientas ropa lujos bienes recursos producción consumo cultura ideología disidencia rebelión heridas mercado necesidades</Hegemony_Population_economy_housing_happiness_prosperity_C3EE5A0145>
+  <!-- EN: Population economy housing happiness prosperity food materials components weapons armour armor tools clothing luxuries goods resources production consumption culture ideology dissent rebellion injuries market needs mechanoids animals insectoids fleshbeasts -->
+  <Hegemony_Population_economy_housing_happiness_prosperity_C3EE5A0145>Población economía vivienda felicidad prosperidad comida materiales componentes armas armaduras herramientas ropa lujos bienes recursos producción consumo cultura ideología disidencia rebelión heridas mercado necesidades mecanoides animales insectoides carnibestias</Hegemony_Population_economy_housing_happiness_prosperity_C3EE5A0145>
   <!-- EN: Population food consumption -->
   <Hegemony_Population_food_consumption_8334E953E3>Consumo de comida de la población</Hegemony_Population_food_consumption_8334E953E3>
   <!-- EN: Population group changed; transfer quota will be rechecked -->
   <Hegemony_Population_group_changed_transfer_quota_E279F0A38A>Cambió el grupo de población; se volverá a comprobar la cuota de traslado</Hegemony_Population_group_changed_transfer_quota_E279F0A38A>
   <!-- EN: Population growth -->
   <Hegemony_Population_growth_DC6D5059F7>Crecimiento de la población</Hegemony_Population_growth_DC6D5059F7>
-  <!-- EN: Population {0}  |  Happiness {1} points -->
-  <Hegemony_Population_Happiness_70A301167B>Población {0}  |  Felicidad {1} puntos</Hegemony_Population_Happiness_70A301167B>
-  <!-- EN: Population / housing\n- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  -->
-  <Hegemony_Population_housing_CC3E928E80>Población / vivienda\n- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - </Hegemony_Population_housing_CC3E928E80>
-  <!-- EN: Population / housing -->
-  <Hegemony_Population_housing_F3CCBC95EF>Población / vivienda</Hegemony_Population_housing_F3CCBC95EF>
+  <!-- EN: Recorded residents: {0} | Happiness: {1} points -->
+  <Hegemony_Population_Happiness_70A301167B>Residentes registrados: {0} | Felicidad: {1} puntos</Hegemony_Population_Happiness_70A301167B>
+  <!-- EN: People / housing
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  -->
+  <Hegemony_Population_housing_CC3E928E80>Personas / vivienda</Hegemony_Population_housing_CC3E928E80>
+  <!-- EN: People / housing -->
+  <Hegemony_Population_housing_F3CCBC95EF>Personas / vivienda</Hegemony_Population_housing_F3CCBC95EF>
   <!-- EN: Population includes adults, children and slaves.\n- Housing is a soft limit: returning and occupying troops can exceed it, but extra crowding lowers happiness.\n- Upgrade housing to relieve the penalty. -->
   <Hegemony_Population_includes_adults_children_and_DB8E07C31A>La población incluye adultos, niños y esclavos.\n- La vivienda es un límite flexible: las tropas que vuelven o que ocupan pueden superarla, pero el hacinamiento extra baja la felicidad.\n- Mejora la vivienda para aliviar la penalización.</Hegemony_Population_includes_adults_children_and_DB8E07C31A>
   <!-- EN: Population preparation failed. Check the log and installed framework/mod versions. -->
@@ -13332,14 +14040,14 @@ Raises target happiness through its configured per-level bonus; current happines
   <Hegemony_Recorded_inhabitants_and_available_housing_A9743D0917>Habitantes registrados y vivienda disponible.\n- Los mapas de asentamiento generados usan los residentes registrados cuando la generación de población está activada.\n- Las muertes, las capturas, el reclutamiento y las expediciones cambian el registro.</Hegemony_Recorded_inhabitants_and_available_housing_A9743D0917>
   <!-- EN: Recorded injuries -->
   <Hegemony_Recorded_injuries_F8BC04E320>Heridas registradas</Hegemony_Recorded_injuries_F8BC04E320>
-  <!-- EN: Recorded population included in this faction&apos;s power estimate. -->
-  <Hegemony_Recorded_population_included_in_this_A58B4A22C9>Población registrada incluida en la estimación de poder de esta facción.</Hegemony_Recorded_population_included_in_this_A58B4A22C9>
+  <!-- EN: Recorded people in this domain and its journeys; player colonies use spawned free colonists. Mechanoid and creature counts are shown separately. -->
+  <Hegemony_Recorded_population_included_in_this_A58B4A22C9>Personas registradas en este dominio y sus viajes; las colonias del jugador usan los colonos libres presentes. Las cantidades de mecanoides y de criaturas se muestran aparte.</Hegemony_Recorded_population_included_in_this_A58B4A22C9>
   <!-- EN: Recorded prosperity, materials, food and travelling wealth; player colonies use map wealth. -->
   <Hegemony_Recorded_prosperity_materials_food_and_37FD84D7EB>Prosperidad, materiales, comida y riqueza en viaje registrados; las colonias del jugador usan la riqueza del mapa.</Hegemony_Recorded_prosperity_materials_food_and_37FD84D7EB>
   <!-- EN: Recorded severe injuries -->
   <Hegemony_Recorded_severe_injuries_412AB00FBE>Heridas graves registradas</Hegemony_Recorded_severe_injuries_412AB00FBE>
-  <!-- EN: Recovered supplies are awaiting tithe-style delivery. -->
-  <Hegemony_Recovered_supplies_are_awaiting_tithe_4488097A3F>Los suministros recuperados esperan una entrega al estilo de los diezmos.</Hegemony_Recovered_supplies_are_awaiting_tithe_4488097A3F>
+  <!-- EN: Recovered supplies are stored. Choose Loot shipments - destination in Vassalage to send them. -->
+  <Hegemony_Recovered_supplies_are_awaiting_tithe_4488097A3F>Los suministros recuperados están guardados. Elige Envíos de botín - destino en Vasallaje para mandarlos.</Hegemony_Recovered_supplies_are_awaiting_tithe_4488097A3F>
   <!-- EN: Recovered supplies are carried by the army for later banking. -->
   <Hegemony_Recovered_supplies_are_carried_by_6309BE0745>El ejército lleva los suministros recuperados para guardarlos después.</Hegemony_Recovered_supplies_are_carried_by_6309BE0745>
   <!-- EN: - Recovered {0} vassals with missing faction references under your rule. Their lost original faction history could not be reconstructed.\n -->
@@ -13514,8 +14222,8 @@ Recruit conversion chance:  -->
   <Hegemony_Remaining_recorded_defenders_mobile_downed_E011151EE4>\nDefensores registrados restantes: {0} que se pueden mover, {1} derribados. La cantidad de amenazas de arriba es la estimación original del sitio.</Hegemony_Remaining_recorded_defenders_mobile_downed_E011151EE4>
   <!-- EN: Remaining retained mine output becomes metal. stock values use market-value units. -->
   <Hegemony_Remaining_retained_mine_output_becomes_3D3EBA4DBA>La producción retenida restante de la mina pasa a ser metal. Los valores de las existencias usan unidades de valor de mercado.</Hegemony_Remaining_retained_mine_output_becomes_3D3EBA4DBA>
-  <!-- EN:  remains standing. Loot is awaiting tithe-style delivery: -->
-  <Hegemony_remains_standing_Loot_is_awaiting_79B21971C8> sigue en pie. El botín espera una entrega al estilo de los diezmos:</Hegemony_remains_standing_Loot_is_awaiting_79B21971C8>
+  <!-- EN:  remains standing. Loot is stored. Choose Loot shipments - destination in Vassalage to send it: -->
+  <Hegemony_remains_standing_Loot_is_awaiting_79B21971C8> sigue en pie. El botín está guardado. Elige Envíos de botín - destino en Vasallaje para mandarlo:</Hegemony_remains_standing_Loot_is_awaiting_79B21971C8>
   <!-- EN:  remains standing. Recovered supplies are carried by the army: -->
   <Hegemony_remains_standing_Recovered_supplies_are_DBDE8DAE73> sigue en pie. El ejército lleva los suministros recuperados:</Hegemony_remains_standing_Recovered_supplies_are_DBDE8DAE73>
   <!-- EN: Remember this choice -->
@@ -13903,8 +14611,8 @@ Researches ordinary genes into the settlement archive, up to 256 entries. Open G
   <Hegemony_Residents_currently_blocking_conversion_A33A97ABC8>Residentes que bloquean la conversión ahora:</Hegemony_Residents_currently_blocking_conversion_A33A97ABC8>
   <!-- EN: Residents -->
   <Hegemony_Residents_FADDA7FB24>Residentes</Hegemony_Residents_FADDA7FB24>
-  <!-- EN: Residents / housing -->
-  <Hegemony_Residents_housing_1A2239271E>Residentes / vivienda</Hegemony_Residents_housing_1A2239271E>
+  <!-- EN: People / housing -->
+  <Hegemony_Residents_housing_1A2239271E>Personas / vivienda</Hegemony_Residents_housing_1A2239271E>
   <!-- EN: {0} residents travelling with {1} additional escorts -->
   <Hegemony_residents_travelling_with_additional_escorts_C11AD9DCFF>{0} residentes viajando con {1} escoltas adicionales</Hegemony_residents_travelling_with_additional_escorts_C11AD9DCFF>
   <!-- EN: Resolve another faction&apos;s territorial claim before moving the city there. -->
@@ -14726,8 +15434,8 @@ Select this settlement to view its Overview, People, Buildings, Deliveries and R
   <Hegemony_Send_a_resource_caravan_B47CB05306>Mandar una caravana de recursos</Hegemony_Send_a_resource_caravan_B47CB05306>
   <!-- EN: Send accumulated physical tithes on a saved schedule. Shipments wait if the selected colony is unavailable. -->
   <Hegemony_Send_accumulated_physical_tithes_on_D9349F1B8E>Manda los diezmos físicos acumulados según un calendario guardado. Los envíos esperan si la colonia elegida no está disponible.</Hegemony_Send_accumulated_physical_tithes_on_D9349F1B8E>
-  <!-- EN: Send an actual resident to a colony or same-owner settlement. Food and returning escorts are funded before anyone leaves. Owned quest recruits can transfer; injured and absent people cannot. Two eligible adults remain home. -->
-  <Hegemony_Send_an_actual_resident_to_E98E77584E>Manda un residente real a una colonia o a un asentamiento del mismo dueño. La comida y las escoltas que vuelven se financian antes de que salga nadie. Los reclutas de misiones propios se pueden trasladar; los heridos y los ausentes, no. Dos adultos elegibles se quedan en casa.</Hegemony_Send_an_actual_resident_to_E98E77584E>
+  <!-- EN: Send a human resident to a colony or same-owner settlement. The trip needs food and returning escorts; two eligible adults stay home. Injured or absent people cannot leave. Animal rows show automatic care. -->
+  <Hegemony_Send_an_actual_resident_to_E98E77584E>Manda un residente humano a una colonia o a un asentamiento del mismo dueño. El viaje necesita comida y escoltas que vuelvan; dos adultos elegibles se quedan en casa. Los heridos y los ausentes no pueden salir. Las filas de animales muestran el cuidado automático.</Hegemony_Send_an_actual_resident_to_E98E77584E>
   <!-- EN: Send an invasion or interception force -->
   <Hegemony_Send_an_invasion_or_interception_317534B2EB>Mandar una fuerza de invasión o de intercepción</Hegemony_Send_an_invasion_or_interception_317534B2EB>
   <!-- EN: Send collected prosperity as silver where available. Remaining taxed value contributes to shared resources. -->
@@ -17576,8 +18284,14 @@ Training upkeep:  -->
   <Hegemony_Travel_to_a_loyal_vassal_5798C6A61A>Viaja a un vasallo leal o a una colonia de origen cargada y descarga el botín.\n- Los vasallos reciben las reservas originales.\n- Las colonias reciben bienes cuando se puede y plata por el valor restante.\n- Los cautivos se entregan aparte.</Hegemony_Travel_to_a_loyal_vassal_5798C6A61A>
   <!-- EN: \nTravel: {0}x territory, {1}x terrain -->
   <Hegemony_Travel_x_territory_x_terrain_DA9A25437E>\nViaje: {0}x territorio, {1}x terreno</Hegemony_Travel_x_territory_x_terrain_DA9A25437E>
-  <!-- EN: Travellers speak of strange signals {0}. Ancient machines are stirring around a cerebrex core, and silent factories may soon awaken. If the rumours are true, no faction on this world will be safe.\n\nWe should prepare:\n- A mechanoid capital with {1}-stage buildings will appear {2}.\n- Its armies will expand and wage annihilation wars against every faction.\n- Destroy its capital{3} to end the crisis.\n\nAre we ready for this threat? -->
-  <Hegemony_Travellers_speak_of_strange_signals_DDA57376C7>Los viajeros hablan de señales extrañas {0}. Máquinas antiguas se agitan alrededor de un núcleo cerebrex, y puede que fábricas silenciosas despierten pronto. Si los rumores son ciertos, ninguna facción de este mundo estará a salvo.\n\nDeberíamos prepararnos:\n- Aparecerá una capital mecanoide con edificios de etapa {1} {2}.\n- Sus ejércitos se expandirán y harán guerras de aniquilación contra todas las facciones.\n- Destruye su capital{3} para terminar la crisis.\n\n¿Estamos listos para esta amenaza?</Hegemony_Travellers_speak_of_strange_signals_DDA57376C7>
+  <!-- EN: Travellers speak of strange signals {0}. Ancient machines are waking, and their factories have begun to stir.
+
+The rumours tell of {1} {2}, gathering an army that could sweep across the world. No settlement will be safe once the machines begin to march.
+
+To stop them, we must destroy their stronghold{3}.
+
+Are we ready for what is coming? -->
+  <Hegemony_Travellers_speak_of_strange_signals_DDA57376C7>Los viajeros hablan de señales extrañas {0}. Máquinas antiguas están despertando, y sus fábricas empezaron a agitarse.\n\nLos rumores hablan de {1} {2}, que reúne un ejército capaz de arrasar el mundo. Ningún asentamiento estará a salvo una vez que las máquinas empiecen a marchar.\n\nPara detenerlas, tenemos que destruir su fortaleza{3}.\n\n¿Estamos listos para lo que se viene?</Hegemony_Travellers_speak_of_strange_signals_DDA57376C7>
   <!-- EN:  - travelling -->
   <Hegemony_travelling_5CF84BD232> - de viaje</Hegemony_travelling_5CF84BD232>
   <!-- EN: Travelling human food multiplier -->
@@ -18466,8 +19180,8 @@ Water access: expeditions can cross water at movement cost 1 and found water set
   <Hegemony_WD_warehouse_markets_7AF5C62D07>Mercados de almacenes de WD2</Hegemony_WD_warehouse_markets_7AF5C62D07>
   <!-- EN: WD2 World Domination trade goodwill purchase capital vassal refund -->
   <Hegemony_WD_World_Domination_trade_goodwill_73CD84ADFB>WD2 World Domination comercio buena voluntad compra capital vasallo reembolso</Hegemony_WD_World_Domination_trade_goodwill_73CD84ADFB>
-  <!-- EN: We should prepare (start endgame crisis) -->
-  <Hegemony_We_should_prepare_start_endgame_017F7162EE>Deberíamos prepararnos (empezar la crisis del final de la partida)</Hegemony_We_should_prepare_start_endgame_017F7162EE>
+  <!-- EN: We should prepare (start the crisis) -->
+  <Hegemony_We_should_prepare_start_endgame_017F7162EE>Deberíamos prepararnos (empezar la crisis)</Hegemony_We_should_prepare_start_endgame_017F7162EE>
   <!-- EN: Weapon and armour workshops produce separate local arms reserves. Rates scale with ordinary workshop production factors. -->
   <Hegemony_Weapon_and_armour_workshops_produce_EAB7C4DAB7>Los talleres de armas y armaduras producen reservas locales de armamento aparte. Las tasas escalan con los factores de producción comunes de los talleres.</Hegemony_Weapon_and_armour_workshops_produce_EAB7C4DAB7>
   <!-- EN: Weapon reserve production -->
@@ -18512,11 +19226,12 @@ Water access: expeditions can cross water at movement cost 1 and found water set
   <Hegemony_What_next_Review_my_settlement_C07CA0E892>Qué sigue revisar mi asentamiento ayuda pistas sugerencias</Hegemony_What_next_Review_my_settlement_C07CA0E892>
   <!-- EN: - When an envoy arrives, choose Review.
 - A player colony is enough for faction-wide agreements; no vassal town is required.
+- With no town, Accept signs reviewed open-border and road-access permissions.
 - Goods and funded projects still need eligible towns.
-- Check promises, duration, payments and travellers.
-- Accept or decline.
+- Check promises and duration. Defence pacts need alliance and enough trust.
+- Accept or decline. Your confirmation decides a valid offer.
 - Follow promised goods and people in Logistics. -->
-  <Hegemony_When_an_envoy_arrives_choose_08D61106D2>- Cuando llegue un enviado, elige Revisar.\n- Una colonia del jugador alcanza para los acuerdos de toda la facción; no hace falta una ciudad vasalla.\n- Los bienes y los proyectos financiados siguen necesitando ciudades elegibles.\n- Revisa las promesas, la duración, los pagos y los viajeros.\n- Acepta o rechaza.\n- Sigue los bienes y las personas prometidos en Logística.</Hegemony_When_an_envoy_arrives_choose_08D61106D2>
+  <Hegemony_When_an_envoy_arrives_choose_08D61106D2>- Cuando llegue un enviado, elige Revisar.\n- Una colonia del jugador alcanza para los acuerdos de toda la facción; no hace falta una ciudad vasalla.\n- Sin ciudad, Aceptar firma los permisos revisados de fronteras abiertas y acceso por caminos.\n- Los bienes y los proyectos financiados siguen necesitando ciudades elegibles.\n- Revisa las promesas y la duración. Los pactos de defensa necesitan alianza y suficiente confianza.\n- Acepta o rechaza. Tu confirmación decide una oferta válida.\n- Sigue los bienes y las personas prometidos en Logística.</Hegemony_When_an_envoy_arrives_choose_08D61106D2>
   <!-- EN: When Combat Extended is installed, Hegemony supports ammunition for funded troops and turrets automatically.\n- Troop equipment still follows normal technology, equipment budgets and shooting restrictions.\n- Ammunition uses Combat Extended&apos;s own ammunition settings.\n- There is no separate Hegemony compatibility switch. -->
   <Hegemony_When_Combat_Extended_is_installed_063832654D>Con Combat Extended instalado, Hegemony admite automáticamente la munición para las tropas y las torretas financiadas.\n- El equipamiento de las tropas sigue la tecnología, los presupuestos de equipo y las restricciones de tiro normales.\n- La munición usa los ajustes de munición propios de Combat Extended.\n- No hay un interruptor de compatibilidad aparte en Hegemony.</Hegemony_When_Combat_Extended_is_installed_063832654D>
   <!-- EN: When enabled, trait degree multiplies these effects. Negative degrees reverse their signs. Applies to all degrees of this trait. -->
@@ -18784,11 +19499,12 @@ Xenotype complexity budget scales with biolab level; one archite point per five 
   <Hegemony_You_cannot_negotiate_diplomatic_agreements_06E24BB19D>No puedes negociar acuerdos diplomáticos con tu propia facción.</Hegemony_You_cannot_negotiate_diplomatic_agreements_06E24BB19D>
   <!-- EN: You have no vassal settlements. Select an independent settlement on the world map to negotiate vassalage. -->
   <Hegemony_You_have_no_vassal_settlements_81E8EF529B>No tienes asentamientos vasallos. Selecciona un asentamiento independiente en el mapa del mundo para negociar el vasallaje.</Hegemony_You_have_no_vassal_settlements_81E8EF529B>
-  <!-- EN: - Use a free slot for a research building.
+  <!-- EN: - Town halls earn a little tech: 20% of a research station at the same level.
+- Use a free slot for a research building to earn more.
 - Check its price and inputs.
 - Once built and supplied, it earns Global tech points.
 - Grand libraries start at Medieval and need a grand slot. -->
-  <Hegemony_You_need_a_free_building_0F997D2D40>- Usa un espacio libre para un edificio de investigación.\n- Revisa su precio y lo que consume.\n- Una vez construido y abastecido, gana Puntos de tecnología globales.\n- Las grandes bibliotecas empiezan en la etapa medieval y necesitan un espacio de gran construcción.</Hegemony_You_need_a_free_building_0F997D2D40>
+  <Hegemony_You_need_a_free_building_0F997D2D40>- Los ayuntamientos ganan un poco de tecnología: el 20 % de una estación de investigación del mismo nivel.\n- Usa un espacio libre para un edificio de investigación y gana más.\n- Revisa su precio y lo que consume.\n- Una vez construido y abastecido, gana Puntos de tecnología globales.\n- Las grandes bibliotecas empiezan en la etapa medieval y necesitan un espacio de gran construcción.</Hegemony_You_need_a_free_building_0F997D2D40>
   <!-- EN: - Open Buildings.
 - Click the highlighted empty slot.
 - Choose a tech-point building and review its cost. -->
@@ -18843,8 +19559,8 @@ Xenotype complexity budget scales with biolab level; one archite point per five 
   <Hegemony_Your_old_FT_world_has_49278A847F>Tu mundo viejo de FT1 se convirtió una vez. Las comprobaciones de dueño de las facciones evitan las búsquedas XML en caché de Faster Game Loading.\n- Las ciudades y los vasallos reciben la población, los edificios y los recursos iniciales normales.\n- Se conservan las colonias, las caravanas y las economías de Hegemony existentes.\n- Se retiran los puntos viejos de FT1, las órdenes de caminos sin terminar y los marcadores de invasión.\n- Guarda con otro nombre para conservar este mundo y tu copia de seguridad original.\n- Los vasallos reconocidos con orígenes borrados y sin dueño se recuperan bajo tu facción de jugador guardada, conservando los ID, los nombres, las celdas y las referencias de los asentamientos. No se vuelve a crear la historia perdida de las facciones. La propiedad ambigua y los sitios de la IA huérfanos siguen deteniendo la importación.\n- Si la propiedad bloquea la importación, el error nombra la versión de importación, el objeto exacto y las referencias de facción guardadas. Incluye este detalle en el informe del error; el archivo original no cambia.</Hegemony_Your_old_FT_world_has_49278A847F>
   <!-- EN: Your overlord -->
   <Hegemony_Your_overlord_A18F4F01FC>Tu soberano</Hegemony_Your_overlord_A18F4F01FC>
-  <!-- EN: Choose the future of {0}. Vassalise it, plunder a share of its supplies, or raze it for a larger share. Loot is delivered to the chosen tithe destination or an available home settlement. With Ideology, Capture slaves takes the same percentage of surviving adults, including existing slaves, rounded down. Children and quest-protected people are excluded. Captives follow pending loot destinations. Free slaves instead liberates existing slaves only, using the configured home/nearby split. The home share accompanies an available invasion army; other shares use civilian journeys. Available local food is packed, but shortages do not block departure and can cause starvation. Capturing and freeing are mutually exclusive. Plunder leaves the settlement damaged but intact. No acquisition payment is charged. {1} -->
-  <Hegemony_Your_pawns_have_left_Vassalise_E5DAF920C8>Elige el futuro de {0}. Avasállalo, saquea una parte de sus suministros o arrásalo para llevarte una parte mayor. El botín se entrega al destino de diezmos elegido o a un asentamiento de origen disponible. Con Ideology, Capturar esclavos toma el mismo porcentaje de los adultos sobrevivientes, incluidos los esclavos existentes, redondeado hacia abajo. Se excluyen los niños y las personas protegidas por misiones. Los cautivos siguen los destinos pendientes del botín. Liberar esclavos, en cambio, libera solo a los esclavos existentes, con el reparto configurado entre casa y alrededores. La parte para casa acompaña a un ejército de invasión disponible; las demás partes usan viajes civiles. Se empaca la comida local disponible, pero la escasez no impide la partida y puede causar hambre. Capturar y liberar se excluyen entre sí. El saqueo deja el asentamiento dañado pero intacto. No se cobra pago de adquisición. {1}</Hegemony_Your_pawns_have_left_Vassalise_E5DAF920C8>
+  <!-- EN: Choose the future of {0}. Vassalise it, plunder a share of its supplies, or raze it for a larger share. Loot stays stored until you choose a destination using Loot shipments in Vassalage. Field armies keep carried loot until ordered to bank it. With Ideology, Capture slaves takes the same percentage of surviving adults, including existing slaves, rounded down. Children and quest-protected people are excluded. Captives follow pending loot destinations. Free slaves instead liberates existing slaves only, using the configured home/nearby split. The home share accompanies an available invasion army; other shares use civilian journeys. Available local food is packed, but shortages do not block departure and can cause starvation. Capturing and freeing are mutually exclusive. Plunder leaves the settlement damaged but intact. No acquisition payment is charged. {1} -->
+  <Hegemony_Your_pawns_have_left_Vassalise_E5DAF920C8>Elige el futuro de {0}. Avasállalo, saquea una parte de sus suministros o arrásalo para llevarte una parte mayor. El botín queda guardado hasta que elijas un destino con Envíos de botín en Vasallaje. Los ejércitos de campaña conservan el botín que llevan hasta que les ordenes depositarlo. Con Ideology, Capturar esclavos toma el mismo porcentaje de los adultos sobrevivientes, incluidos los esclavos existentes, redondeado hacia abajo. Se excluyen los niños y las personas protegidas por misiones. Los cautivos siguen los destinos pendientes del botín. Liberar esclavos, en cambio, libera solo a los esclavos existentes, con el reparto configurado entre casa y alrededores. La parte para casa acompaña a un ejército de invasión disponible; las demás partes usan viajes civiles. Se empaca la comida local disponible, pero la escasez no impide la partida y puede causar hambre. Capturar y liberar se excluyen entre sí. El saqueo deja el asentamiento dañado pero intacto. No se cobra pago de adquisición. {1}</Hegemony_Your_pawns_have_left_Vassalise_E5DAF920C8>
   <!-- EN: - People need tools, clothing and luxuries.
 - These reserves are trade-value pools, not equipped items.
 - Open a reserve and compare stock, demand and sampled daily use.
