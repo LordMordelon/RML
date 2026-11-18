@@ -1,0 +1,2081 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Biotech</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Shell_Toxic"]/label</xpath>
+          <value>
+            <!-- EN: tox mortar shell -->
+            <label>obús de mortero tóxico</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_Tox"]/label</xpath>
+          <value>
+            <!-- EN: tox shell -->
+            <label>obús tóxico</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeShell_Toxic"]/label</xpath>
+          <value>
+            <!-- EN: make tox mortar shell x5 -->
+            <label>fabricar obús de mortero tóxico x5</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeShell_Toxic"]/description</xpath>
+          <value>
+            <!-- EN: craft 5 tox mortar shells. -->
+            <description>Fabrica 5 obuses de mortero tóxicos.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeShell_Toxic"]/jobString</xpath>
+          <value>
+            <!-- EN: making tox mortar shells. -->
+            <jobString>Fabricando obuses de mortero tóxicos.</jobString>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeShell_Deadlife"]/label</xpath>
+          <value>
+            <!-- EN: make deadlife mortar shell x5 -->
+            <label>fabricar obús de mortero de necrovita x5</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeShell_Deadlife"]/description</xpath>
+          <value>
+            <!-- EN: craft 5 deadlife mortar shells. -->
+            <description>Fabrica 5 obuses de mortero de necrovita.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeShell_Deadlife"]/jobString</xpath>
+          <value>
+            <!-- EN: making deadlife mortar shells. -->
+            <jobString>Fabricando obuses de mortero de necrovita.</jobString>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Anomaly</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Shell_Deadlife"]/label</xpath>
+          <value>
+            <!-- EN: deadlife mortar shell -->
+            <label>obús de mortero de necrovita</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_Deadlife"]/label</xpath>
+          <value>
+            <!-- EN: deadlife shell -->
+            <label>obús de necrovita</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_Arrow_Iron"]/label</xpath>
+          <value>
+            <!-- EN: iron arrow -->
+            <label>flecha de hierro</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Reinforced Mechanoid 2 (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeRM_Ammo_ShardGun"]/label</xpath>
+          <value>
+            <!-- EN: make crystalline shard x50 -->
+            <label>fabricar fragmento cristalino x50</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeRM_Ammo_ShardGun"]/description</xpath>
+          <value>
+            <!-- EN: Craft 50 crystalline shards. -->
+            <description>Fabrica 50 fragmentos cristalinos.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeRM_Ammo_ShardGun"]/jobString</xpath>
+          <value>
+            <!-- EN: Making crystalline shards. -->
+            <jobString>Fabricando fragmentos cristalinos.</jobString>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_PlasmaCellHeavy"]/label</xpath>
+          <value>
+            <!-- EN: make plasma charge pack x1 -->
+            <label>fabricar paquete de carga de plasma x1</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_PlasmaCellHeavy"]/description</xpath>
+          <value>
+            <!-- EN: Craft 1 plasma charge pack. -->
+            <description>Fabrica 1 paquete de carga de plasma.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_PlasmaCellHeavy"]/jobString</xpath>
+          <value>
+            <!-- EN: Making a plasma charge pack. -->
+            <jobString>Fabricando un paquete de carga de plasma.</jobString>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RM_Ammo_ShardGun"]/label</xpath>
+          <value>
+            <!-- EN: crystalline shard -->
+            <label>fragmento cristalino</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="RM_Ammo_ShardGun"]/description</xpath>
+          <value>
+            <!-- EN: Small, high-velocity crystalline projectile used in shard-based weapon systems. -->
+            <description>Pequeño proyectil cristalino de alta velocidad que usan los sistemas de armas de fragmentos.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_PlasmaCellHeavy"]/description</xpath>
+          <value>
+            <!-- EN: Plasma containment charge pack optimized for heavy weapons. -->
+            <description>Paquete de carga de contención de plasma, optimizado para armas pesadas.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_PlasmaCellHeavy"]/label</xpath>
+          <value>
+            <!-- EN: plasma charge pack -->
+            <label>paquete de carga de plasma</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[RH2] Metal Gear Solid</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_9x19mmPara_NonLethal"]/label</xpath>
+          <value>
+            <!-- EN: tranquilizer -->
+            <label>tranquilizante</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_9x19mmPara_NL"]/label</xpath>
+          <value>
+            <!-- EN: tranquilizer cartridge -->
+            <label>cartucho tranquilizante</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Bullet_9x19mmPara_NL"]/label</xpath>
+          <value>
+            <!-- EN: tranquilizer -->
+            <label>tranquilizante</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_9x19mmPara_NL"]/label</xpath>
+          <value>
+            <!-- EN: make tranquilizer cartridges x500 -->
+            <label>fabricar cartuchos tranquilizantes x500</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_9x19mmPara_NL"]/description</xpath>
+          <value>
+            <!-- EN: Craft 500 tranquilizer cartridges. -->
+            <description>Fabrica 500 cartuchos tranquilizantes.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_9x19mmPara_NL"]/jobString</xpath>
+          <value>
+            <!-- EN: Making tranquilizer cartridges. -->
+            <jobString>Fabricando cartuchos tranquilizantes.</jobString>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimsenal - Augmented Vanilla Pack</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_30x64mmFuel_RSThump"]/label</xpath>
+          <value>
+            <!-- EN: Thermobaric fuel cells -->
+            <label>células de combustible termobáricas</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_LaserEMP_Rimsenal"]/label</xpath>
+          <value>
+            <!-- EN: EMP launcher grenades -->
+            <label>granadas de lanzador PEM</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Classical</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_ScorpionBolt"]/label</xpath>
+          <value>
+            <!-- EN: scorpion bolts -->
+            <label>virotes de escorpión</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Traits Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/TraitDef[defName="Bravery"]/degreeDatas/li[1]/label</xpath>
+          <value>
+            <!-- EN: fearless -->
+            <label>sin miedo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/TraitDef[defName="Bravery"]/degreeDatas/li[1]/description</xpath>
+          <value>
+            <!-- EN: [PAWN_nameDef] laughs in the face of danger. [PAWN_nameDef] seems to lack any sense of self-preservation and will never flee from a threatening situation. -->
+            <description>[PAWN_nameDef] se ríe ante el peligro. [PAWN_nameDef] parece no tener ningún instinto de supervivencia y nunca huye de una situación amenazante.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Weapons Expanded - Heavy Weapons</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingCategoryDef[defName="AmmoM73Rockets"]/label</xpath>
+          <value>
+            <!-- EN: Swarm rockets -->
+            <label>cohetes de enjambre</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_M73"]/label</xpath>
+          <value>
+            <!-- EN: Swarm rockets -->
+            <label>cohetes de enjambre</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_M73_HE"]/label</xpath>
+          <value>
+            <!-- EN: Swarm rocket -->
+            <label>cohete de enjambre</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_M73_HE"]/description</xpath>
+          <value>
+            <!-- EN: Light, high explosive rocket used by the Swarm Missile Launcher. -->
+            <description>Cohete ligero de alto poder explosivo que usa el lanzamisiles de enjambre.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Bullet_M73_HE"]/label</xpath>
+          <value>
+            <!-- EN: Swarm rocket -->
+            <label>cohete de enjambre</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_M73_HE"]/label</xpath>
+          <value>
+            <!-- EN: make swarm rockets x5 -->
+            <label>fabricar cohetes de enjambre x5</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_M73_HE"]/description</xpath>
+          <value>
+            <!-- EN: Craft 5 swarm rockets. -->
+            <description>Fabrica 5 cohetes de enjambre.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_M73_HE"]/jobString</xpath>
+          <value>
+            <!-- EN: Making swarm rockets. -->
+            <jobString>Fabricando cohetes de enjambre.</jobString>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Weapons Expanded - Non-Lethal</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_40x46mmGrenade_CN"]/label</xpath>
+          <value>
+            <!-- EN: Tear gas canister -->
+            <label>bote de gas lacrimógeno</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_40x46mmGrenadeNL"]/label</xpath>
+          <value>
+            <!-- EN: Tear gas canister -->
+            <label>bote de gas lacrimógeno</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Bullet_40x46mmGrenade_CN"]/label</xpath>
+          <value>
+            <!-- EN: Tear gas canister -->
+            <label>bote de gas lacrimógeno</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_40x46mmGrenade_CN"]/label</xpath>
+          <value>
+            <!-- EN: Make tear gas canister x100 -->
+            <label>fabricar bote de gas lacrimógeno x100</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_40x46mmGrenade_CN"]/jobString</xpath>
+          <value>
+            <!-- EN: Making tear gas canister x100. -->
+            <jobString>Fabricando botes de gas lacrimógeno x100.</jobString>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_43cal_NL"]/label</xpath>
+          <value>
+            <!-- EN: Rubber bullet -->
+            <label>bala de goma</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_43cal_NL"]/label</xpath>
+          <value>
+            <!-- EN: Rubber bullet -->
+            <label>bala de goma</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_43cal_NL"]/label</xpath>
+          <value>
+            <!-- EN: Make rubber bullet x200 -->
+            <label>fabricar bala de goma x200</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_43cal_NL"]/description</xpath>
+          <value>
+            <!-- EN: Craft 200 rubber bullet cartridges. -->
+            <description>Fabrica 200 cartuchos de bala de goma.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/RecipeDef[defName="MakeAmmo_43cal_NL"]/jobString</xpath>
+          <value>
+            <!-- EN: Making rubber bullet x200. -->
+            <jobString>Fabricando balas de goma x200.</jobString>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Medieval 2</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="CE_Apparel_MeleeShield"]/label</xpath>
+          <value>
+            <!-- EN: round shield -->
+            <label>escudo redondo</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoPistolCharged"]/label</xpath>
+    <value>
+      <!-- EN: charged pistol ammo -->
+      <label>munición de carga para pistola</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoRifleCharged"]/label</xpath>
+    <value>
+      <!-- EN: charged rifle ammo -->
+      <label>munición de carga para fusil</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoHeavyCharged"]/label</xpath>
+    <value>
+      <!-- EN: charged heavy ammo -->
+      <label>munición de carga pesada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoShotgunCharged"]/label</xpath>
+    <value>
+      <!-- EN: charged shotgun shells -->
+      <label>cartuchos de carga para escopeta</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoShells"]/label</xpath>
+    <value>
+      <!-- EN: shells -->
+      <label>obuses</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="CannonBall"]/label</xpath>
+    <value>
+      <!-- EN: cannon balls -->
+      <label>balas de cañón</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoPistols"]/label</xpath>
+    <value>
+      <!-- EN: pistol ammo -->
+      <label>munición de pistola</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoRifles"]/label</xpath>
+    <value>
+      <!-- EN: rifle ammo -->
+      <label>munición de fusil</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoFlare"]/label</xpath>
+    <value>
+      <!-- EN: flares -->
+      <label>bengalas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoRockets"]/label</xpath>
+    <value>
+      <!-- EN: rockets and missiles -->
+      <label>cohetes y misiles</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoMissiles"]/label</xpath>
+    <value>
+      <!-- EN: missiles -->
+      <label>misiles</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="WeaponsTurrets"]/label</xpath>
+    <value>
+      <!-- EN: portable turrets -->
+      <label>torretas portátiles</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="Ammo81mmMortarShells"]/label</xpath>
+    <value>
+      <!-- EN: mortar shells -->
+      <label>obuses de mortero</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoShotgun"]/label</xpath>
+    <value>
+      <!-- EN: shotgun shells -->
+      <label>cartuchos de escopeta</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoLauncherGrenade"]/label</xpath>
+    <value>
+      <!-- EN: launcher grenades -->
+      <label>granadas de lanzador</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoFlamethrower"]/label</xpath>
+    <value>
+      <!-- EN: flamethrower fuels -->
+      <label>combustibles de lanzallamas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoAntiMateriel"]/label</xpath>
+    <value>
+      <!-- EN: anti-materiel ammo -->
+      <label>munición antimaterial</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="AmmoAutocannon"]/label</xpath>
+    <value>
+      <!-- EN: autocannon shells -->
+      <label>obuses de cañón automático</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_BinocularsRadio"]/label</xpath>
+    <value>
+      <!-- EN: spotter kit -->
+      <label>equipo de observador</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_BinocularsRadio"]/description</xpath>
+    <value>
+      <!-- EN: A pair of binoculars and a portable radio. Useful to coordinate artillery strikes.\n\nUsing this on a target will mark it, removing the indirect fire penalty from any artillery pieces targeting it. Additionally, any directed fire will use the aiming accuracy and efficiency of the spotter, rather than the artillery operator to determine final accuracy. -->
+      <description>Unos binoculares y una radio portátil. Sirven para coordinar ataques de artillería.\n\nUsarlos sobre un objetivo lo marca y le quita la penalización por fuego indirecto a toda pieza de artillería que le apunte. Además, el fuego directo usa la precisión y la eficacia de puntería del observador, y no las del artillero, para calcular la precisión final.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_BinocularsRadio"]/tools/li[1]/label</xpath>
+    <value>
+      <!-- EN: Body -->
+      <label>cuerpo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_RadioPack"]/description</xpath>
+    <value>
+      <!-- EN: A long range radio pack, allowing a spotter to call in accurate, long range fire support from afar. Works in conjunction with a spotter&apos;s kit. -->
+      <description>Una radio de largo alcance que se lleva a la espalda y le permite a un observador pedir apoyo de fuego preciso y de largo alcance desde lejos. Funciona junto con el equipo de observador.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Spotting"]/helpText</xpath>
+    <value>
+      <!-- EN: You can have colonists act as spotters for artillery. To do this, equip a spotter&apos;s kit, then order your colonist to target an enemy or a spot on the ground.\n\nAfter a while the target will be marked with a red &quot;x&quot;. Now select your mortar and order it to fire at the marked target.\n\nThis not only removes indirect fire penalties, it will also use the spotter&quot;s aiming accuracy instead of the mortar operator&quot;s. Use skilled spotters with sharp eyes to direct artillery directly onto your enemies. -->
+      <helpText>Tus colonos pueden hacer de observadores para la artillería. Para eso, equípales un equipo de observador y ordénales apuntar a un enemigo o a un punto del suelo.\n\nAl rato, el objetivo queda marcado con una &quot;x&quot; roja. Entonces selecciona tu mortero y ordénale disparar al objetivo marcado.\n\nAsí no solo desaparecen las penalizaciones del fuego indirecto: además se usa la precisión de puntería del observador en lugar de la de quien maneja el mortero. Usa observadores hábiles y de buena vista para dirigir la artillería justo sobre tus enemigos.</helpText>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/TipSetDef[defName="CombatExtendedCoreTips"]/tips/li[1]</xpath>
+    <value>
+      <!-- EN: The most important part of a mortar squad is an experienced spotter with a spotter&apos;s kit. -->
+      <li>Lo más importante de un equipo de morteros es un observador con experiencia y un equipo de observador.</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ReusableNeolithicProjectiles"]/label</xpath>
+    <value>
+      <!-- EN: Reusable projectiles -->
+      <label>Proyectiles reutilizables</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Reload"]/label</xpath>
+    <value>
+      <!-- EN: Reloading guns -->
+      <label>Recargar armas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ReloadNoMag"]/label</xpath>
+    <value>
+      <!-- EN: Weapons without magazines -->
+      <label>Armas sin cargador</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ReloadAuto"]/label</xpath>
+    <value>
+      <!-- EN: Reloading auto-turrets -->
+      <label>Recargar torretas automáticas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ReloadManned"]/label</xpath>
+    <value>
+      <!-- EN: Reloading manned turrets -->
+      <label>Recargar torretas manuales</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_FireModes"]/label</xpath>
+    <value>
+      <!-- EN: Weapon fire modes -->
+      <label>Modos de disparo de las armas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_AimModes"]/label</xpath>
+    <value>
+      <!-- EN: Weapon aim modes -->
+      <label>Modos de puntería de las armas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Spotting"]/label</xpath>
+    <value>
+      <!-- EN: Artillery spotting -->
+      <label>Observación de artillería</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_MortarDirectFire"]/label</xpath>
+    <value>
+      <!-- EN: Artillery direct fire -->
+      <label>Fuego directo de artillería</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_AimingSystem"]/label</xpath>
+    <value>
+      <!-- EN: Weapons -->
+      <label>Armas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_AimingSystem"]/helpText</xpath>
+    <value>
+      <!-- EN: Guns, bows, and any other ranges weapons use a physics-based projectile system. Projectiles follow a ballistic flight path and use hitboxes for collision detection. Several factors determine how close a bullet will fly near it&apos;s target:\n\n-Visibility: Darkness, bad weather and smoke make it harder to see the target.\n-Movement: shooter has to lead a moving target. Lead error means the shooter might aim too far forward or back in the direction of movement.\n-Range: shooter needs to correctly estimate how far away the target is. Range error means the shooter will aim as if target was x cells closer/further than it actually is.\n-Sway: Weapons will sway in the hands of the shooter. Reduced by aimed shot mode (reduction depends on skill and sights efficiency).\n-Recoil: Shots within a burst gradually become less accurate\n-Weapon spread: Bullets randomly deviate in a cone (e.g. shotgun pellets).\n-Cover height: Cover obscures parts of the target&quot;s hitbox. Can block line of sight for smaller targets (e.g. squirrels behind sandbags).\n-Body size\n-Stance: Downed or hunkering pawns are harder to hit.\n\nYou can get a detailed breakdown by selecting a shooter and hovering the mouse over a target. Given measurements are the maximum deviation in cells/degrees and target/cover hitbox dimensions in cells. -->
+      <helpText>Las armas de fuego, los arcos y cualquier otra arma a distancia usan un sistema de proyectiles basado en física. Los proyectiles siguen una trayectoria balística y usan zonas de impacto para detectar colisiones. Varios factores deciden qué tan cerca de su objetivo pasa una bala:\n\n-Visibilidad: la oscuridad, el mal tiempo y el humo hacen más difícil ver el objetivo.\n-Movimiento: el tirador tiene que anticipar a un objetivo en movimiento. Con error de anticipación, puede apuntar demasiado adelante o atrás en la dirección del movimiento.\n-Distancia: el tirador tiene que calcular bien a qué distancia está el objetivo. Con error de distancia, apunta como si el objetivo estuviera x celdas más cerca o más lejos de lo que está.\n-Oscilación: las armas oscilan en las manos del tirador. El disparo apuntado la reduce (cuánto depende de la habilidad y de la eficiencia de mira).\n-Retroceso: los tiros de una ráfaga pierden precisión de a poco.\n-Dispersión del arma: las balas se desvían al azar dentro de un cono (por ejemplo, los perdigones de escopeta).\n-Altura de la cobertura: la cobertura tapa partes de la zona de impacto del objetivo, y a los objetivos pequeños puede taparles la línea de visión (por ejemplo, ardillas detrás de bolsas de arena).\n-Tamaño del cuerpo.\n-Postura: a los personajes derribados o agazapados cuesta más acertarles.\n\nPara ver el detalle, selecciona a un tirador y pasa el ratón sobre un objetivo. Las medidas que se muestran son la desviación máxima en celdas o grados y el tamaño de la zona de impacto del objetivo y de la cobertura en celdas.</helpText>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Stabilizing"]/label</xpath>
+    <value>
+      <!-- EN: Stabilizing injuries -->
+      <label>Estabilizar heridas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Shields"]/label</xpath>
+    <value>
+      <!-- EN: Shields -->
+      <label>Escudos</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ArmorSystem"]/label</xpath>
+    <value>
+      <!-- EN: Armor -->
+      <label>Armadura</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ArmorSystem"]/helpText</xpath>
+    <value>
+      <!-- EN: Blunt and sharp type weapons have armor penetration values which determine how much their damage is reduced by armor.\n\nAttacks that have less armor penetration than the armor value of a pawn are either deflected or fully mitigated, however armor values lower than the armor penetration will reduce damage based on the ratio of armor value to the attack&quot;s base armor penetration (e.g: if a pawn with an armor value of 8mm sharp armor is hit by a 10mm sharp penetration projectile, the armor will block 80% of the damage).\nBlocked sharp damage is always turned into blunt damage and is checked against the blunt armor rating. The amount of blunt damage depends on the attack&quot;s base blunt penetration, which is affected by blocked sharp damage and blocked sharp penetration.\nIn the case of a deflection, a sharp attack is converted into blunt (preventing bleeding and internal organ damage) and is checked against the blunt armor rating. The amount of blunt damage depends on the attack&quot;s base blunt penetration and the pre-deflection remaining sharp penetration.\nA full mitigation happens when a blunt or sharp attack deals no damage because all armor penetration values are less than their armor rating. A sharp attack has to firstly be deflected to be fully mitigated.\n\nEnvironmental damage such as fire/electricity has no penetration and is simply reduced by the % of armor against that type. -->
+      <helpText>Las armas de tipo contundente y cortante tienen valores de penetración de armadura que determinan cuánto reduce la armadura su daño.\n\nLos ataques con menos penetración de armadura que el valor de armadura de un personaje se desvían o se mitigan por completo. En cambio, si el valor de armadura es menor que la penetración, el daño se reduce según la proporción entre el valor de armadura y la penetración de armadura base del ataque (p. ej.: si a un personaje con 8 mm de armadura cortante le da un proyectil de 10 mm de penetración cortante, la armadura bloquea el 80 % del daño).\nEl daño cortante bloqueado siempre se convierte en daño contundente y se compara con la armadura contundente. Cuánto daño contundente hace depende de la penetración contundente base del ataque, que se ve afectada por el daño cortante y la penetración cortante bloqueados.\nSi hay desvío, el ataque cortante se convierte en contundente (sin sangrado ni daño a los órganos internos) y se compara con la armadura contundente. Cuánto daño contundente hace depende de la penetración contundente base del ataque y de la penetración cortante que le quedaba antes del desvío.\nLa mitigación completa ocurre cuando un ataque contundente o cortante no hace daño porque todas sus penetraciones de armadura son menores que la armadura correspondiente. Un ataque cortante primero tiene que desviarse para mitigarse por completo.\n\nEl daño del entorno, como el fuego o la electricidad, no tiene penetración: solo se reduce según el % de armadura contra ese tipo.</helpText>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_AutoLoader"]/label</xpath>
+    <value>
+      <!-- EN: Autloaders -->
+      <label>Cargadores automáticos</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_SuppressionReaction"]/label</xpath>
+    <value>
+      <!-- EN: Suppression -->
+      <label>Supresión</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Hunkering"]/label</xpath>
+    <value>
+      <!-- EN: Hunkering -->
+      <label>Agazaparse</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_WornBulk"]/label</xpath>
+    <value>
+      <!-- EN: Bulky clothing -->
+      <label>Ropa voluminosa</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Crouching"]/label</xpath>
+    <value>
+      <!-- EN: Crouching -->
+      <label>Agacharse</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_NightVision"]/label</xpath>
+    <value>
+      <!-- EN: Night vision -->
+      <label>Visión nocturna</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_MuzzleFlash"]/label</xpath>
+    <value>
+      <!-- EN: Muzzle flash -->
+      <label>Fogonazo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_TargettedModes"]/label</xpath>
+    <value>
+      <!-- EN: Targetting in ranged combat -->
+      <label>Apuntar en combate a distancia</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Bipods"]/label</xpath>
+    <value>
+      <!-- EN: Bipods -->
+      <label>Bípodes</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_TargettedModesMelee"]/label</xpath>
+    <value>
+      <!-- EN: Targetting in melee combat -->
+      <label>Apuntar en combate cuerpo a cuerpo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_GiveAmmo"]/label</xpath>
+    <value>
+      <!-- EN: Giving ammo -->
+      <label>Dar munición</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_InventoryWeightBulk"]/label</xpath>
+    <value>
+      <!-- EN: Mass and bulk -->
+      <label>Masa y volumen</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_Loadouts"]/label</xpath>
+    <value>
+      <!-- EN: Loadouts -->
+      <label>Equipamientos</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_AmmoCrafting"]/label</xpath>
+    <value>
+      <!-- EN: Crafting ammo -->
+      <label>Fabricar munición</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_AmmoCrafting"]/helpText</xpath>
+    <value>
+      <!-- EN: Ensuring your colonists are supplied with ammo is vital to surviving on a Rimworld. Simple wooden arrows can be obtained from the crafting but perform very poorly against opponents with advanced armor and clothing.\n\nSteel and plasteel arrows offer better penetration and can be made at the smithing bench once smithing is researched.\n\nResearch gunsmithing to unlock the loading bench, where you can craft ammo for most firearms. Artillery shells and grenades are made at the machining table.\n\nWhile most conventional ammo types can be made from simple raw materials, advanced ammo requires more exotic ingredients such as components, FSX or Prometheum. -->
+      <helpText>Tener a tus colonos abastecidos con munición es vital para sobrevivir en un mundoborde. Las flechas de madera simples se pueden fabricar en el lugar de artesanía, pero rinden muy mal contra rivales con armadura y ropa avanzadas.\n\nLas flechas de acero y de plastiacero penetran mejor y se pueden fabricar en la forja una vez investigada la forja.\n\nInvestiga armería para desbloquear la mesa de recarga, donde puedes fabricar munición para la mayoría de las armas de fuego. Los obuses de artillería y las granadas se fabrican en la mesa de maquinado.\n\nLa mayoría de los tipos de munición comunes se fabrican con materias primas simples, pero la munición avanzada necesita ingredientes más exóticos, como componentes, FSX o prometio.</helpText>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ObtainingFSX"]/label</xpath>
+    <value>
+      <!-- EN: FSX -->
+      <label>FSX</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_ObtainingPrometheum"]/label</xpath>
+    <value>
+      <!-- EN: Prometheum -->
+      <label>Prometio</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_CentipedeArmor"]/label</xpath>
+    <value>
+      <!-- EN: Warning, mechanoids! -->
+      <label>¡Cuidado, mecanoides!</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ConceptDef[defName="CE_CentipedeArmor"]/helpText</xpath>
+    <value>
+      <!-- EN: Warning: It is only a matter of time before mechanoids take notice of your arrival and start attacking. The larger models have heavy armor that is impervious to small-arms fire.\n\nFighting them requires powerful weapons such as heavy machine guns, molotov cocktails or explosives. You should keep a healthy stockpile of these weapons if you hope to survive for long. -->
+      <helpText>Advertencia: es solo cuestión de tiempo que los mecanoides noten tu llegada y empiecen a atacar. Los modelos más grandes tienen una armadura pesada que resiste el fuego de armas ligeras.\n\nPara combatirlos hacen falta armas potentes, como ametralladoras pesadas, cócteles molotov o explosivos. Si esperas sobrevivir mucho tiempo, conviene que tengas una buena reserva de estas armas.</helpText>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_ExoFrame"]/label</xpath>
+    <value>
+      <!-- EN: power exoframe -->
+      <label>exoesqueleto motorizado</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_ExoFrame"]/description</xpath>
+    <value>
+      <!-- EN: A powered exoskeleton with articulated joints, commonly used by urbworld factory workers to handle heavy equipment. It allows the wearer to carry exceptionally heavy loads and assists in movement. -->
+      <description>Un exoesqueleto motorizado con articulaciones, que suelen usar los obreros de fábrica de los mundourbanos para manejar equipo pesado. Permite cargar pesos excepcionalmente grandes y ayuda a moverse.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_Heavy"]/description</xpath>
+    <value>
+      <!-- EN: A high caliber machine gun turret with a mounted shield for extra durability. Its dumb AI brain can&quot;t be directly controlled, so beware of friendly fire. -->
+      <description>Una torreta de ametralladora de alto calibre con un escudo montado para resistir más. Su torpe cerebro de IA no se puede controlar directamente, así que cuidado con el fuego amigo.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_Medium"]/description</xpath>
+    <value>
+      <!-- EN: A machine gun turret firing full power rifle cartridges. Its dumb AI brain can&quot;t be directly controlled, so beware of friendly fire. -->
+      <description>Una torreta de ametralladora que dispara cartuchos de fusil de potencia completa. Su torpe cerebro de IA no se puede controlar directamente, así que cuidado con el fuego amigo.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_MechShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: mech shell -->
+      <label>obús mecanoide</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_MechShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: mech shell -->
+      <label>obús mecanoide</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: make mech shell x5 -->
+      <label>fabricar obús mecanoide x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/description</xpath>
+    <value>
+      <!-- EN: Craft 5 mech shells. -->
+      <description>Fabrica 5 obuses mecanoides.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_MechShell_Incendiary"]/jobString</xpath>
+    <value>
+      <!-- EN: Making mech shells. -->
+      <jobString>Fabricando obuses mecanoides.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="SightsEfficiency"]/description</xpath>
+    <value>
+      <!-- EN: How good the sights on this weapon are. Quality sights reduce range errors and improve target leading. This is multiplied against the aiming accuracy of the shooter to calculate the amount of range and lead error. -->
+      <description>Qué tan buena es la mira de esta arma. Una buena mira reduce los errores de distancia y mejora la anticipación del objetivo. Se multiplica por la precisión de puntería del tirador para calcular el error de distancia y de anticipación.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="SwayFactor"]/description</xpath>
+    <value>
+      <!-- EN: How difficult the gun is to keep steady.\n\nSway is counteracted by the aiming accuracy of the shooter. -->
+      <description>Qué tan difícil es mantener el arma firme.\n\nLa oscilación se contrarresta con la precisión de puntería del tirador.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="MeleeCritChance"]/description</xpath>
+    <value>
+      <!-- EN: Base chance to land a critical hit with a melee attack. On a critical hit, sharp attacks get double penetration, while blunt attacks stun the target. Critical hits will also always deal maximum damage.\nThe final chance depends on the opponent&apos;s critical skill and equal opponents will always have a 10% chance to crit. -->
+      <description>Probabilidad base de asestar un golpe crítico en un ataque cuerpo a cuerpo. En un crítico, los ataques cortantes tienen el doble de penetración y los contundentes aturden al objetivo. Los golpes críticos además siempre hacen el daño máximo.\nLa probabilidad final depende de la habilidad de crítico del rival: entre rivales iguales siempre hay un 10 % de probabilidad de crítico.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="MeleeParryChance"]/description</xpath>
+    <value>
+      <!-- EN: Base chance to parry a melee attack. When a parry is performed the equipped weapon or shield will take damage instead of the wielder. If the parrying pawn passes a critical chance check, they will automatically riposte their attacker.\nThe final chance depends on the opponent&apos;s parry skill and equal opponents will always have a 20% chance to parry.\n\nA pawn that is better skilled in parrying will be better at reducing damage taken by their weapon on parry. -->
+      <description>Probabilidad base de bloquear un ataque cuerpo a cuerpo. Al bloquear, el daño lo recibe el arma o el escudo equipado en lugar de quien lo lleva. Si el personaje que bloquea supera una tirada de crítico, contraataca automáticamente.\nLa probabilidad final depende de la habilidad de bloqueo del rival: entre rivales iguales siempre hay un 20 % de probabilidad de bloqueo.\n\nUn personaje más hábil para bloquear reduce mejor el daño que sufre su arma al bloquear.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StuffCategoryDef[defName="Steeled"]/label</xpath>
+    <value>
+      <!-- EN: hard metals -->
+      <label>metales duros</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StuffCategoryDef[defName="Steeled"]/noun</xpath>
+    <value>
+      <!-- EN: hard metals -->
+      <noun>metales duros</noun>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StuffCategoryDef[defName="SoftArmor"]/label</xpath>
+    <value>
+      <!-- EN: soft armory -->
+      <label>armaduras blandas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StuffCategoryDef[defName="SoftArmor"]/noun</xpath>
+    <value>
+      <!-- EN: soft armory -->
+      <noun>armaduras blandas</noun>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/HediffDef[defName="MuscleSpasms"]/description</xpath>
+    <value>
+      <!-- EN: Extremely painful muscle spasms caused by a high velocity blunt impact. -->
+      <description>Espasmos musculares muy dolorosos causados por un impacto contundente de alta velocidad.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_CannonBall"]/label</xpath>
+    <value>
+      <!-- EN: cannon balls -->
+      <label>balas de cañón</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_LaserChargePack_Mech"]/label</xpath>
+    <value>
+      <!-- EN: mechanoid charge pack -->
+      <label>paquete de carga mecanoide</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_HeavyCharged_Ion"]/label</xpath>
+    <value>
+      <!-- EN: charged heavy cartridge (Ion) -->
+      <label>cartucho pesado de carga (iónico)</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_HeavyCharged_AP"]/label</xpath>
+    <value>
+      <!-- EN: charged heavy cartridge (Conc.) -->
+      <label>cartucho pesado de carga (conc.)</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_HeavyCharged"]/label</xpath>
+    <value>
+      <!-- EN: charged heavy cartridge -->
+      <label>cartucho pesado de carga</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_ChargedHeavy"]/label</xpath>
+    <value>
+      <!-- EN: charged heavy -->
+      <label>carga pesada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoCategoryDef[defName="StoneArrow"]/label</xpath>
+    <value>
+      <!-- EN: wooden arrow -->
+      <label>flecha de madera</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoCategoryDef[defName="StoneArrow"]/labelShort</xpath>
+    <value>
+      <!-- EN: wooden -->
+      <labelShort>madera</labelShort>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoCategoryDef[defName="StoneArrow"]/description</xpath>
+    <value>
+      <!-- EN: A stick with a sharpened arrow head. Cuts exposed tissue fairly well but is ineffective against any kind of armor. -->
+      <description>Un palo con una punta de flecha afilada. Corta bastante bien el tejido expuesto, pero no sirve contra ningún tipo de armadura.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_Arrow_Flame"]/label</xpath>
+    <value>
+      <!-- EN: flame-tipped arrow -->
+      <label>flecha incendiaria</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_Arrow_Stone"]/label</xpath>
+    <value>
+      <!-- EN: wooden arrow -->
+      <label>flecha de madera</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Projectile_Arrow_Stone"]/label</xpath>
+    <value>
+      <!-- EN: wooden arrow -->
+      <label>flecha de madera</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Arrow_Stone"]/label</xpath>
+    <value>
+      <!-- EN: make wooden arrows x10 -->
+      <label>fabricar flechas de madera x10</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Arrow_Stone"]/description</xpath>
+    <value>
+      <!-- EN: Craft 10 wooden arrows. -->
+      <description>Fabrica 10 flechas de madera.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_Arrow_Stone"]/jobString</xpath>
+    <value>
+      <!-- EN: Making wooden arrows. -->
+      <jobString>Fabricando flechas de madera.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_Arrow_Steel"]/label</xpath>
+    <value>
+      <!-- EN: steel arrow -->
+      <label>flecha de acero</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_Arrow_Plasteel"]/label</xpath>
+    <value>
+      <!-- EN: plasteel arrow -->
+      <label>flecha de plastiacero</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_Arrow_Venom"]/label</xpath>
+    <value>
+      <!-- EN: venom-tipped arrow -->
+      <label>flecha envenenada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_AdvancedNightVision"]/label</xpath>
+    <value>
+      <!-- EN: night vision goggles -->
+      <label>gafas de visión nocturna</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_AdvancedNightVision"]/description</xpath>
+    <value>
+      <!-- EN: A set of advanced night vision goggles. Gives the wearer a detailed, panoramic vision of their environment even under pitch black conditions. -->
+      <description>Unas gafas de visión nocturna avanzadas. Le dan a quien las lleva una visión detallada y panorámica de su entorno, incluso en la oscuridad total.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_SimpleNightVision"]/description</xpath>
+    <value>
+      <!-- EN: A simple, monocular night vision device. Gives the wearer a noisy, limited vision of their environment. -->
+      <description>Un dispositivo de visión nocturna sencillo, de un solo ojo. Le da a quien lo lleva una visión limitada y con ruido de su entorno.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_TacVest"]/label</xpath>
+    <value>
+      <!-- EN: tactical vest -->
+      <label>chaleco táctico</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_Apparel_TacVest"]/description</xpath>
+    <value>
+      <!-- EN: A loadbearing vest with a number of pouches to store equipment.\n\nSpeeds up reloading and allows the wearer to carry more bulky items. -->
+      <description>Un chaleco de carga con varios bolsillos para guardar equipo.\n\nAcelera la recarga y permite llevar más objetos voluminosos.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_Flak"]/label</xpath>
+    <value>
+      <!-- EN: flak cannon -->
+      <label>cañón antiaéreo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="MinifiedTurret_Flak"]/label</xpath>
+    <value>
+      <!-- EN: flak cannon -->
+      <label>cañón antiaéreo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_FlakTurret"]/description</xpath>
+    <value>
+      <!-- EN: A flak cannon on a stationary emplacement. -->
+      <description>Un cañón antiaéreo en un emplazamiento fijo.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_DisposableRocketLauncher"]/label</xpath>
+    <value>
+      <!-- EN: disposable rocket launcher -->
+      <label>lanzacohetes desechable</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeDisposableRocketLauncher"]/label</xpath>
+    <value>
+      <!-- EN: make disposable rocket launcher x5 -->
+      <label>fabricar lanzacohetes desechable x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeDisposableRocketLauncher_x1"]/label</xpath>
+    <value>
+      <!-- EN: make disposable rocket launcher x1 -->
+      <label>fabricar lanzacohetes desechable x1</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="Ammo155mmHowitzerShells"]/label</xpath>
+    <value>
+      <!-- EN: artillery shells -->
+      <label>obuses de artillería</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_155mmHowitzerShell"]/label</xpath>
+    <value>
+      <!-- EN: artillery shells -->
+      <label>obuses de artillería</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_155mmHowitzerShell_directfire"]/label</xpath>
+    <value>
+      <!-- EN: artillery shells -->
+      <label>obuses de artillería</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_155mmHowitzerShell_HE"]/label</xpath>
+    <value>
+      <!-- EN: High explosive artillery shell -->
+      <label>obús de artillería explosivo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_155mmHowitzerShell_HE_HFuzed"]/label</xpath>
+    <value>
+      <!-- EN: Airburst artillery shell -->
+      <label>obús de artillería de detonación aérea</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_155mmHowitzerShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: Incendiary artillery shell -->
+      <label>obús de artillería incendiario</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_155mmHowitzerShell_EMP"]/label</xpath>
+    <value>
+      <!-- EN: EMP artillery shell -->
+      <label>obús de artillería PEM</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_155mmHowitzerShell_Smoke"]/label</xpath>
+    <value>
+      <!-- EN: Smoke artillery shell -->
+      <label>obús de artillería de humo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_HE"]/label</xpath>
+    <value>
+      <!-- EN: high explosive artillery shell -->
+      <label>obús de artillería explosivo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_HE_HFuzed"]/label</xpath>
+    <value>
+      <!-- EN: Airburst artillery shell -->
+      <label>obús de artillería de detonación aérea</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: Incendiary artillery shell -->
+      <label>obús de artillería incendiario</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_EMP"]/label</xpath>
+    <value>
+      <!-- EN: EMP artillery shell -->
+      <label>obús de artillería PEM</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_Smoke"]/label</xpath>
+    <value>
+      <!-- EN: smoke artillery shell -->
+      <label>obús de artillería de humo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_HE_directfire"]/label</xpath>
+    <value>
+      <!-- EN: high explosive artillery shell -->
+      <label>obús de artillería explosivo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_Incendiary_directfire"]/label</xpath>
+    <value>
+      <!-- EN: Incendiary artillery shell -->
+      <label>obús de artillería incendiario</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_EMP_directfire"]/label</xpath>
+    <value>
+      <!-- EN: EMP artillery shell -->
+      <label>obús de artillería PEM</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_155mmHowitzerShell_Smoke_directfire"]/label</xpath>
+    <value>
+      <!-- EN: Smoke artillery shell -->
+      <label>obús de artillería de humo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_HE"]/label</xpath>
+    <value>
+      <!-- EN: make high explosive artillery shell x1 -->
+      <label>fabricar obús de artillería explosivo x1</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_HE"]/description</xpath>
+    <value>
+      <!-- EN: Craft 1 high explosive artillery shell. -->
+      <description>Fabrica 1 obús de artillería explosivo.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_HE"]/jobString</xpath>
+    <value>
+      <!-- EN: Making high explosive artillery shells. -->
+      <jobString>Fabricando obuses de artillería explosivos.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_HE_HFuzed"]/label</xpath>
+    <value>
+      <!-- EN: make airburst artillery shell x1 -->
+      <label>fabricar obús de artillería de detonación aérea x1</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_HE_HFuzed"]/description</xpath>
+    <value>
+      <!-- EN: Craft 1 airburst artillery shell. -->
+      <description>Fabrica 1 obús de artillería de detonación aérea.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_HE_HFuzed"]/jobString</xpath>
+    <value>
+      <!-- EN: Making airburst artillery shells. -->
+      <jobString>Fabricando obuses de artillería de detonación aérea.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: make incendiary artillery shell x1 -->
+      <label>fabricar obús de artillería incendiario x1</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_Incendiary"]/description</xpath>
+    <value>
+      <!-- EN: Craft 1 incendiary artillery shell. -->
+      <description>Fabrica 1 obús de artillería incendiario.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_Incendiary"]/jobString</xpath>
+    <value>
+      <!-- EN: Making incendiary artillery shells. -->
+      <jobString>Fabricando obuses de artillería incendiarios.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_EMP"]/label</xpath>
+    <value>
+      <!-- EN: make EMP artillery shell x1 -->
+      <label>fabricar obús de artillería PEM x1</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_EMP"]/description</xpath>
+    <value>
+      <!-- EN: Craft 1 EMP artillery shell. -->
+      <description>Fabrica 1 obús de artillería PEM.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_EMP"]/jobString</xpath>
+    <value>
+      <!-- EN: Making EMP artillery shells. -->
+      <jobString>Fabricando obuses de artillería PEM.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_Smoke"]/label</xpath>
+    <value>
+      <!-- EN: make smoke artillery shell x1 -->
+      <label>fabricar obús de artillería de humo x1</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_Smoke"]/description</xpath>
+    <value>
+      <!-- EN: Craft 1 smoke artillery shell. -->
+      <description>Fabrica 1 obús de artillería de humo.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_155mmHowitzerShell_Smoke"]/jobString</xpath>
+    <value>
+      <!-- EN: Making smoke artillery shells. -->
+      <jobString>Fabricando obuses de artillería de humo.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_SlingBullet_Stone"]/label</xpath>
+    <value>
+      <!-- EN: stone sling bullet -->
+      <label>bala de honda de piedra</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_SlingBullet_Steel"]/label</xpath>
+    <value>
+      <!-- EN: steel sling bullet -->
+      <label>bala de honda de acero</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_MechCharged"]/label</xpath>
+    <value>
+      <!-- EN: mech charged -->
+      <label>carga mecanoide</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_CannonBall_Round"]/label</xpath>
+    <value>
+      <!-- EN: round cannon ball -->
+      <label>bala de cañón redonda</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_CannonBall_Bursting"]/label</xpath>
+    <value>
+      <!-- EN: bursting cannon ball -->
+      <label>bala de cañón explosiva</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_CannonBall_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: incendiary cannon ball -->
+      <label>bala de cañón incendiaria</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_CannonBall_Grape"]/label</xpath>
+    <value>
+      <!-- EN: grapeshot cannon ball -->
+      <label>bala de cañón de metralla</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Round"]/label</xpath>
+    <value>
+      <!-- EN: make round cannon balls x5 -->
+      <label>fabricar balas de cañón redondas x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Bursting"]/label</xpath>
+    <value>
+      <!-- EN: make bursting cannon balls x5 -->
+      <label>fabricar balas de cañón explosivas x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: make incendiary cannon balls x5 -->
+      <label>fabricar balas de cañón incendiarias x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeAmmo_CannonBall_Grape"]/label</xpath>
+    <value>
+      <!-- EN: make grapeshot cannon balls x5 -->
+      <label>fabricar balas de cañón de metralla x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ResearchProjectDef[defName="CE_AdvancedAmmo"]/description</xpath>
+    <value>
+      <!-- EN: Allows for the production of advanced ammunition for small arms and heavy mortar systems. -->
+      <description>Permite fabricar munición avanzada para armas pequeñas y sistemas de mortero pesado.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_GrenadeLauncher"]/label</xpath>
+    <value>
+      <!-- EN: grenade cannon -->
+      <label>cañón lanzagranadas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="CE_GrenadeLauncher"]/description</xpath>
+    <value>
+      <!-- EN: A simple break-action grenade cannon, capable of firing a variety of different projectiles. -->
+      <description>Un cañón lanzagranadas sencillo de apertura basculante, que puede disparar varios tipos de proyectiles.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Ammo_Mech_Charged"]/label</xpath>
+    <value>
+      <!-- EN: Mech charged cartridge -->
+      <label>cartucho de carga mecanoide</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="ToughnessRating"]/description</xpath>
+    <value>
+      <!-- EN: Mitigation effect on damage taken by a weapon when it is used to parry an attack.\n\nAgainst blunt attacks, this rating is multiplied by 1.5 and considered as the blunt armor rating, otherwise it&quot;s taken as it is as sharp armor rating. -->
+      <description>Mitiga el daño que recibe un arma cuando se usa para bloquear un ataque.\n\nContra ataques contundentes, este valor se multiplica por 1,5 y cuenta como armadura contundente; si no, se toma tal cual como armadura cortante.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="AverageSharpArmor"]/formatString</xpath>
+    <value>
+      <!-- EN: {0} mm sharp -->
+      <formatString>{0} mm cortante</formatString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="BodyPartSharpArmor"]/formatString</xpath>
+    <value>
+      <!-- EN: {0} mm sharp -->
+      <formatString>{0} mm cortante</formatString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/StatDef[defName="BodyPartBluntArmor"]/formatString</xpath>
+    <value>
+      <!-- EN: {0} mpa blunt -->
+      <formatString>{0} MPa contundente</formatString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ResearchProjectDef[defName="CE_HeavyTurret"]/label</xpath>
+    <value>
+      <!-- EN: combat turrets -->
+      <label>torretas de combate</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ResearchProjectDef[defName="CE_HeavyTurret"]/description</xpath>
+    <value>
+      <!-- EN: Learn to construct more specialized gun turrets. -->
+      <description>Aprende a construir torretas de armas más especializadas.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_KPV"]/label</xpath>
+    <value>
+      <!-- EN: mounted machine gun -->
+      <label>ametralladora montada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_KPV"]/description</xpath>
+    <value>
+      <!-- EN: A heavy machine gun mounted on a tripod. -->
+      <description>Una ametralladora pesada montada sobre un trípode.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_KPV"]/label</xpath>
+    <value>
+      <!-- EN: mounted heavy machine gun -->
+      <label>ametralladora pesada montada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_KPV"]/description</xpath>
+    <value>
+      <!-- EN: A heavy machine gun on a mounted emplacement. -->
+      <description>Una ametralladora pesada en un emplazamiento montado.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="MinifiedTurret_KPV"]/label</xpath>
+    <value>
+      <!-- EN: mounted heavy machine gun -->
+      <label>ametralladora pesada montada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_AGSThirty"]/label</xpath>
+    <value>
+      <!-- EN: mounted grenade launcher -->
+      <label>lanzagranadas montado</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Turret_AGSThirty"]/description</xpath>
+    <value>
+      <!-- EN: A grenade launcher mounted on a tripod. -->
+      <description>Un lanzagranadas montado sobre un trípode.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_AGSThirty"]/label</xpath>
+    <value>
+      <!-- EN: mounted grenade launcher -->
+      <label>lanzagranadas montado</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Gun_AGSThirty"]/description</xpath>
+    <value>
+      <!-- EN: A grenade launcher on a mounted emplacement. -->
+      <description>Un lanzagranadas en un emplazamiento montado.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="MinifiedTurret_AGSThirty"]/label</xpath>
+    <value>
+      <!-- EN: mounted grenade launcher -->
+      <label>lanzagranadas montado</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Shell_HighExplosive_HFuzed"]/label</xpath>
+    <value>
+      <!-- EN: airburst mortar shell -->
+      <label>obús de mortero de detonación aérea</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/CombatExtended.AmmoSetDef[defName="AmmoSet_81mmMortarShell"]/label</xpath>
+    <value>
+      <!-- EN: Mortar shell -->
+      <label>obús de mortero</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_HE"]/label</xpath>
+    <value>
+      <!-- EN: high explosive shell -->
+      <label>obús explosivo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: incendiary shell -->
+      <label>obús incendiario</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_EMP"]/label</xpath>
+    <value>
+      <!-- EN: EMP shell -->
+      <label>obús PEM</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_Firefoam"]/label</xpath>
+    <value>
+      <!-- EN: firefoam shell -->
+      <label>obús de espuma</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_Smoke"]/label</xpath>
+    <value>
+      <!-- EN: smoke shell -->
+      <label>obús de humo</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_Antigrain"]/label</xpath>
+    <value>
+      <!-- EN: antigrain shell -->
+      <label>obús antigrano</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingDef[defName="Bullet_81mmMortarShell_HE_HFuzed"]/label</xpath>
+    <value>
+      <!-- EN: airburst shell -->
+      <label>obús de detonación aérea</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_HighExplosive"]/label</xpath>
+    <value>
+      <!-- EN: make high explosive mortar shell 5x -->
+      <label>fabricar obús de mortero explosivo x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_HighExplosive"]/description</xpath>
+    <value>
+      <!-- EN: craft 5 high explosive mortar shells. -->
+      <description>Fabrica 5 obuses de mortero explosivos.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_HighExplosive"]/jobString</xpath>
+    <value>
+      <!-- EN: making high explosive mortar shells. -->
+      <jobString>Fabricando obuses de mortero explosivos.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_HighExplosive_HFuzed"]/label</xpath>
+    <value>
+      <!-- EN: make airburst mortar shell 5x -->
+      <label>fabricar obús de mortero de detonación aérea x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_HighExplosive_HFuzed"]/description</xpath>
+    <value>
+      <!-- EN: craft 5 airburst mortar shells. -->
+      <description>Fabrica 5 obuses de mortero de detonación aérea.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_HighExplosive_HFuzed"]/jobString</xpath>
+    <value>
+      <!-- EN: making airburst mortar shells. -->
+      <jobString>Fabricando obuses de mortero de detonación aérea.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Incendiary"]/label</xpath>
+    <value>
+      <!-- EN: make incendiary mortar shell 5x -->
+      <label>fabricar obús de mortero incendiario x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Incendiary"]/description</xpath>
+    <value>
+      <!-- EN: craft 5 incendiary mortar shells. -->
+      <description>Fabrica 5 obuses de mortero incendiarios.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Incendiary"]/jobString</xpath>
+    <value>
+      <!-- EN: making incendiary mortar shells. -->
+      <jobString>Fabricando obuses de mortero incendiarios.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_EMP"]/label</xpath>
+    <value>
+      <!-- EN: make EMP mortar shell 5x -->
+      <label>fabricar obús de mortero PEM x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_EMP"]/description</xpath>
+    <value>
+      <!-- EN: craft 5 EMP mortar shells. -->
+      <description>Fabrica 5 obuses de mortero PEM.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_EMP"]/jobString</xpath>
+    <value>
+      <!-- EN: making EMP mortar shells. -->
+      <jobString>Fabricando obuses de mortero PEM.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Firefoam"]/label</xpath>
+    <value>
+      <!-- EN: make firefoam mortar shell x5 -->
+      <label>fabricar obús de mortero de espuma x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Firefoam"]/description</xpath>
+    <value>
+      <!-- EN: craft 5 firefoam mortar shells. -->
+      <description>Fabrica 5 obuses de mortero de espuma.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Firefoam"]/jobString</xpath>
+    <value>
+      <!-- EN: making firefoam mortar shells. -->
+      <jobString>Fabricando obuses de mortero de espuma.</jobString>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Smoke"]/label</xpath>
+    <value>
+      <!-- EN: make smoke mortar shell x5 -->
+      <label>fabricar obús de mortero de humo x5</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Smoke"]/description</xpath>
+    <value>
+      <!-- EN: craft 5 smoke mortar shells. -->
+      <description>Fabrica 5 obuses de mortero de humo.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/RecipeDef[defName="MakeShell_Smoke"]/jobString</xpath>
+    <value>
+      <!-- EN: making smoke mortar shells. -->
+      <jobString>Fabricando obuses de mortero de humo.</jobString>
+    </value>
+  </Operation>
+</Patch>

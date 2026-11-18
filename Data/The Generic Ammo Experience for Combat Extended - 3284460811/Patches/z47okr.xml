@@ -613,6 +613,14 @@
         </li>
         <li Class="PatchOperationReplace">
           <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="Ammo_GenericImpactShells"]/description</xpath>
+          <value>
+            <!-- EN: A Large caliber, gryojet-stabilized projectile with an explosive charge. -->
+            <description>Un proyectil de gran calibre, estabilizado por girorreactor, con una carga explosiva.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
           <xpath>/Defs/ThingDef[defName="Ammo_GenericImpactShells"]/label</xpath>
           <value>
             <!-- EN: Impact shell -->
@@ -1089,6 +1097,14 @@
     <value>
       <!-- EN: missiles -->
       <label>misiles</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>/Defs/ThingCategoryDef[defName="SEX_StandardAmmo"]/label</xpath>
+    <value>
+      <!-- EN: industrial -->
+      <label>industrial</label>
     </value>
   </Operation>
 </Patch>
