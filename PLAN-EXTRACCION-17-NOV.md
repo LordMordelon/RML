@@ -170,8 +170,7 @@ generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
 **Ayudantes** (en `Traducciones RimWorld/ayudantes-extraccion-17-nov/`, se corren desde `RML/`): `partir.py`, `zip.py`,
 `aplica.sh`, `cm.sh <id> <título> [líneas]` (commit solo de esa carpeta), `fijar.py <carpeta> <tsv>` (reemplaza
 valores enteros por clave), `encambio.py <carpeta>` (inglés cambiado completo, también el de varias líneas, contra
-HEAD), `realinear.py`, `corr.py`, `dif4.py`, `fem.py`. Ojo: en la consola, `
-` dentro de un heredoc llega como salto
+HEAD), `realinear.py`, `corr.py`, `dif4.py`, `fem.py`. Ojo: en la consola, una barra invertida doble seguida de «n» dentro de un heredoc llega como salto
 real; los archivos con barras invertidas se escriben con Write.
 
 **Decisiones de Angel:** ninguna pendiente. Para mirar en el juego: «peón» en Atmosphere Overhaul (como su glosario);
