@@ -1,5 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!-- EN: Ability modifiers -->
+  <CWE_AbilityModifiers_Title>Modificadores de habilidad</CWE_AbilityModifiers_Title>
+  <!-- EN: Changes pending until the current cast ends -->
+  <CWE_AbilityModifiers_Pending>Cambios pendientes hasta que termine el lanzamiento actual</CWE_AbilityModifiers_Pending>
+  <!-- EN: Preview; this modifier does not grant the ability -->
+  <CWE_AbilityModifiers_Preview>Vista previa: este modificador no da la habilidad</CWE_AbilityModifiers_Preview>
+  <!-- EN: Effective configuration -->
+  <CWE_AbilityModifiers_Effective>Configuración efectiva</CWE_AbilityModifiers_Effective>
+  <!-- EN: Hediff -->
+  <CWE_AbilityModifiers_Hediff>Hediff</CWE_AbilityModifiers_Hediff>
+  <!-- EN: Power -->
+  <CWE_AbilityModifiers_Power>Potencia</CWE_AbilityModifiers_Power>
+  <!-- EN: Warmup -->
+  <CWE_AbilityModifiers_CastTimeTicks>Calentamiento</CWE_AbilityModifiers_CastTimeTicks>
+  <!-- EN: Cooldown -->
+  <CWE_AbilityModifiers_CooldownTicks>Enfriamiento</CWE_AbilityModifiers_CooldownTicks>
+  <!-- EN: Duration -->
+  <CWE_AbilityModifiers_Duration>Duración</CWE_AbilityModifiers_Duration>
+  <!-- EN: Duration (s) -->
+  <CWE_AbilityModifiers_DurationSeconds>Duración (s)</CWE_AbilityModifiers_DurationSeconds>
+  <!-- EN: Stun duration -->
+  <CWE_AbilityModifiers_StunTicks>Duración del aturdimiento</CWE_AbilityModifiers_StunTicks>
+  <!-- EN: Maximum charges -->
+  <CWE_AbilityModifiers_MaxCharges>Cargas máximas</CWE_AbilityModifiers_MaxCharges>
+  <!-- EN: maximum -->
+  <CWE_AbilityModifiers_Maximum>máximo</CWE_AbilityModifiers_Maximum>
   <!-- EN: Custom Weapons Expanded -->
   <CWE_UI_Category>Custom Weapons Expanded</CWE_UI_Category>
   <!-- EN: Enable enemy weapon modules -->
@@ -30,8 +56,6 @@
   <CWE_UI_DamageDefOverride_Label>Tipo de daño alternativo</CWE_UI_DamageDefOverride_Label>
   <!-- EN: Extra damage ({0}) -->
   <CWE_UI_ExtraDamage_Label>Daño adicional ({0})</CWE_UI_ExtraDamage_Label>
-  <!-- EN: {0} chance -->
-  <CWE_UI_ChanceValue>{0} de probabilidad</CWE_UI_ChanceValue>
   <!-- EN: Max charge -->
   <CWE_UI_MaxCharge_Label>Carga máxima</CWE_UI_MaxCharge_Label>
   <!-- EN: Charge interval -->
@@ -40,14 +64,28 @@
   <CWE_UI_ResetTime_Label>Tiempo de reinicio</CWE_UI_ResetTime_Label>
   <!-- EN: Correction factor -->
   <CWE_UI_CorrectionFactor_Label>Factor de corrección</CWE_UI_CorrectionFactor_Label>
+  <!-- EN: Angle -->
+  <CWE_UI_Angle_Label>Ángulo</CWE_UI_Angle_Label>
+  <!-- EN: Explosion radius -->
+  <CWE_UI_ExplosionRadius_Label>Radio de explosión</CWE_UI_ExplosionRadius_Label>
   <!-- EN: Cost to reload ({0} {1}) -->
   <CWE_UI_CostReload_Label>Coste de recarga ({0} {1})</CWE_UI_CostReload_Label>
   <!-- EN: Ability stats:  -->
   <CWE_UI_Ability_Tip>Estadísticas de la habilidad: </CWE_UI_Ability_Tip>
   <!-- EN: Underbarrel stats:  -->
   <CWE_UI_Underbarrel_Tip>Estadísticas del módulo bajo el cañón: </CWE_UI_Underbarrel_Tip>
+  <!-- EN: Uses the main weapon magazine -->
+  <CWE_UI_SharedMagazine>Usa el cargador del arma principal</CWE_UI_SharedMagazine>
+  <!-- EN: Ammo consumed per shot: {0} -->
+  <CWE_UI_AmmoPerShot>Munición gastada por disparo: {0}</CWE_UI_AmmoPerShot>
   <!-- EN: Caliber from {0}:  -->
   <CWE_UI_Caliber_Desc>Calibre de {0}: </CWE_UI_Caliber_Desc>
+  <!-- EN: Selected ammo: {0} -->
+  <CWE_UI_AmmoTooltip_SelectedAmmo>Munición elegida: {0}</CWE_UI_AmmoTooltip_SelectedAmmo>
+  <!-- EN: Projectile: {0} -->
+  <CWE_UI_AmmoTooltip_Projectile>Proyectil: {0}</CWE_UI_AmmoTooltip_Projectile>
+  <!-- EN: Final pellets per shot: {0} -->
+  <CWE_UI_FinalPelletsPerShot>Perdigones finales por disparo: {0}</CWE_UI_FinalPelletsPerShot>
   <!-- EN: Reset to defaults -->
   <CWE_UI_Reset_Button>Restablecer los valores predeterminados</CWE_UI_Reset_Button>
   <!-- EN: Weapon styles -->
@@ -80,6 +118,10 @@
   <CWE_UI_TechDelta_Label>Máx. de niveles tecnológicos por encima de la facción: {0}</CWE_UI_TechDelta_Label>
   <!-- EN: Compatible modules for {0} -->
   <CWE_UI_Compat_Subtitle>Módulos compatibles con {0}</CWE_UI_Compat_Subtitle>
+  <!-- EN: Click to remove all {0} copies of this module in this group. Parts: {1}. -->
+  <CWE_UI_Compat_RemoveGroup>Haz clic para quitar las {0} copias de este módulo en este grupo. Partes: {1}.</CWE_UI_Compat_RemoveGroup>
+  <!-- EN: Preview destination: {0} [{1}]. -->
+  <CWE_UI_Compat_InstallPart>Vista previa del destino: {0} [{1}].</CWE_UI_Compat_InstallPart>
   <!-- EN: Search modules… -->
   <CWE_UI_Search_Placeholder>Buscar módulos…</CWE_UI_Search_Placeholder>
   <!-- EN: Search by:\n• Module name (for example: extended barrel)\n• Weapon part or slot (for example: barrel, grip or magazine)\n• Effect or stat name (for example: range, accuracy or recoil)\n• Stat value (for example: 15)\n\nPartial words are accepted. Enter multiple words to require every term to match, even when they occur in different fields. Capitalization, accents and punctuation are ignored. -->
@@ -156,12 +198,12 @@
   <CWE_UI_HeatResetTime_Label>Tiempo de reinicio térmico</CWE_UI_HeatResetTime_Label>
   <!-- EN: Extra attributes -->
   <CWE_Extras_Header>Atributos adicionales</CWE_Extras_Header>
-  <!-- EN: Source: {0} -->
-  <CWE_Extras_Sources>Origen: {0}</CWE_Extras_Sources>
   <!-- EN: Ability -->
   <CWE_Extras_Ability>Habilidad</CWE_Extras_Ability>
   <!-- EN: Underbarrel -->
   <CWE_Extras_Underbarrel>Bajo el cañón</CWE_Extras_Underbarrel>
+  <!-- EN: Melee tools -->
+  <CWE_Extras_MeleeTool>Herramientas cuerpo a cuerpo</CWE_Extras_MeleeTool>
   <!-- EN: - Impassable -->
   <CWE_Extras_Impassable>- Infranqueable</CWE_Extras_Impassable>
   <!-- EN: - Passable -->
@@ -169,9 +211,9 @@
   <!-- EN: Burst damage = damage × shots × projectile multiplier
 {0} × {1} × {2} = {3} -->
   <CWE_DPS_BurstDamage>Daño de ráfaga = daño × disparos × multiplicador de proyectiles\n{0} × {1} × {2} = {3}</CWE_DPS_BurstDamage>
-  <!-- EN: Burst duration = interval (ticks) × (shots − 1) / 60
-{0} × ({1} − 1) / 60 = {2} s -->
-  <CWE_DPS_BurstTime>Duración de la ráfaga = intervalo (ticks) × (disparos − 1) / 60\n{0} × ({1} − 1) / 60 = {2} s</CWE_DPS_BurstTime>
+  <!-- EN: Burst duration = interval × (shots − 1)
+{0} s × ({1} − 1) = {2} s -->
+  <CWE_DPS_BurstTime>Duración de la ráfaga = intervalo × (disparos − 1)\n{0} s × ({1} − 1) = {2} s</CWE_DPS_BurstTime>
   <!-- EN: Cycle = warmup + base weapon cooldown + burst duration
 {0} + {1} + {2} = {3} s -->
   <CWE_DPS_Cycle>Ciclo = preparación + enfriamiento base del arma + duración de la ráfaga\n{0} + {1} + {2} = {3} s</CWE_DPS_Cycle>
@@ -183,8 +225,6 @@
   <CWE_DPS_Note>No incluye el tiempo de recarga del cargador ni la probabilidad de acierto.</CWE_DPS_Note>
   <!-- EN: Module: {0} -->
   <CWE_NiceBillTab_ModuleStatLabel>Módulo: {0}</CWE_NiceBillTab_ModuleStatLabel>
-  <!-- EN: Ability: {0} -->
-  <CWE_NiceBillTab_AbilityStatLabel>Habilidad: {0}</CWE_NiceBillTab_AbilityStatLabel>
   <!-- EN: Underbarrel: {0} -->
   <CWE_NiceBillTab_UnderbarrelStatLabel>Bajo el cañón: {0}</CWE_NiceBillTab_UnderbarrelStatLabel>
   <!-- EN: {0} applies this modifier after it is installed on a weapon. Conditional effects may vary depending on the target weapon. -->
@@ -229,8 +269,6 @@
   <CWE_CeleTech_Complete>Se terminó de modificar los módulos de {0}.</CWE_CeleTech_Complete>
   <!-- EN: Use a CeleTech bench to modify {0}. -->
   <CWE_CeleTech_UseBench>Usa una mesa de CeleTech para modificar {0}.</CWE_CeleTech_UseBench>
-  <!-- EN: General -->
-  <CWE_UI_Tab_General>General</CWE_UI_Tab_General>
   <!-- EN: CeleTech -->
   <CWE_UI_Tab_CeleTech>CeleTech</CWE_UI_Tab_CeleTech>
   <!-- EN: Choose which compatible weapons pawns can modify and which weapons the CeleTech bench accepts. -->
@@ -247,8 +285,344 @@
   <CWE_UI_CeleTech_BenchMode_Label>Armas que acepta la mesa de CeleTech</CWE_UI_CeleTech_BenchMode_Label>
   <!-- EN: Controls which compatible weapons can be selected at CeleTech benches. -->
   <CWE_UI_CeleTech_BenchMode_Desc>Controla qué armas compatibles se pueden elegir en las mesas de CeleTech.</CWE_UI_CeleTech_BenchMode_Desc>
-  <!-- EN: All compatible weapons -->
-  <CWE_UI_CeleTech_Bench_All>Todas las armas compatibles</CWE_UI_CeleTech_Bench_All>
   <!-- EN: CeleTech weapons only -->
   <CWE_UI_CeleTech_Bench_CeleTechOnly>Solo armas de CeleTech</CWE_UI_CeleTech_Bench_CeleTechOnly>
+  <!-- EN: Adds melee tool: {0} -->
+  <CWE_Tools_Add>Agrega herramienta cuerpo a cuerpo: {0}</CWE_Tools_Add>
+  <!-- EN: Capacities: {0} -->
+  <CWE_Tools_Capacities>Capacidades: {0}</CWE_Tools_Capacities>
+  <!-- EN: {0} sharp / {1} blunt -->
+  <CWE_Tools_CE_Penetration>{0} cortante / {1} contundente</CWE_Tools_CE_Penetration>
+  <!-- EN: Automatic -->
+  <CWE_Tools_AutoPenetration>Automático</CWE_Tools_AutoPenetration>
+  <!-- EN: - Severity: {0} -->
+  <CWE_Event_HediffSeverity>- Gravedad: {0}</CWE_Event_HediffSeverity>
+  <!-- EN: - Repeated applications add {0} severity -->
+  <CWE_Event_HediffReapplyStack>- Las aplicaciones repetidas suman {0} de gravedad</CWE_Event_HediffReapplyStack>
+  <!-- EN: - Repeated applications refresh the duration -->
+  <CWE_Event_HediffReapplyRefresh>- Las aplicaciones repetidas renuevan la duración</CWE_Event_HediffReapplyRefresh>
+  <!-- EN: hit -->
+  <CWE_Event_OnHit>impacto</CWE_Event_OnHit>
+  <!-- EN: damage resolved -->
+  <CWE_Event_OnDamageResolved>daño resuelto</CWE_Event_OnDamageResolved>
+  <!-- EN: damage taken -->
+  <CWE_Event_OnDamageTaken>daño recibido</CWE_Event_OnDamageTaken>
+  <!-- EN: damage taken by wielder -->
+  <CWE_Event_OnDamageTakenDefense>daño recibido por el portador</CWE_Event_OnDamageTakenDefense>
+  <!-- EN: equip -->
+  <CWE_Event_OnEquip>equipar</CWE_Event_OnEquip>
+  <!-- EN: unequip -->
+  <CWE_Event_OnUnequip>desequipar</CWE_Event_OnUnequip>
+  <!-- EN: shot -->
+  <CWE_Event_OnShot>disparo</CWE_Event_OnShot>
+  <!-- EN: miss -->
+  <CWE_Event_OnMiss>fallo</CWE_Event_OnMiss>
+  <!-- EN: kill -->
+  <CWE_Event_OnKill>muerte causada</CWE_Event_OnKill>
+  <!-- EN: pawn downed -->
+  <CWE_Event_OnPawnDowned>personaje derribado</CWE_Event_OnPawnDowned>
+  <!-- EN: melee hit -->
+  <CWE_Event_OnMeleeHit>impacto cuerpo a cuerpo</CWE_Event_OnMeleeHit>
+  <!-- EN: reload -->
+  <CWE_Event_OnReload>recarga</CWE_Event_OnReload>
+  <!-- EN: psycast -->
+  <CWE_Event_OnPsycast>psicoemisión</CWE_Event_OnPsycast>
+  <!-- EN: projectile created -->
+  <CWE_Event_OnProjectileCreated>proyectil creado</CWE_Event_OnProjectileCreated>
+  <!-- EN: projectile intercepted -->
+  <CWE_Event_OnProjectileIntercepted>proyectil interceptado</CWE_Event_OnProjectileIntercepted>
+  <!-- EN: Ability: {0} -->
+  <CWE_Event_SourceAbilityFilter>Habilidad: {0}</CWE_Event_SourceAbilityFilter>
+  <!-- EN: pawn death -->
+  <CWE_Event_OnPawnDeath>muerte de un personaje</CWE_Event_OnPawnDeath>
+  <!-- EN: ability used -->
+  <CWE_Event_OnAbilityUsed>habilidad usada</CWE_Event_OnAbilityUsed>
+  <!-- EN: meditation -->
+  <CWE_Event_OnMeditation>meditación</CWE_Event_OnMeditation>
+  <!-- EN: meditation tick -->
+  <CWE_Event_OnMeditationTick>tick de meditación</CWE_Event_OnMeditationTick>
+  <!-- EN: meditation finished -->
+  <CWE_Event_OnMeditationFinished>meditación terminada</CWE_Event_OnMeditationFinished>
+  <!-- EN: deathrest started -->
+  <CWE_Event_OnDeathrestStart>mortisueño iniciado</CWE_Event_OnDeathrestStart>
+  <!-- EN: deathrest ended -->
+  <CWE_Event_OnDeathrestEnd>mortisueño terminado</CWE_Event_OnDeathrestEnd>
+  <!-- EN: tick -->
+  <CWE_Event_OnTick>tick</CWE_Event_OnTick>
+  <!-- EN: interval -->
+  <CWE_Event_OnInterval>intervalo</CWE_Event_OnInterval>
+  <!-- EN: day passed -->
+  <CWE_Event_OnDayPassed>día transcurrido</CWE_Event_OnDayPassed>
+  <!-- EN: module installed -->
+  <CWE_Event_OnModuleInstalled>módulo instalado</CWE_Event_OnModuleInstalled>
+  <!-- EN: module removed -->
+  <CWE_Event_OnModuleRemoved>módulo quitado</CWE_Event_OnModuleRemoved>
+  <!-- EN: Only marks created by this module instance are removed. -->
+  <CWE_Event_RemoveOwnHediff>Solo se quitan las marcas que creó esta instancia del módulo.</CWE_Event_RemoveOwnHediff>
+  <!-- EN: weapon owner -->
+  <CWE_Event_Owner>dueño del arma</CWE_Event_Owner>
+  <!-- EN: - Body part: whole body -->
+  <CWE_Event_HediffWholeBody>- Parte del cuerpo: todo el cuerpo</CWE_Event_HediffWholeBody>
+  <!-- EN: ignores armor -->
+  <CWE_Event_IgnoreArmor>ignora la armadura</CWE_Event_IgnoreArmor>
+  <!-- EN: - Uses normal ability costs and cooldown -->
+  <CWE_Event_AbilityNormal>- Usa los costos y el enfriamiento normales de la habilidad</CWE_Event_AbilityNormal>
+  <!-- EN: - Requires available resources; skips supported costs and cooldown -->
+  <CWE_Event_AbilityFree>- Requiere recursos disponibles; se salta los costos y el enfriamiento admitidos</CWE_Event_AbilityFree>
+  <!-- EN: - Can use an ability the wielder did not previously have -->
+  <CWE_Event_AbilityUnowned>- Puede usar una habilidad que el portador no tenía antes</CWE_Event_AbilityUnowned>
+  <!-- EN: - Uses ability warmup ({0} s); casting can be interrupted -->
+  <CWE_Event_AbilityWarmup>- Usa el calentamiento de la habilidad ({0} s); el lanzamiento se puede interrumpir</CWE_Event_AbilityWarmup>
+  <!-- EN: {0} ≥ {1} for {2} -->
+  <CWE_Event_Condition_MinResource>{0} ≥ {1} para {2}</CWE_Event_Condition_MinResource>
+  <!-- EN: {0} ≤ {1} for {2} -->
+  <CWE_Event_Condition_MaxResource>{0} ≤ {1} para {2}</CWE_Event_Condition_MaxResource>
+  <!-- EN: - Resistance: {0} -->
+  <CWE_Event_Resistance>- Resistencia: {0}</CWE_Event_Resistance>
+  <!-- EN: - Resistance: inline rule -->
+  <CWE_Event_ResistanceInline>- Resistencia: regla en línea</CWE_Event_ResistanceInline>
+  <!-- EN: - Requires: {0} -->
+  <CWE_Event_Condition>- Requiere: {0}</CWE_Event_Condition>
+  <!-- EN: attacker -->
+  <CWE_Event_Condition_Attacker>atacante</CWE_Event_Condition_Attacker>
+  <!-- EN: {0} is humanlike -->
+  <CWE_Event_Condition_Humanlike>{0} es humanoide</CWE_Event_Condition_Humanlike>
+  <!-- EN: {0} is downed -->
+  <CWE_Event_Condition_Downed>{0} está derribado</CWE_Event_Condition_Downed>
+  <!-- EN: {0} has {1} -->
+  <CWE_Event_Condition_Hediff>{0} tiene {1}</CWE_Event_Condition_Hediff>
+  <!-- EN: {0} is {1} -->
+  <CWE_Event_Condition_PawnDef>{0} es {1}</CWE_Event_Condition_PawnDef>
+  <!-- EN: weapon has tag {0} -->
+  <CWE_Event_Condition_WeaponTag>el arma tiene la etiqueta {0}</CWE_Event_Condition_WeaponTag>
+  <!-- EN: damage dealt ≥ {0} -->
+  <CWE_Event_Condition_MinDamage>daño causado ≥ {0}</CWE_Event_Condition_MinDamage>
+  <!-- EN: damage dealt ≤ {0} -->
+  <CWE_Event_Condition_MaxDamage>daño causado ≤ {0}</CWE_Event_Condition_MaxDamage>
+  <!-- EN: hit was deflected -->
+  <CWE_Event_Condition_Deflected>el impacto fue desviado</CWE_Event_Condition_Deflected>
+  <!-- EN: Cannot remove or replace permanent module {0} in slot {1}. -->
+  <CWE_ModulePolicy_Permanent>No se puede quitar ni reemplazar el módulo permanente {0} de la ranura {1}.</CWE_ModulePolicy_Permanent>
+  <!-- EN: Clear is unavailable while a permanent module is installed. -->
+  <CWE_ModulePolicy_ClearBlocked>No se puede vaciar mientras haya un módulo permanente instalado.</CWE_ModulePolicy_ClearBlocked>
+  <!-- EN: This weapon cannot accept weapon modules. -->
+  <CWE_ModulePolicy_NoDynamicTraits>Esta arma no acepta módulos de arma.</CWE_ModulePolicy_NoDynamicTraits>
+  <!-- EN: The proposed module set has incompatible slots or dependencies. -->
+  <CWE_ModulePolicy_Incompatible>El conjunto de módulos propuesto tiene ranuras o dependencias incompatibles.</CWE_ModulePolicy_Incompatible>
+  <!-- EN: Trait {0} is not configured for its proposed slot. -->
+  <CWE_ModulePolicy_InvalidSlot>El rasgo {0} no está configurado para la ranura propuesta.</CWE_ModulePolicy_InvalidSlot>
+  <!-- EN: Only one copy of module {0} can be installed on this weapon. -->
+  <CWE_ModulePolicy_DuplicateModule>Solo se puede instalar una copia del módulo {0} en esta arma.</CWE_ModulePolicy_DuplicateModule>
+  <!-- EN: Module {0} is incompatible with the final weapon configuration. -->
+  <CWE_ModulePolicy_IncompatibleModule>El módulo {0} es incompatible con la configuración final del arma.</CWE_ModulePolicy_IncompatibleModule>
+  <!-- EN: The transformation would remove or invalidate a permanent module. -->
+  <CWE_ModulePolicy_TransformBlocked>La transformación quitaría o invalidaría un módulo permanente.</CWE_ModulePolicy_TransformBlocked>
+  <!-- EN: The selected module is no longer available. No changes were applied. -->
+  <CWE_ModulePolicy_ModuleUnavailable>El módulo elegido ya no está disponible. No se aplicó ningún cambio.</CWE_ModulePolicy_ModuleUnavailable>
+  <!-- EN: Cannot remove or replace bound module {0} in slot {1} while its weapon is bonded. -->
+  <CWE_ModulePolicy_BoundModule>No se puede quitar ni reemplazar el módulo vinculado {0} de la ranura {1} mientras su arma esté vinculada.</CWE_ModulePolicy_BoundModule>
+  <!-- EN: A weapon cannot have Bladelink and Biocode module providers active at the same time. -->
+  <CWE_ModulePolicy_BondModeConflict>Un arma no puede tener activos a la vez proveedores de módulos de vínculo de hoja y de biocodificación.</CWE_ModulePolicy_BondModeConflict>
+  <!-- EN: Cannot change the native bond mode while the weapon is bonded. -->
+  <CWE_ModulePolicy_BoundModeChange>No se puede cambiar el modo de vínculo propio mientras el arma esté vinculada.</CWE_ModulePolicy_BoundModeChange>
+  <!-- EN: This weapon&apos;s native bond component does not support the module&apos;s bond mode. -->
+  <CWE_ModulePolicy_BondModeUnsupported>El componente de vínculo propio de esta arma no admite el modo de vínculo del módulo.</CWE_ModulePolicy_BondModeUnsupported>
+  <!-- EN: Rolled attributes -->
+  <CWE_ModuleRoll_Results>Atributos obtenidos</CWE_ModuleRoll_Results>
+  <!-- EN: Ability source -->
+  <CWE_AbilityModifiers_Origin>Origen de la habilidad</CWE_AbilityModifiers_Origin>
+  <!-- EN: Same module -->
+  <CWE_AbilityModifiers_SameModule>Mismo módulo</CWE_AbilityModifiers_SameModule>
+  <!-- EN: Other module -->
+  <CWE_AbilityModifiers_OtherModule>Otro módulo</CWE_AbilityModifiers_OtherModule>
+  <!-- EN: On accepted ability use -->
+  <CWE_Event_OnAbilityValidated>Al aceptar el uso de la habilidad</CWE_Event_OnAbilityValidated>
+  <!-- EN: On ability cast started -->
+  <CWE_Event_OnAbilityCastStarted>Al empezar el lanzamiento de la habilidad</CWE_Event_OnAbilityCastStarted>
+  <!-- EN: On ability effect applied -->
+  <CWE_Event_OnAbilityImpact>Al aplicar el efecto de la habilidad</CWE_Event_OnAbilityImpact>
+  <!-- EN: On ability finished -->
+  <CWE_Event_OnAbilityFinished>Al terminar la habilidad</CWE_Event_OnAbilityFinished>
+  <!-- EN: On ability cancelled -->
+  <CWE_Event_OnAbilityCancelled>Al cancelar la habilidad</CWE_Event_OnAbilityCancelled>
+  <!-- EN: Assimilate installed module... -->
+  <CWE_Assimilation_Button>Asimilar módulo instalado...</CWE_Assimilation_Button>
+  <!-- EN: Assimilation -->
+  <CWE_Assimilation_Label>Asimilación</CWE_Assimilation_Label>
+  <!-- EN: Select features from {0} -->
+  <CWE_Assimilation_SelectTitle>Elegir rasgos de {0}</CWE_Assimilation_SelectTitle>
+  <!-- EN: {0}: {1} -->
+  <CWE_Assimilation_SourceOption>{0}: {1}</CWE_Assimilation_SourceOption>
+  <!-- EN: {0} (cost {1}) -->
+  <CWE_Assimilation_FeatureOption>{0} (costo {1})</CWE_Assimilation_FeatureOption>
+  <!-- EN: Assimilated {1} from {0} (level {2}): {3} -->
+  <CWE_Assimilation_Record>Asimilado {1} de {0} (nivel {2}): {3}</CWE_Assimilation_Record>
+  <!-- EN: Release assimilation -->
+  <CWE_Assimilation_Release>Liberar asimilación</CWE_Assimilation_Release>
+  <!-- EN: Assimilation capacity: {0}/{1}; level {2} -->
+  <CWE_Assimilation_Capacity>Capacidad de asimilación: {0}/{1}; nivel {2}</CWE_Assimilation_Capacity>
+  <!-- EN: Reserved slots: {0} -->
+  <CWE_Assimilation_Reservations>Ranuras reservadas: {0}</CWE_Assimilation_Reservations>
+  <!-- EN: Capacity {0}; level {1}; sources {2}; fixed reservations: {3} -->
+  <CWE_Assimilation_ModuleSummary>Capacidad {0}; nivel {1}; orígenes {2}; reservas fijas: {3}</CWE_Assimilation_ModuleSummary>
+  <!-- EN: Assimilated {0}. -->
+  <CWE_Assimilation_Completed>Asimilado: {0}.</CWE_Assimilation_Completed>
+  <!-- EN: Assimilation released; its former source module is not recovered. -->
+  <CWE_Assimilation_Released>Se liberó la asimilación; el módulo de origen anterior no se recupera.</CWE_Assimilation_Released>
+  <!-- EN: The assimilator or source module is no longer installed. -->
+  <CWE_Assimilation_MissingSource>El asimilador o el módulo de origen ya no está instalado.</CWE_Assimilation_MissingSource>
+  <!-- EN: This module does not support that assimilation operation. -->
+  <CWE_Assimilation_Unavailable>Este módulo no admite esa operación de asimilación.</CWE_Assimilation_Unavailable>
+  <!-- EN: This permanent module does not authorize the selected assimilator. -->
+  <CWE_Assimilation_Permanent>Este módulo permanente no autoriza el asimilador elegido.</CWE_Assimilation_Permanent>
+  <!-- EN: This permanent module does not authorize this transformation. -->
+  <CWE_Transformation_PermanentNotAuthorized>Este módulo permanente no autoriza esta transformación.</CWE_Transformation_PermanentNotAuthorized>
+  <!-- EN: Wait for the current attack or reserved resource operation to finish. -->
+  <CWE_Assimilation_Busy>Espera a que termine el ataque actual o la operación con recursos reservados.</CWE_Assimilation_Busy>
+  <!-- EN: The assimilator requires persistent instance state. -->
+  <CWE_Assimilation_NeedsState>El asimilador necesita un estado de instancia persistente.</CWE_Assimilation_NeedsState>
+  <!-- EN: This assimilator has reached its source limit. -->
+  <CWE_Assimilation_SourceLimit>Este asimilador llegó a su límite de orígenes.</CWE_Assimilation_SourceLimit>
+  <!-- EN: The selected features exceed the assimilation limits or are not eligible. -->
+  <CWE_Assimilation_InvalidSelection>Los rasgos elegidos superan los límites de asimilación o no cumplen los requisitos.</CWE_Assimilation_InvalidSelection>
+  <!-- EN: A module containing physical items cannot be assimilated. -->
+  <CWE_Assimilation_HasContents>No se puede asimilar un módulo que contiene objetos físicos.</CWE_Assimilation_HasContents>
+  <!-- EN: The final configuration was rejected; the original module was retained. -->
+  <CWE_Assimilation_Rejected>Se rechazó la configuración final; se conservó el módulo original.</CWE_Assimilation_Rejected>
+  <!-- EN: The target form cannot preserve the current assimilations. -->
+  <CWE_Assimilation_TransformIncompatible>La forma de destino no puede conservar las asimilaciones actuales.</CWE_Assimilation_TransformIncompatible>
+  <!-- EN: Slot {0} cannot reserve itself. -->
+  <CWE_Assimilation_InvalidReservation>La ranura {0} no se puede reservar a sí misma.</CWE_Assimilation_InvalidReservation>
+  <!-- EN: Reserved slot {0} must be empty. -->
+  <CWE_Assimilation_OccupiedReservation>La ranura reservada {0} tiene que estar vacía.</CWE_Assimilation_OccupiedReservation>
+  <!-- EN: Slot {0} is already reserved by another module. -->
+  <CWE_Assimilation_ReservationConflict>La ranura {0} ya la reservó otro módulo.</CWE_Assimilation_ReservationConflict>
+  <!-- EN: Module ritual inputs -->
+  <CWE_Ritual_Inputs>Entradas del ritual de módulos</CWE_Ritual_Inputs>
+  <!-- EN: Assign a participant to role {0} before selecting module ritual inputs. -->
+  <CWE_Ritual_SelectActor>Asigna un participante al rol {0} antes de elegir las entradas del ritual de módulos.</CWE_Ritual_SelectActor>
+  <!-- EN: Select ritual input: {0}. -->
+  <CWE_Ritual_MissingInput>Elige la entrada del ritual: {0}.</CWE_Ritual_MissingInput>
+  <!-- EN: Another module ritual is already using one of these inputs. -->
+  <CWE_Ritual_Reserved>Otro ritual de módulos ya está usando una de estas entradas.</CWE_Ritual_Reserved>
+  <!-- EN: Module ritual result: {0}. -->
+  <CWE_Ritual_Result>Resultado del ritual de módulos: {0}.</CWE_Ritual_Result>
+  <!-- EN: The module ritual result could not be applied: {0} -->
+  <CWE_Ritual_ResultFailed>No se pudo aplicar el resultado del ritual de módulos: {0}</CWE_Ritual_ResultFailed>
+  <!-- EN: No module change -->
+  <CWE_Ritual_NoChange>Ningún cambio de módulo</CWE_Ritual_NoChange>
+  <!-- EN: Clear -->
+  <CWE_Presentation_Clear>Quitar</CWE_Presentation_Clear>
+  <!-- EN: Set to {0} -->
+  <CWE_Presentation_SetValue>Fijar en {0}</CWE_Presentation_SetValue>
+  <!-- EN: Set {0}: {1} -->
+  <CWE_Presentation_SetProperty>Fijar {0}: {1}</CWE_Presentation_SetProperty>
+  <!-- EN: {0} chance -->
+  <CWE_Presentation_Chance>{0} de probabilidad</CWE_Presentation_Chance>
+  <!-- EN: Conditions -->
+  <CWE_Presentation_Conditions>Condiciones</CWE_Presentation_Conditions>
+  <!-- EN: Effects -->
+  <CWE_Presentation_Effects>Efectos</CWE_Presentation_Effects>
+  <!-- EN: Delay: {0} -->
+  <CWE_Presentation_Delay>Retraso: {0}</CWE_Presentation_Delay>
+  <!-- EN: Duration: {0} -->
+  <CWE_Presentation_Duration>Duración: {0}</CWE_Presentation_Duration>
+  <!-- EN: Recipient: {0} -->
+  <CWE_Presentation_RecipientValue>Destinatario: {0}</CWE_Presentation_RecipientValue>
+  <!-- EN: Changes {0} XP: -->
+  <CWE_Presentation_XP>Cambia {0} de exp.:</CWE_Presentation_XP>
+  <!-- EN: Enters state {0} -->
+  <CWE_Presentation_State>Entra en el estado {0}</CWE_Presentation_State>
+  <!-- EN: Changes resource {0}: -->
+  <CWE_Presentation_Resource>Cambia el recurso {0}:</CWE_Presentation_Resource>
+  <!-- EN: Removes {0} -->
+  <CWE_Presentation_RemoveHediff>Quita {0}</CWE_Presentation_RemoveHediff>
+  <!-- EN: Deals {0} damage: -->
+  <CWE_Presentation_Damage>Causa {0} de daño:</CWE_Presentation_Damage>
+  <!-- EN: Spawns {0} -->
+  <CWE_Presentation_Spawn>Genera {0}</CWE_Presentation_Spawn>
+  <!-- EN: Activates {0} -->
+  <CWE_Presentation_Activate>Activa {0}</CWE_Presentation_Activate>
+  <!-- EN: Grants {0} -->
+  <CWE_Presentation_Grant>Otorga {0}</CWE_Presentation_Grant>
+  <!-- EN: Applies {0} -->
+  <CWE_Presentation_Hediff>Aplica {0}</CWE_Presentation_Hediff>
+  <!-- EN: Damage over time: {0} {1} every {2}. -->
+  <CWE_Presentation_DotSentence>Daño en el tiempo: {0} {1} cada {2}.</CWE_Presentation_DotSentence>
+  <!-- EN: Costs: {0} -->
+  <CWE_Presentation_Costs>Costos: {0}</CWE_Presentation_Costs>
+  <!-- EN: Module -->
+  <CWE_Presentation_Owner_Module>Módulo</CWE_Presentation_Owner_Module>
+  <!-- EN: Pawn -->
+  <CWE_Presentation_Owner_Pawn>Personaje</CWE_Presentation_Owner_Pawn>
+  <!-- EN: Module status: {0} -->
+  <CWE_ModuleProgress_Title>Estado del módulo: {0}</CWE_ModuleProgress_Title>
+  <!-- EN: Module status -->
+  <CWE_ModuleProgress_Button>Estado del módulo</CWE_ModuleProgress_Button>
+  <!-- EN: Inspect discovery, memories, resource balances, progression, active states and action costs. -->
+  <CWE_ModuleProgress_Description>Revisa el descubrimiento, los recuerdos, los saldos de recursos, el progreso, los estados activos y los costos de las acciones.</CWE_ModuleProgress_Description>
+  <!-- EN: Unavailable (owner, provider or persistent module state missing) -->
+  <CWE_ModuleProgress_Unavailable>No disponible (falta el dueño, el proveedor o el estado persistente del módulo)</CWE_ModuleProgress_Unavailable>
+  <!-- EN: Blocked: {0} is unavailable or insufficient. -->
+  <CWE_ModuleProgress_CostBlocked>Bloqueado: {0} no está disponible o no alcanza.</CWE_ModuleProgress_CostBlocked>
+  <!-- EN: Last unsuccessful action: {0} -->
+  <CWE_ModuleProgress_LastFailure>Última acción fallida: {0}</CWE_ModuleProgress_LastFailure>
+  <!-- EN: Discovery: {0} -->
+  <CWE_Identity_Discovery>Descubrimiento: {0}</CWE_Identity_Discovery>
+  <!-- EN: Memories: {0} -->
+  <CWE_Identity_Memories>Recuerdos: {0}</CWE_Identity_Memories>
+  <!-- EN: No eligible ritual module is available. -->
+  <CWE_Ritual_NoCandidates>No hay ningún módulo de ritual que cumpla los requisitos.</CWE_Ritual_NoCandidates>
+  <!-- EN: The ritual configuration or target is invalid. -->
+  <CWE_Ritual_Invalid>La configuración o el objetivo del ritual no son válidos.</CWE_Ritual_Invalid>
+  <!-- EN: This module or part is not eligible for the ritual. -->
+  <CWE_Ritual_Ineligible>Este módulo o esta parte no cumplen los requisitos del ritual.</CWE_Ritual_Ineligible>
+  <!-- EN: The module configuration changed or was rejected before the ritual completed. -->
+  <CWE_Ritual_ApplyFailed>La configuración del módulo cambió o se rechazó antes de terminar el ritual.</CWE_Ritual_ApplyFailed>
+  <!-- EN: Ritual quality at least {0} -->
+  <CWE_Ritual_MinQuality>Calidad del ritual de al menos {0}</CWE_Ritual_MinQuality>
+  <!-- EN: Ritual quality at most {0} -->
+  <CWE_Ritual_MaxQuality>Calidad del ritual de como mucho {0}</CWE_Ritual_MaxQuality>
+  <!-- EN: Ritual completed -->
+  <CWE_Event_OnRitualCompleted>Ritual terminado</CWE_Event_OnRitualCompleted>
+  <!-- EN: Primary projectile -->
+  <CWE_PrimaryProjectile>Proyectil principal</CWE_PrimaryProjectile>
+  <!-- EN: Primary CE ammo set -->
+  <CWE_PrimaryAmmoSet>Conjunto de munición principal de CE</CWE_PrimaryAmmoSet>
+  <!-- EN: Inherits from original -->
+  <CWE_ProjectileInherits>Hereda del original</CWE_ProjectileInherits>
+  <!-- EN: Projectile behavior -->
+  <CWE_ProjectileBehavior>Comportamiento del proyectil</CWE_ProjectileBehavior>
+  <!-- EN: Projectile configuration -->
+  <CWE_ProjectileConfiguration>Configuración del proyectil</CWE_ProjectileConfiguration>
+  <!-- EN: Projectile speed (cells/s) -->
+  <CWE_ProjectileSpeed>Velocidad del proyectil (celdas/s)</CWE_ProjectileSpeed>
+  <!-- EN: Primary attack properties -->
+  <CWE_Verbs_Properties>Propiedades del ataque principal</CWE_Verbs_Properties>
+  <!-- EN: Primary attack -->
+  <CWE_Verbs_Primary>Ataque principal</CWE_Verbs_Primary>
+  <!-- EN: Configuration pending: waiting for the current attack to finish. -->
+  <CWE_Verbs_Pending>Configuración pendiente: esperando a que termine el ataque actual.</CWE_Verbs_Pending>
+  <!-- EN: This primary attack requires a provider adapter. Property changes are not applied. -->
+  <CWE_Verbs_Unsupported>Este ataque principal necesita un adaptador del proveedor. No se aplican los cambios de propiedades.</CWE_Verbs_Unsupported>
+  <!-- EN: Another provider currently owns the primary attack properties. Changes are deferred. -->
+  <CWE_Verbs_Owner>Otro proveedor controla ahora las propiedades del ataque principal. Los cambios quedan postergados.</CWE_Verbs_Owner>
+  <!-- EN: Applied properties (before native Stat multipliers and combat adjustments): -->
+  <CWE_Verbs_BaseValues>Propiedades aplicadas (antes de los multiplicadores de estadísticas propios y de los ajustes de combate):</CWE_Verbs_BaseValues>
+  <!-- EN: Features, capabilities and synergies -->
+  <CWE_Features_Title>Rasgos, capacidades y sinergias</CWE_Features_Title>
+  <!-- EN: Feature -->
+  <CWE_Features_Feature>Rasgo</CWE_Features_Feature>
+  <!-- EN: Unavailable: invalid configuration or conflict -->
+  <CWE_Features_Unavailable>No disponible: configuración inválida o conflicto</CWE_Features_Unavailable>
+  <!-- EN: Conceptual tags -->
+  <CWE_Features_Tags>Etiquetas conceptuales</CWE_Features_Tags>
+  <!-- EN: Conditional module contributions -->
+  <CWE_Features_Stats>Aportes condicionales del módulo</CWE_Features_Stats>
+  <!-- EN: Adapter error: {0} -->
+  <CWE_Features_AdapterError>Error del adaptador: {0}</CWE_Features_AdapterError>
+  <!-- EN: Transform into {0} -->
+  <CWE_Features_TransformTo>Transformar en {0}</CWE_Features_TransformTo>
+  <!-- EN: Module transformed into {0}. -->
+  <CWE_Features_Transformed>El módulo se transformó en {0}.</CWE_Features_Transformed>
 </LanguageData>

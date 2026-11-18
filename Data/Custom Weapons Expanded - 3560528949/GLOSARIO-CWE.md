@@ -201,3 +201,17 @@ mecanoide, que es otra arma). La *slug* de escopeta es una bala maciza.
 Aprobadas por Angel y aplicadas el mismo día: las etiquetas en minúscula; EMP → PEM; *slug* = «bala maciza» en todas;
 «Mod perforante» → «módulo perforante»; *toxic bullet* = «bala tóxica»; *stopping power* = «potencia de parada»;
 «criopiasma» → «crioplasma»; y los nombres acortados de arriba.
+
+## Armas de Dead Space y sistema de módulos (actualización del 17-nov-2026)
+
+| Inglés | Español |
+|---|---|
+| Plasma Cutter / Pulse Rifle / Seeker Rifle / Contact Beam | cortador de plasma / fusil de pulsos / fusil buscador / haz de contacto |
+| circuit / clip, reload, damage, cooldown, warmup circuit | circuito / circuito de cargador, de recarga, de daño, de enfriamiento, de calentamiento |
+| stasis coating / stasis amplifier | recubrimiento de estasis / amplificador de estasis |
+| gravity well / gravitational field | pozo gravitatorio / campo gravitatorio |
+| proximity mine (dispenser) | (dispensador de) minas de proximidad |
+| ammo sweeper | recolector de munición |
+| Underbarrel Knife | cuchillo bajo el cañón (el rasgo; el módulo sigue «cuchillo» mientras su inglés diga «Knife») |
+| slot / assimilation / module ritual | ranura / asimilación / ritual de módulos |
+| bladelink / biocode | vínculo de hoja / biocodificación |

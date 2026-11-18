@@ -312,6 +312,140 @@
   <CWE_Module_CWS_shock_slug.label>bala maciza de choque</CWE_Module_CWS_shock_slug.label>
   <!-- EN: Fires a powerful round that stuns the target upon impact. -->
   <CWE_Module_CWS_shock_slug.description>Dispara un potente proyectil que aturde al objetivo al impactar.</CWE_Module_CWS_shock_slug.description>
+  <!-- EN: proximity mine capsule -->
+  <CWE_CE_ProximityMine.label>cápsula de mina de proximidad</CWE_CE_ProximityMine.label>
+  <!-- EN: gravitational orb -->
+  <CWE_CE_GravityOrb.label>esfera gravitatoria</CWE_CE_GravityOrb.label>
+  <!-- EN: proximity mine capsule -->
+  <Grenade_ProximityMine.label>cápsula de mina de proximidad</Grenade_ProximityMine.label>
+  <!-- EN: esfera gravitacional -->
+  <Proj_GravityOrb_Default.label>esfera gravitatoria</Proj_GravityOrb_Default.label>
+  <!-- EN: heat accumulator -->
+  <CWE_Module_HeatAccumulator.label>acumulador de calor</CWE_Module_HeatAccumulator.label>
+  <!-- EN: Leaves a short-lived thermal burn on targets hit by the Plasma Cutter. -->
+  <CWE_Module_HeatAccumulator.description>Deja una quemadura térmica breve en los objetivos que alcanza el cortador de plasma.</CWE_Module_HeatAccumulator.description>
+  <!-- EN: cartridge rack -->
+  <CWE_Module_CartridgeRack.label>estante de cartuchos</CWE_Module_CartridgeRack.label>
+  <!-- EN: Increases the Plasma Cutter&apos;s magazine capacity. -->
+  <CWE_Module_CartridgeRack.description>Aumenta la capacidad del cargador del cortador de plasma.</CWE_Module_CartridgeRack.description>
+  <!-- EN: weighted blades -->
+  <CWE_Module_WeightedBlades.label>hojas lastradas</CWE_Module_WeightedBlades.label>
+  <!-- EN: Adds a heavy cutting tool to the Plasma Cutter, increasing its melee impact at the cost of slower recovery. -->
+  <CWE_Module_WeightedBlades.description>Le agrega al cortador de plasma una herramienta de corte pesada, que aumenta su impacto cuerpo a cuerpo a cambio de una recuperación más lenta.</CWE_Module_WeightedBlades.description>
+  <!-- EN: kinetic autoloader -->
+  <CWE_Module_KineticAutoloader.label>autocargador cinético</CWE_Module_KineticAutoloader.label>
+  <!-- EN: Increases the Pulse Rifle&apos;s burst rate slightly, with a small accuracy penalty. -->
+  <CWE_Module_KineticAutoloader.description>Aumenta un poco la cadencia de ráfaga del fusil de pulsos, con una pequeña penalización de precisión.</CWE_Module_KineticAutoloader.description>
+  <!-- EN: PCSI custom magazine -->
+  <CWE_Module_PCSICustomMagazine.label>cargador personalizado PCSI</CWE_Module_PCSICustomMagazine.label>
+  <!-- EN: Increases the Pulse Rifle&apos;s magazine capacity. -->
+  <CWE_Module_PCSICustomMagazine.description>Aumenta la capacidad del cargador del fusil de pulsos.</CWE_Module_PCSICustomMagazine.description>
+  <!-- EN: Proximity mine dispenser -->
+  <CWE_Module_ProximityMineDispenser.label>dispensador de minas de proximidad</CWE_Module_ProximityMineDispenser.label>
+  <!-- EN: Adds the ability to deploy mines -->
+  <CWE_Module_ProximityMineDispenser.description>Agrega la habilidad de desplegar minas.</CWE_Module_ProximityMineDispenser.description>
+  <!-- EN: gellified hydrazine -->
+  <CWE_Module_GellifiedHydrazine.label>hidracina gelificada</CWE_Module_GellifiedHydrazine.label>
+  <!-- EN: Flamethrower pulses have a 5% chance per affected cell to leave flammable hydrazine. -->
+  <CWE_Module_GellifiedHydrazine.description>Los pulsos del lanzallamas tienen un 5 % de probabilidad por celda afectada de dejar hidracina inflamable.</CWE_Module_GellifiedHydrazine.description>
+  <!-- EN: macroliter fuel tank -->
+  <CWE_Module_MacroliterFuelTank.label>tanque de combustible macrolitro</CWE_Module_MacroliterFuelTank.label>
+  <!-- EN: Increases the Flamethrower&apos;s fuel magazine capacity. -->
+  <CWE_Module_MacroliterFuelTank.description>Aumenta la capacidad del depósito de combustible del lanzallamas.</CWE_Module_MacroliterFuelTank.description>
+  <!-- EN: High pressure nozzle -->
+  <CWE_Module_HighPressureNozzle.label>boquilla de alta presión</CWE_Module_HighPressureNozzle.label>
+  <!-- EN: Increases range and reduces cone aperture -->
+  <CWE_Module_HighPressureNozzle.description>Aumenta el alcance y reduce la apertura del cono.</CWE_Module_HighPressureNozzle.description>
+  <!-- EN: Wide spray nozzle -->
+  <CWE_Module_WideSprayNozzle.label>boquilla de rociado amplio</CWE_Module_WideSprayNozzle.label>
+  <!-- EN: Increases cone spread and reduces range -->
+  <CWE_Module_WideSprayNozzle.description>Aumenta la apertura del cono y reduce el alcance.</CWE_Module_WideSprayNozzle.description>
+  <!-- EN: High flow injector -->
+  <CWE_Module_HighFlowInjector.label>inyector de alto caudal</CWE_Module_HighFlowInjector.label>
+  <!-- EN: Increases the number of shots per burst -->
+  <CWE_Module_HighFlowInjector.description>Aumenta la cantidad de disparos por ráfaga.</CWE_Module_HighFlowInjector.description>
+  <!-- EN: Combustion catalyst -->
+  <CWE_Module_CombustionCatalyst.label>catalizador de combustión</CWE_Module_CombustionCatalyst.label>
+  <!-- EN: Increases the damage per shots -->
+  <CWE_Module_CombustionCatalyst.description>Aumenta el daño por disparo.</CWE_Module_CombustionCatalyst.description>
+  <!-- EN: Diffraction module -->
+  <CWE_Module_DiffractionModule.label>módulo de difracción</CWE_Module_DiffractionModule.label>
+  <!-- EN: Increases the explosion radius -->
+  <CWE_Module_DiffractionModule.description>Aumenta el radio de explosión.</CWE_Module_DiffractionModule.description>
+  <!-- EN: Supersymmetry tether -->
+  <CWE_Module_SupersymmetryTether.label>anclaje de supersimetría</CWE_Module_SupersymmetryTether.label>
+  <!-- EN: The Shots produces a secondary energy effect when it hits -->
+  <CWE_Module_SupersymmetryTether.description>Los disparos producen un efecto de energía secundario al impactar.</CWE_Module_SupersymmetryTether.description>
+  <!-- EN: portable heliotron -->
+  <CWE_Module_PortableHeliotron.label>heliotrón portátil</CWE_Module_PortableHeliotron.label>
+  <!-- EN: Increases the Contact Beam&apos;s magazine capacity. -->
+  <CWE_Module_PortableHeliotron.description>Aumenta la capacidad del cargador del haz de contacto.</CWE_Module_PortableHeliotron.description>
+  <!-- EN: overcharged heliotron -->
+  <CWE_Module_OverchargedHeliotron.label>heliotrón sobrecargado</CWE_Module_OverchargedHeliotron.label>
+  <!-- EN: Increases the Contact Beam&apos;s primary-shot damage at the cost of a longer warmup. -->
+  <CWE_Module_OverchargedHeliotron.description>Aumenta el daño del disparo principal del haz de contacto a cambio de un calentamiento más largo.</CWE_Module_OverchargedHeliotron.description>
+  <!-- EN: Gravity well generator -->
+  <CWE_Module_GravityWellGenerator.label>generador de pozo gravitatorio</CWE_Module_GravityWellGenerator.label>
+  <!-- EN: Adds the ability to create a gravitational field -->
+  <CWE_Module_GravityWellGenerator.description>Agrega la habilidad de crear un campo gravitatorio.</CWE_Module_GravityWellGenerator.description>
+  <!-- EN: Subsonic oscillator -->
+  <CWE_Module_SubsonicOscillator.label>oscilador subsónico</CWE_Module_SubsonicOscillator.label>
+  <!-- EN: Causes the gravitational field to deal periodic damage -->
+  <CWE_Module_SubsonicOscillator.description>Hace que el campo gravitatorio cause daño periódico.</CWE_Module_SubsonicOscillator.description>
+  <!-- EN: Gravitic amplifier -->
+  <CWE_Module_GraviticAmplifier.label>amplificador gravitatorio</CWE_Module_GraviticAmplifier.label>
+  <!-- EN: Increases the radius of influence of the gravitational field -->
+  <CWE_Module_GraviticAmplifier.description>Aumenta el radio de influencia del campo gravitatorio.</CWE_Module_GraviticAmplifier.description>
+  <!-- EN: Suspension module -->
+  <CWE_Module_SuspensionModule.label>módulo de suspensión</CWE_Module_SuspensionModule.label>
+  <!-- EN: Increases the duration of the gravitational field -->
+  <CWE_Module_SuspensionModule.description>Aumenta la duración del campo gravitatorio.</CWE_Module_SuspensionModule.description>
+  <!-- EN: precision tip -->
+  <CWE_Module_PrecisionTip.label>punta de precisión</CWE_Module_PrecisionTip.label>
+  <!-- EN: Improves the Seeker Rifle&apos;s accuracy, with a slower burst cycle. -->
+  <CWE_Module_PrecisionTip.description>Mejora la precisión del fusil buscador, con un ciclo de ráfaga más lento.</CWE_Module_PrecisionTip.description>
+  <!-- EN: military scope -->
+  <CWE_Module_MilitaryScope.label>mira militar</CWE_Module_MilitaryScope.label>
+  <!-- EN: Improves the Seeker Rifle&apos;s accuracy at medium and long range. -->
+  <CWE_Module_MilitaryScope.description>Mejora la precisión del fusil buscador a media y larga distancia.</CWE_Module_MilitaryScope.description>
+  <!-- EN: full zoom scope -->
+  <CWE_Module_FullZoomScope.label>mira de zoom completo</CWE_Module_FullZoomScope.label>
+  <!-- EN: Greatly improves long-range accuracy and effective range, but slows aiming and reduces close-range accuracy. Fits the Seeker Rifle. -->
+  <CWE_Module_FullZoomScope.description>Mejora mucho la precisión a larga distancia y el alcance efectivo, pero hace más lento el apuntado y reduce la precisión a corta distancia. Se instala en el fusil buscador.</CWE_Module_FullZoomScope.description>
+  <!-- EN: flame glaze -->
+  <CWE_Module_FlameGlaze.label>esmalte de llamas</CWE_Module_FlameGlaze.label>
+  <!-- EN: Adds a brief thermal burn to targets hit by compatible weapons. -->
+  <CWE_Module_FlameGlaze.description>Deja una quemadura térmica breve en los objetivos que alcanzan las armas compatibles.</CWE_Module_FlameGlaze.description>
+  <!-- EN: acid bath -->
+  <CWE_Module_AcidBath.label>baño ácido</CWE_Module_AcidBath.label>
+  <!-- EN: Coats targets hit by the weapon in corrosive residue that temporarily weakens their armor. -->
+  <CWE_Module_AcidBath.description>Cubre a los objetivos que alcanza el arma con un residuo corrosivo que debilita su armadura por un tiempo.</CWE_Module_AcidBath.description>
+  <!-- EN: electric charge -->
+  <CWE_Module_ElectricCharge.label>carga eléctrica</CWE_Module_ElectricCharge.label>
+  <!-- EN: Adds a small EMP discharge on a confirmed hit. EMP effects follow the target&apos;s normal damage rules; this does not guarantee a stun. -->
+  <CWE_Module_ElectricCharge.description>Agrega una pequeña descarga PEM cuando se confirma un impacto. Los efectos PEM siguen las reglas normales de daño del objetivo; no garantiza un aturdimiento.</CWE_Module_ElectricCharge.description>
+  <!-- EN: stasis coating -->
+  <CWE_Module_StasisCoating.label>recubrimiento de estasis</CWE_Module_StasisCoating.label>
+  <!-- EN: Slows the movement of targets hit by the weapon for a short time. -->
+  <CWE_Module_StasisCoating.description>Ralentiza por un rato el movimiento de los objetivos que alcanza el arma.</CWE_Module_StasisCoating.description>
+  <!-- EN: stasis amplifier -->
+  <CWE_Module_StasisAmplifier.label>amplificador de estasis</CWE_Module_StasisAmplifier.label>
+  <!-- EN: Amplifie the effects of stasis coating -->
+  <CWE_Module_StasisAmplifier.description>Amplifica los efectos del recubrimiento de estasis.</CWE_Module_StasisAmplifier.description>
+  <!-- EN: ammo box -->
+  <CWE_Module_AmmoBox.label>caja de munición</CWE_Module_AmmoBox.label>
+  <!-- EN: Increases magazine capacity and improves reload speed for compatible Dead Space weapons. -->
+  <CWE_Module_AmmoBox.description>Aumenta la capacidad del cargador y mejora la velocidad de recarga de las armas de Dead Space compatibles.</CWE_Module_AmmoBox.description>
+  <!-- EN: ammo sweeper -->
+  <CWE_Module_AmmoSweeper.label>recolector de munición</CWE_Module_AmmoSweeper.label>
+  <!-- EN: Hits have a 20% chance to restore one unit of ammunition to the primary magazine, up to its capacity. -->
+  <CWE_Module_AmmoSweeper.description>Los impactos tienen un 20 % de probabilidad de devolver una unidad de munición al cargador principal, hasta su capacidad.</CWE_Module_AmmoSweeper.description>
+  <!-- EN: circuit -->
+  <CWE_CircuitModuleTemplate.label>circuito</CWE_CircuitModuleTemplate.label>
+  <!-- EN: A modular upgrade circuit designed to enhance weapon performance. Providing various combinations of improvements to damage, reload speed, rate of fire, and ammunition capacity. -->
+  <CWE_CircuitModuleTemplate.description>Un circuito modular de mejora diseñado para aumentar el rendimiento de un arma. Da distintas combinaciones de mejoras al daño, la velocidad de recarga, la cadencia de fuego y la capacidad de munición.</CWE_CircuitModuleTemplate.description>
+  <!-- EN: Contact Energy Batteries -->
+  <CWE_Bullet_ContactBeam_Diffraction.label>baterías de energía de contacto</CWE_Bullet_ContactBeam_Diffraction.label>
   <!-- EN: lantern light -->
   <CWE_LanternLight.label>luz de linterna</CWE_LanternLight.label>
   <!-- EN: charge gauss bullet -->
@@ -322,6 +456,8 @@
   <Bullet_UBShotgunSlug.label>bala maciza de escopeta</Bullet_UBShotgunSlug.label>
   <!-- EN: shotgun emp bullet -->
   <Bullet_UBShotgunEMP.label>proyectil PEM de escopeta</Bullet_UBShotgunEMP.label>
+  <!-- EN: gravitational distortion -->
+  <GravityFieldControlObject.label>distorsión gravitatoria</GravityFieldControlObject.label>
   <!-- EN: auto style module template -->
   <CWE_AutoStyleModuleTemplate.label>plantilla de módulo de estilo automático</CWE_AutoStyleModuleTemplate.label>
   <!-- EN: Internal template used to generate weapon style modules. -->
@@ -648,6 +784,10 @@
   <!-- EN: Conductive filaments seed the bolt for disruptive bursts against electronics. 
       Magazine for Plasma like guns. -->
   <CWE_Module_EMPInjectorBraid.description>Unos filamentos conductores siembran el disparo para producir ráfagas disruptivas contra la electrónica.        Cargador para armas tipo plasma.</CWE_Module_EMPInjectorBraid.description>
+  <!-- EN: red dot scope -->
+  <CWF_Module_RedDotScope.label>mira de punto rojo</CWF_Module_RedDotScope.label>
+  <!-- EN: A red dot sight with a bright aiming point. It simplifies aiming and improves accuracy at all effective ranges. -->
+  <CWF_Module_RedDotScope.description>Una mira de punto rojo con un punto de puntería brillante. Simplifica el apuntado y mejora la precisión en todas las distancias efectivas.</CWF_Module_RedDotScope.description>
   <!-- EN: Eltex stock -->
   <CWE_Module_EltexStock.label>culata de eltex</CWE_Module_EltexStock.label>
   <!-- EN: A stock threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation -->
