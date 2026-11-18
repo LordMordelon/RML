@@ -16,8 +16,6 @@
   <BulkLoadForTransporters.PriorityLoadCommand>Priorizar carga masiva de {0}</BulkLoadForTransporters.PriorityLoadCommand>
   <!-- EN: Prioritize bulk unloading {0} -->
   <BulkLoadForTransporters.PriorityUnloadCommand>Priorizar descarga masiva de {0}</BulkLoadForTransporters.PriorityUnloadCommand>
-  <!-- EN: Prioritize bulk loading {0} until complete -->
-  <BulkLoadForTransporters.PriorityLoadUntilCompleteCommand>Priorizar carga masiva de {0} hasta terminar</BulkLoadForTransporters.PriorityLoadUntilCompleteCommand>
   <!-- EN: Could not create a bulk load plan for {0}. -->
   <BulkLoadForTransporters.NoHaulPlanFound>No se pudo crear un plan de carga masiva para {0}.</BulkLoadForTransporters.NoHaulPlanFound>
   <!-- EN: Bulk loading is already in progress -->
@@ -76,10 +74,6 @@
   <BulkLoadForTransporters.Settings.EnableSoftlockCleaner>Habilitar limpiador de inventario PUAH</BulkLoadForTransporters.Settings.EnableSoftlockCleaner>
   <!-- EN: [Recommended] Periodically checks for and drops items from the Pick Up And Haul inventories of pawns who are incapable of hauling. This prevents items from getting &quot;soft-locked&quot; on non-haulers. -->
   <BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip>[Recomendado] Comprueba periódicamente y suelta objetos de los inventarios de Pick Up And Haul de los peones que son incapaces de transportar. Esto evita que los objetos se queden "bloqueados" en no transportadores.</BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip>
-  <!-- EN: Enable &apos;load until complete&apos; command -->
-  <BulkLoadForTransporters.Settings.EnableContinuousLoading>Habilitar comando 'cargar hasta terminar'</BulkLoadForTransporters.Settings.EnableContinuousLoading>
-  <!-- EN: Adds a right-click option to make colonists continuously work on loading transporters in an area until all tasks are done. -->
-  <BulkLoadForTransporters.Settings.EnableContinuousLoading.Tooltip>Añade una opción de clic derecho para hacer que los colonos trabajen continuamente en la carga de transportadores en un área hasta que todas las tareas estén hechas.</BulkLoadForTransporters.Settings.EnableContinuousLoading.Tooltip>
   <!-- EN: Reserve carrier during bulk unload -->
   <BulkLoadForTransporters.Settings.ReserveCarrierOnUnload>Reservar portador durante descarga masiva</BulkLoadForTransporters.Settings.ReserveCarrierOnUnload>
   <!-- EN: Determines if the carrier is reserved during the unloading process.\n\nEnabled: The job is uninterruptible, similar to vanilla behavior.\n\nDisabled: The job will be automatically cancelled if there is another task like roping needs the carrier. -->
