@@ -1,6 +1,72 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- EN: Status: {0} -->
+  <BC_InspectStatus>Estado: {0}</BC_InspectStatus>
+  <!-- EN: Idle -->
+  <BC_StatusIdle>Inactivo</BC_StatusIdle>
+  <!-- EN: Working -->
+  <BC_StatusWorking>Trabajando</BC_StatusWorking>
+  <!-- EN: Carrying packaged buildings: {0} -->
+  <BC_InspectInTransit>Llevando edificios empaquetados: {0}</BC_InspectInTransit>
+  <!-- EN: operating beam constructor emitter -->
+  <BC_ReportOperateConstructor>operando un emisor de haz constructor</BC_ReportOperateConstructor>
+  <!-- EN: Remote construction -->
+  <BC_SettingConstructionLabel>Construcción a distancia</BC_SettingConstructionLabel>
+  <!-- EN: Allow constructor beams to finish building frames whose materials have already been delivered. -->
+  <BC_SettingConstructionDesc>Permite que los haces constructores terminen las estructuras cuyos materiales ya se entregaron.</BC_SettingConstructionDesc>
+  <!-- EN: Remote repair -->
+  <BC_SettingRepairLabel>Reparación a distancia</BC_SettingRepairLabel>
+  <!-- EN: Allow constructor beams to repair damaged player buildings from afar. -->
+  <BC_SettingRepairDesc>Permite que los haces constructores reparen a distancia los edificios dañados del jugador.</BC_SettingRepairDesc>
+  <!-- EN: Remote install -->
+  <BC_SettingInstallLabel>Instalación a distancia</BC_SettingInstallLabel>
+  <!-- EN: Allow constructor beams to carry packaged (minified) buildings to their install blueprints and install them. -->
+  <BC_SettingInstallDesc>Permite que los haces constructores lleven los edificios empaquetados (minificados) hasta sus planos de instalación y los instalen.</BC_SettingInstallDesc>
+  <!-- EN: Remote deconstruct -->
+  <BC_SettingDeconstructLabel>Desarmado a distancia</BC_SettingDeconstructLabel>
+  <!-- EN: Allow constructor beams to deconstruct designated buildings from afar (refunds part of the materials, as vanilla). -->
+  <BC_SettingDeconstructDesc>Permite que los haces constructores desarmen a distancia los edificios marcados (devuelve parte de los materiales, como el juego base).</BC_SettingDeconstructDesc>
+  <!-- EN: Remote uninstall -->
+  <BC_SettingUninstallLabel>Desinstalación a distancia</BC_SettingUninstallLabel>
+  <!-- EN: Allow constructor beams to uninstall designated minifiable buildings from afar (packs them into minified items on the spot). -->
+  <BC_SettingUninstallDesc>Permite que los haces constructores desinstalen a distancia los edificios minificables marcados (los empaqueta ahí mismo como objetos minificados).</BC_SettingUninstallDesc>
+  <!-- EN: Remote roof work -->
+  <BC_SettingRoofLabel>Techos a distancia</BC_SettingRoofLabel>
+  <!-- EN: Allow constructor beams to build and remove roofs from afar, following the vanilla build-roof / no-roof areas (building roofs costs no materials; removing roofs yields nothing, as vanilla). -->
+  <BC_SettingRoofDesc>Permite que los haces constructores construyan y quiten techos a distancia, según las zonas de construir techo y sin techo del juego base (construir techos no gasta materiales; quitarlos no deja nada, como el juego base).</BC_SettingRoofDesc>
+  <!-- EN: Remote floor removal -->
+  <BC_SettingFloorLabel>Quitar suelos a distancia</BC_SettingFloorLabel>
+  <!-- EN: Allow constructor beams to remove floors and artificial terrain from afar, following the vanilla remove-floor designations (yields nothing, as vanilla; snow/sand on the cell is cleared first). -->
+  <BC_SettingFloorDesc>Permite que los haces constructores quiten suelos y terreno artificial a distancia, según las órdenes de remover suelo del juego base (no deja nada, como el juego base; primero se despeja la nieve o la arena de la celda).</BC_SettingFloorDesc>
+  <!-- EN: Remote foundation removal -->
+  <BC_SettingFoundationLabel>Quitar cimientos a distancia</BC_SettingFoundationLabel>
+  <!-- EN: Allow constructor beams to remove foundations such as bridges and ship foundations from afar, following the vanilla remove-foundation / remove-bridge designations (yields leftovers, as vanilla; snow/sand on the cell is cleared first). -->
+  <BC_SettingFoundationDesc>Permite que los haces constructores quiten a distancia cimientos como puentes y cimientos de nave, según las órdenes de eliminar cimientos y retirar puente del juego base (deja restos, como el juego base; primero se despeja la nieve o la arena de la celda).</BC_SettingFoundationDesc>
+  <!-- EN: Remote blocking-plant clearing -->
+  <BC_SettingPlantLabel>Despejar a distancia plantas que estorban</BC_SettingPlantLabel>
+  <!-- EN: Allow constructor beams to fly to plants that block construction blueprints, work on them briefly like harvesting, then clear them (yields nothing), instead of making them vanish instantly. -->
+  <BC_SettingPlantDesc>Permite que los haces constructores vuelen hasta las plantas que estorban a los planos de construcción, trabajen en ellas un momento como al cosechar y después las despejen (no deja nada), en lugar de hacerlas desaparecer al instante.</BC_SettingPlantDesc>
+  <!-- EN: Remote broken-down facility repair -->
+  <BC_SettingFixBrokenDownLabel>Reparar a distancia instalaciones averiadas</BC_SettingFixBrokenDownLabel>
+  <!-- EN: Allow constructor beams to fly to your broken-down electrical facilities and work on them, consuming one component from the map to repair the facility on completion (mirrors the vanilla &quot;fix broken down building&quot; work; beam repair always succeeds). -->
+  <BC_SettingFixBrokenDownDesc>Permite que los haces constructores vuelen hasta tus instalaciones eléctricas averiadas y trabajen en ellas, gastando un componente del mapa para repararlas al terminar (como el trabajo de &quot;reparar edificio averiado&quot; del juego base; la reparación con haz siempre sale bien).</BC_SettingFixBrokenDownDesc>
+  <!-- EN: Remote rough-floor smoothing -->
+  <BC_SettingSmoothFloorLabel>Alisar suelos rústicos a distancia</BC_SettingSmoothFloorLabel>
+  <!-- EN: Allow constructor beams to smooth rough stone floors into smooth stone floors from afar, following the vanilla smooth-floor designations (mirrors the vanilla &quot;smooth surface&quot; work; work is counted at smoothing speed; yields nothing). -->
+  <BC_SettingSmoothFloorDesc>Permite que los haces constructores alisen a distancia los suelos de piedra rústica, según las órdenes de alisar suelo del juego base (como el trabajo de &quot;alisar superficie&quot; del juego base; el trabajo cuenta a la velocidad de alisado; no deja nada).</BC_SettingSmoothFloorDesc>
+  <!-- EN: Remote rough-wall smoothing -->
+  <BC_SettingSmoothWallLabel>Alisar muros rústicos a distancia</BC_SettingSmoothWallLabel>
+  <!-- EN: Allow constructor beams to smooth rough stone walls into smooth stone walls from afar, following the vanilla smooth-wall designations (mirrors the vanilla &quot;smooth surface&quot; work; on completion the wall is replaced and adjacent surrounded rough walls are smoothed in cascade). -->
+  <BC_SettingSmoothWallDesc>Permite que los haces constructores alisen a distancia los muros de piedra rústica, según las órdenes de alisar muro del juego base (como el trabajo de &quot;alisar superficie&quot; del juego base; al terminar, el muro se reemplaza y los muros rústicos rodeados de al lado se alisan en cadena).</BC_SettingSmoothWallDesc>
+  <!-- EN: Beam travel speed: {0} cells/tick -->
+  <BC_SettingBeamSpeedLabel>Velocidad de viaje del haz: {0} celdas/tick</BC_SettingBeamSpeedLabel>
+  <!-- EN: Beam work speed multipier: {0}  -->
+  <BC_SettingBeamWorkSpeedLabel>Multiplicador de velocidad de trabajo del haz: {0} </BC_SettingBeamWorkSpeedLabel>
+  <!-- EN:  (beam working) -->
+  <BC_FloatMenuClaimedSuffix> (haz trabajando)</BC_FloatMenuClaimedSuffix>
+  <!-- EN: Machine Operator -->
+  <BC_OperatorName>Operador de máquina</BC_OperatorName>
+  <!-- EN: Status: {0} -->
   <MB_InspectStatus>Estado: {0}</MB_InspectStatus>
   <!-- EN: Idle -->
   <MB_StatusIdle>Inactivo</MB_StatusIdle>
@@ -8,6 +74,10 @@
   <MB_StatusWorking>Transportando</MB_StatusWorking>
   <!-- EN: Manipulator Beam Emitter -->
   <MB_SettingsCategory>Manipulator Beam Emitter</MB_SettingsCategory>
+  <!-- EN: Manipulator beam emitter -->
+  <MB_SettingsTabManipulator>Emisor de haz manipulador</MB_SettingsTabManipulator>
+  <!-- EN: Beam constructor -->
+  <MB_SettingsTabConstructor>Constructor de haz</MB_SettingsTabConstructor>
   <!-- EN: Load transport pods/shuttles -->
   <MB_SettingTransportersLabel>Cargar cápsulas de transporte/transbordadores</MB_SettingTransportersLabel>
   <!-- EN: Allow manipulator beams to load items into transport pods, shuttles, and similar transport containers. -->
