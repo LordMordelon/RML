@@ -96,6 +96,8 @@
   <DMS_DeviantExtradition_LetterLabel>Demanda de extradición: {DEVIANT_nameDef}</DMS_DeviantExtradition_LetterLabel>
   <!-- EN: {DEVIANT_nameFull} has finished restoring the archive, but at the same moment {FLEET} has learned that we are sheltering {DEVIANT_nameDef}. The military police command has served us a formal extradition demand.\n\nHand {DEVIANT_objective} over:\n{REWARDS}\nThe fleet will confiscate the encrypted archive.\n\nRefuse: {DEVIANT_nameDef} hands the restored files over to us, and {FLEET} turns hostile and keeps sending hunters after {DEVIANT_objective} until {DEVIANT_pronoun} dies or is banished from the colony.\n\nIf we give no answer within {DAYS}, the fleet will take it as a refusal. -->
   <DMS_DeviantExtradition_LetterText>{DEVIANT_nameFull} terminó de restaurar el archivo, pero en ese mismo momento {FLEET} se enteró de que damos refugio a {DEVIANT_nameDef}. El mando de la policía militar nos notificó una demanda formal de extradición.\n\nEntregar a {DEVIANT_nameDef}:\n{REWARDS}\nLa flota confiscará el archivo cifrado.\n\nNegarse: {DEVIANT_nameDef} nos entrega los archivos restaurados, y {FLEET} se vuelve hostil y sigue enviando cazadores tras {DEVIANT_nameDef} hasta su muerte o su destierro de la colonia.\n\nSi no respondemos en {DAYS}, la flota lo tomará como una negativa.</DMS_DeviantExtradition_LetterText>
+  <!-- EN: - {FLEET} will release one of the restored files to us, chosen at random -->
+  <DMS_DeviantExtradition_RewardKept>- {FLEET} nos entregará uno de los archivos restaurados, elegido al azar</DMS_DeviantExtradition_RewardKept>
   <!-- EN: - +{AMOUNT} goodwill with {FLEET} -->
   <DMS_DeviantExtradition_RewardGoodwill>- +{AMOUNT} de buena voluntad con {FLEET}</DMS_DeviantExtradition_RewardGoodwill>
   <!-- EN: - {AMOUNT} {HONOR} for a colonist of our choosing, toward a fleet rank -->
@@ -116,6 +118,8 @@
   <DMS_DeviantExtradition_DoneLabel>Extradición cumplida: {DEVIANT_nameDef}</DMS_DeviantExtradition_DoneLabel>
   <!-- EN: A fleet orbital transport has taken {DEVIANT_nameFull} away, along with the encrypted archive. {FLEET} has acknowledged our cooperation.\n\nNo one knows what awaits {DEVIANT_objective} now. -->
   <DMS_DeviantExtradition_DoneText>Un transporte orbital de la flota se llevó a {DEVIANT_nameFull}, junto con el archivo cifrado. {FLEET} reconoció nuestra cooperación.\n\nNadie sabe qué le espera ahora.</DMS_DeviantExtradition_DoneText>
+  <!-- EN: A fleet orbital transport has taken {DEVIANT_nameFull} away, along with the encrypted archive. {FLEET} has acknowledged our cooperation.\n\nIn return, the fleet has released one of the restored files to us:\n\n{GRANTED}\n\nNo one knows what awaits {DEVIANT_objective} now. -->
+  <DMS_DeviantExtradition_DoneTextKept>Un transporte orbital de la flota se llevó a {DEVIANT_nameFull}, junto con el archivo cifrado. {FLEET} reconoció nuestra cooperación.\n\nA cambio, la flota nos entregó uno de los archivos restaurados:\n\n{GRANTED}\n\nNadie sabe qué le espera ahora.</DMS_DeviantExtradition_DoneTextKept>
   <!-- EN: Who receives the {HONOR}? -->
   <DMS_DeviantExtradition_HonorLabel>¿Quién recibe el {HONOR}?</DMS_DeviantExtradition_HonorLabel>
   <!-- EN: {FLEET} credits us with the extradition and offers {AMOUNT} {HONOR}. Who should receive it? -->
@@ -150,12 +154,28 @@
   <DMS_DeviantRefuge_FailedNoArrivalText>{DEVIANT_nameFull} nunca llegó a la colonia, y desde entonces no tenemos noticias suyas.</DMS_DeviantRefuge_FailedNoArrivalText>
   <!-- EN: Hunt over -->
   <DMS_DeviantHunt_EndedDiedLabel>Fin de la cacería</DMS_DeviantHunt_EndedDiedLabel>
-  <!-- EN: {DEVIANT_nameFull} is dead. {FLEET} has struck the defector from its rolls, and no more hunters will come.\n\nThe hostility with the fleet does not end with it. -->
-  <DMS_DeviantHunt_EndedDiedText>{DEVIANT_nameFull} murió. {FLEET} borró al desertor de sus registros, y no vendrán más cazadores.\n\nLa hostilidad con la flota no termina con eso.</DMS_DeviantHunt_EndedDiedText>
+  <!-- EN: {DEVIANT_nameFull} is dead. {FLEET} has struck the defector from its rolls, and no more hunters will come.\n\nThe hostility with the fleet does not end with it.\n\nShould {DEVIANT_nameDef} ever be brought back to life, the hunt begins again. -->
+  <DMS_DeviantHunt_EndedDiedText>{DEVIANT_nameFull} murió. {FLEET} borró al desertor de sus registros, y no vendrán más cazadores.\n\nLa hostilidad con la flota no termina con eso.\n\nSi alguna vez {DEVIANT_nameDef} vuelve a la vida, la cacería empezará de nuevo.</DMS_DeviantHunt_EndedDiedText>
   <!-- EN: Hunt over -->
   <DMS_DeviantHunt_EndedLeftLabel>Fin de la cacería</DMS_DeviantHunt_EndedLeftLabel>
   <!-- EN: {DEVIANT_nameFull} is no longer with the colony. {FLEET} has moved its hunt elsewhere and will stop sending hunters after us.\n\nThe hostility with the fleet does not end with it. -->
   <DMS_DeviantHunt_EndedLeftText>{DEVIANT_nameFull} ya no está en la colonia. {FLEET} llevó su cacería a otra parte y dejará de enviarnos cazadores.\n\nLa hostilidad con la flota no termina con eso.</DMS_DeviantHunt_EndedLeftText>
+  <!-- EN: Hunt on hold: {DEVIANT_nameDef} -->
+  <DMS_DeviantHunt_AwayLabel>Cacería en pausa: {DEVIANT_nameDef}</DMS_DeviantHunt_AwayLabel>
+  <!-- EN: {DEVIANT_nameFull} is no longer in the colony&apos;s hands. {FLEET} has stopped sending hunters after us for now, but the defector has not been struck from its rolls: alive, {DEVIANT_pronoun} is still wanted.\n\nShould {DEVIANT_nameDef} return to the colony, the hunt resumes. Once {DEVIANT_pronoun} leaves the map, the fleet will take {DEVIANT_objective} off-map. -->
+  <DMS_DeviantHunt_AwayText>{DEVIANT_nameFull} ya no está en manos de la colonia. Por ahora, {FLEET} dejó de enviarnos cazadores, pero no borró al desertor de sus registros: mientras viva, la búsqueda sigue en pie.\n\nSi {DEVIANT_nameDef} vuelve a la colonia, la cacería se reanuda. Si sale del mapa, quedará en manos de la flota.</DMS_DeviantHunt_AwayText>
+  <!-- EN: Hunt resumed: {DEVIANT_nameDef} -->
+  <DMS_DeviantHunt_ReturnedLabel>Cacería reanudada: {DEVIANT_nameDef}</DMS_DeviantHunt_ReturnedLabel>
+  <!-- EN: {DEVIANT_nameFull} is back with the colony, and {FLEET} knows it. The hunt resumes: expect hunters again.\n\nRelations with the fleet are locked hostile for as long as we shelter {DEVIANT_objective}. -->
+  <DMS_DeviantHunt_ReturnedText>{DEVIANT_nameFull} volvió a la colonia, y {FLEET} lo sabe. La cacería se reanuda: hay que esperar cazadores otra vez.\n\nLa relación con la flota quedará bloqueada en hostil mientras le demos refugio.</DMS_DeviantHunt_ReturnedText>
+  <!-- EN: Deviant apprehended: {DEVIANT_nameDef} -->
+  <DMS_DeviantHunt_CapturedLabel>Disidente capturado: {DEVIANT_nameDef}</DMS_DeviantHunt_CapturedLabel>
+  <!-- EN: {FLEET} reports that {DEVIANT_nameFull} has been apprehended. Out of our hands and out of our sight, {DEVIANT_pronoun} was easy prey for the fleet&apos;s trackers; {DEVIANT_nameDef} is now in fleet custody and will answer to a military tribunal.\n\nThe hunt is over. The hostility with the fleet does not end with it. -->
+  <DMS_DeviantHunt_CapturedText>{FLEET} informa que capturó a {DEVIANT_nameFull}. Fuera de nuestro alcance y de nuestra vista, fue una presa fácil para los rastreadores de la flota; {DEVIANT_nameDef} está ahora bajo custodia de la flota y responderá ante un tribunal militar.\n\nLa cacería terminó. La hostilidad con la flota no termina con eso.</DMS_DeviantHunt_CapturedText>
+  <!-- EN: Hunt reopened: {DEVIANT_nameDef} -->
+  <DMS_DeviantHunt_RevivedLabel>Cacería reabierta: {DEVIANT_nameDef}</DMS_DeviantHunt_RevivedLabel>
+  <!-- EN: {DEVIANT_nameFull} has come back from the dead. {FLEET} wanted proof of a body, and it no longer has one: the defector is back on its rolls and the hunt begins again. -->
+  <DMS_DeviantHunt_RevivedText>{DEVIANT_nameFull} volvió de entre los muertos. {FLEET} quería la prueba de un cadáver, y ya no la tiene: el desertor vuelve a estar en sus registros y la cacería empieza de nuevo.</DMS_DeviantHunt_RevivedText>
   <!-- EN: The colony still harbors a deviant hunted by {FLEET}. Relations with the fleet cannot improve. -->
   <DMS_DeviantHunt_GoodwillBlocked>La colonia todavía da refugio a un disidente al que persigue {FLEET}. La relación con la flota no puede mejorar.</DMS_DeviantHunt_GoodwillBlocked>
   <!-- EN: We are still sheltering a deviant the fleet is hunting. They will not accept any declaration from us. -->
