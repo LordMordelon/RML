@@ -126,7 +126,7 @@ El Write de Claude borra los espacios del final de renglón: reponerlos después
 Son traducciones enteras desde cero. Cada uno con su glosario nuevo en su carpeta, armado antes de empezar con
 los términos del mod cotejados contra la oficial y contra `GLOSARIO-ALPHA-PREFABS.md`:
 
-- [ ] Alpha Implants — 1.041 (`!Sarg Bjornson/`)
+- [x] Alpha Implants — 1.041 (`!Sarg Bjornson/`, `GLOSARIO-ALPHA-IMPLANTS.md`) ✅ a450f7b7
 - [ ] Alpha Biomes — 1.488
 - [ ] Alpha Genes — 2.610
 - [ ] Alpha Animals — 2.907 (`!Sarg Bjornson/`)
@@ -145,18 +145,23 @@ Ascension (15). Siguen en sus propios planes.
 2. Preguntarle a Angel antes del push.
 3. Borrar este plan en un commit aparte.
 
-## Próxima sesión (18-nov-2026)
+## Próxima sesión (18-nov-2026, actualizada al cerrar la sesión de Alpha Implants)
 
-**Objetivo:** el paso 3, los cuatro mods Alpha desde cero, y el cierre.
+**Objetivo:** el paso 3, los tres mods Alpha que faltan, y el cierre.
 
-**Estado:** rama `master` de RML, sin push. Pasos 0, 1 y 2 terminados (55 mods, un commit cada uno; el último de
-traducción es `247a2183`). `traducir.py ingles --desde fb45e847` solo muestra los casos que se dejaron a propósito
-(mayúsculas o erratas del inglés). Sin commitear quedan los 4 Alpha, el borrado de Alpha Mechs: Re-Examined y los
-generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
+**Estado:** rama `master` de RML, sin push. Pasos 0, 1 y 2 terminados (55 mods). Del paso 3, Alpha Implants
+terminado (`a450f7b7`, con `GLOSARIO-ALPHA-IMPLANTS.md`). `traducir.py ingles --desde fb45e847` solo muestra los
+casos que se dejaron a propósito (mayúsculas o erratas del inglés). Sin commitear quedan los otros 3 Alpha, el
+borrado de Alpha Mechs: Re-Examined y los generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
+
+**Alpha Biomes, lo que ya está:** su glosario, `Data/Alpha Biomes - 1841354677/GLOSARIO-ALPHA-BIOMES.md` (sin
+commitear: va en el commit del mod), con los nombres oficiales de terrenos, puntos de interés y mutadores ya
+cotejados. Falta decidir los nombres de las criaturas de Alpha Animals que aparecen en los biomas (al final del
+glosario hay una propuesta) y, con eso, cambiar si hace falta «baba» y «aeroflota» en Alpha Implants.
 
 **Al empezar (Claude):**
-1. Paso 3, de chico a grande (contados el 17-nov): Alpha Implants 1.041 `TODO` (10.431 palabras), Alpha Biomes 1.488
-   (17.516), Alpha Genes 2.610 (24.171), Alpha Animals 2.907 (32.636). Son unas cuatro o cinco sesiones.
+1. Paso 3, de chico a grande (contados el 17-nov): Alpha Biomes 1.486 `TODO` (17.516 palabras), Alpha Genes 2.610
+   (24.171), Alpha Animals 2.907 (32.636). Son unas tres o cuatro sesiones; Alpha Biomes entero es una sesión.
    Antes de cada uno, un `GLOSARIO-<MOD>.md` en su carpeta con los términos cotejados contra la oficial
    (`Herramientas/oficial/buscar.py Data "<término>"`) y contra `!Sarg Bjornson/Alpha Prefabs/GLOSARIO-ALPHA-PREFABS.md`.
 2. Con tabla, por trozos: `partir.py <tabla> 110 <prefijo>` deja trozos de 110 entradas y su vista compacta; se
