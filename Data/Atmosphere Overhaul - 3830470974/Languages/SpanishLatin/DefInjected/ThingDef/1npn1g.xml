@@ -48,6 +48,10 @@
   <AO_GasReleaseSpot.label>lugar de liberación de gas</AO_GasReleaseSpot.label>
   <!-- EN: A storage spot for one stack of gas tanks. It uses up the tanks automatically at the set rate and goal pressure, releasing the gas in all directions. -->
   <AO_GasReleaseSpot.description>Un lugar de almacenamiento para una pila de tanques de gas. Gasta los tanques solo, al ritmo y la presión meta elegidos, y suelta el gas en todas direcciones.</AO_GasReleaseSpot.description>
+  <!-- EN: heated floor mat -->
+  <AO_HeatedFloorMat.label>alfombra calefactora</AO_HeatedFloorMat.label>
+  <!-- EN: A thin electric heating mat laid on the ground. It warms the floor under it to the set temperature and gives some heat to the air above, and the floor in turn keeps warming it. Anything except walls and doors can be built over or placed on it. -->
+  <AO_HeatedFloorMat.description>Una alfombra calefactora eléctrica y delgada que se pone en el suelo. Calienta el suelo de abajo hasta la temperatura fijada y le da algo de calor al aire de arriba, y el suelo a su vez la sigue calentando. Se puede construir o poner cualquier cosa encima, salvo muros y puertas.</AO_HeatedFloorMat.description>
   <!-- EN: water -->
   <AO_Water.label>agua</AO_Water.label>
   <!-- EN: Clean liquid water, 250 g per unit. Collected by dehumidifiers and as condensate from air compressors; used by humidifiers. -->
@@ -69,7 +73,7 @@
   <!-- EN: water fetching spot -->
   <AO_WaterFetchSpot.label>lugar de recogida de agua</AO_WaterFetchSpot.label>
   <!-- EN: A spot on fresh water (a river, lake or pond; not the sea or polluted water) for organizing water fetching. Add a &quot;fetch water&quot; bill: colonists who haul will walk there, fill as much water as they can carry, and take it to storage. -->
-  <AO_WaterFetchSpot.description>Un lugar sobre agua dulce (un río, un lago o un estanque; no el mar ni el agua contaminada) para organizar la recogida de agua. Agrega un proyecto de &quot;buscar agua&quot;: los colonos que transportan irán hasta ahí, llenarán toda el agua que puedan cargar y la llevarán al almacén.</AO_WaterFetchSpot.description>
+  <AO_WaterFetchSpot.description>Un lugar sobre agua dulce (un río, un lago o un estanque; no el mar ni el agua contaminada) para organizar la recogida de agua. Agrega un proyecto de "buscar agua": los colonos que transportan irán hasta ahí, llenarán toda el agua que puedan cargar y la llevarán al almacén.</AO_WaterFetchSpot.description>
   <!-- EN: rain collector -->
   <AO_RainCollector.label>colector de lluvia</AO_RainCollector.label>
   <!-- EN: A wide funnel over a barrel. When it rains, it catches the water that falls on it and stores it. It needs open sky, and catches nothing while snowing or freezing. It overflows while plenty of water is already waiting next to it. -->
@@ -84,6 +88,14 @@
   <AO_Irrigator.comps.CompRefuelable.fuelGizmoLabel>Agua</AO_Irrigator.comps.CompRefuelable.fuelGizmoLabel>
   <!-- EN: Needs water -->
   <AO_Irrigator.comps.CompRefuelable.outOfFuelMessage>Necesita agua</AO_Irrigator.comps.CompRefuelable.outOfFuelMessage>
+  <!-- EN: supplemental oxygen can -->
+  <AO_SupplementalOxygenCan.label>lata de oxígeno suplementario</AO_SupplementalOxygenCan.label>
+  <!-- EN: A small disposable can of pressurised oxygen with a mouthpiece. Breathing from it lets the body take in oxygen as if the air held a good deal more for the next few hours, and it quickly eases hypoxia. -->
+  <AO_SupplementalOxygenCan.description>Una pequeña lata desechable de oxígeno a presión con boquilla. Respirar de ella le permite al cuerpo absorber oxígeno durante las horas siguientes como si el aire tuviera bastante más, y alivia rápido la hipoxia.</AO_SupplementalOxygenCan.description>
+  <!-- EN: Breathe from {0} -->
+  <AO_SupplementalOxygenCan.ingestible.ingestCommandString>Respirar de {0}</AO_SupplementalOxygenCan.ingestible.ingestCommandString>
+  <!-- EN: Breathing from {0}. -->
+  <AO_SupplementalOxygenCan.ingestible.ingestReportString>Respirando de {0}.</AO_SupplementalOxygenCan.ingestible.ingestReportString>
   <!-- EN: wind-borne thing -->
   <AO_WindBorneThing.label>objeto llevado por el viento</AO_WindBorneThing.label>
   <!-- EN: A traditional unpowered cooler that works by water evaporation. It cools and dampens the air around it, and works best in hot, dry air: in saturated air it stops. Must be regularly replenished with water. Not efficient enough to refrigerate food. -->

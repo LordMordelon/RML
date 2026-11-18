@@ -61,3 +61,7 @@ hay que buscarlo en todos los archivos de la carpeta, no solo en uno.
 | thin air / stale air / muggy air | **aire delgado** / **aire viciado** / **aire bochornoso** | **a confirmar** «delgado» |
 | haulers / growers | **transportistas** / **cultivadores** | |
 | smog | **esmog** | |
+| air tightness | **hermeticidad** | Estadística de las prendas (actualización del 17-nov-2026) |
+| low / abundant / supplemental oxygen | **oxígeno bajo** / **oxígeno abundante** / **oxígeno suplementario** | «lata de oxígeno suplementario» |
+| heated floor mat | **alfombra calefactora** | |
+| weather engine / vanilla derivation | **motor del clima** / **derivado del juego base** | |

@@ -26,6 +26,34 @@
   <AO_BreathingGear.label>aire del traje</AO_BreathingGear.label>
   <!-- EN: The air inside this creature&apos;s breathing gear: whether the helmet or mask is supplying, how much breathing gas is left, whether the suit is sealed, and what the body gets compared with the air outside. -->
   <AO_BreathingGear.description>El aire dentro del equipo de respiración de esta criatura: si el casco o la máscara está suministrando aire, cuánto gas respirable queda, si el traje está sellado y lo que recibe el cuerpo comparado con el aire de afuera.</AO_BreathingGear.description>
+  <!-- EN: low oxygen -->
+  <AO_OxygenDeficit.label>oxígeno bajo</AO_OxygenDeficit.label>
+  <!-- EN: The air holds less oxygen than the body is used to. Thinking slows and wounds heal more slowly, the more so the thinner the air gets. Far thinner air brings hypoxia. -->
+  <AO_OxygenDeficit.description>El aire tiene menos oxígeno del que el cuerpo está acostumbrado. El pensamiento se vuelve más lento y las heridas sanan más despacio, tanto más cuanto más delgado es el aire. Un aire mucho más delgado provoca hipoxia.</AO_OxygenDeficit.description>
+  <!-- EN: slight -->
+  <AO_OxygenDeficit.stages.0.label>muy leve</AO_OxygenDeficit.stages.0.label>
+  <!-- EN: slight -->
+  <AO_OxygenDeficit.stages.1.label>muy leve</AO_OxygenDeficit.stages.1.label>
+  <!-- EN: mild -->
+  <AO_OxygenDeficit.stages.2.label>leve</AO_OxygenDeficit.stages.2.label>
+  <!-- EN: moderate -->
+  <AO_OxygenDeficit.stages.3.label>moderado</AO_OxygenDeficit.stages.3.label>
+  <!-- EN: marked -->
+  <AO_OxygenDeficit.stages.4.label>marcado</AO_OxygenDeficit.stages.4.label>
+  <!-- EN: abundant oxygen -->
+  <AO_OxygenSurplus.label>oxígeno abundante</AO_OxygenSurplus.label>
+  <!-- EN: The air holds more oxygen than the body is used to. Thinking is a little sharper and wounds heal faster, the richer the air gets, until it becomes too rich to be safe. -->
+  <AO_OxygenSurplus.description>El aire tiene más oxígeno del que el cuerpo está acostumbrado. El pensamiento es un poco más agudo y las heridas sanan más rápido, tanto más cuanto más rico es el aire, hasta que se vuelve demasiado rico para ser seguro.</AO_OxygenSurplus.description>
+  <!-- EN: slight -->
+  <AO_OxygenSurplus.stages.0.label>muy leve</AO_OxygenSurplus.stages.0.label>
+  <!-- EN: slight -->
+  <AO_OxygenSurplus.stages.1.label>muy leve</AO_OxygenSurplus.stages.1.label>
+  <!-- EN: mild -->
+  <AO_OxygenSurplus.stages.2.label>leve</AO_OxygenSurplus.stages.2.label>
+  <!-- EN: moderate -->
+  <AO_OxygenSurplus.stages.3.label>moderado</AO_OxygenSurplus.stages.3.label>
+  <!-- EN: marked -->
+  <AO_OxygenSurplus.stages.4.label>marcado</AO_OxygenSurplus.stages.4.label>
   <!-- EN: hypoxia -->
   <AO_Hypoxia.label>hipoxia</AO_Hypoxia.label>
   <!-- EN: Too little oxygen reaches the body&apos;s tissues. The brain is affected first: confusion and clumsiness, then unconsciousness and death. Recovery is quick once the victim breathes enough oxygen again. -->
@@ -83,7 +111,7 @@
   <!-- EN: decompression sickness -->
   <AO_DecompressionSickness.label>enfermedad de descompresión</AO_DecompressionSickness.label>
   <!-- EN: The pressure fell faster than the body could adapt, and gas dissolved in the tissues came out as bubbles (&quot;the bends&quot;). It causes joint pain, then choking and nerve damage, and can kill. Returning to a higher pressure lets it heal quickly. -->
-  <AO_DecompressionSickness.description>La presión bajó más rápido de lo que el cuerpo podía adaptarse, y el gas disuelto en los tejidos salió en forma de burbujas (la &quot;enfermedad del buzo&quot;). Causa dolor en las articulaciones, luego ahogo y daño en los nervios, y puede matar. Volver a una presión más alta permite que se cure rápido.</AO_DecompressionSickness.description>
+  <AO_DecompressionSickness.description>La presión bajó más rápido de lo que el cuerpo podía adaptarse, y el gas disuelto en los tejidos salió en forma de burbujas (la "enfermedad del buzo"). Causa dolor en las articulaciones, luego ahogo y daño en los nervios, y puede matar. Volver a una presión más alta permite que se cure rápido.</AO_DecompressionSickness.description>
   <!-- EN: tingling -->
   <AO_DecompressionSickness.stages.0.label>hormigueo</AO_DecompressionSickness.stages.0.label>
   <!-- EN: joint pain -->
@@ -138,4 +166,8 @@
   <AO_Dehydration.stages.3.label>grave</AO_Dehydration.stages.3.label>
   <!-- EN: extreme -->
   <AO_Dehydration.stages.4.label>extrema</AO_Dehydration.stages.4.label>
+  <!-- EN: supplemental oxygen -->
+  <AO_SupplementalOxygen.label>oxígeno suplementario</AO_SupplementalOxygen.label>
+  <!-- EN: This creature has breathed from a supplemental oxygen can. For a few hours its body takes in oxygen as if the air held plenty, so it does not start to suffer from hypoxia, and any hypoxia it already has fades quickly. -->
+  <AO_SupplementalOxygen.description>Esta criatura respiró de una lata de oxígeno suplementario. Durante unas horas, su cuerpo absorbe oxígeno como si el aire tuviera de sobra, así que no empieza a sufrir hipoxia, y la hipoxia que ya tenga se le pasa rápido.</AO_SupplementalOxygen.description>
 </LanguageData>

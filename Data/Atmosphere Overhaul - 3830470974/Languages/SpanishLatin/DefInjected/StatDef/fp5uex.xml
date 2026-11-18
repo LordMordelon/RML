@@ -4,10 +4,14 @@
   <AO_HydrationRateFactor.label>necesidad de agua</AO_HydrationRateFactor.label>
   <!-- EN: A multiplier on how fast this creature loses water. Desert-adapted creatures need much less; women need somewhat less than men. -->
   <AO_HydrationRateFactor.description>Un multiplicador de qué tan rápido pierde agua esta criatura. Las criaturas adaptadas al desierto necesitan mucho menos; las mujeres necesitan algo menos que los hombres.</AO_HydrationRateFactor.description>
+  <!-- EN: air tightness -->
+  <AO_AirTightness.label>hermeticidad</AO_AirTightness.label>
+  <!-- EN: How well this item seals against the outside air. A helmet or mask with enough of it carries breathing gas, and a torso suit with it forms a sealed envelope. Below half hit points it is breached. -->
+  <AO_AirTightness.description>Qué tan bien sella esta prenda contra el aire exterior. Un casco o una máscara con suficiente hermeticidad lleva gas respirable, y un traje de torso con ella forma un envoltorio hermético. Por debajo de la mitad de sus puntos de vida, queda rota.</AO_AirTightness.description>
   <!-- EN: atmosphere protection -->
   <AO_VacuumResistance.label>protección atmosférica</AO_VacuumResistance.label>
-  <!-- EN: How well this creature is protected from bad air: thin or dense air, too little or too much oxygen, and sudden pressure changes. At 100% it is unaffected.\n\nIncludes vacuum resistance from vac suits, helmets, genes and implants when the Odyssey DLC is active. -->
-  <AO_VacuumResistance.description>Qué tan protegida está esta criatura del aire dañino: aire delgado o denso, muy poco o demasiado oxígeno, y cambios bruscos de presión. Al 100 % no le afecta.\n\nIncluye la resistencia al vacío de los trajes de vacío, los cascos, los genes y los implantes cuando el DLC Odyssey está activo.</AO_VacuumResistance.description>
+  <!-- EN: How well this creature&apos;s body copes with bad air: it widens the pressure and oxygen ranges it tolerates and speeds up pressure adaptation. At 100% it is unaffected.\n\nWorn gear does not count; gear has air tightness. -->
+  <AO_VacuumResistance.description>Qué tan bien soporta el cuerpo de esta criatura el aire dañino: amplía los rangos de presión y de oxígeno que tolera y acelera la adaptación a la presión. Al 100 % no le afecta.\n\nEl equipo puesto no cuenta; el equipo tiene hermeticidad.</AO_VacuumResistance.description>
   <!-- EN: {0} hPa -->
   <AO_OxygenPressureMin.formatString>{0} hPa</AO_OxygenPressureMin.formatString>
   <!-- EN: min oxygen pressure -->

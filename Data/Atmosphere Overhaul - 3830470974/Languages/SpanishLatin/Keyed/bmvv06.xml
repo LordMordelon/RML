@@ -64,6 +64,8 @@
   <AO_IrrigatorTankEmpty>Tanque vacío: no puede regar.</AO_IrrigatorTankEmpty>
   <!-- EN: No growing zone (with watering allowed) in its spray area. -->
   <AO_IrrigatorNoZone>No hay áreas de cultivo (con el riego permitido) a su alcance.</AO_IrrigatorNoZone>
+  <!-- EN: Floor temperature: {0}°C -->
+  <AO_HeatedMat_Floor>Temperatura del suelo: {0} °C</AO_HeatedMat_Floor>
   <!-- EN: Adjust output power -->
   <AO_FanAdjustPower>Ajustar potencia</AO_FanAdjustPower>
   <!-- EN: Set the fan&apos;s power consumption. Zero switches it off. Higher power produces stronger wind. -->
@@ -190,16 +192,62 @@
   <AO_RotDry>Aire seco ({0} % de humedad): se echa a perder a velocidad {1}.</AO_RotDry>
   <!-- EN: Atmosphere Overhaul -->
   <AO_Settings_Category>Atmosphere Overhaul</AO_Settings_Category>
-  <!-- EN: Simulation interval: {0} ticks (shorter = more accurate, more CPU) -->
-  <AO_Settings_Interval>Intervalo de simulación: {0} ticks (más corto = más preciso, más CPU)</AO_Settings_Interval>
-  <!-- EN: Simulation interval: {0} ticks (default) (shorter = more accurate, more CPU) -->
-  <AO_Settings_IntervalDefault>Intervalo de simulación: {0} ticks (por defecto) (más corto = más preciso, más CPU)</AO_Settings_IntervalDefault>
-  <!-- EN: Wind can carry things off the map (they may turn up on the neighbouring tile) -->
-  <AO_Settings_WindOffMap>El viento puede sacar cosas del mapa (pueden aparecer en la celda vecina)</AO_Settings_WindOffMap>
-  <!-- EN: Thirst: creatures need to drink water (applies as needs are next refreshed, e.g. on load) -->
-  <AO_Settings_Thirst>Sed: las criaturas necesitan beber agua (se aplica cuando se actualizan las necesidades, por ejemplo al cargar)</AO_Settings_Thirst>
-  <!-- EN: Crop water use: ×{0} -->
-  <AO_Settings_CropWater>Consumo de agua de los cultivos: ×{0}</AO_Settings_CropWater>
+  <!-- EN: Simulation interval of {0} ticks. Shorter is more accurate and uses more CPU. -->
+  <AO_Settings_Interval>Intervalo de simulación de {0} ticks. Más corto es más preciso y usa más CPU.</AO_Settings_Interval>
+  <!-- EN: Simulation interval of {0} ticks, the default. Shorter is more accurate and uses more CPU. -->
+  <AO_Settings_IntervalDefault>Intervalo de simulación de {0} ticks, el que viene por defecto. Más corto es más preciso y usa más CPU.</AO_Settings_IntervalDefault>
+  <!-- EN: Wind can carry things off the map and they may turn up on the neighbouring tile -->
+  <AO_Settings_WindOffMap>El viento puede sacar cosas del mapa y pueden aparecer en la celda vecina</AO_Settings_WindOffMap>
+  <!-- EN: Pawn thirst rate ×{0} -->
+  <AO_Settings_Thirst>Ritmo de sed de los peones ×{0}</AO_Settings_Thirst>
+  <!-- EN: Crop water use ×{0} -->
+  <AO_Settings_CropWater>Consumo de agua de los cultivos ×{0}</AO_Settings_CropWater>
+  <!-- EN: Plant sway animation in the wind -->
+  <AO_Settings_PlantSway>Animación de las plantas meciéndose con el viento</AO_Settings_PlantSway>
+  <!-- EN: Damp air blisters and rheumatism ×{0} -->
+  <AO_Settings_DampAir>Ampollas y reumatismo por aire húmedo ×{0}</AO_Settings_DampAir>
+  <!-- EN: Compact hover readout with two lines -->
+  <AO_Settings_CompactReadout>Lectura compacta al pasar el cursor, en dos líneas</AO_Settings_CompactReadout>
+  <!-- EN: For these sliders higher is harder and 0 is off -->
+  <AO_Settings_ScaleHint>En estos deslizadores, más alto es más difícil y 0 es desactivado</AO_Settings_ScaleHint>
+  <!-- EN: Game paused while the weather forecast catches up, {0} of {1} future frames ready -->
+  <AO_WeatherBanner>Juego en pausa mientras el pronóstico del tiempo se pone al día: {0} de {1} fotogramas futuros listos</AO_WeatherBanner>
+  <!-- EN: Structural load {0} of its limit -->
+  <AO_StructureLoad_Inspect>Carga estructural: {0} de su límite</AO_StructureLoad_Inspect>
+  <!-- EN: Wind damage to roofs ×{0} -->
+  <AO_Settings_RoofWind>Daño del viento a los techos ×{0}</AO_Settings_RoofWind>
+  <!-- EN: Pressure difference damage to roofs ×{0} -->
+  <AO_Settings_RoofPressure>Daño a los techos por diferencia de presión ×{0}</AO_Settings_RoofPressure>
+  <!-- EN: Wind damage to walls ×{0} -->
+  <AO_Settings_WallWind>Daño del viento a los muros ×{0}</AO_Settings_WallWind>
+  <!-- EN: Pressure difference damage to walls ×{0} -->
+  <AO_Settings_WallPressure>Daño a los muros por diferencia de presión ×{0}</AO_Settings_WallPressure>
+  <!-- EN: Warning. 20 and 30 ticks can make the air violently unstable, with wild winds, temperature swings and damage. 12 or less is safer. -->
+  <AO_Settings_IntervalWarning>Atención: con 20 y 30 ticks el aire puede volverse muy inestable, con vientos desatados, cambios bruscos de temperatura y daños. Con 12 o menos es más seguro.</AO_Settings_IntervalWarning>
+  <!-- EN: Wind damage to furniture ×{0} -->
+  <AO_Settings_FurnitureWind>Daño del viento a los muebles ×{0}</AO_Settings_FurnitureWind>
+  <!-- EN: Wind blowing pawns away ×{0} -->
+  <AO_Settings_WindThrowsPawns>El viento arrastra a los peones ×{0}</AO_Settings_WindThrowsPawns>
+  <!-- EN: Wind carrying items away ×{0} -->
+  <AO_Settings_WindCarriesItems>El viento se lleva los objetos ×{0}</AO_Settings_WindCarriesItems>
+  <!-- EN: Explosion wave strength ×{0} -->
+  <AO_Settings_ExplosionWave>Fuerza de la onda expansiva ×{0}</AO_Settings_ExplosionWave>
+  <!-- EN: Weather engine. Applies after restarting the game -->
+  <AO_Settings_WeatherEngine>Motor del clima. Se aplica después de reiniciar el juego</AO_Settings_WeatherEngine>
+  <!-- EN: Simulator 1.6-WebGPU-SSPRK3-8xf81-v2.12 -->
+  <AO_Settings_WeatherEngineSimulator>Simulador 1.6-WebGPU-SSPRK3-8xf81-v2.12</AO_Settings_WeatherEngineSimulator>
+  <!-- EN: Simulates the global atmosphere on the GPU. Gives forecast, weather overlays and storms. -->
+  <AO_Settings_WeatherEngineSimulatorTip>Simula la atmósfera global en la GPU. Da el pronóstico, las superposiciones del clima y las tormentas.</AO_Settings_WeatherEngineSimulatorTip>
+  <!-- EN: Vanilla derivation without simulation -->
+  <AO_Settings_WeatherEngineVanilla>Derivado del juego base, sin simulación</AO_Settings_WeatherEngineVanilla>
+  <!-- EN: No global simulation. Local wind, temperature and humidity come from the game&apos;s own weather and random numbers. No forecast or weather overlays. -->
+  <AO_Settings_WeatherEngineVanillaTip>Sin simulación global. El viento, la temperatura y la humedad locales salen del clima del propio juego y de números al azar. Sin pronóstico ni superposiciones del clima.</AO_Settings_WeatherEngineVanillaTip>
+  <!-- EN: Restart the game to apply the new weather engine. -->
+  <AO_Settings_WeatherEngineRestart>Reinicia el juego para aplicar el nuevo motor del clima.</AO_Settings_WeatherEngineRestart>
+  <!-- EN: Switching the weather engine from vanilla derivation to a simulator makes the first launch of a save take 3 to 5 more minutes under the new setting. The change applies after restarting the game. Switch? -->
+  <AO_Settings_WeatherEngineWarning>Cambiar el motor del clima del derivado del juego base a un simulador hace que la primera carga de una partida tarde de 3 a 5 minutos más con el ajuste nuevo. El cambio se aplica después de reiniciar el juego. ¿Cambiar?</AO_Settings_WeatherEngineWarning>
+  <!-- EN: Starved of oxygen -->
+  <AO_BurnStarved>Sin oxígeno</AO_BurnStarved>
   <!-- EN: Show humidity overlay -->
   <AO_Overlay_Humidity>Mostrar superposición de humedad</AO_Overlay_Humidity>
   <!-- EN: Show air pressure overlay -->
@@ -366,6 +414,12 @@
   <AO_StatPart_BreathingSupplyFilter>Respirando el aire del traje: 100 %</AO_StatPart_BreathingSupplyFilter>
   <!-- EN: {0}: {1} -->
   <AO_StatPart_AddStat>{0}: {1}</AO_StatPart_AddStat>
+  <!-- EN: Vacuum resistance {0}: tolerance x{1} -->
+  <AO_StatPart_VacuumScale>Resistencia al vacío {0}: tolerancia x{1}</AO_StatPart_VacuumScale>
+  <!-- EN: Vacuum resistance {0}: no limits -->
+  <AO_StatPart_VacuumImmune>Resistencia al vacío {0}: sin límites</AO_StatPart_VacuumImmune>
+  <!-- EN: Orbital price: {0} silver -->
+  <AO_StatPart_OrbitGasPrice>Precio en órbita: {0} de plata</AO_StatPart_OrbitGasPrice>
   <!-- EN: Body size {0}: {1} -->
   <AO_StatPart_BodySize>Tamaño corporal {0}: {1}</AO_StatPart_BodySize>
   <!-- EN: Adapted to {0} hPa (now {1}).\nSafe pressure now: {2}–{3} hPa; below: decompression sickness, above: barotrauma.\nAdapts by half in {4} h. -->
@@ -402,6 +456,8 @@
   <AO_SuitState_Breached>roto</AO_SuitState_Breached>
   <!-- EN: {0} ({1}): {2} -->
   <AO_SuitTip_Gear>{0} ({1}): {2}</AO_SuitTip_Gear>
+  <!-- EN: Oxygen breathed: {0} hPa (normal air {1} hPa) -->
+  <AO_OxygenLevelTip>Oxígeno respirado: {0} hPa (aire normal {1} hPa)</AO_OxygenLevelTip>
   <!-- EN: Breathing gas left: {0} (about {1} h) -->
   <AO_SuitTip_Supply>Gas respirable restante: {0} (unas {1} h)</AO_SuitTip_Supply>
   <!-- EN: Sealed suit: holds {0} hPa while supplying -->
@@ -457,7 +513,7 @@
   <!-- EN: Low water -->
   <AO_LowWater>Poca agua</AO_LowWater>
   <!-- EN: There are only {0} water units left on the map for {1} colonists and prisoners: about {2} days of drinking.\n\nBuild a water fetching spot and add a &quot;fetch water&quot; bill to bring water from rivers, lakes and ponds. Build rain collectors or dehumidifiers to gather more. -->
-  <AO_LowWaterDesc>Solo quedan {0} unidades de agua en el mapa para {1} colonos y prisioneros: unos {2} días de bebida.\n\nConstruye un lugar de recogida de agua y agrégale un proyecto de &quot;buscar agua&quot; para traer agua de ríos, lagos y estanques. Construye colectores de lluvia o deshumidificadores para juntar más.</AO_LowWaterDesc>
+  <AO_LowWaterDesc>Solo quedan {0} unidades de agua en el mapa para {1} colonos y prisioneros: unos {2} días de bebida.\n\nConstruye un lugar de recogida de agua y agrégale un proyecto de "buscar agua" para traer agua de ríos, lagos y estanques. Construye colectores de lluvia o deshumidificadores para juntar más.</AO_LowWaterDesc>
   <!-- EN: {0} has run out of water. Its members are dehydrating. -->
   <AO_MessageCaravanOutOfWater>{0} se quedó sin agua. Sus miembros se están deshidratando.</AO_MessageCaravanOutOfWater>
   <!-- EN: Water: {0} days ({1} units), found on the way: {2} -->
@@ -496,6 +552,8 @@
   <AO_PlantFactor_DryAir>aire seco</AO_PlantFactor_DryAir>
   <!-- EN: oxygen -->
   <AO_PlantFactor_Oxygen>oxígeno</AO_PlantFactor_Oxygen>
+  <!-- EN: base growth -->
+  <AO_PlantFactor_Base>crecimiento base</AO_PlantFactor_Base>
   <!-- EN: air pressure -->
   <AO_PlantFactor_Pressure>presión del aire</AO_PlantFactor_Pressure>
   <!-- EN: soil water -->
@@ -566,6 +624,8 @@
   <AO_CycloneEyeText>Toda la creación sigue estremecida, y aun así la luz del sol cae como un milagro.\n\nEn este momento tus colonos sienten que el viento amaina. Los que están afuera miran hacia arriba: sobre la imponente e impresionante muralla de nubes densas, se asoma un pedazo de cielo limpio, como por misericordia.\n¡Disfruta el momento! Mucha gente no ve algo así en toda su vida.\n\nEl ojo no se quedará, y pronto volverán los vientos destructivos.</AO_CycloneEyeText>
   <!-- EN: Weather overlays need a working Doppler weather radar: build one (research: weather radar) under open sky on any of your maps and keep it powered. Then winds, pressure, humidity, temperature, clouds, precipitation, ocean currents and the height selector appear here. -->
   <AO_WeatherRadarNeeded>Las superposiciones del clima necesitan un radar meteorológico Doppler funcionando: construye uno (investigación: radar meteorológico) a cielo abierto en cualquiera de tus mapas y mantenlo con energía. Entonces aparecerán aquí los vientos, la presión, la humedad, la temperatura, las nubes, las precipitaciones, las corrientes oceánicas y el selector de altura.</AO_WeatherRadarNeeded>
+  <!-- EN: Does nothing under vanilla weather derivation: there is no simulated weather to scan. Uses no power. -->
+  <AO_RadarInactive>No hace nada con el clima derivado del juego base: no hay clima simulado que escanear. No consume energía.</AO_RadarInactive>
   <!-- EN: Preparing the weather -->
   <AtmosphereOverhaul_PreparingWeather>Preparando el clima</AtmosphereOverhaul_PreparingWeather>
   <!-- EN: Settling the atmosphere over this world -->
@@ -574,6 +634,10 @@
   <AtmosphereOverhaul_PreparingWeatherForecast>Calculando la próxima hora</AtmosphereOverhaul_PreparingWeatherForecast>
   <!-- EN: Strong winds are damaging structures. -->
   <AO_WindDamage_Message>Los vientos fuertes están dañando las estructuras.</AO_WindDamage_Message>
+  <!-- EN: {0} was damaged by strong wind. -->
+  <AO_WindDamage_MessageWind>{0} sufrió daños por el viento fuerte.</AO_WindDamage_MessageWind>
+  <!-- EN: {0} was damaged by a pressure difference of about {1} hPa across it. -->
+  <AO_WindDamage_MessagePressure>{0} sufrió daños por una diferencia de presión de unos {1} hPa entre sus lados.</AO_WindDamage_MessagePressure>
   <!-- EN: Strong winds are scattering furniture. -->
   <AO_WindDamage_Furniture>Los vientos fuertes están desparramando los muebles.</AO_WindDamage_Furniture>
   <!-- EN: Strong winds are felling trees. -->
@@ -638,6 +702,6 @@ The original land, settlements and maps are unchanged. The new regions are open 
   <AO_DBH_SourceContaminated>el agua está contaminada</AO_DBH_SourceContaminated>
   <!-- EN: Outlet: {0} (aims at {1}), output {2} -->
   <AO_DBH_Outlet>Salida: {0} (apunta a {1}), potencia {2}</AO_DBH_Outlet>
-  <!-- EN: Breathing in suit air: 0% -->
-  <AO_StatPart_BreathingSupplySmoke>Respirando el aire del traje: 0 %</AO_StatPart_BreathingSupplySmoke>
+  <!-- EN: Outlet: {0} (aims at {1}), output {2} -->
+  <AO_DCH_Outlet>Salida: {0} (apunta a {1}), producción {2}</AO_DCH_Outlet>
 </LanguageData>
