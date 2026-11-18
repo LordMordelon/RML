@@ -2,12 +2,14 @@
 <LanguageData>
   <!-- EN: Copy -->
   <HugsLogPublisher.copy>Copiar</HugsLogPublisher.copy>
-  <!-- EN: Share logs -->
-  <HugsLogPublisher.shareBtn>Compartir registros</HugsLogPublisher.shareBtn>
+  <!-- EN: Share log -->
+  <HugsLogPublisher.shareBtn>Compartir registro</HugsLogPublisher.shareBtn>
+  <!-- EN: Upload log file and get a link that you can share with others -->
+  <HugsLogPublisher.shareBtnDescr>Sube el archivo de registro y obtén un enlace para compartirlo con otros</HugsLogPublisher.shareBtnDescr>
   <!-- EN: Confirm -->
   <HugsLogPublisher.shareConfirmTitle>Confirmar</HugsLogPublisher.shareConfirmTitle>
-  <!-- EN: Upload game logs now?\n\nThis will post your game logs to a public server and give you the link to share with others. This is useful if you need help fixing a problem or would like to report an issue to a mod author.\n\nNo private information will be shared. -->
-  <HugsLogPublisher.shareConfirmMessage>¿Subir registros del juego ahora?\n\nEsto publicará tus registros del juego en un servidor público y te dará el enlace para compartir con otros. Esto es útil si necesitas ayuda para solucionar un problema o si deseas informar un problema a un autor de mod.\n\nNo se compartirá información privada.</HugsLogPublisher.shareConfirmMessage>
+  <!-- EN: Upload game logs now?\n\nThis will post your game logs to a public server and give you the link to share with others. This is useful if you need help fixing a problem or would like to report an issue to a mod author.\n\nNote that a RimWorld log file includes information about your computer hardware and operating system. Your username and game installation directory will be redacted from the log before uploading. -->
+  <HugsLogPublisher.shareConfirmMessage>¿Subir registros del juego ahora?\n\nEsto publicará tus registros del juego en un servidor público y te dará el enlace para compartir con otros. Esto es útil si necesitas ayuda para solucionar un problema o si deseas informar un problema a un autor de mod.\n\nTen en cuenta que un archivo de registro de RimWorld incluye información sobre el hardware de tu computadora y tu sistema operativo. Tu nombre de usuario y la carpeta de instalación del juego se borran del registro antes de subirlo.</HugsLogPublisher.shareConfirmMessage>
   <!-- EN: Log publisher -->
   <HugsLogPublisher.publisherTitle>Publicador de registros</HugsLogPublisher.publisherTitle>
   <!-- EN: Uploading{0} -->
@@ -34,12 +36,30 @@
   <HugsLogPublisher.shortUrls_tip>Produce un enlace más corto al subir. No recomendado en Steam, los enlaces cortos se eliminan automáticamente.</HugsLogPublisher.shortUrls_tip>
   <!-- EN: Include platform information -->
   <HugsLogPublisher.platformInfo>Incluir información de la plataforma</HugsLogPublisher.platformInfo>
-  <!-- EN: Includes information about your CPU, memory and video card in the log. -->
-  <HugsLogPublisher.platformInfo_tip>Incluye información sobre tu CPU, memoria y tarjeta de video en el registro.</HugsLogPublisher.platformInfo_tip>
+  <!-- EN: If you disable this option, the log publisher will attempt to redact information about your computer hardware and operating system from the log file. Note that this can make troubleshooting certain issues more difficult for the person you are sharing your log with. -->
+  <HugsLogPublisher.platformInfo_tip>Si desactivas esta opción, el publicador intentará borrar del archivo de registro la información sobre el hardware de tu computadora y tu sistema operativo. Ten en cuenta que esto puede hacer más difícil resolver ciertos problemas para la persona con la que compartes el registro.</HugsLogPublisher.platformInfo_tip>
+  <!-- EN: Compact message stacktraces -->
+  <HugsLogPublisher.compactLogMessageStacktraces>Compactar las trazas de pila de los mensajes</HugsLogPublisher.compactLogMessageStacktraces>
+  <!-- EN: [Experimental] When enabled, the publisher will attempt to trim the stacktrace of every log message, leaving only the call site of the log method. Significantly reduces log file size. -->
+  <HugsLogPublisher.compactLogMessageStacktraces_tip>[Experimental] Si está activado, el publicador intentará recortar la traza de pila de cada mensaje del registro y dejará solo el lugar desde donde se llamó al método de registro. Reduce bastante el tamaño del archivo.</HugsLogPublisher.compactLogMessageStacktraces_tip>
   <!-- EN: Allow unlimited log size -->
   <HugsLogPublisher.unlimitedLogSize>Permitir tamaño de registro ilimitado</HugsLogPublisher.unlimitedLogSize>
   <!-- EN: When disabled, log size is limited to 10K lines to prevent very long logs from causing issues. -->
   <HugsLogPublisher.unlimitedLogSize_tip>Cuando está desactivado, el tamaño del registro está limitado a 10K líneas para evitar que los registros muy largos causen problemas.</HugsLogPublisher.unlimitedLogSize_tip>
+  <!-- EN: Use alternative sharing service -->
+  <HugsLogPublisher.alternativePlatform>Usar un servicio alternativo para compartir</HugsLogPublisher.alternativePlatform>
+  <!-- EN: Use an alternative online platform (paste.gg) as the upload destination. Useful if GitHub is not working. -->
+  <HugsLogPublisher.alternativePlatform_tip>Usa una plataforma en línea alternativa (paste.gg) como destino de la subida. Sirve si GitHub no funciona.</HugsLogPublisher.alternativePlatform_tip>
+  <!-- EN: Use previous log file -->
+  <HugsLogPublisher.usePreviousLog>Usar el archivo de registro anterior</HugsLogPublisher.usePreviousLog>
+  <!-- EN: Instead of uploading the current log file, upload the one from the previous game session. Useful if the game closed / crashed to desktop. -->
+  <HugsLogPublisher.usePreviousLog_tip>En lugar de subir el archivo de registro actual, sube el de la sesión de juego anterior. Sirve si el juego se cerró o se cayó al escritorio.</HugsLogPublisher.usePreviousLog_tip>
+  <!-- EN: Upload failed. Looks like sharing via GitHub is currently unavailable. You can try again using an alternative sharing service (paste.gg) by clicking &quot;Retry&quot; below. -->
+  <HugsLogPublisher.errorTryAlternativePlatformHint>Falló la subida. Parece que ahora no se puede compartir por GitHub. Puedes volver a intentarlo con un servicio alternativo (paste.gg) haciendo clic en &quot;Reintentar&quot; abajo.</HugsLogPublisher.errorTryAlternativePlatformHint>
+  <!-- EN: GitHub access token -->
+  <HugsLogPublisher.githubToken>Token de acceso de GitHub</HugsLogPublisher.githubToken>
+  <!-- EN: Publishes logs to your own GitHub account when set. Paste a token from GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Leave blank to publish to the public HugsLib account.\n\nLogs published to your account can only be viewed by others using a link. -->
+  <HugsLogPublisher.githubToken_tip>Si lo pones, los registros se publican en tu propia cuenta de GitHub. Pega un token de GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Déjalo en blanco para publicar en la cuenta pública de HugsLib.\n\nLos registros publicados en tu cuenta solo los pueden ver otros con el enlace.</HugsLogPublisher.githubToken_tip>
   <!-- EN: To clipboard -->
   <HugsLogPublisher.toClipboardBtn>Al portapapeles</HugsLogPublisher.toClipboardBtn>
   <!-- EN: Upload -->
