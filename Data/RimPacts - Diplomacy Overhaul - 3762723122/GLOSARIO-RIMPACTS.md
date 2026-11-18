@@ -323,3 +323,25 @@ Se agregan acá a medida que aparezcan, con su origen.
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
 «{0} fue destruida» sino «Destruyeron a {0}»; no «{0} es nuestra rival» sino «Ahora somos rivales de
 {0}». «Aliado» y «rival» van como sustantivos en masculino.
+
+## Diplomacia por raza (actualización del 17-nov-2026)
+
+Los nombres de las razas quedan como en el inglés (Kiiro, Ratkin, Miho, Yuran, Bori, Mariponica, Mincho, Monolyn, Atar);
+lo descriptivo de cada facción se traduce.
+
+| Inglés | Español |
+|---|---|
+| Ratkin Kingdom / Warlord / Underground Partisans / Church | Reino Ratkin / Señor de la Guerra Ratkin / Partisanos Clandestinos Ratkin / Iglesia Ratkin |
+| Rock / Snow Ratkin Kingdom / Travel Ratkin Federation | Reino Ratkin de la Roca / de la Nieve / Federación Ratkin Viajera |
+| Miho Satrapies / Supremacists | Satrapías Miho / Supremacistas Miho |
+| Bori Garden / New Eden Wisteria League | Jardín Bori / Liga Glicina de Nueva Edén |
+| Mariponica Encomienda / Garden | Encomienda Mariponica / Jardín Mariponica |
+| Far Easterner | Lejano Oriente |
+| seclusion (Kiiro) | aislamiento |
+| kin | los de nuestra sangre |
+| honor duel / flower banquet / tunnel entrance | duelo de honor / banquete de flores / entrada de túnel |
+| dirty job / protection contract / protection fee | trabajo sucio / contrato de protección / tarifa de protección |
+| charge drink | bebida de carga |
+| auto-resolve | resolver automáticamente / resolución automática |
+| puppet state | estado títere |
+| race rules for this game | reglas de raza de esta partida |
