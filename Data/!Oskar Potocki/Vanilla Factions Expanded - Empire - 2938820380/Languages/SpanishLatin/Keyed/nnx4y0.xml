@@ -104,14 +104,38 @@
   <VFEE.Parade.NoblesArriveIn>Los nobles llegan en {0}</VFEE.Parade.NoblesArriveIn>
   <!-- EN: The nobles land on {0}. -->
   <VFEE.Parade.NoblesArriveOn>Los nobles aterrizan el {0}.</VFEE.Parade.NoblesArriveOn>
-  <!-- EN: The shuttle carrying the nobility for the ascension parade lands in {0}. Until then, the colony has time to prepare. The nobles will not land while the stellarch is away or the colony is under threat, and if that lasts a day, the parade is called off. -->
-  <VFEE.Parade.NoblesArriveInDesc>El transbordador con la nobleza del desfile de ascensión aterriza en {0}. Hasta entonces, la colonia tiene tiempo para prepararse. Los nobles no aterrizarán mientras el estelarca esté fuera o la colonia esté amenazada, y si eso dura un día, se suspende el desfile.</VFEE.Parade.NoblesArriveInDesc>
+  <!-- EN: The shuttle carrying the nobility for the ascension parade lands in {0}. Until then, the colony has time to prepare. The nobles will not land while the stellarch is away, the colony is under threat or a landing pad the colony has built cannot be used, and if that lasts a day, the parade is called off. -->
+  <VFEE.Parade.NoblesArriveInDesc>El transbordador con la nobleza del desfile de ascensión aterriza en {0}. Hasta entonces, la colonia tiene tiempo para prepararse. Los nobles no aterrizarán mientras el estelarca esté fuera, la colonia esté amenazada o no se pueda usar una pista de aterrizaje que haya construido la colonia, y si eso dura un día, se suspende el desfile.</VFEE.Parade.NoblesArriveInDesc>
   <!-- EN: Parade nobles waiting -->
   <VFEE.Parade.NoblesWaiting>Nobles del desfile en espera</VFEE.Parade.NoblesWaiting>
   <!-- EN: The nobles for the ascension parade will not land until {STELLARCH_nameDef} is at the colony to receive them. If {STELLARCH_pronoun} is not back within {TIME}, the parade is called off. -->
   <VFEE.Parade.NoblesWaitingAwayDesc>Los nobles del desfile de ascensión no aterrizarán hasta que {STELLARCH_nameDef} esté en la colonia para recibirlos. Si {STELLARCH_pronoun} no regresa en {TIME}, se suspende el desfile.</VFEE.Parade.NoblesWaitingAwayDesc>
   <!-- EN: The nobles for the ascension parade will not land while the colony is under threat. If the danger has not passed within {TIME}, the parade is called off. -->
   <VFEE.Parade.NoblesWaitingThreatDesc>Los nobles del desfile de ascensión no aterrizarán mientras la colonia esté amenazada. Si el peligro no ha pasado en {TIME}, se suspende el desfile.</VFEE.Parade.NoblesWaitingThreatDesc>
+  <!-- EN: The nobles for the ascension parade will not land until their shuttle can use your landing pad:\n\n{PROBLEMS}\n\nFix the pad, or deconstruct its beacons to have the nobles land near the colony instead. If the pad still cannot be used within {TIME}, the parade is called off. -->
+  <VFEE.Parade.NoblesWaitingPadDesc>Los nobles del desfile de ascensión no aterrizarán hasta que su transbordador pueda usar tu pista de aterrizaje:\n\n{PROBLEMS}\n\nArregla la pista, o desarma sus balizas para que los nobles aterricen cerca de la colonia. Si la pista sigue sin poder usarse en {TIME}, se suspende el desfile.</VFEE.Parade.NoblesWaitingPadDesc>
+  <!-- EN: Their shuttle cannot use your landing pad either:\n\n{PROBLEMS} -->
+  <VFEE.Parade.NoblesWaitingPadToo>Su transbordador tampoco puede usar tu pista de aterrizaje:\n\n{PROBLEMS}</VFEE.Parade.NoblesWaitingPadToo>
+  <!-- EN: The nobles&apos; shuttle will not land until your landing pad can be used: {0}. -->
+  <VFEE.Parade.PadUnusableMessage>El transbordador de los nobles no aterrizará hasta que se pueda usar tu pista de aterrizaje: {0}.</VFEE.Parade.PadUnusableMessage>
+  <!-- EN: your ship landing beacons do not mark out a landing pad, which takes four of them at the corners of a rectangle with sides of {0} to {1} cells -->
+  <VFEE.Parade.PadUnformed>tus balizas de aterrizaje para naves no marcan una pista de aterrizaje, que necesita cuatro en las esquinas de un rectángulo con lados de {0} a {1} celdas</VFEE.Parade.PadUnformed>
+  <!-- EN: a beacon is unpowered -->
+  <VFEE.Parade.PadBeaconUnpowered>una baliza está sin energía</VFEE.Parade.PadBeaconUnpowered>
+  <!-- EN: {0} beacons are unpowered -->
+  <VFEE.Parade.PadBeaconsUnpowered>{0} balizas están sin energía</VFEE.Parade.PadBeaconsUnpowered>
+  <!-- EN: a roof covers {0} -->
+  <VFEE.Parade.PadRoofed>hay techo sobre {0}</VFEE.Parade.PadRoofed>
+  <!-- EN: blocked by {0} -->
+  <VFEE.Parade.PadBlockedBy>bloqueada por {0}</VFEE.Parade.PadBlockedBy>
+  <!-- EN: {0} cannot support a landing -->
+  <VFEE.Parade.PadGround>{0} no permite aterrizar</VFEE.Parade.PadGround>
+  <!-- EN: {0} of {1} -->
+  <VFEE.Parade.PadCellsOf>{0} de {1}</VFEE.Parade.PadCellsOf>
+  <!-- EN: cell -->
+  <VFEE.Parade.PadCell>celda</VFEE.Parade.PadCell>
+  <!-- EN: it cannot be used -->
+  <VFEE.Parade.PadUnusable>no se puede usar</VFEE.Parade.PadUnusable>
   <!-- EN: Called off in {0} -->
   <VFEE.Parade.CalledOffIn>Se suspende en {0}</VFEE.Parade.CalledOffIn>
   <!-- EN: Unless the nobles can land first, the parade is called off on {0}. -->
