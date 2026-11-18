@@ -12,88 +12,88 @@
   <TXWC_SectionMisc>Varios</TXWC_SectionMisc>
   <!-- EN: Tank capacity (chemfuel) -->
   <TXWC_TankCapacity>Capacidad del tanque (quimbustible)</TXWC_TankCapacity>
-  <!-- EN: How much chemfuel a full tank holds. The gauge counts it in units of one. Lowering it below a tank&apos;s current fill drops the excess. Default: {0}. -->
-  <TXWC_TankCapacityDesc>Cuánto quimbustible cabe en un tanque lleno. El indicador lo cuenta de a una unidad. Si se baja por debajo de lo que ya tiene un tanque, el sobrante se pierde. Por defecto: {0}.</TXWC_TankCapacityDesc>
+  <!-- EN: The amount of chemfuel the tank holds when full. Default: {0}. -->
+  <TXWC_TankCapacityDesc>La cantidad de quimbustible que cabe en el tanque lleno. Por defecto: {0}.</TXWC_TankCapacityDesc>
   <!-- EN: Tox gas per chemfuel (cells) -->
   <TXWC_GasPerChemfuel>Gas tóxico por quimbustible (celdas)</TXWC_GasPerChemfuel>
-  <!-- EN: How many cells of tox gas each chemfuel in the tank makes, however it is spent: vented, jetted, or burst when the pilot goes down. The absorb banks a chemfuel&apos;s worth per that much gas drawn in. A tox pack fills 45 cells from 35 chemfuel. Default: {0}. -->
-  <TXWC_GasPerChemfuelDesc>Cuántas celdas de gas tóxico produce cada unidad de quimbustible del tanque, se gaste como se gaste: liberado, en chorro o al reventar cuando el piloto cae. Al absorber, se guarda una unidad de quimbustible por cada esa cantidad de gas aspirado. Un pack de tóxicos llena 45 celdas con 35 de quimbustible. Por defecto: {0}.</TXWC_GasPerChemfuelDesc>
+  <!-- EN: The number of cells of tox gas each chemfuel makes, whether it is vented, sprayed, or burst from the tank when the pilot goes down. Absorbing gas refills the tank at the same rate. For comparison, a tox pack makes 45 cells from 35 chemfuel. Default: {0}. -->
+  <TXWC_GasPerChemfuelDesc>La cantidad de celdas de gas tóxico que produce cada unidad de quimbustible, ya sea liberado, rociado o al reventar el tanque cuando el piloto cae. Absorber gas recarga el tanque en la misma proporción. Como comparación, un pack de tóxicos produce 45 celdas con 35 de quimbustible. Por defecto: {0}.</TXWC_GasPerChemfuelDesc>
   <!-- EN: Vent rate (chemfuel per second) -->
   <TXWC_VentRate>Ritmo de purga (quimbustible por segundo)</TXWC_VentRate>
-  <!-- EN: How fast the vent empties the tank. A faster vent makes a wider cloud that clears sooner. Default: {0}. -->
-  <TXWC_VentRateDesc>Qué tan rápido la purga vacía el tanque. Una purga más rápida forma una nube más amplia que se despeja antes. Por defecto: {0}.</TXWC_VentRateDesc>
-  <!-- EN: A full tank: {0} chemfuel for {1} cells of tox gas ({2} tox packs). The vent empties it in {3} seconds. -->
-  <TXWC_TankSummary>Un tanque lleno: {0} de quimbustible para {1} celdas de gas tóxico ({2} packs de tóxicos). La purga lo vacía en {3} segundos.</TXWC_TankSummary>
+  <!-- EN: The amount of chemfuel released each second while the vents are open. A faster vent makes a wider cloud that clears sooner. Default: {0}. -->
+  <TXWC_VentRateDesc>La cantidad de quimbustible que se libera cada segundo mientras los respiraderos están abiertos. Una purga más rápida forma una nube más amplia que se despeja antes. Por defecto: {0}.</TXWC_VentRateDesc>
+  <!-- EN: A full tank holds {0} chemfuel, enough for {1} cells of tox gas or about {2} tox packs. Venting empties it in {3} seconds. -->
+  <TXWC_TankSummary>Un tanque lleno guarda {0} de quimbustible, suficiente para {1} celdas de gas tóxico, o unos {2} packs de tóxicos. Liberarlo lo vacía en {3} segundos.</TXWC_TankSummary>
   <!-- EN: Cost (chemfuel) -->
   <TXWC_JetCost>Costo (quimbustible)</TXWC_JetCost>
-  <!-- EN: How much chemfuel each gas jet draws from the tank. Without a tank, one of the shoulders&apos; own jets makes the same gas for the same chemfuel. Default: {0}. -->
-  <TXWC_JetCostDesc>Cuánto quimbustible saca del tanque cada chorro de gas. Sin tanque, uno de los chorros propios de las hombreras produce el mismo gas con el mismo quimbustible. Por defecto: {0}.</TXWC_JetCostDesc>
+  <!-- EN: The amount of chemfuel each gas jet draws from the tank. Without a tank, the jets stored in the shoulders reload for the same amount. Default: {0}. -->
+  <TXWC_JetCostDesc>La cantidad de quimbustible que saca del tanque cada chorro de gas. Sin tanque, los chorros guardados en las hombreras se recargan con la misma cantidad. Por defecto: {0}.</TXWC_JetCostDesc>
   <!-- EN: Jets without a tank -->
   <TXWC_JetReserve>Chorros sin tanque</TXWC_JetReserve>
-  <!-- EN: How many jets the shoulders hold on their own, for wear without the tank. They reload with chemfuel and are untouched while a tank is worn. Default: {0}. -->
-  <TXWC_JetReserveDesc>Cuántos chorros guardan las hombreras por sí solas, para usarlas sin el tanque. Se recargan con quimbustible y no se gastan mientras se lleva un tanque. Por defecto: {0}.</TXWC_JetReserveDesc>
+  <!-- EN: The number of gas jets the shoulders carry on their own. They are only used when no tank is worn, and reload with chemfuel. Default: {0}. -->
+  <TXWC_JetReserveDesc>La cantidad de chorros de gas que llevan las hombreras por sí solas. Solo se usan cuando no se lleva un tanque, y se recargan con quimbustible. Por defecto: {0}.</TXWC_JetReserveDesc>
   <!-- EN: Needs {COUNT} {CHARGENOUN_plural} in the tank. -->
   <TXWC_JetTankLow>Necesita {COUNT} {CHARGENOUN_plural} en el tanque.</TXWC_JetTankLow>
   <!-- EN: Cone width (degrees) -->
   <TXWC_JetConeWidth>Ancho del cono (grados)</TXWC_JetConeWidth>
-  <!-- EN: The full width of the cone the gas jet lands in. A wider cone spreads the same gas thinner. Default: {0}. -->
-  <TXWC_JetConeWidthDesc>El ancho total del cono donde cae el chorro de gas. Un cono más ancho reparte el mismo gas más disperso. Por defecto: {0}.</TXWC_JetConeWidthDesc>
+  <!-- EN: The width of the cone the gas jet sprays. A wider cone spreads the same gas thinner. Default: {0}. -->
+  <TXWC_JetConeWidthDesc>El ancho del cono que rocía el chorro de gas. Un cono más ancho reparte el mismo gas más disperso. Por defecto: {0}.</TXWC_JetConeWidthDesc>
   <!-- EN: Range (cells) -->
   <TXWC_JetRange>Alcance (celdas)</TXWC_JetRange>
-  <!-- EN: How far the gas jet reaches. A longer jet spreads the same gas thinner. Default: {0}. -->
-  <TXWC_JetRangeDesc>Hasta dónde llega el chorro de gas. Un chorro más largo reparte el mismo gas más disperso. Por defecto: {0}.</TXWC_JetRangeDesc>
+  <!-- EN: The distance the gas jet reaches. Default: {0}. -->
+  <TXWC_JetRangeDesc>La distancia que alcanza el chorro de gas. Por defecto: {0}.</TXWC_JetRangeDesc>
   <!-- EN: Aiming time (seconds) -->
   <TXWC_JetWarmup>Tiempo de puntería (segundos)</TXWC_JetWarmup>
-  <!-- EN: How long the pilot takes to aim the gas jet before it fires. Default: {0}. -->
-  <TXWC_JetWarmupDesc>Cuánto tarda el piloto en apuntar el chorro de gas antes de que salga. Por defecto: {0}.</TXWC_JetWarmupDesc>
-  <!-- EN: A jet: {0} chemfuel for {1} cells of tox gas ({2} tox packs). A full tank holds {3}, the shoulders alone {4}. -->
-  <TXWC_JetSummary>Un chorro: {0} de quimbustible para {1} celdas de gas tóxico ({2} packs de tóxicos). Un tanque lleno alcanza para {3}; las hombreras solas, para {4}.</TXWC_JetSummary>
+  <!-- EN: The time the pilot takes to aim the gas jet before it fires. Default: {0}. -->
+  <TXWC_JetWarmupDesc>El tiempo que tarda el piloto en apuntar el chorro de gas antes de que salga. Por defecto: {0}.</TXWC_JetWarmupDesc>
+  <!-- EN: Each jet draws {0} chemfuel and sprays {1} cells of tox gas, about {2} tox packs. A full tank holds {3} jets and the shoulders alone hold {4}. -->
+  <TXWC_JetSummary>Cada chorro saca {0} de quimbustible y rocía {1} celdas de gas tóxico, unos {2} packs de tóxicos. Un tanque lleno guarda {3} chorros y las hombreras solas, {4}.</TXWC_JetSummary>
   <!-- EN: Radius (cells) -->
   <TXWC_AbsorbRadius>Radio (celdas)</TXWC_AbsorbRadius>
-  <!-- EN: How far around the pilot the absorb draws gas in. Default: {0}. -->
-  <TXWC_AbsorbRadiusDesc>Hasta qué distancia alrededor del piloto se aspira el gas. Por defecto: {0}.</TXWC_AbsorbRadiusDesc>
+  <!-- EN: The distance around the pilot that gas is drawn in from. Default: {0}. -->
+  <TXWC_AbsorbRadiusDesc>La distancia alrededor del piloto desde la que se aspira el gas. Por defecto: {0}.</TXWC_AbsorbRadiusDesc>
   <!-- EN: Duration (seconds) -->
   <TXWC_AbsorbDuration>Duración (segundos)</TXWC_AbsorbDuration>
-  <!-- EN: How long each absorb keeps drawing gas in. Default: {0}. -->
-  <TXWC_AbsorbDurationDesc>Cuánto tiempo sigue aspirando gas cada absorción. Por defecto: {0}.</TXWC_AbsorbDurationDesc>
+  <!-- EN: The time the respirator keeps drawing gas in after each use. Default: {0}. -->
+  <TXWC_AbsorbDurationDesc>El tiempo que el respirador sigue aspirando gas después de cada uso. Por defecto: {0}.</TXWC_AbsorbDurationDesc>
   <!-- EN: Cooldown (hours) -->
   <TXWC_AbsorbCooldown>Tiempo de recarga (horas)</TXWC_AbsorbCooldown>
-  <!-- EN: How long the absorb takes to recharge. Default: {0}. -->
-  <TXWC_AbsorbCooldownDesc>Cuánto tarda en recargarse la absorción. Por defecto: {0}.</TXWC_AbsorbCooldownDesc>
-  <!-- EN: One absorb draws from the {0} cells around the pilot. A full cloud over them banks {1} chemfuel. -->
-  <TXWC_AbsorbSummary>Una absorción aspira de las {0} celdas alrededor del piloto. Una nube completa sobre ellas guarda {1} de quimbustible.</TXWC_AbsorbSummary>
-  <!-- EN: Toxin warcasket is spacer tier -->
-  <TXWC_SpacerTier>El sarcotraje de toxina es de nivel espacial</TXWC_SpacerTier>
-  <!-- EN: Rebuilds the toxin warcasket at the 10th generation spacer tier, like the siegebreaker. It gains spacer armor and insulation, no speed penalty, toxic and psychic resistance, vacuum resistance{0}, and a shield bubble, but costs spacer components and plasteel and needs the spacer warcaskets research. Veteran raiders can wear it too. Default: off. -->
-  <TXWC_SpacerTierDesc>Reconstruye el sarcotraje de toxina en el nivel espacial de la décima generación, como el de rompesitios. Obtiene armadura y aislamiento de nivel espacial, ninguna penalización de velocidad, resistencia a las toxinas y a los efectos psíquicos, resistencia al vacío{0} y una burbuja de escudo, pero cuesta componentes avanzados y plastiacero, y requiere la investigación de sarcotrajes espaciales. Los asaltantes veteranos también pueden llevarlo. Por defecto: desactivado.</TXWC_SpacerTierDesc>
-  <!-- EN: Specialized spacer-tech warcasket shell with standard protection, fitted with a tox gas tank that vents around the pilot. -->
+  <!-- EN: The time the pilot must wait after absorbing gas before absorbing again. Default: {0}. -->
+  <TXWC_AbsorbCooldownDesc>El tiempo que el piloto tiene que esperar después de absorber gas antes de volver a hacerlo. Por defecto: {0}.</TXWC_AbsorbCooldownDesc>
+  <!-- EN: Absorbing gas draws from the {0} cells around the pilot. A full cloud over all of them refills {1} chemfuel. -->
+  <TXWC_AbsorbSummary>Absorber gas aspira de las {0} celdas alrededor del piloto. Una nube completa sobre todas ellas recarga {1} de quimbustible.</TXWC_AbsorbSummary>
+  <!-- EN: Spacer tier -->
+  <TXWC_SpacerTier>Nivel espacial</TXWC_SpacerTier>
+  <!-- EN: When enabled, the toxin warcasket is rebuilt as a 10th generation spacer warcasket like the siegebreaker. It gains spacer plating and insulation, a shield bubble, resistance to toxins, psychic effects and vacuum{0}, and loses its speed penalty, but it costs spacer components and plasteel, needs the spacer warcaskets research, and can be worn by veteran raiders. When disabled, it stays a 7th generation set. Default: off. -->
+  <TXWC_SpacerTierDesc>Si está activado, el sarcotraje de toxina se reconstruye como un sarcotraje espacial de décima generación, como el rompesitios. Obtiene blindaje y aislamiento de nivel espacial, una burbuja de escudo y resistencia a las toxinas, a los efectos psíquicos y al vacío{0}, y pierde su penalización de velocidad, pero cuesta componentes avanzados y plastiacero, requiere la investigación de sarcotrajes espaciales y lo pueden llevar los asaltantes veteranos. Si está desactivado, sigue siendo un conjunto de séptima generación. Por defecto: desactivado.</TXWC_SpacerTierDesc>
+  <!-- EN: Specialized spacer-tech warcasket shell with standard protection, equipped with a tox gas tank that vents around the pilot. -->
   <TXWC_SpacerShortDescription_Armor>Armazón de sarcotraje de tecnología espacial especializado con protección estándar, equipado con un tanque de gas tóxico que se libera alrededor del piloto.</TXWC_SpacerShortDescription_Armor>
-  <!-- EN: Specialized spacer-tech warcasket pauldrons with standard protection, fitted with shoulder-mounted jets that spray tox gas from the shell&apos;s tank. -->
+  <!-- EN: Specialized spacer-tech warcasket pauldrons with standard protection, equipped with shoulder-mounted jets that spray tox gas from the shell&apos;s tank. -->
   <TXWC_SpacerShortDescription_Shoulders>Hombreras de sarcotraje de tecnología espacial especializadas con protección estándar, equipadas con chorros montados en los hombros que rocían gas tóxico desde el tanque del armazón.</TXWC_SpacerShortDescription_Shoulders>
-  <!-- EN: Specialized spacer-tech warcasket helmet with standard protection, sealed behind a respirator that keeps out tox gas and draws it back into the shell&apos;s tank. -->
-  <TXWC_SpacerShortDescription_Helmet>Casco de sarcotraje de tecnología espacial especializado con protección estándar, sellado tras un respirador que impide el paso del gas tóxico y lo devuelve al tanque del armazón.</TXWC_SpacerShortDescription_Helmet>
+  <!-- EN: Specialized spacer-tech warcasket helmet with standard protection, equipped with a respirator that keeps out tox gas and draws it back into the tank. -->
+  <TXWC_SpacerShortDescription_Helmet>Casco de sarcotraje de tecnología espacial especializado con protección estándar, equipado con un respirador que impide el paso del gas tóxico y lo devuelve al tanque.</TXWC_SpacerShortDescription_Helmet>
   <!-- EN: 10th generation warcaskets were actually adapted from captured pirate rigs, with government military research divisions improving them with advanced power armor designs. Access to a greater amount of high quality resources and the objective of equipping them onto combat veterans that would otherwise be unable to serve meant the program created single-user operated dreadnoughts. The versatility of the armors have been improved, generally reducing restrictions on mixing pieces of different armor series even across generations. -->
   <TXWC_SpacerLoreGeneration>Los sarcotrajes de décima generación fueron adaptados de plataformas piratas capturadas, con divisiones de investigación militar del gobierno mejorándolos con diseños avanzados de servoarmaduras. El acceso a una mayor cantidad de recursos de alta calidad y el objetivo de equiparlos en veteranos de combate que de otro modo no podrían servir significó que el programa creó acorazados operados por un solo usuario. La versatilidad de las armaduras se ha mejorado, reduciendo generalmente las restricciones sobre la mezcla de piezas de diferentes series de armaduras incluso a través de generaciones.</TXWC_SpacerLoreGeneration>
-  <!-- EN: The Toxin series is built for chemical warfare. A tank in the shell feeds vents around the pilot and gas jets on the pauldrons, and the helmet&apos;s respirator draws gas back into the tank. Together the pieces make the pilot immune to toxins. -->
-  <TXWC_SpacerLoreSeries>La serie de Toxina está hecha para la guerra química. Un tanque en el armazón alimenta purgas alrededor del piloto y chorros de gas en las hombreras, y el respirador del casco devuelve el gas al tanque. Juntas, las piezas hacen al piloto inmune a las toxinas.</TXWC_SpacerLoreSeries>
-  <!-- EN: Toxin warcasket resists vacuum -->
-  <TXWC_ToxinVacuum>El sarcotraje de toxina resiste el vacío</TXWC_ToxinVacuum>
-  <!-- EN: Gives the toxin warcasket the spacer tier&apos;s vacuum resistance, without the rest of the tier. Default: off. -->
-  <TXWC_ToxinVacuumDesc>Le da al sarcotraje de toxina la resistencia al vacío del nivel espacial, sin el resto del nivel. Por defecto: desactivado.</TXWC_ToxinVacuumDesc>
+  <!-- EN: The Toxin series was built around a tox gas tank for chemical warfare. The tank in the shell feeds vents around the pilot and the gas jets on the pauldrons, and the respirator in the helmet draws gas back into it. The objective was a pilot who could gas a position and then walk into it, and clear the air again once the fighting was done. Together the pieces make the pilot immune to toxins. -->
+  <TXWC_SpacerLoreSeries>La serie de Toxina se construyó alrededor de un tanque de gas tóxico para la guerra química. El tanque del armazón alimenta los respiraderos alrededor del piloto y los chorros de gas de las hombreras, y el respirador del casco devuelve el gas al tanque. El objetivo era un piloto capaz de gasear una posición, entrar en ella y volver a despejar el aire una vez terminada la pelea. Juntas, las piezas hacen al piloto inmune a las toxinas.</TXWC_SpacerLoreSeries>
+  <!-- EN: Toxin warcasket vacuum resistance -->
+  <TXWC_ToxinVacuum>Resistencia al vacío del sarcotraje de toxina</TXWC_ToxinVacuum>
+  <!-- EN: When enabled, the toxin warcasket resists vacuum like a spacer warcasket, with none of the tier&apos;s other changes. When disabled, it is as exposed to vacuum as the other 7th generation sets. Default: off. -->
+  <TXWC_ToxinVacuumDesc>Si está activado, el sarcotraje de toxina resiste el vacío como un sarcotraje espacial, sin ninguno de los otros cambios del nivel. Si está desactivado, queda tan expuesto al vacío como los otros conjuntos de séptima generación. Por defecto: desactivado.</TXWC_ToxinVacuumDesc>
   <!-- EN:  (included by spacer tier) -->
   <TXWC_IncludedInSpacerTierSuffix> (incluido en el nivel espacial)</TXWC_IncludedInSpacerTierSuffix>
-  <!-- EN: Hazard warcasket resists vacuum -->
-  <TXWC_HazardVacuum>El sarcotraje de riesgo resiste el vacío</TXWC_HazardVacuum>
-  <!-- EN: Gives the hazard warcasket the spacer tier&apos;s vacuum resistance. Default: off. -->
-  <TXWC_HazardVacuumDesc>Le da al sarcotraje de riesgo la resistencia al vacío del nivel espacial. Por defecto: desactivado.</TXWC_HazardVacuumDesc>
+  <!-- EN: Hazard warcasket vacuum resistance -->
+  <TXWC_HazardVacuum>Resistencia al vacío del sarcotraje de riesgo</TXWC_HazardVacuum>
+  <!-- EN: When enabled, the hazard warcasket resists vacuum like a spacer warcasket. When disabled, it is left as Vanilla Factions Expanded - Pirates ships it. Default: off. -->
+  <TXWC_HazardVacuumDesc>Si está activado, el sarcotraje de riesgo resiste el vacío como un sarcotraje espacial. Si está desactivado, queda como lo trae Vanilla Factions Expanded - Pirates. Por defecto: desactivado.</TXWC_HazardVacuumDesc>
   <!-- EN:  (requires restart) -->
   <TXWC_RequiresRestartSuffix> (requiere reiniciar)</TXWC_RequiresRestartSuffix>
   <!-- EN:  (requires Odyssey) -->
   <TXWC_RequiresOdysseySuffix> (requiere Odyssey)</TXWC_RequiresOdysseySuffix>
-  <!-- EN: Tank feeds waster tox absorption -->
-  <TXWC_FeedToxAbsorption>El tanque alimenta la absorción de toxinas de los escoriales</TXWC_FeedToxAbsorption>
-  <!-- EN: A tank with gas in it counts as tox gas for pilots with the tox absorption gene ({0}), keeping their pollution mutations active. Costs no gas. Default: on. -->
-  <TXWC_FeedToxAbsorptionDesc>Un tanque con gas cuenta como gas tóxico para los pilotos con el gen de absorción de toxinas ({0}), y así mantiene activas sus mutaciones por contaminación. No gasta gas. Por defecto: activado.</TXWC_FeedToxAbsorptionDesc>
+  <!-- EN: Tox absorption from the tank -->
+  <TXWC_FeedToxAbsorption>Absorción de toxinas desde el tanque</TXWC_FeedToxAbsorption>
+  <!-- EN: When enabled, a tank with gas in it counts as tox gas for a pilot with the tox absorption gene from {0}, so their pollution mutations stay active. No gas is used. When disabled, the gene only reacts to gas in the air. Default: on. -->
+  <TXWC_FeedToxAbsorptionDesc>Si está activado, un tanque con gas cuenta como gas tóxico para un piloto con el gen de absorción de toxinas de {0}, así que sus mutaciones por contaminación siguen activas. No se gasta gas. Si está desactivado, el gen solo reacciona al gas del aire. Por defecto: activado.</TXWC_FeedToxAbsorptionDesc>
   <!-- EN:  (requires Vanilla Races Expanded - Waster) -->
   <TXWC_RequiresVREWasterSuffix> (requiere Vanilla Races Expanded - Waster)</TXWC_RequiresVREWasterSuffix>
   <!-- EN:  (default) -->
