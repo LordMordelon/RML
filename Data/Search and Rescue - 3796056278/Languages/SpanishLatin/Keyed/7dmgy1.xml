@@ -262,6 +262,10 @@
   <SAR_Compatibility_DubsRimkit>Usa automáticamente un botiquín equipado y con carga cuando está activado su interruptor propio de atención automática. Respeta la política de medicina y vuelve a evaluar tras una ronda propia. La estabilización de CE conserva la prioridad; los trabajos manuales de Rimkit mantienen su comportamiento original.</SAR_Compatibility_DubsRimkit>
   <!-- EN: Recognizes team ownership before its first job, its treatment/transport jobs, and releases stale ownership when no operational responder remains. -->
   <SAR_Compatibility_TraumaTeam>Reconoce la asignación del equipo antes de su primer trabajo y en sus trabajos de tratamiento y transporte, y libera las asignaciones obsoletas cuando no queda ningún socorrista operativo.</SAR_Compatibility_TraumaTeam>
+  <!-- EN: Responders can travel to casualties on another floor and carry them through stairs to a bed. -->
+  <SAR_Compatibility_Strata>Los rescatistas pueden ir hasta heridos que estén en otro piso y llevarlos por las escaleras hasta una cama.</SAR_Compatibility_Strata>
+  <!-- EN: Rescue and treatment travel estimates use routes through stairs between levels. -->
+  <SAR_Compatibility_AsAboveSoBelow2>Las estimaciones de viaje para rescatar y atender usan rutas por las escaleras entre niveles.</SAR_Compatibility_AsAboveSoBelow2>
   <!-- EN: Asks the patient&apos;s transfer component for its preferred medical bed before falling back to vanilla bed search. -->
   <SAR_Compatibility_MovePatient>Consulta al componente de traslado del paciente cuál es su cama médica preferida antes de recurrir a la búsqueda de camas del juego base.</SAR_Compatibility_MovePatient>
   <!-- EN: Recognizes pod admission and occupancy. Unassigned SAR marks allow native admission; committed SAR care retains its phase. Pod selection and treatment remain native. -->
