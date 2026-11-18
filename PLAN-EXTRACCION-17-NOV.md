@@ -77,7 +77,7 @@ Se hace junto con la traducción de cada mod (mismo commit).
 
 De más grande a más chico, con su glosario:
 
-- [ ] RimPacts — 992 (`GLOSARIO-RIMPACTS.md`)
+- [x] RimPacts — 992 (`GLOSARIO-RIMPACTS.md`) ✅ 247a2183
 - [x] Custom Weapons Expanded — 445 (`GLOSARIO-CWE.md`) ✅ 10275777
 - [x] Hegemony — 404 (`GLOSARIO-HEGEMONY.md`) ✅ e570d7d6
 - [x] The Generic Ammo Experience — 248 (glosarios de Combat Extended) ✅ efd8d237
@@ -145,43 +145,36 @@ Ascension (15). Siguen en sus propios planes.
 2. Preguntarle a Angel antes del push.
 3. Borrar este plan en un commit aparte.
 
-## Próxima sesión (17-nov-2026)
+## Próxima sesión (18-nov-2026)
 
-**Objetivo:** terminar el paso 2 (los cinco mods grandes que quedan) y después empezar los Alpha (paso 3).
+**Objetivo:** el paso 3, los cuatro mods Alpha desde cero, y el cierre.
 
-**Estado:** rama `master` de RML, sin push, último commit `ea97a969` (más el de esta nota). 44 mods hechos, un commit por
-mod. Sin commitear quedan solo los 5 mods de abajo, los 4 Alpha, el borrado de Alpha Mechs: Re-Examined y los
-generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`), que se rehacen al final con `-build`.
+**Estado:** rama `master` de RML, sin push. Pasos 0, 1 y 2 terminados (55 mods, un commit cada uno; el último de
+traducción es `247a2183`). `traducir.py ingles --desde fb45e847` solo muestra los casos que se dejaron a propósito
+(mayúsculas o erratas del inglés). Sin commitear quedan los 4 Alpha, el borrado de Alpha Mechs: Re-Examined y los
+generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
 
 **Al empezar (Claude):**
-1. Correr `python -I Herramientas/traducir.py comprobar > <temporal>/comprobar.txt` una vez para tener el inglés cambiado.
-2. Los cinco que faltan, de chico a grande (contados el 17-nov):
-   - [KCB] Mini Expeditions: 234 `TODO` (2509 palabras) y 6 con el inglés cambiado.
-   - The Generic Ammo Experience: 248 `TODO` (2028 palabras), casi todos en `Patches/ax78pc.xml` (parches nuevos para
-     otros mods), con los glosarios de Combat Extended. 0 con el inglés cambiado.
-   - Custom Weapons Expanded: 445 `TODO` (2005 palabras) y 8 con el inglés cambiado; `GLOSARIO-CWE.md`.
-   - Hegemony: 404 `TODO` (4022 palabras) y 45 con el inglés cambiado; `GLOSARIO-HEGEMONY.md`. Mirar primero si alguna
-     lista de reglas quedó corrida (si el «EN antes» y el «EN ahora» son reglas distintas, es eso).
-   - RimPacts: 992 `TODO` (11.353 palabras) y 14 con el inglés cambiado; `GLOSARIO-RIMPACTS.md`. Solo este ya ocupa
-     una sesión entera, en tandas de ~1500 palabras.
-   Lo más probable es que entren Mini Expeditions, Generic Ammo, CWE y Hegemony en una sesión, y RimPacts en otra.
-3. Paso 3, los Alpha (~8.000 textos, ~85.000 palabras): varias sesiones. Primero un `GLOSARIO-<MOD>.md` en la carpeta
-   de cada uno, y una tanda de ~1500 palabras a la vez.
-4. Al final: `dotnet run --project Source/LoadFoldersBuilder -c Release -- -build`, las cinco comprobaciones, commit de
-   los generados, preguntarle a Angel por el push y borrar este plan (y la carpeta de ayudantes).
+1. Paso 3, de chico a grande (contados el 17-nov): Alpha Implants 1.041 `TODO` (10.431 palabras), Alpha Biomes 1.488
+   (17.516), Alpha Genes 2.610 (24.171), Alpha Animals 2.907 (32.636). Son unas cuatro o cinco sesiones.
+   Antes de cada uno, un `GLOSARIO-<MOD>.md` en su carpeta con los términos cotejados contra la oficial
+   (`Herramientas/oficial/buscar.py Data "<término>"`) y contra `!Sarg Bjornson/Alpha Prefabs/GLOSARIO-ALPHA-PREFABS.md`.
+2. Con tabla, por trozos: `partir.py <tabla> 110 <prefijo>` deja trozos de 110 entradas y su vista compacta; se
+   escriben los valores en orden, uno por renglón, y `zip.py <trozo.tsv> <valores.txt> <salida/ID.tsv>` los junta y
+   muestra muestras para revisar la alineación; después `aplica.sh <carpeta>`. Commit por mod al terminarlo (o por
+   tandas grandes si el mod no entra en una sesión, anotando acá dónde quedó).
+3. Al final: `dotnet run --project Source/LoadFoldersBuilder -c Release -- -build`, las cinco comprobaciones, commit de
+   los generados (con el borrado de Alpha Mechs: Re-Examined), preguntarle a Angel por el push y borrar este plan y la
+   carpeta de ayudantes.
 
-**Ayudantes de esta tarea** (fuera del repo, en `Traducciones RimWorld/ayudantes-extraccion-17-nov/`; se borran con el
-plan): `dif4.py <comprobar.txt> <mod> [-v]` muestra solo qué palabras cambiaron en el inglés; `corr.py <id> <tsv>` es
-`corregir` con varias filas por clave; `realinear.py <xml> <clave de la lista>` reordena una lista de reglas corrida;
-`fem.py <carpeta>` lista los títulos femeninos pendientes con su masculino; `aplica.sh <carpeta>` aplica `<id>.tsv` y
-corrige `<id>-c.tsv`; `cm.sh <id> <título> [líneas]` commitea solo la carpeta del mod. Se corren desde `RML/`.
+**Ayudantes** (en `Traducciones RimWorld/ayudantes-extraccion-17-nov/`, se corren desde `RML/`): `partir.py`, `zip.py`,
+`aplica.sh`, `cm.sh <id> <título> [líneas]` (commit solo de esa carpeta), `fijar.py <carpeta> <tsv>` (reemplaza
+valores enteros por clave), `encambio.py <carpeta>` (inglés cambiado completo, también el de varias líneas, contra
+HEAD), `realinear.py`, `corr.py`, `dif4.py`, `fem.py`. Ojo: en la consola, `
+` dentro de un heredoc llega como salto
+real; los archivos con barras invertidas se escriben con Write.
 
-**Decisiones de Angel:** ninguna pendiente. Para mirar cuando pruebe en el juego: en Atmosphere Overhaul, «pawn» va
-como «peón», como dice su glosario («El viento arrastra a los peones»); en Vanilla Arsenal, la «tommy gun» quedó como
-«subfusil Thompson».
+**Decisiones de Angel:** ninguna pendiente. Para mirar en el juego: «peón» en Atmosphere Overhaul (como su glosario);
+«subfusil Thompson» en Vanilla Arsenal.
 
-**Guías:** `traspaso` al cerrar la próxima sesión si no termina.
-
-**Dónde leer:** este plan; `RML/AGENTS.md` («Editar XML de traducción» y «Antes de commitear»); `git log --oneline` desde
-`8b9a693a` para lo hecho.
-
+**Dónde leer:** este plan; `git log --oneline fb45e847..` para lo hecho.
