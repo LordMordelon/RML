@@ -53,3 +53,18 @@ Notas de estilo:
 - `{0}` suele ser el nombre de un colono: sin adjetivos con género sobre él («{0} camina con la frente
   más en alto», no «más erguido»).
 - Los pensamientos (`ThoughtDef`) van en minúscula, como en el juego.
+
+## Actualización del 17-nov-2026
+
+| Inglés | Español |
+|---|---|
+| piece (de mueble) | mueble |
+| furniture parts / dismantle / bulk dismantle | piezas de mueble / desmontar / desmontar en masa |
+| enhance / enhanced +N | mejorar / mejorado +N |
+| lock / locked | bloquear / bloqueado |
+| fuse all / Legendary fusion / reroll | fusionar todo / fusión legendaria / volver a sortear |
+| expedition reward spot | lugar de recompensas de expedición |
+| destination / free roam / plenty | destino / recorrido libre / en abundancia |
+| bulk add | agregado en masa |
+| Marksman's Quiver | Carcaj del tirador |
+| Theme: Medieval / Apocalypse / Sci-fi | Tema: Medieval / Apocalipsis / Ciencia ficción |

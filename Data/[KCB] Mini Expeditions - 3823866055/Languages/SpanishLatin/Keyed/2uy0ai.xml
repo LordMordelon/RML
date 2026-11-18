@@ -1158,12 +1158,14 @@
   <EX_FurnFx_Learning>Aprendizaje global de los colonos {0}</EX_FurnFx_Learning>
   <!-- EN: Colonist rest rate {0} -->
   <EX_FurnFx_RestRate>Tasa de reposo de los colonos {0}</EX_FurnFx_RestRate>
-  <!-- EN: Colonist mental break threshold {0} -->
-  <EX_FurnFx_MentalBreak>Umbral de colapso mental de los colonos {0}</EX_FurnFx_MentalBreak>
+  <!-- EN: Colonist mental break threshold {0} (relative) -->
+  <EX_FurnFx_MentalBreak>Umbral de colapso mental de los colonos {0} (relativo)</EX_FurnFx_MentalBreak>
   <!-- EN: Colonist immunity gain speed {0} -->
   <EX_FurnFx_Immunity>Velocidad de inmunización de los colonos {0}</EX_FurnFx_Immunity>
   <!-- EN: In-game effect: once placed in the lodge, it applies to every colonist. -->
   <EX_FurnInGame>Efecto en la partida: una vez puesto en el albergue, se aplica a todos los colonos.</EX_FurnInGame>
+  <!-- EN: Lowers each colonist&apos;s break threshold by that share rather than by points: a {0} threshold becomes {1}. All lodge furniture together can lower it by at most half. -->
+  <EX_FurnMentalBreakNote>Baja el umbral de colapso de cada colono en esa proporción y no en puntos: un umbral de {0} pasa a {1}. Todos los muebles del albergue juntos pueden bajarlo como mucho a la mitad.</EX_FurnMentalBreakNote>
   <!-- EN: Expedition effect: once placed in the lodge, it applies to expeditions. -->
   <EX_FurnExpedition>Efecto en la expedición: una vez puesto en el albergue, se aplica a las expediciones.</EX_FurnExpedition>
   <!-- EN: Expedition lodge ({0}×{1}) -->
@@ -1216,8 +1218,8 @@
   <EX_FuseStart>Fusionar muebles</EX_FuseStart>
   <!-- EN: Furniture fusion -->
   <EX_FuseTitle>Fusión de muebles</EX_FuseTitle>
-  <!-- EN: Pick {0} stored pieces of the same quality to fuse them into 1 piece one quality higher. Its kind and effect are random. (Legendary pieces can&apos;t be fused.) -->
-  <EX_FuseHint>Elige {0} muebles guardados de la misma calidad para fusionarlos en 1 mueble de una calidad más. Su tipo y su efecto son al azar. (Los muebles legendarios no se pueden fusionar).</EX_FuseHint>
+  <!-- EN: Pick {0} stored pieces of the same quality to fuse them into 1 piece one quality higher. Its kind and effect are random. (Legendary pieces can be rerolled with Legendary fusion.) -->
+  <EX_FuseHint>Elige {0} muebles guardados de la misma calidad para fusionarlos en 1 mueble de una calidad más. Su tipo y su efecto son al azar. (Los muebles legendarios se pueden volver a sortear con la fusión legendaria).</EX_FuseHint>
   <!-- EN: {0} → {1} -->
   <EX_FuseTarget>{0} → {1}</EX_FuseTarget>
   <!-- EN: Fuse ({0}/{1}) -->
@@ -1228,12 +1230,104 @@
   <EX_FuseWrongPick>Solo se pueden fusionar muebles de la misma calidad.</EX_FuseWrongPick>
   <!-- EN: All {0} pieces are already picked. Click a picked piece to take it back out. -->
   <EX_FuseFull>Ya elegiste los {0} muebles. Haz clic en uno elegido para sacarlo.</EX_FuseFull>
-  <!-- EN: Legendary pieces can&apos;t be fused any further. -->
-  <EX_FuseLegendary>Los muebles legendarios ya no se pueden fusionar más.</EX_FuseLegendary>
+  <!-- EN: Legendary pieces can&apos;t go a quality higher. Try Legendary fusion to reroll them into another legendary piece. -->
+  <EX_FuseLegendary>Los muebles legendarios no pueden subir de calidad. Prueba la fusión legendaria para cambiarlos por otro mueble legendario.</EX_FuseLegendary>
   <!-- EN: Fusing furniture... -->
   <EX_FuseOpening>Fusionando muebles...</EX_FuseOpening>
   <!-- EN: Fusion complete! -->
   <EX_FuseResult>¡Fusión completa!</EX_FuseResult>
+  <!-- EN: Locked: left out of fusion, fuse all and dismantling.\nClick to unlock. -->
+  <EX_LockOnTip>Bloqueado: queda fuera de la fusión, de fusionar todo y del desmontaje.\nHaz clic para desbloquearlo.</EX_LockOnTip>
+  <!-- EN: Unlocked\nClick to lock it and keep it out of fusion, fuse all and dismantling. -->
+  <EX_LockOffTip>Desbloqueado\nHaz clic para bloquearlo y dejarlo fuera de la fusión, de fusionar todo y del desmontaje.</EX_LockOffTip>
+  <!-- EN: Locked (no fusing or dismantling) -->
+  <EX_LockedNote>Bloqueado (no se fusiona ni se desmonta)</EX_LockedNote>
+  <!-- EN: Locked pieces can&apos;t be fused. Click the padlock to unlock it. -->
+  <EX_FuseLocked>Los muebles bloqueados no se pueden fusionar. Haz clic en el candado para desbloquearlo.</EX_FuseLocked>
+  <!-- EN: Fuse all ({0}) -->
+  <EX_FuseAll>Fusionar todo ({0})</EX_FuseAll>
+  <!-- EN: Fuses every unlocked stored piece at once, {0} of the same grade at a time. Leftovers and pieces placed in the lodge stay. (The number is how many fusions.)\n\n{1} locked piece(s) are left out. Lock anything you want to keep with the padlock at the top right of its slot. -->
+  <EX_FuseAllTip>Fusiona de una vez todos los muebles guardados que no estén bloqueados, de {0} en {0} de la misma calidad. Los que sobran y los que están puestos en el albergue se quedan. (El número es cuántas fusiones se hacen).\n\nQuedan fuera {1} mueble(s) bloqueado(s). Bloquea lo que quieras conservar con el candado de arriba a la derecha de su casilla.</EX_FuseAllTip>
+  <!-- EN: {0} ×{1}  →  {2} ×{3} -->
+  <EX_FuseAllLine>{0} ×{1}  →  {2} ×{3}</EX_FuseAllLine>
+  <!-- EN: Fuse all of these at once?\n\n{0}\n\nThe pieces used are gone; you get pieces of random kind and effect. -->
+  <EX_FuseAllConfirm>¿Fusionar todo esto de una vez?\n\n{0}\n\nLos muebles usados se pierden; obtienes muebles de tipo y efecto al azar.</EX_FuseAllConfirm>
+  <!-- EN: {0} enhanced piece(s) will be used up! Lock them first to keep them. -->
+  <EX_FuseAllEnhancedWarn>¡Se van a gastar {0} mueble(s) mejorado(s)! Bloquéalos antes si quieres conservarlos.</EX_FuseAllEnhancedWarn>
+  <!-- EN: {0} locked piece(s) are left out. -->
+  <EX_FuseAllLockedNote>Quedan fuera {0} mueble(s) bloqueado(s).</EX_FuseAllLockedNote>
+  <!-- EN: Fuse all complete! -->
+  <EX_FuseAllResult>¡Fusión completa!</EX_FuseAllResult>
+  <!-- EN: You got {0} new pieces -->
+  <EX_FuseAllGot>Obtuviste {0} muebles nuevos</EX_FuseAllGot>
+  <!-- EN: Dismantle -->
+  <EX_Dismantle>Desmontar</EX_Dismantle>
+  <!-- EN: {0} coins · {1} parts -->
+  <EX_DismantleRow>{0} monedas · {1} piezas</EX_DismantleRow>
+  <!-- EN: Dismantle this piece for {0} expedition coins and {1} furniture parts. Parts are spent on enhancing furniture.\nEnhanced pieces give back extra parts: half their enhancement level.\n\nBase yield by grade:\n{2}\n\nStatues give double. -->
+  <EX_DismantleTip>Desmonta este mueble a cambio de {0} monedas de expedición y {1} piezas de mueble. Las piezas se gastan en mejorar muebles.\nLos muebles mejorados devuelven piezas de más: la mitad de su nivel de mejora.\n\nRendimiento base según la calidad:\n{2}\n\nLas estatuas dan el doble.</EX_DismantleTip>
+  <!-- EN: Dismantle {0}?\n\nYou get {1} expedition coins and {2} furniture parts. This can&apos;t be undone. -->
+  <EX_DismantleConfirm>¿Desmontar {0}?\n\nObtienes {1} monedas de expedición y {2} piezas de mueble. No se puede deshacer.</EX_DismantleConfirm>
+  <!-- EN: Dismantled {0} for {1} expedition coins and {2} furniture parts. -->
+  <EX_Dismantled>Se desmontó {0} a cambio de {1} monedas de expedición y {2} piezas de mueble.</EX_Dismantled>
+  <!-- EN: Locked pieces can&apos;t be dismantled. Click the padlock to unlock it. -->
+  <EX_LockedNoDismantle>Los muebles bloqueados no se pueden desmontar. Haz clic en el candado para desbloquearlo.</EX_LockedNoDismantle>
+  <!-- EN: Furniture parts: {0}\n\nGot by dismantling furniture, spent on enhancing it. -->
+  <EX_PartsTip>Piezas de mueble: {0}\n\nSe obtienen desmontando muebles y se gastan en mejorarlos.</EX_PartsTip>
+  <!-- EN: Enhance -->
+  <EX_Enhance>Mejorar</EX_Enhance>
+  <!-- EN: Enhanced +{0} / {1} (effect ×{2}) -->
+  <EX_EnhanceTipLine>Mejorado +{0} / {1} (efecto ×{2})</EX_EnhanceTipLine>
+  <!-- EN: Enhance this piece with furniture parts (up to +{0}).\nUp to +3 it always works; after that each level is less likely (never under 10%).\nA failure never lowers the level, but the parts are gone.\n\nMax enhancement by grade:\n{1} -->
+  <EX_EnhanceTip>Mejora este mueble con piezas de mueble (hasta +{0}).\nHasta +3 siempre sale bien; después, cada nivel es menos probable (nunca menos del 10 %).\nUn fallo nunca baja el nivel, pero las piezas se pierden.\n\nMejora máxima según la calidad:\n{1}</EX_EnhanceTip>
+  <!-- EN: Fully enhanced (+{0}).\n\nMax enhancement by grade:\n{1} -->
+  <EX_EnhanceMaxed>Mejorado al máximo (+{0}).\n\nMejora máxima según la calidad:\n{1}</EX_EnhanceMaxed>
+  <!-- EN: Enhance furniture -->
+  <EX_EnhanceTitle>Mejorar mueble</EX_EnhanceTitle>
+  <!-- EN: +{0} (max) -->
+  <EX_EnhanceAtMax>+{0} (máx.)</EX_EnhanceAtMax>
+  <!-- EN: Success {0} -->
+  <EX_EnhanceChance>Éxito {0}</EX_EnhanceChance>
+  <!-- EN: Success! +{0} -->
+  <EX_EnhanceSuccess>¡Éxito! +{0}</EX_EnhanceSuccess>
+  <!-- EN: Failed... -->
+  <EX_EnhanceFail>Falló...</EX_EnhanceFail>
+  <!-- EN: Max level -->
+  <EX_EnhanceMaxedShort>Nivel máximo</EX_EnhanceMaxedShort>
+  <!-- EN: Enhance · {0} parts -->
+  <EX_EnhanceGo>Mejorar · {0} piezas</EX_EnhanceGo>
+  <!-- EN: {0} chance of success, uses {1} furniture parts.\nA failure never lowers the level. -->
+  <EX_EnhanceGoTip>{0} de probabilidad de éxito, gasta {1} piezas de mueble.\nUn fallo nunca baja el nivel.</EX_EnhanceGoTip>
+  <!-- EN: Not enough furniture parts (need {0}, have {1}).\nDismantle furniture to get parts. -->
+  <EX_EnhanceNoParts>No alcanzan las piezas de mueble (se necesitan {0}, tienes {1}).\nDesmonta muebles para conseguir piezas.</EX_EnhanceNoParts>
+  <!-- EN: Close -->
+  <EX_EnhanceClose>Cerrar</EX_EnhanceClose>
+  <!-- EN: Bulk dismantle -->
+  <EX_BulkDismantle>Desmontar en masa</EX_BulkDismantle>
+  <!-- EN: Pick grades and dismantle all stored furniture of them at once. Locked pieces and pieces placed in the lodge are left out. -->
+  <EX_BulkDismantleTip>Elige calidades y desmonta de una vez todos los muebles guardados de esas calidades. Los muebles bloqueados y los puestos en el albergue quedan fuera.</EX_BulkDismantleTip>
+  <!-- EN: Bulk dismantle -->
+  <EX_BulkDismantleTitle>Desmontar en masa</EX_BulkDismantleTitle>
+  <!-- EN: Pick the grades to dismantle. Locked pieces and pieces placed in the lodge are left out. -->
+  <EX_BulkDismantleHint>Elige las calidades que quieres desmontar. Los muebles bloqueados y los puestos en el albergue quedan fuera.</EX_BulkDismantleHint>
+  <!-- EN: Select all -->
+  <EX_BulkDismantleAll>Marcar todo</EX_BulkDismantleAll>
+  <!-- EN: Clear -->
+  <EX_BulkDismantleNone>Quitar</EX_BulkDismantleNone>
+  <!-- EN: {0} pcs -->
+  <EX_BulkDismantleRowCount>{0} uds.</EX_BulkDismantleRowCount>
+  <!-- EN: {0} locked piece(s) of this grade won&apos;t be dismantled. -->
+  <EX_BulkDismantleLocked>{0} mueble(s) bloqueado(s) de esta calidad no se desmontarán.</EX_BulkDismantleLocked>
+  <!-- EN: Pick the grades to dismantle -->
+  <EX_BulkDismantleNothing>Elige las calidades que quieres desmontar</EX_BulkDismantleNothing>
+  <!-- EN: Dismantle {0} pieces -->
+  <EX_BulkDismantleCount>Desmontar {0} muebles</EX_BulkDismantleCount>
+  <!-- EN: Includes {0} enhanced piece(s)! -->
+  <EX_BulkDismantleEnhanced>¡Incluye {0} mueble(s) mejorado(s)!</EX_BulkDismantleEnhanced>
+  <!-- EN: Dismantled {0} pieces for {1} expedition coins and {2} furniture parts. -->
+  <EX_BulkDismantled>Se desmontaron {0} muebles a cambio de {1} monedas de expedición y {2} piezas de mueble.</EX_BulkDismantled>
+  <!-- EN: Parts +{0} -->
+  <EX_DevAddParts>Piezas +{0}</EX_DevAddParts>
   <!-- EN: It doesn&apos;t fit there. -->
   <EX_LodgeNoRoom>Ahí no cabe.</EX_LodgeNoRoom>
   <!-- EN: Lodge effects in total -->
@@ -1419,10 +1513,16 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_RelicPlacingHint>Haz clic en cualquier lugar del albergue para exhibirla · clic derecho para cancelar</EX_RelicPlacingHint>
   <!-- EN: Expedition window size: {0} -->
   <EX_Settings_WindowScale>Tamaño de la ventana de expedición: {0}</EX_Settings_WindowScale>
-  <!-- EN: 100% is the window&apos;s full size. It only shrinks on its own if it would not fit on the screen. Applies the next time the window opens. -->
-  <EX_Settings_WindowScale_Tip>100% es el tamaño completo de la ventana. Solo se achica sola si no cabría en la pantalla. Se aplica la próxima vez que se abra la ventana.</EX_Settings_WindowScale_Tip>
-  <!-- EN: After changing this, close the expedition window and open it again to see the new size. -->
-  <EX_Settings_WindowScaleNote>Después de cambiar esto, cierra la ventana de expedición y vuelve a abrirla para ver el tamaño nuevo.</EX_Settings_WindowScaleNote>
+  <!-- EN: 100% is the window&apos;s full size. The window and everything in it grow and shrink together. If it doesn&apos;t fit on screen it gets smaller still. -->
+  <EX_Settings_WindowScale_Tip>100% es el tamaño completo de la ventana. La ventana y todo lo que tiene se agrandan y se achican juntos. Si no cabe en la pantalla, se achica todavía más.</EX_Settings_WindowScale_Tip>
+  <!-- EN: You can also change this right away with the size bar at the bottom of the expedition window. It applies to every save. -->
+  <EX_Settings_WindowScaleNote>También puedes cambiarlo al momento con la barra de tamaño de abajo de la ventana de expedición. Se aplica a todas las partidas.</EX_Settings_WindowScaleNote>
+  <!-- EN: Window size -->
+  <EX_WindowSize>Tamaño de la ventana</EX_WindowSize>
+  <!-- EN: Drag to make the window and everything in it bigger or smaller.\nThe size is kept in the mod settings, so every save uses it. -->
+  <EX_WindowSize_Tip>Arrastra para agrandar o achicar la ventana y todo lo que tiene.\nEl tamaño se guarda en los ajustes del mod, así que lo usan todas las partidas.</EX_WindowSize_Tip>
+  <!-- EN: Reset -->
+  <EX_WindowSize_Reset>Restablecer</EX_WindowSize_Reset>
   <!-- EN: {0} looked around the empty room, grumbled &quot;Is this really a lodge? Only the echo lives here.&quot; and left. -->
   <EX_VisitEmpty_0>{0} miró la habitación vacía, refunfuñó "¿Esto es un albergue de verdad? Aquí solo vive el eco" y se fue.</EX_VisitEmpty_0>
   <!-- EN: {0} grumbled &quot;If there were even one chair, I&apos;d sit down...&quot; and left. -->
@@ -1561,6 +1661,10 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_SettingsTab_Events>Eventos</EX_SettingsTab_Events>
   <!-- EN: Reset general settings -->
   <EX_Settings_ResetGeneral>Restablecer la configuración general</EX_Settings_ResetGeneral>
+  <!-- EN: On -->
+  <EX_Settings_On>Activado</EX_Settings_On>
+  <!-- EN: Off -->
+  <EX_Settings_Off>Desactivado</EX_Settings_Off>
   <!-- EN: Reset event settings -->
   <EX_Settings_ResetEvents>Restablecer la configuración de eventos</EX_Settings_ResetEvents>
   <!-- EN: Special happenings that rarely occur during an expedition or right after it. Turned off, they never happen. -->
@@ -1575,6 +1679,12 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_SettingsEv_JoinColonistChance>Multiplicador de probabilidad de que se sumen colonos</EX_SettingsEv_JoinColonistChance>
   <!-- EN: Base: about 5% for a 1-day trip, +3% per extra day. -->
   <EX_SettingsEv_JoinColonistChance_Tip>Base: alrededor de un 5% para un viaje de 1 día, +3% por cada día más.</EX_SettingsEv_JoinColonistChance_Tip>
+  <!-- EN: Chance per mod race -->
+  <EX_SettingsEv_RaceWeights>Probabilidad de cada raza de mod</EX_SettingsEv_RaceWeights>
+  <!-- EN: How often someone who wants to join is each race. Races added by mods are more common by default (x3 against x1 for baseline humans). Set a race to 0 to never meet it. -->
+  <EX_SettingsEv_RaceWeights_Tip>Con qué frecuencia quien quiere unirse es de cada raza. Las razas que agregan los mods son más comunes por defecto (x3 contra x1 de los humanos base). Pon una raza en 0 para no encontrarla nunca.</EX_SettingsEv_RaceWeights_Tip>
+  <!-- EN: baseline -->
+  <EX_SettingsEv_RaceBaseline>base</EX_SettingsEv_RaceBaseline>
   <!-- EN: Animal joins -->
   <EX_SettingsEv_JoinAnimals>Se suman animales</EX_SettingsEv_JoinAnimals>
   <!-- EN: An animal, or a small herd, follows the party. Accepted animals arrive tame. -->
@@ -1959,6 +2069,10 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_SettingsTab_ModItems>Agregar objetos de mods</EX_SettingsTab_ModItems>
   <!-- EN: Add items from any mod to the expedition rewards. Ordinary ones join the good loot table; rare and transcendent ones join the rare-treasure finds and the mystery box. Amounts follow the item&apos;s value. ({0} added) -->
   <EX_ModItems_Intro>Agrega objetos de cualquier mod a las recompensas de las expediciones. Los comunes entran a la tabla de botín bueno; los raros y trascendentes, a los hallazgos de tesoros raros y a la caja misteriosa. Las cantidades dependen del valor del objeto. ({0} agregados)</EX_ModItems_Intro>
+  <!-- EN: Choose where rewards drop: Architect tab → Misc → &quot;expedition reward spot&quot;. Without one, they land near the middle of the home area (never in a prison). -->
+  <EX_RewardSpotHint>Elige dónde caen las recompensas: pestaña Arquitecto → Varios → "lugar de recompensas de expedición". Sin uno, caen cerca del centro del área del hogar (nunca en una prisión).</EX_RewardSpotHint>
+  <!-- EN: Only one expedition reward spot per map. -->
+  <EX_RewardSpotOnlyOne>Solo un lugar de recompensas de expedición por mapa.</EX_RewardSpotOnlyOne>
   <!-- EN: pick a mod -->
   <EX_ModItems_PickMod>elige un mod</EX_ModItems_PickMod>
   <!-- EN: Filter: {0} -->
@@ -1969,6 +2083,10 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_ModItems_AddedOnly>Mostrar solo los objetos agregados</EX_ModItems_AddedOnly>
   <!-- EN: Remove all from this mod -->
   <EX_ModItems_ClearMod>Quitar todos los de este mod</EX_ModItems_ClearMod>
+  <!-- EN: Add all items from this mod -->
+  <EX_ModItems_AddMod>Agregar todos los objetos de este mod</EX_ModItems_AddMod>
+  <!-- EN: {0} / {1} items of this mod added -->
+  <EX_ModItems_ModCount>{0} / {1} objetos de este mod agregados</EX_ModItems_ModCount>
   <!-- EN: Press the filter button above to pick a mod -->
   <EX_ModItems_PickFirst>Presiona el botón de filtro de arriba para elegir un mod</EX_ModItems_PickFirst>
   <!-- EN: Buy for {0} coins -->
@@ -1985,8 +2103,8 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_Off>no</EX_Off>
   <!-- EN: Walk out and back -->
   <EX_WalkOut>Salir y volver a pie</EX_WalkOut>
-  <!-- EN: When on, the party doesn&apos;t vanish at once. They drop what they&apos;re doing, gather in the middle of the home area and walk off the map edge; once everyone is gone the trip begins and the window opens again.\n\nComing back, they walk in from the map edge. In real-time the result comes in when they reach the home area; in fast mode the result comes first and they walk in afterwards.\n\nThe loot isn&apos;t dropped: the members carry it in their inventory, shared out (weight ignored), and put it away once home.\n\nWorks in both modes. Game time runs while they walk. -->
-  <EX_WalkOutTip>Si está activado, el grupo no desaparece de golpe. Dejan lo que están haciendo, se juntan en el centro del área del hogar y salen caminando por el borde del mapa; cuando ya se fueron todos, empieza el viaje y la ventana se vuelve a abrir.\n\nAl regresar, entran caminando desde el borde del mapa. En tiempo real, el resultado llega cuando alcanzan el área del hogar; en el modo rápido, primero llega el resultado y después entran caminando.\n\nEl botín no se deja en el suelo: los miembros lo llevan en su inventario, repartido (sin contar el peso), y lo guardan al llegar a casa.\n\nFunciona en los dos modos. El tiempo de juego corre mientras caminan.</EX_WalkOutTip>
+  <!-- EN: When on, the party doesn&apos;t vanish at once. They drop what they&apos;re doing, gather in the middle of the home area and walk off the map edge; once everyone is gone the trip begins and the window opens again.\n\nComing back, they appear at the map edge and the trip ends there: the result comes in at once and they go back to their own business.\n\nThe loot isn&apos;t dropped: the members carry it in their inventory, shared out (weight ignored), and put it away once home.\n\nWorks in both modes. Game time runs while they walk. -->
+  <EX_WalkOutTip>Si está activado, el grupo no desaparece de golpe. Dejan lo que están haciendo, se juntan en el centro del área del hogar y salen caminando por el borde del mapa; cuando ya se fueron todos, empieza el viaje y la ventana se vuelve a abrir.\n\nAl regresar, aparecen en el borde del mapa y el viaje termina ahí: el resultado llega al momento y vuelven a lo suyo.\n\nEl botín no se deja en el suelo: los miembros lo llevan en su inventario, repartido (sin contar el peso), y lo guardan al llegar a casa.\n\nFunciona en los dos modos. El tiempo de juego corre mientras caminan.</EX_WalkOutTip>
   <!-- EN: Party {0} is getting ready: they gather in the middle of the home area, then walk off the map. -->
   <EX_DepartGathering>El grupo {0} se está preparando: se juntan en el centro del área del hogar y después salen caminando del mapa.</EX_DepartGathering>
   <!-- EN: Party {0} is on its way back. -->
@@ -1997,6 +2115,10 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_DepartCancelled>Se suspendió la partida del grupo {0}.</EX_DepartCancelled>
   <!-- EN: Call off departure -->
   <EX_DepartCancel>Suspender la partida</EX_DepartCancel>
+  <!-- EN: Cancel expedition -->
+  <EX_CancelExpedition>Cancelar la expedición</EX_CancelExpedition>
+  <!-- EN: Call off party {0}&apos;s departure. Members already off the map come back at the edge, the rest stop where they are, and a request it took goes back on the board. The party can set out again right away. -->
+  <EX_CancelExpeditionDesc>Suspende la partida del grupo {0}. Los miembros que ya salieron del mapa vuelven por el borde, los demás se detienen donde están, y el encargo que había tomado vuelve al tablón. El grupo puede volver a partir enseguida.</EX_CancelExpeditionDesc>
   <!-- EN: Leaving with party {0} -->
   <EX_Unavailable_Departing>Saliendo con el grupo {0}</EX_Unavailable_Departing>
   <!-- EN: Coming back with party {0} -->
@@ -2007,4 +2129,346 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_PartyReturningStatus>El grupo {0} está volviendo · camina hacia el área del hogar</EX_PartyReturningStatus>
   <!-- EN: Members left behind without a party came home: {0} -->
   <EX_StraysReturned>Volvieron a casa los miembros que quedaron atrás sin grupo: {0}</EX_StraysReturned>
+  <!-- EN: {0} looked at the {1} and said: &quot;With furniture like this, coming home from an expedition actually feels like something.&quot; -->
+  <EX_VisitCommentMore_0_7>{0} miró un mueble ({1}) y dijo: "Con muebles así, volver de una expedición de verdad se siente como algo".</EX_VisitCommentMore_0_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;I&apos;ll dust it every day. Not one speck allowed.&quot; -->
+  <EX_VisitCommentMore_0_8>{0} miró un mueble ({1}) y dijo: "Le voy a quitar el polvo todos los días. Ni una mota".</EX_VisitCommentMore_0_8>
+  <!-- EN: {0} looked at the {1} and said: &quot;Honestly, I only dropped by the lodge to look at this.&quot; -->
+  <EX_VisitCommentMore_0_9>{0} miró un mueble ({1}) y dijo: "La verdad, solo pasé por el albergue para ver esto".</EX_VisitCommentMore_0_9>
+  <!-- EN: {0} looked at the {1} and said: &quot;This should be handed down for generations. I mean it.&quot; -->
+  <EX_VisitCommentMore_0_10>{0} miró un mueble ({1}) y dijo: "Esto debería pasar de generación en generación. Lo digo en serio".</EX_VisitCommentMore_0_10>
+  <!-- EN: {0} looked at the {1} and said: &quot;Proper lodge furniture. That&apos;s all it needs to be.&quot; -->
+  <EX_VisitCommentMore_1_7>{0} miró un mueble ({1}) y dijo: "Un mueble de albergue como corresponde. No necesita ser más".</EX_VisitCommentMore_1_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;Nothing special, but I&apos;ve kind of grown fond of it.&quot; -->
+  <EX_VisitCommentMore_1_8>{0} miró un mueble ({1}) y dijo: "No tiene nada especial, pero le agarré cariño".</EX_VisitCommentMore_1_8>
+  <!-- EN: {0} looked at the {1} and said: &quot;Maybe I&apos;ll sit here and plan the next expedition.&quot; -->
+  <EX_VisitCommentMore_1_9>{0} miró un mueble ({1}) y dijo: "A lo mejor me siento aquí a planear la próxima expedición".</EX_VisitCommentMore_1_9>
+  <!-- EN: {0} looked at the {1} and said: &quot;Not bad. A bit too good to throw into a fusion.&quot; -->
+  <EX_VisitCommentMore_1_10>{0} miró un mueble ({1}) y dijo: "Nada mal. Demasiado bueno para tirarlo a una fusión".</EX_VisitCommentMore_1_10>
+  <!-- EN: {0} looked at the {1} and said: &quot;Sending this off to a fusion would be a kindness, for both of us.&quot; -->
+  <EX_VisitCommentMore_2_6>{0} miró un mueble ({1}) y dijo: "Mandarlo a una fusión sería un favor, para los dos".</EX_VisitCommentMore_2_6>
+  <!-- EN: {0} looked at the {1} and said: &quot;If we dismantle it, we&apos;ll at least get a few parts, right?&quot; -->
+  <EX_VisitCommentMore_2_7>{0} miró un mueble ({1}) y dijo: "Si lo desmontamos, al menos sacamos unas piezas, ¿no?".</EX_VisitCommentMore_2_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;I feel like I should pray before sitting on this.&quot; -->
+  <EX_VisitCommentMore_2_8>{0} miró un mueble ({1}) y dijo: "Siento que debería rezar antes de sentarme en esto".</EX_VisitCommentMore_2_8>
+  <!-- EN: {0} looked at the {1} and said: &quot;Who carried this all the way home? It was just dead weight.&quot; -->
+  <EX_VisitCommentMore_2_9>{0} miró un mueble ({1}) y dijo: "¿Quién cargó esto hasta la casa? Era puro peso muerto".</EX_VisitCommentMore_2_9>
+  <!-- EN: {0} grumbled &quot;I have to walk sideways between the furniture!&quot; and left. -->
+  <EX_VisitGrumble_5>{0} refunfuñó "¡Tengo que caminar de lado entre los muebles!" y se fue.</EX_VisitGrumble_5>
+  <!-- EN: {0} grumbled &quot;Is this a lodge or a warehouse?&quot; and left. -->
+  <EX_VisitGrumble_6>{0} refunfuñó "¿Esto es un albergue o una bodega?" y se fue.</EX_VisitGrumble_6>
+  <!-- EN: {0} grumbled &quot;Expand the place already. I can&apos;t breathe!&quot; and left. -->
+  <EX_VisitGrumble_7>{0} refunfuñó "Amplíen el lugar de una vez. ¡No puedo respirar!" y se fue.</EX_VisitGrumble_7>
+  <!-- EN: {0} looked around the empty room, grumbled &quot;Not a single piece of furniture? Did we even go on any expeditions?&quot; and left. -->
+  <EX_VisitEmpty_5>{0} miró la habitación vacía, refunfuñó "¿Ni un solo mueble? ¿Siquiera fuimos a alguna expedición?" y se fue.</EX_VisitEmpty_5>
+  <!-- EN: {0} looked around the empty room, grumbled &quot;You could at least put up some wallpaper.&quot; and left. -->
+  <EX_VisitEmpty_6>{0} miró la habitación vacía, refunfuñó "Al menos podrían poner papel tapiz" y se fue.</EX_VisitEmpty_6>
+  <!-- EN: {0} looked around the empty room, grumbled &quot;Sleep here? On the floor?&quot; and left. -->
+  <EX_VisitEmpty_7>{0} miró la habitación vacía, refunfuñó "¿Dormir aquí? ¿En el suelo?" y se fue.</EX_VisitEmpty_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;Huh? This shines a bit more than before. Did someone work on it?&quot; -->
+  <EX_VisitEnhanced_0_0>{0} miró un mueble ({1}) y dijo: "¿Eh? Esto brilla un poco más que antes. ¿Alguien le hizo algo?".</EX_VisitEnhanced_0_0>
+  <!-- EN: {0} looked at the {1} and said: &quot;+{2}... Put a number on it and suddenly it looks precious.&quot; -->
+  <EX_VisitEnhanced_0_1>{0} miró un mueble ({1}) y dijo: "+{2}... Le pones un número y de pronto parece valioso".</EX_VisitEnhanced_0_1>
+  <!-- EN: {0} looked at the {1} and said: &quot;Still smells of fresh parts. Just enhanced, I can tell.&quot; -->
+  <EX_VisitEnhanced_0_2>{0} miró un mueble ({1}) y dijo: "Todavía huele a piezas nuevas. Lo acaban de mejorar, se nota".</EX_VisitEnhanced_0_2>
+  <!-- EN: {0} looked at the {1} and said: &quot;A few more screws and it&apos;s this different?&quot; -->
+  <EX_VisitEnhanced_0_3>{0} miró un mueble ({1}) y dijo: "¿Unos tornillos más y ya es tan distinto?".</EX_VisitEnhanced_0_3>
+  <!-- EN: {0} looked at the {1} and said: &quot;Honestly I can&apos;t tell the difference, but I feel better.&quot; -->
+  <EX_VisitEnhanced_0_4>{0} miró un mueble ({1}) y dijo: "La verdad, no noto la diferencia, pero me siento mejor".</EX_VisitEnhanced_0_4>
+  <!-- EN: {0} looked at the {1} and said: &quot;Knowing it&apos;s enhanced, I sit down extra carefully.&quot; -->
+  <EX_VisitEnhanced_0_5>{0} miró un mueble ({1}) y dijo: "Sabiendo que está mejorado, me siento con mucho cuidado".</EX_VisitEnhanced_0_5>
+  <!-- EN: {0} looked at the {1} and said: &quot;At +{2} it&apos;ll hold up for at least one more expedition.&quot; -->
+  <EX_VisitEnhanced_0_6>{0} miró un mueble ({1}) y dijo: "Con +{2} aguanta al menos una expedición más".</EX_VisitEnhanced_0_6>
+  <!-- EN: {0} looked at the {1} and said: &quot;Who polished this? I don&apos;t want to leave fingerprints.&quot; -->
+  <EX_VisitEnhanced_0_7>{0} miró un mueble ({1}) y dijo: "¿Quién pulió esto? No quiero dejarle huellas".</EX_VisitEnhanced_0_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;I won&apos;t ask how many parts went into this.&quot; -->
+  <EX_VisitEnhanced_0_8>{0} miró un mueble ({1}) y dijo: "No voy a preguntar cuántas piezas le metieron".</EX_VisitEnhanced_0_8>
+  <!-- EN: {0} looked at the {1} and said: &quot;Getting a little better each time. Just like our party.&quot; -->
+  <EX_VisitEnhanced_0_9>{0} miró un mueble ({1}) y dijo: "Mejora un poco cada vez. Igual que nuestro grupo".</EX_VisitEnhanced_0_9>
+  <!-- EN: {0} looked at the {1} and said: &quot;+{2}?! This isn&apos;t furniture anymore. It&apos;s gear.&quot; -->
+  <EX_VisitEnhanced_1_0>{0} miró un mueble ({1}) y dijo: "¿¡+{2}!? Esto ya no es un mueble. Es equipo".</EX_VisitEnhanced_1_0>
+  <!-- EN: {0} looked at the {1} and said: &quot;Am I the only one whose hand glows after touching this?&quot; -->
+  <EX_VisitEnhanced_1_1>{0} miró un mueble ({1}) y dijo: "¿A alguien más le brilla la mano después de tocar esto?".</EX_VisitEnhanced_1_1>
+  <!-- EN: {0} looked at the {1} and said: &quot;How many parts did they pour into this thing...&quot; -->
+  <EX_VisitEnhanced_1_2>{0} miró un mueble ({1}) y dijo: "Cuántas piezas le habrán echado a esta cosa...".</EX_VisitEnhanced_1_2>
+  <!-- EN: {0} looked at the {1} and said: &quot;Someone was crying the night an enhancement failed. So it was this.&quot; -->
+  <EX_VisitEnhanced_1_3>{0} miró un mueble ({1}) y dijo: "La noche que falló una mejora, alguien estaba llorando. Así que era esto".</EX_VisitEnhanced_1_3>
+  <!-- EN: {0} looked at the {1} and said: &quot;With an enhancement like this, I want to take it on expeditions.&quot; -->
+  <EX_VisitEnhanced_1_4>{0} miró un mueble ({1}) y dijo: "Con una mejora así, me dan ganas de llevarlo de expedición".</EX_VisitEnhanced_1_4>
+  <!-- EN: {0} looked at the {1} and said: &quot;I sat down and my back straightened all by itself. It&apos;s almost scary.&quot; -->
+  <EX_VisitEnhanced_1_5>{0} miró un mueble ({1}) y dijo: "Me senté y la espalda se me enderezó sola. Casi da miedo".</EX_VisitEnhanced_1_5>
+  <!-- EN: {0} looked at the {1} and said: &quot;If I break this, they&apos;ll kick me out of the lodge, won&apos;t they?&quot; -->
+  <EX_VisitEnhanced_1_6>{0} miró un mueble ({1}) y dijo: "Si rompo esto, me echan del albergue, ¿no?".</EX_VisitEnhanced_1_6>
+  <!-- EN: {0} looked at the {1} and said: &quot;+{2} and it&apos;s still not done? Greed knows no end.&quot; -->
+  <EX_VisitEnhanced_1_7>{0} miró un mueble ({1}) y dijo: "¿+{2} y todavía no está terminado? La codicia no tiene fin".</EX_VisitEnhanced_1_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;Now I know why the parts box is empty.&quot; -->
+  <EX_VisitEnhanced_1_8>{0} miró un mueble ({1}) y dijo: "Ahora sé por qué la caja de piezas está vacía".</EX_VisitEnhanced_1_8>
+  <!-- EN: {0} looked at the {1} and said: &quot;It shines a little more every time I look. Or is that just me?&quot; -->
+  <EX_VisitEnhanced_1_9>{0} miró un mueble ({1}) y dijo: "Brilla un poco más cada vez que lo miro. ¿O soy yo?".</EX_VisitEnhanced_1_9>
+  <!-- EN: {0} looked at the {1} and said: &quot;+{2}... This isn&apos;t furniture. It&apos;s an object of worship.&quot; -->
+  <EX_VisitEnhanced_2_0>{0} miró un mueble ({1}) y dijo: "+{2}... Esto no es un mueble. Es un objeto de culto".</EX_VisitEnhanced_2_0>
+  <!-- EN: {0} looked at the {1} and said: &quot;I feel like I should breathe carefully in front of this.&quot; -->
+  <EX_VisitEnhanced_2_1>{0} miró un mueble ({1}) y dijo: "Siento que debería respirar con cuidado delante de esto".</EX_VisitEnhanced_2_1>
+  <!-- EN: {0} looked at the {1} and said: &quot;How many 10% rolls did this survive? Share some of that luck.&quot; -->
+  <EX_VisitEnhanced_2_2>{0} miró un mueble ({1}) y dijo: "¿Cuántas tiradas del 10 % habrá sobrevivido esto? Pásame un poco de esa suerte".</EX_VisitEnhanced_2_2>
+  <!-- EN: {0} looked at the {1} and said: &quot;Whoever enhanced this should lead the expeditions.&quot; -->
+  <EX_VisitEnhanced_2_3>{0} miró un mueble ({1}) y dijo: "Quien mejoró esto debería dirigir las expediciones".</EX_VisitEnhanced_2_3>
+  <!-- EN: {0} looked at the {1} and said: &quot;It glows so much we won&apos;t need lamps at night.&quot; -->
+  <EX_VisitEnhanced_2_4>{0} miró un mueble ({1}) y dijo: "Brilla tanto que de noche no vamos a necesitar lámparas".</EX_VisitEnhanced_2_4>
+  <!-- EN: {0} looked at the {1} and said: &quot;With the parts that went into this, you could build a house.&quot; -->
+  <EX_VisitEnhanced_2_5>{0} miró un mueble ({1}) y dijo: "Con las piezas que le metieron a esto, se podría construir una casa".</EX_VisitEnhanced_2_5>
+  <!-- EN: {0} looked at the {1} and said: &quot;Just touching it makes me feel more skilled. Really.&quot; -->
+  <EX_VisitEnhanced_2_6>{0} miró un mueble ({1}) y dijo: "Con solo tocarlo me siento más hábil. En serio".</EX_VisitEnhanced_2_6>
+  <!-- EN: {0} looked at the {1} and said: &quot;Shouldn&apos;t this go in the relic storage?&quot; -->
+  <EX_VisitEnhanced_2_7>{0} miró un mueble ({1}) y dijo: "¿No debería ir esto al depósito de reliquias?".</EX_VisitEnhanced_2_7>
+  <!-- EN: {0} looked at the {1} and said: &quot;Every failed attempt&apos;s tears and every success&apos;s cheers are in here.&quot; -->
+  <EX_VisitEnhanced_2_8>{0} miró un mueble ({1}) y dijo: "Aquí están las lágrimas de cada intento fallido y los gritos de cada éxito".</EX_VisitEnhanced_2_8>
+  <!-- EN: {0} looked at the {1} and said: &quot;Honestly it scares me a little. Any day now it&apos;ll start talking.&quot; -->
+  <EX_VisitEnhanced_2_9>{0} miró un mueble ({1}) y dijo: "La verdad, me da un poco de miedo. Cualquier día de estos se pone a hablar".</EX_VisitEnhanced_2_9>
+  <!-- EN: {0} looked at the {1} and said: &quot;+{2}, fully enhanced... A piece with nowhere left to climb.&quot; -->
+  <EX_VisitMaxed_0>{0} miró un mueble ({1}) y dijo: "+{2}, mejorado al máximo... Un mueble que ya no tiene adónde subir".</EX_VisitMaxed_0>
+  <!-- EN: {0} looked at the {1} and said: &quot;It&apos;s finished. Touch it any more and the gods will get angry.&quot; -->
+  <EX_VisitMaxed_1>{0} miró un mueble ({1}) y dijo: "Está terminado. Si lo tocan más, los dioses se van a enojar".</EX_VisitMaxed_1>
+  <!-- EN: {0} looked at the {1} and said: &quot;So this is what furniture looks like when it goes all the way. I feel humbled.&quot; -->
+  <EX_VisitMaxed_2>{0} miró un mueble ({1}) y dijo: "Así se ve un mueble cuando llega hasta el final. Me siento humilde".</EX_VisitMaxed_2>
+  <!-- EN: {0} looked at the {1} and said: &quot;Should we take a commemorative photo in front of it?&quot; -->
+  <EX_VisitMaxed_3>{0} miró un mueble ({1}) y dijo: "¿Nos sacamos una foto de recuerdo delante de él?".</EX_VisitMaxed_3>
+  <!-- EN: {0} looked at the {1} and said: &quot;If anyone suggests dismantling this, they&apos;ll have to get past me.&quot; -->
+  <EX_VisitMaxed_4>{0} miró un mueble ({1}) y dijo: "Si alguien propone desmontar esto, va a tener que pasar por encima de mí".</EX_VisitMaxed_4>
+  <!-- EN: {0} looked at the {1} and said: &quot;A piece that&apos;s reached the end has a strange calm about it.&quot; -->
+  <EX_VisitMaxed_5>{0} miró un mueble ({1}) y dijo: "Un mueble que llegó al final tiene una calma extraña".</EX_VisitMaxed_5>
+  <!-- EN: Previous party -->
+  <EX_PrevParty>Grupo anterior</EX_PrevParty>
+  <!-- EN: Picks the members this party sent out last time again. Anyone resting, downed or gone is skipped. -->
+  <EX_PrevPartyTip>Vuelve a elegir a los miembros que este grupo mandó la última vez. Se salta a quien esté descansando, inconsciente o ya no esté.</EX_PrevPartyTip>
+  <!-- EN: {0} member(s) no longer in the colony. -->
+  <EX_PrevPartyGone>{0} miembro(s) ya no están en la colonia.</EX_PrevPartyGone>
+  <!-- EN: Previous party: {0} of {1} picked. -->
+  <EX_PrevPartyPartial>Grupo anterior: {0} de {1} elegidos.</EX_PrevPartyPartial>
+  <!-- EN: Not available now: {0}. -->
+  <EX_PrevPartySkipped>No disponible ahora: {0}.</EX_PrevPartySkipped>
+  <!-- EN: Add from every mod… -->
+  <EX_Bulk_Open>Agregar de todos los mods…</EX_Bulk_Open>
+  <!-- EN: Adds items from all running mods to the rewards at once, through a few filters. -->
+  <EX_Bulk_OpenTip>Agrega de una vez a las recompensas objetos de todos los mods activos, con algunos filtros.</EX_Bulk_OpenTip>
+  <!-- EN: Undo bulk add ({0}) -->
+  <EX_Bulk_Undo>Deshacer el agregado en masa ({0})</EX_Bulk_Undo>
+  <!-- EN: Removes every item the bulk add put in. Items you added by hand stay. -->
+  <EX_Bulk_UndoTip>Quita todos los objetos que puso el agregado en masa. Los objetos que agregaste a mano se quedan.</EX_Bulk_UndoTip>
+  <!-- EN: Remove the {0} items added by the bulk add from the rewards? -->
+  <EX_Bulk_UndoConfirm>¿Quitar de las recompensas los {0} objetos que puso el agregado en masa?</EX_Bulk_UndoConfirm>
+  <!-- EN: Add items from every mod -->
+  <EX_Bulk_Title>Agregar objetos de todos los mods</EX_Bulk_Title>
+  <!-- EN: Items already added keep their tier. Everything added here can be taken back out with &quot;Undo bulk add&quot;. -->
+  <EX_Bulk_Intro>Los objetos que ya estaban agregados conservan su categoría. Todo lo que se agregue aquí se puede volver a quitar con "Deshacer el agregado en masa".</EX_Bulk_Intro>
+  <!-- EN: Skip Core and DLC items -->
+  <EX_Bulk_SkipOfficial>Saltar los objetos del juego base y los DLC</EX_Bulk_SkipOfficial>
+  <!-- EN: Highest tech level -->
+  <EX_Bulk_MaxTech>Nivel tecnológico máximo</EX_Bulk_MaxTech>
+  <!-- EN: Market value: {0} -->
+  <EX_Bulk_Value>Valor de mercado: {0}</EX_Bulk_Value>
+  <!-- EN: Kinds of item -->
+  <EX_Bulk_Kinds>Tipos de objeto</EX_Bulk_Kinds>
+  <!-- EN: Weapons -->
+  <EX_Bulk_Kind_Weapon>Armas</EX_Bulk_Kind_Weapon>
+  <!-- EN: Apparel -->
+  <EX_Bulk_Kind_Apparel>Ropa</EX_Bulk_Kind_Apparel>
+  <!-- EN: Food -->
+  <EX_Bulk_Kind_Food>Comida</EX_Bulk_Kind_Food>
+  <!-- EN: Medicine -->
+  <EX_Bulk_Kind_Medicine>Medicina</EX_Bulk_Kind_Medicine>
+  <!-- EN: Drugs -->
+  <EX_Bulk_Kind_Drug>Drogas</EX_Bulk_Kind_Drug>
+  <!-- EN: Materials -->
+  <EX_Bulk_Kind_Material>Materiales</EX_Bulk_Kind_Material>
+  <!-- EN: Other -->
+  <EX_Bulk_Kind_Other>Otros</EX_Bulk_Kind_Other>
+  <!-- EN: Add as -->
+  <EX_Bulk_Tier>Agregar como</EX_Bulk_Tier>
+  <!-- EN: Worth {0} or more → rare -->
+  <EX_Bulk_PricyRare>Con un valor de {0} o más → raro</EX_Bulk_PricyRare>
+  <!-- EN: {0} items from {1} mods will be added. -->
+  <EX_Bulk_Preview>Se agregarán {0} objetos de {1} mods.</EX_Bulk_Preview>
+  <!-- EN: That many items spreads the rewards thin; consider narrowing the filters. -->
+  <EX_Bulk_ManyWarn>Tantos objetos diluyen las recompensas; piensa en ajustar los filtros.</EX_Bulk_ManyWarn>
+  <!-- EN: Add {0} items -->
+  <EX_Bulk_Confirm>Agregar {0} objetos</EX_Bulk_Confirm>
+  <!-- EN: Added {0} items to the expedition rewards. -->
+  <EX_Bulk_Done>Se agregaron {0} objetos a las recompensas de expedición.</EX_Bulk_Done>
+  <!-- EN: Destination -->
+  <EX_Dest>Destino</EX_Dest>
+  <!-- EN: Free roam -->
+  <EX_Dest_Free>Recorrido libre</EX_Dest_Free>
+  <!-- EN: No destination: every kind of find is equally likely. -->
+  <EX_Dest_FreeTip>Sin destino: todo tipo de hallazgo es igual de probable.</EX_Dest_FreeTip>
+  <!-- EN: Heading for {0}.\nClick to open the map. -->
+  <EX_Dest_PickedTip>Rumbo a {0}.\nHaz clic para abrir el mapa.</EX_Dest_PickedTip>
+  <!-- EN: {0} · {1} -->
+  <EX_Dest_Label>{0} · {1}</EX_Dest_Label>
+  <!-- EN: plenty of {0} -->
+  <EX_Dest_Rich>{0} en abundancia</EX_Dest_Rich>
+  <!-- EN: {0} -->
+  <EX_Dest_Some>{0}</EX_Dest_Some>
+  <!-- EN: food -->
+  <EX_Dest_Focus_Food>comida</EX_Dest_Focus_Food>
+  <!-- EN: medicine -->
+  <EX_Dest_Focus_Medicine>medicina</EX_Dest_Focus_Medicine>
+  <!-- EN: materials -->
+  <EX_Dest_Focus_Materials>materiales</EX_Dest_Focus_Materials>
+  <!-- EN: weapons -->
+  <EX_Dest_Focus_Weapons>armas</EX_Dest_Focus_Weapons>
+  <!-- EN: valuables -->
+  <EX_Dest_Focus_Valuables>objetos de valor</EX_Dest_Focus_Valuables>
+  <!-- EN: relics -->
+  <EX_Dest_Focus_Relics>reliquias</EX_Dest_Focus_Relics>
+  <!-- EN: More foraging and hunting; loot leans to food, and the party brings back extra provisions. -->
+  <EX_Dest_FocusTip_Food>Más recolección y caza; el botín se inclina hacia la comida, y el grupo trae provisiones de más.</EX_Dest_FocusTip_Food>
+  <!-- EN: More people in need and supply caches; loot leans to medicine, with extra medicine on the way home. -->
+  <EX_Dest_FocusTip_Medicine>Más gente necesitada y escondites de suministros; el botín se inclina hacia la medicina, con medicina de más en el camino de vuelta.</EX_Dest_FocusTip_Medicine>
+  <!-- EN: More supply caches; loot leans to metals, fabrics, wood and components. -->
+  <EX_Dest_FocusTip_Materials>Más escondites de suministros; el botín se inclina hacia los metales, las telas, la madera y los componentes.</EX_Dest_FocusTip_Materials>
+  <!-- EN: More fights and ruins; loot leans to weapons and gear, with an extra weapon. -->
+  <EX_Dest_FocusTip_Weapons>Más peleas y ruinas; el botín se inclina hacia las armas y el equipo, con un arma de más.</EX_Dest_FocusTip_Weapons>
+  <!-- EN: More ruins; loot leans to silver and gold. -->
+  <EX_Dest_FocusTip_Valuables>Más ruinas; el botín se inclina hacia la plata y el oro.</EX_Dest_FocusTip_Valuables>
+  <!-- EN: More ruins and treasure; an extra rare find. -->
+  <EX_Dest_FocusTip_Relics>Más ruinas y tesoros; un hallazgo raro de más.</EX_Dest_FocusTip_Relics>
+  <!-- EN: Plenty: a stronger lean, and two extra finds instead of one. -->
+  <EX_Dest_RichTip>Abundante: una inclinación más fuerte, y dos hallazgos de más en vez de uno.</EX_Dest_RichTip>
+  <!-- EN: A party already went here. New markers appear when the map refreshes. -->
+  <EX_Dest_Visited>Un grupo ya vino aquí. Aparecen marcadores nuevos cuando el mapa se renueva.</EX_Dest_Visited>
+  <!-- EN: Picked by party {0}; picking it here moves it over. -->
+  <EX_Dest_OtherParty>Lo eligió el grupo {0}; elegirlo aquí lo cambia de grupo.</EX_Dest_OtherParty>
+  <!-- EN: Destination map — party {0} -->
+  <EX_Dest_MapTitle>Mapa de destinos: grupo {0}</EX_Dest_MapTitle>
+  <!-- EN: Click a marker to head there. New markers in {0}. -->
+  <EX_Dest_MapHint>Haz clic en un marcador para ir allá. Marcadores nuevos en {0}.</EX_Dest_MapHint>
+  <!-- EN: Destination: {0} -->
+  <EX_Dest_Current>Destino: {0}</EX_Dest_Current>
+  <!-- EN: Destination: free roam (all finds equally likely) -->
+  <EX_Dest_CurrentFree>Destino: recorrido libre (todos los hallazgos igual de probables)</EX_Dest_CurrentFree>
+  <!-- EN: The colony -->
+  <EX_Dest_Home>La colonia</EX_Dest_Home>
+  <!-- EN: The trip to {0} paid off: extra {1} found. -->
+  <EX_Ev_DestBonus>El viaje a {0} valió la pena: se encontró {1} de más.</EX_Ev_DestBonus>
+  <!-- EN: Items from -->
+  <EX_Bulk_Source>Objetos de</EX_Bulk_Source>
+  <!-- EN: Mods only -->
+  <EX_Bulk_Src_Mods>Solo mods</EX_Bulk_Src_Mods>
+  <!-- EN: Mods + Core/DLC -->
+  <EX_Bulk_Src_All>Mods + juego base/DLC</EX_Bulk_Src_All>
+  <!-- EN: up to {0} -->
+  <EX_Bulk_TechUpTo>hasta {0}</EX_Bulk_TechUpTo>
+  <!-- EN: no limit -->
+  <EX_Bulk_NoLimit>sin límite</EX_Bulk_NoLimit>
+  <!-- EN: Market value -->
+  <EX_Bulk_ValueTitle>Valor de mercado</EX_Bulk_ValueTitle>
+  <!-- EN: All -->
+  <EX_Bulk_KindsAll>Todos</EX_Bulk_KindsAll>
+  <!-- EN: None -->
+  <EX_Bulk_KindsNone>Ninguno</EX_Bulk_KindsNone>
+  <!-- EN: To be added: {0} items from {1} mods -->
+  <EX_Bulk_ListTitle>Por agregar: {0} objetos de {1} mods</EX_Bulk_ListTitle>
+  <!-- EN: {0} already in, skipped -->
+  <EX_Bulk_AlreadyIn>{0} ya estaban, se saltan</EX_Bulk_AlreadyIn>
+  <!-- EN: No kind of item is selected. Turn on at least one kind on the left. -->
+  <EX_Bulk_EmptyNoKinds>No hay ningún tipo de objeto elegido. Activa al menos un tipo a la izquierda.</EX_Bulk_EmptyNoKinds>
+  <!-- EN: Every matching item ({0}) is already in the rewards. -->
+  <EX_Bulk_EmptyAllIn>Todos los objetos que coinciden ({0}) ya están en las recompensas.</EX_Bulk_EmptyAllIn>
+  <!-- EN: No running mod (other than Core and DLC) has items that match. Switch to &quot;Mods + Core/DLC&quot; to include them. -->
+  <EX_Bulk_EmptyNoMods>Ningún mod activo (aparte del juego base y los DLC) tiene objetos que coincidan. Cambia a "Mods + juego base/DLC" para incluirlos.</EX_Bulk_EmptyNoMods>
+  <!-- EN: No item matches these filters. Try a higher tech level or a wider value range. -->
+  <EX_Bulk_EmptyFilters>Ningún objeto coincide con estos filtros. Prueba con un nivel tecnológico más alto o un rango de valor más amplio.</EX_Bulk_EmptyFilters>
+  <!-- EN: Worth {0} or more → transcendent -->
+  <EX_Bulk_PricyTrans>Con un valor de {0} o más → trascendente</EX_Bulk_PricyTrans>
+  <!-- EN: for items under the amounts below -->
+  <EX_Bulk_TierHint>para los objetos por debajo de estos montos</EX_Bulk_TierHint>
+  <!-- EN: Found {0}/{1} -->
+  <EX_RelicFound>Encontradas {0}/{1}</EX_RelicFound>
+  <!-- EN: All -->
+  <EX_RelicFilter_All>Todas</EX_RelicFilter_All>
+  <!-- EN: Owned -->
+  <EX_RelicFilter_Owned>Obtenidas</EX_RelicFilter_Owned>
+  <!-- EN: Not found -->
+  <EX_RelicFilter_Missing>Sin encontrar</EX_RelicFilter_Missing>
+  <!-- EN: No relics match this filter. -->
+  <EX_RelicFilterEmpty>Ninguna reliquia coincide con este filtro.</EX_RelicFilterEmpty>
+  <!-- EN: Combat -->
+  <EX_RelicCat_Combat>Combate</EX_RelicCat_Combat>
+  <!-- EN: Work -->
+  <EX_RelicCat_Work>Trabajo</EX_RelicCat_Work>
+  <!-- EN: Mind and learning -->
+  <EX_RelicCat_Mind>Mente y aprendizaje</EX_RelicCat_Mind>
+  <!-- EN: Daily life -->
+  <EX_RelicCat_Life>Vida diaria</EX_RelicCat_Life>
+  <!-- EN: Special -->
+  <EX_RelicCat_Special>Especial</EX_RelicCat_Special>
+  <!-- EN: Mood -->
+  <EX_RelicStat_Mood>Ánimo</EX_RelicStat_Mood>
+  <!-- EN: Raises -->
+  <EX_RelicD_Effect>Sube</EX_RelicD_Effect>
+  <!-- EN: Now -->
+  <EX_RelicD_Now>Ahora</EX_RelicD_Now>
+  <!-- EN: None -->
+  <EX_RelicD_None>Ninguno</EX_RelicD_None>
+  <!-- EN: At Lv.{0} -->
+  <EX_RelicD_Next>En Nv. {0}</EX_RelicD_Next>
+  <!-- EN: At max Lv.{0} -->
+  <EX_RelicD_Max>En Nv. máx. {0}</EX_RelicD_Max>
+  <!-- EN: Found on expeditions, mostly in ruins and treasure. -->
+  <EX_RelicWhere>Se encuentra en las expediciones, sobre todo en ruinas y tesoros.</EX_RelicWhere>
+  <!-- EN: Only sold in the expedition shop. -->
+  <EX_RelicWhereShop>Solo se vende en la tienda de expedición.</EX_RelicWhereShop>
+  <!-- EN: Relics {0} · Lodge {1} -->
+  <EX_RelicEffectSources>Reliquias {0} · Albergue {1}</EX_RelicEffectSources>
+  <!-- EN: Applies to every colonist -->
+  <EX_RelicEffectsAll>Se aplica a todos los colonos</EX_RelicEffectsAll>
+  <!-- EN: Legendary fusion -->
+  <EX_LegendFuseStart>Fusión legendaria</EX_LegendFuseStart>
+  <!-- EN: Legendary fusion -->
+  <EX_LegendFuseTitle>Fusión legendaria</EX_LegendFuseTitle>
+  <!-- EN: Pick {0} legendary pieces to reroll them into 1 random legendary piece. The effects of the pieces you put in won&apos;t come out. -->
+  <EX_LegendFuseHint>Elige {0} muebles legendarios para cambiarlos por 1 mueble legendario al azar. Los efectos de los muebles que pongas no saldrán.</EX_LegendFuseHint>
+  <!-- EN: Turns legendary pieces you don&apos;t use into a different legendary piece.\n\n• Fuse {0} stored legendary pieces to get 1 random legendary piece.\n• The effects of the {0} pieces you put in never come out. (e.g. put in Move speed + Great success chance and both are excluded)\n• Kind and material are random; enhancement levels don&apos;t carry over.\n• Locked pieces and pieces placed in the lodge can&apos;t be picked.\n\nLegendary pieces ready to use: {1} -->
+  <EX_LegendFuseTip>Convierte los muebles legendarios que no usas en otro mueble legendario distinto.\n\n• Fusiona {0} muebles legendarios guardados para obtener 1 mueble legendario al azar.\n• Los efectos de los {0} muebles que pongas nunca salen. (Por ejemplo: si pones Velocidad de movimiento y Probabilidad de gran éxito, los dos quedan excluidos).\n• El tipo y el material son al azar; los niveles de mejora no se conservan.\n• No se pueden elegir los muebles bloqueados ni los puestos en el albergue.\n\nMuebles legendarios listos para usar: {1}</EX_LegendFuseTip>
+  <!-- EN: Only stored legendary pieces can go into a Legendary fusion. -->
+  <EX_LegendFuseOnlyLegendary>Solo los muebles legendarios guardados pueden entrar en una fusión legendaria.</EX_LegendFuseOnlyLegendary>
+  <!-- EN: Won&apos;t come out: {0} -->
+  <EX_LegendFuseExcluded>No saldrá: {0}</EX_LegendFuseExcluded>
+  <!-- EN: Do a Legendary fusion with these 2 legendary pieces?\n\n{0}\n\nThey are used up and you get 1 random legendary piece.\nWon&apos;t come out: {1}\nEnhancement levels don&apos;t carry over. -->
+  <EX_LegendFuseConfirm>¿Hacer una fusión legendaria con estos 2 muebles legendarios?\n\n{0}\n\nSe gastan, y obtienes 1 mueble legendario al azar.\nNo saldrá: {1}\nLos niveles de mejora no se conservan.</EX_LegendFuseConfirm>
+  <!-- EN: Update news -->
+  <EX_NoticeTitle>Novedades</EX_NoticeTitle>
+  <!-- EN: 2026.11.16 update -->
+  <EX_Notice1_Title>Actualización del 16-11-2026</EX_Notice1_Title>
+  <!-- EN: • Added Legendary fusion to the lodge (2 legendary pieces → 1 random legendary piece)\n• A Legendary fusion never gives back the effects of the pieces put in\n• Added this update news icon to the top right of the expedition window\n• Added &apos;Theme&apos; to Mod settings &gt; Presentation\n   - Medieval: wood and parchment tones, rounded corners, gold ornaments. The Marksman&apos;s Scope becomes the Marksman&apos;s Quiver and the Healer&apos;s Kit an herb chest\n   - Apocalypse: square rusted steel plates, scratches and blood stains, bolts\n   - Sci-fi: navy panels, cut corners, glowing cyan trim -->
+  <EX_Notice1_Body>• Se agregó la fusión legendaria al albergue (2 muebles legendarios → 1 mueble legendario al azar)\n• Una fusión legendaria nunca devuelve los efectos de los muebles que se pusieron\n• Se agregó este ícono de novedades arriba a la derecha de la ventana de expedición\n• Se agregó "Tema" en Ajustes del mod &gt; Presentación\n   - Medieval: tonos de madera y pergamino, esquinas redondeadas, adornos dorados. La Mira del tirador pasa a ser el Carcaj del tirador y el Botiquín del sanador, un cofre de hierbas\n   - Apocalipsis: placas cuadradas de acero oxidado, rayones y manchas de sangre, pernos\n   - Ciencia ficción: paneles azul marino, esquinas cortadas, bordes cian luminosos</EX_Notice1_Body>
+  <!-- EN: 2026.11.17 update -->
+  <EX_Notice2_Title>Actualización del 17-11-2026</EX_Notice2_Title>
+  <!-- EN: • Press M to open/close the expedition window (rebind in Options &gt; Keyboard config &gt; main tabs) -->
+  <EX_Notice2_Body>• Pulsa M para abrir o cerrar la ventana de expedición (se cambia en Opciones &gt; Configuración del teclado &gt; pestañas principales)</EX_Notice2_Body>
+  <!-- EN: Please send bug reports and suggestions in the Workshop comments. -->
+  <EX_NoticeFooter>Manda los informes de errores y las sugerencias en los comentarios del Workshop.</EX_NoticeFooter>
+  <!-- EN: Theme -->
+  <EX_Settings_Theme>Tema</EX_Settings_Theme>
+  <!-- EN: Changes the look of the expedition windows.\n\nMedieval: brown wood and parchment tones, rounded corners, gold trim and corner ornaments. The Marksman&apos;s Scope becomes the Marksman&apos;s Quiver and the Healer&apos;s Kit gets a new picture.\n\nApocalypse: square rusted steel plates with rust, scratches, grime and blood stains, bolts and welded seams.\n\nSci-fi: dark navy panels, cut corners, glowing cyan trim, corner brackets and light strips.\n\n(Effects stay the same.) -->
+  <EX_Settings_Theme_Tip>Cambia el aspecto de las ventanas de expedición.\n\nMedieval: tonos de madera marrón y pergamino, esquinas redondeadas, bordes dorados y adornos en las esquinas. La Mira del tirador pasa a ser el Carcaj del tirador y el Botiquín del sanador tiene una imagen nueva.\n\nApocalipsis: placas cuadradas de acero oxidado con óxido, rayones, mugre y manchas de sangre, pernos y costuras soldadas.\n\nCiencia ficción: paneles azul marino oscuro, esquinas cortadas, bordes cian luminosos, soportes en las esquinas y franjas de luz.\n\n(Los efectos no cambian).</EX_Settings_Theme_Tip>
+  <!-- EN: Default -->
+  <EX_Theme_Default>Predeterminado</EX_Theme_Default>
+  <!-- EN: Medieval -->
+  <EX_Theme_Medieval>Medieval</EX_Theme_Medieval>
+  <!-- EN: Marksman&apos;s Quiver -->
+  <EX_Relic_Marksman_Medieval>Carcaj del tirador</EX_Relic_Marksman_Medieval>
+  <!-- EN: Legend says every feather in it remembers the target. -->
+  <EX_RelicFlavor_Marksman_Medieval>Dice la leyenda que cada pluma que guarda recuerda su blanco.</EX_RelicFlavor_Marksman_Medieval>
+  <!-- EN: {0} peered at the {1} and said: &quot;With these I could hit an apple on the far side of the castle wall.&quot; -->
+  <EX_VisitRelic_Marksman_0_Medieval>{0} observó de cerca una reliquia ({1}) y dijo: "Con esto podría acertarle a una manzana al otro lado de la muralla del castillo".</EX_VisitRelic_Marksman_0_Medieval>
+  <!-- EN: {0} peered at the {1} and said: &quot;Just touching it makes me feel like I&apos;d never miss.&quot; -->
+  <EX_VisitRelic_Marksman_1_Medieval>{0} observó de cerca una reliquia ({1}) y dijo: "Con solo tocarlo, siento que nunca fallaría".</EX_VisitRelic_Marksman_1_Medieval>
+  <!-- EN: {0} peered at the {1} and said: &quot;Is it just me, or are the fletchings glaring at me?&quot; -->
+  <EX_VisitRelic_Marksman_2_Medieval>{0} observó de cerca una reliquia ({1}) y dijo: "¿Soy yo o las plumas me están mirando feo?".</EX_VisitRelic_Marksman_2_Medieval>
+  <!-- EN: Apocalypse -->
+  <EX_Theme_Apocalypse>Apocalipsis</EX_Theme_Apocalypse>
+  <!-- EN: Sci-fi -->
+  <EX_Theme_SF>Ciencia ficción</EX_Theme_SF>
 </LanguageData>
