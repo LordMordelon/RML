@@ -128,7 +128,7 @@ los términos del mod cotejados contra la oficial y contra `GLOSARIO-ALPHA-PREFA
 
 - [x] Alpha Implants — 1.041 (`!Sarg Bjornson/`, `GLOSARIO-ALPHA-IMPLANTS.md`) ✅ a450f7b7
 - [x] Alpha Biomes — 1.486 (`GLOSARIO-ALPHA-BIOMES.md`) ✅ 7e99194f
-- [ ] Alpha Genes — 2.610
+- [ ] Alpha Genes — 2.610 (`GLOSARIO-ALPHA-GENES.md`): primera mitad ✅ 10a2c09e (1.320 textos); quedan 1.290
 - [ ] Alpha Animals — 2.907 (`!Sarg Bjornson/`)
 
 Van en tandas de ~1.500 palabras, un commit por mod al terminarlo (o por tanda si el mod es muy grande, con el
@@ -145,40 +145,42 @@ Ascension (15). Siguen en sus propios planes.
 2. Preguntarle a Angel antes del push.
 3. Borrar este plan en un commit aparte.
 
-## Próxima sesión (12-dic-2026, al cerrar la sesión de Alpha Biomes)
+## Próxima sesión (12-dic-2026, al cerrar la primera mitad de Alpha Genes)
 
-**Objetivo:** Alpha Genes entero, después Alpha Animals, y el cierre.
+**Objetivo:** terminar Alpha Genes, después Alpha Animals, y el cierre.
 
-**Estado:** rama `master` de RML, subida a GitHub el 12-dic hasta este commit. Pasos 0, 1 y 2 terminados. Del paso 3, Alpha Implants (`a450f7b7`) y
-Alpha Biomes (`7e99194f`, con su glosario puesto al día) terminados. Sin commitear quedan Alpha Genes, Alpha Animals,
-el borrado de Alpha Mechs: Re-Examined y los generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
+**Estado:** rama `master` de RML, sin push desde `5e9211b2`. Alpha Genes a la mitad: `10a2c09e` trae el glosario y
+1.320 textos (habilidades, facciones, categorías y los genes hasta «velocidad por calor»). Quedan 1.290 `TODO` (12.742
+palabras): el resto de `GeneDef` (410), `HediffDef` (314), `ThingDef` (229), `XenotypeDef` (51), `Keyed` (71) y los
+archivos chicos. Sin commitear siguen Alpha Animals, el borrado de Alpha Mechs: Re-Examined y los generados.
 
 **Al empezar (Claude):**
-1. Alpha Genes (`2891845502`): 2.610 `TODO`, 24.171 palabras (contados el 12-dic). Primero su `GLOSARIO-ALPHA-GENES.md`,
-   con los términos de genes y xenotipos cotejados contra la oficial de Biotech (`Herramientas/oficial/`, y el clon
-   `../RimWorld-SpanishLatin/Biotech/DefInjected/GeneDef`). La tabla da 24 trozos de 110: son unas dos sesiones; si no
-   entra, commit por tandas, anotando acá dónde quedó.
-2. Alpha Animals (`1541721856`): 2.907 `TODO`, 32.636 palabras. Confirmar ahí los nombres de criaturas que ya usa Alpha
-   Biomes (sección «Criaturas de Alpha Animals» de su glosario): feralisco, dunalisco, ventisco, gallatross, abejadrón.
-3. Al final: `-build`, las cinco comprobaciones, commit de los generados (con el borrado de Alpha Mechs: Re-Examined),
+1. Alpha Genes (`2891845502`): `tabla 2891845502` de nuevo (solo saca lo que sigue en `TODO`) → `partir.py … 110 t` →
+   unas 12 tandas. Antes, leer `GLOSARIO-ALPHA-GENES.md`: ahí están los xenotipos, «Desolados» (*forsaken*, como Alpha
+   Biomes), «genes de línea germinal» (*endogenes*, of.), «putrefacción pulmonar» y «hedor a putrefacción» (of.), «celda»
+   para *tile* y los animales de Alpha Animals ya usados (nocturnino, rodapúas, ratón de fisión, radyak, yak camaleón,
+   oveja diablo, sabueso de rayos). Los `symbolPack` (sílabas para armar nombres de xenotipo) se traducen cortos, como
+   la oficial («piro», «ácido», «escupidor»).
+2. Ojo: un texto cuyo inglés trae `-&gt;` sin ser regla (`AG_InsectJellyProduction.customEffectDescriptions.1`) hace
+   que `aplicar` lo frene como regla de gramática: se reescribe sin la flecha y, si igual frena, `--forzar`.
+   `AG_Skin_TrueBlack.labelShortAdj` dice «golden» en el inglés por error del autor: se puso «negro».
+3. Al terminar Alpha Genes, Alpha Animals (`1541721856`, 2.907 `TODO`), confirmando los nombres de criaturas que ya
+   usan Alpha Biomes y Alpha Genes (secciones de criaturas de sus glosarios).
+4. Al final: `-build`, las cinco comprobaciones, commit de los generados (con el borrado de Alpha Mechs: Re-Examined),
    preguntarle a Angel por el push y borrar este plan y la carpeta de ayudantes.
 
-**Cómo se hizo Alpha Biomes (sirve igual):** `tabla <id>` → `partir.py <tabla> 110 t` → leer cada `t-N.txt`, escribir
-`v-N.txt` (un valor por renglón, con Write) → `zip.py t-N.tsv v-N.txt out/<id>-NN.tsv` → `aplicar <id> <out>` de a uno
-(`aplica.sh` no sirve con nombres `<id>-NN`). Un espacio final que pide `[ESPACIO]` se escribe como `␣` y se repone con
-`sed -i 's/␣$/ /'`. Para cambiar valores ya aplicados, `fijar.py` con solo las claves que no se repiten en el mod.
-Antes de cada trozo, mirar las sugerencias `||` (vienen de otros mods de RML, a veces contra la oficial: gana la oficial).
-
-**Decisiones de Angel:** ninguna pendiente. Para mirar en el juego: «abejadrón» (bumbledrone) y «seta» para
-*mushroom* (como la oficial), en Alpha Biomes.
+**Cómo se hace (igual que Alpha Biomes):** `tabla <id>` → `partir.py <tabla> 110 t` → leer cada `t-N.txt`, escribir
+`v-N.txt` (un valor por renglón, con Write) → `zip.py t-N.tsv v-N.txt out/<id>-NN.tsv` → `aplicar <id> <out>` de a uno.
+Un espacio final que pide `[ESPACIO]` se escribe como `␣` y se repone con `sed -i 's/␣$/ /'`. Para cambiar valores ya
+aplicados, `fijar.py` con solo las claves que no se repiten en el mod. Antes de cada trozo, mirar las sugerencias `||`
+(vienen de otros mods de RML, a veces contra la oficial: gana la oficial).
 
 **Ayudantes** (en `Traducciones RimWorld/ayudantes-extraccion-17-nov/`, se corren desde `RML/`): `partir.py`, `zip.py`,
-`aplica.sh`, `cm.sh <id> <título> [líneas]` (commit solo de esa carpeta), `fijar.py <carpeta> <tsv>` (reemplaza
-valores enteros por clave), `encambio.py <carpeta>` (inglés cambiado completo, también el de varias líneas, contra
-HEAD), `realinear.py`, `corr.py`, `dif4.py`, `fem.py`. Ojo: en la consola, una barra invertida doble seguida de «n» dentro de un heredoc llega como salto
-real; los archivos con barras invertidas se escriben con Write.
+`aplica.sh`, `cm.sh <id> <título> [líneas]` (commit solo de esa carpeta), `fijar.py <carpeta> <tsv>`, `encambio.py`,
+`realinear.py`, `corr.py`, `dif4.py`, `fem.py`. Los archivos con barras invertidas se escriben con Write.
 
-**Decisiones de Angel:** ninguna pendiente. Para mirar en el juego: «peón» en Atmosphere Overhaul (como su glosario);
-«subfusil Thompson» en Vanilla Arsenal.
+**Decisiones de Angel:** ninguna pendiente. Para mirar en el juego: «abejadrón» y «seta» (Alpha Biomes); «peón» en
+Atmosphere Overhaul; «subfusil Thompson» en Vanilla Arsenal; en Alpha Genes, los nombres de xenotipo nuevos
+(aeroflotino, helixano, colmenino, devoramentes, efrit, nereida, micomorfo, tocado por Rox).
 
 **Dónde leer:** este plan; `git log --oneline fb45e847..` para lo hecho.
