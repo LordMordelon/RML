@@ -149,7 +149,7 @@ Ascension (15). Siguen en sus propios planes.
 
 **Objetivo:** Alpha Genes entero, después Alpha Animals, y el cierre.
 
-**Estado:** rama `master` de RML, sin push. Pasos 0, 1 y 2 terminados. Del paso 3, Alpha Implants (`a450f7b7`) y
+**Estado:** rama `master` de RML, subida a GitHub el 12-dic hasta este commit. Pasos 0, 1 y 2 terminados. Del paso 3, Alpha Implants (`a450f7b7`) y
 Alpha Biomes (`7e99194f`, con su glosario puesto al día) terminados. Sin commitear quedan Alpha Genes, Alpha Animals,
 el borrado de Alpha Mechs: Re-Examined y los generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
 
