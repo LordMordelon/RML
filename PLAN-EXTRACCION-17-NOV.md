@@ -129,7 +129,7 @@ los términos del mod cotejados contra la oficial y contra `GLOSARIO-ALPHA-PREFA
 - [x] Alpha Implants — 1.041 (`!Sarg Bjornson/`, `GLOSARIO-ALPHA-IMPLANTS.md`) ✅ a450f7b7
 - [x] Alpha Biomes — 1.486 (`GLOSARIO-ALPHA-BIOMES.md`) ✅ 7e99194f
 - [x] Alpha Genes — 2.610 (`GLOSARIO-ALPHA-GENES.md`) ✅ 10a2c09e + a7f6d2f0
-- [ ] Alpha Animals — 2.907 (`!Sarg Bjornson/`)
+- [ ] Alpha Animals — 2.907 (`!Sarg Bjornson/`, `GLOSARIO-ALPHA-ANIMALS.md`): primera parte (1.540 textos, tandas 1 a 14) ✅ 8816b6bc; quedan 1.367 (25.691 palabras)
 
 Van en tandas de ~1.500 palabras, un commit por mod al terminarlo (o por tanda si el mod es muy grande, con el
 avance anotado acá). Esto lleva varias sesiones: cada una deja anotado acá dónde quedó.
@@ -145,21 +145,26 @@ Ascension (15). Siguen en sus propios planes.
 2. Preguntarle a Angel antes del push.
 3. Borrar este plan en un commit aparte.
 
-## Próxima sesión (12-dic-2026, al cerrar Alpha Genes)
+## Próxima sesión (12-dic-2026, a mitad de Alpha Animals)
 
-**Objetivo:** Alpha Animals (`1541721856`, `!Sarg Bjornson/`, 2.907 `TODO`) y el cierre.
+**Objetivo:** terminar Alpha Animals (`1541721856`, `!Sarg Bjornson/`, 1.367 `TODO`, 25.691 palabras) y el cierre.
 
-**Estado:** `master` de RML, sin push desde `5e9211b2`. Alpha Genes terminado (`a7f6d2f0`, sin `TODO`, comprobaciones vacías).
-Sin commitear: Alpha Animals (carpeta sin seguir), el borrado de Alpha Mechs: Re-Examined y los generados.
+**Estado:** `master` de RML, sin push desde `5e9211b2`. Alpha Animals tiene hechas las habilidades, los logros, los cuerpos,
+los daños, la facción, los efectos (`HediffDef`), los incidentes, las interacciones, los `PawnKindDef` y las recetas.
+Falta lo largo: `ThingDef` (882, casi todas las descripciones de criaturas), `Keyed` (218), `ThoughtDef`,
+`ToolCapacityDef`, las habilidades de VEF y VPE, los genes y feratipos de animales, `VSEWW.RewardDef` y `Patches`.
+Sin commitear: el borrado de Alpha Mechs: Re-Examined y los generados.
 
-**Al empezar (Claude):** `tabla 1541721856 --palabras 30000 --salida <t.tsv>` → `partir.py <t.tsv> 110 t` → escribir `v-N.txt` →
-`zip.py` → `aplicar` de a una (mismo método que Alpha Biomes y Alpha Genes). Antes, armar `GLOSARIO-ALPHA-ANIMALS.md` con los
-nombres de criaturas ya usados en Alpha Biomes y Alpha Genes (nocturnino, rodapúas, ratón de fisión, radyak, yak camaleón,
-oveja diablo, sabueso de rayos, abejadrón, feralisco, lanzador ocular) y la oficial. Ojo: `aplica.sh` no sirve con tandas
-numeradas; usar `traducir.py aplicar <id> <tsv>` directo.
+**Al empezar (Claude):** leer `GLOSARIO-ALPHA-ANIMALS.md` (tiene los ~200 nombres de criaturas ya decididos) → `tabla 1541721856
+--palabras 30000 --salida <t.tsv>` → `partir.py <t.tsv> 70 t` (tandas más chicas: ahora son descripciones largas) → escribir
+`v-N.txt` → `zip.py` → `traducir.py aplicar <id> <tsv>` de a una. Decisiones de la primera parte: «swarmling» es
+**enjambrador** (como VFE Insectoids 2), «drop pod» es **cápsula de escape** (oficial), los mensajes de muerte van sin
+participio («ha muerto por mordeduras»), las crías como Vanilla Animals Expanded («cría de», «cachorro de», «gatito de»).
+Si la conversación crece, cerrar por partes otra vez (un commit por parte, avance anotado acá).
 
 **Al final:** `-build`, las cinco comprobaciones, commit de los generados (con el borrado de Alpha Mechs: Re-Examined),
 preguntarle a Angel por el push y borrar este plan y la carpeta de ayudantes.
 
-**Para mirar en el juego (Angel):** «abejadrón», «seta», «peón» (Atmosphere Overhaul), «subfusil Thompson» (Vanilla Arsenal) y los
-xenotipos nuevos de Alpha Genes (aeroflotino, helixano, colmenino, devoramentes, efrit, nereida, micomorfo, tocado por Rox).
+**Para mirar en el juego (Angel):** «abejadrón», «seta», «peón» (Atmosphere Overhaul), «subfusil Thompson» (Vanilla Arsenal), los
+xenotipos nuevos de Alpha Genes (aeroflotino, helixano, colmenino, devoramentes, efrit, nereida, micomorfo, tocado por Rox) y los
+nombres de criaturas de Alpha Animals (guijamita, peñamita, tinieblino, escarchino, trabamandíbulas, lodípodo, silvipeón…).
