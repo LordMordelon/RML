@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>FishIndustry</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Slimefish"]/label</xpath>
+          <value>
+            <!-- EN: slimefish -->
+            <label>pez baba</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Slimefish"]/description</xpath>
+          <value>
+            <!-- EN: This fish seems to be part slime. Gross! -->
+            <description>Este pez parece ser en parte baba. ¡Qué asco!</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_Slimefish"]/label</xpath>
+          <value>
+            <!-- EN: slimefish -->
+            <label>pez baba</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_SlimefishMeat"]/label</xpath>
+          <value>
+            <!-- EN: slimefish fillets -->
+            <label>filetes de pez baba</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_SlimefishMeat"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from a slimefish.\n\nChewy, gelatinous and insipid. Similar in texture to gelatin. -->
+            <description>Carne cruda de pez baba.\n\nCorreosa, gelatinosa e insípida. De textura parecida a la gelatina.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Jellyfungus"]/label</xpath>
+          <value>
+            <!-- EN: jelly fungus -->
+            <label>hongomedusa</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Jellyfungus"]/description</xpath>
+          <value>
+            <!-- EN: This fish seems to be part jellyfish and part fungus. -->
+            <description>Este pez parece ser en parte medusa y en parte hongo.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_Jellyfungus"]/label</xpath>
+          <value>
+            <!-- EN: jelly fungus -->
+            <label>hongomedusa</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_JellyfungusMeat"]/label</xpath>
+          <value>
+            <!-- EN: jelly fungus meat -->
+            <label>carne de hongomedusa</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_JellyfungusMeat"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from a jelly fungus.\n\nTastes like mushroom sprinkled with salty water. -->
+            <description>Carne cruda de hongomedusa.\n\nSabe a seta rociada con agua salada.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_OcularFish"]/label</xpath>
+          <value>
+            <!-- EN: ocular fish -->
+            <label>pez ocular</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_OcularFish"]/description</xpath>
+          <value>
+            <!-- EN: This fish is looking at you. Or it would if it was alive. -->
+            <description>Este pez te está mirando. O lo haría si estuviera vivo.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_OcularFish"]/label</xpath>
+          <value>
+            <!-- EN: ocular fish -->
+            <label>pez ocular</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_OcularFishMeat"]/label</xpath>
+          <value>
+            <!-- EN: ocular fish meat -->
+            <label>carne de pez ocular</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_OcularFishMeat"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from an ocular fish.\n\nIt has a surprisingly mild taste. -->
+            <description>Carne cruda de pez ocular.\n\nTiene un sabor sorprendentemente suave.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_PolarEel"]/label</xpath>
+          <value>
+            <!-- EN: polar eel -->
+            <label>anguila polar</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_PolarEel"]/description</xpath>
+          <value>
+            <!-- EN: This elongated fish has adapted to life at very low temperatures. -->
+            <description>Este pez alargado se adaptó a vivir a temperaturas muy bajas.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_PolarEel"]/label</xpath>
+          <value>
+            <!-- EN: polar eel -->
+            <label>anguila polar</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_PolarEelChunks"]/label</xpath>
+          <value>
+            <!-- EN: polar eel chunks -->
+            <label>trozos de anguila polar</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_PolarEelChunks"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from a polar eel.\n\nThis meat has a very unappetizing colour, but a surprisingly nice taste. -->
+            <description>Carne cruda de anguila polar.\n\nEsta carne tiene un color muy poco apetecible, pero un sabor sorprendentemente rico.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Spiderfish"]/label</xpath>
+          <value>
+            <!-- EN: spiderfish -->
+            <label>pez araña</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Spiderfish"]/description</xpath>
+          <value>
+            <!-- EN: I&apos;m tired of making Spiderman jokes, so this is just a fish that looks like a spider. End of story. -->
+            <description>Me cansé de hacer chistes de Spiderman, así que esto es solo un pez que parece araña. Fin de la historia.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_Spiderfish"]/label</xpath>
+          <value>
+            <!-- EN: spiderfish -->
+            <label>pez araña</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_SpiderfishSteak"]/label</xpath>
+          <value>
+            <!-- EN: spiderfish steak -->
+            <label>filete de pez araña</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_SpiderfishSteak"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from a spiderfish.\n\nLuckily, it doesn&apos;t taste like spider meat. -->
+            <description>Carne cruda de pez araña.\n\nPor suerte, no sabe a carne de araña.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Spinyfish"]/label</xpath>
+          <value>
+            <!-- EN: spinyfish -->
+            <label>pez espinoso</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_Spinyfish"]/description</xpath>
+          <value>
+            <!-- EN: This fish has protruding spines that it probably uses as a defensive measure. -->
+            <description>Este pez tiene espinas salientes que probablemente usa para defenderse.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_Spinyfish"]/label</xpath>
+          <value>
+            <!-- EN: spinyfish -->
+            <label>pez espinoso</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_SpinyfishChunks"]/label</xpath>
+          <value>
+            <!-- EN: spinyfish chunks -->
+            <label>trozos de pez espinoso</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_SpinyfishChunks"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from a spinyfish.\n\nThe fish doesn&apos;t have much meat, but what it does have is quite tasty. -->
+            <description>Carne cruda de pez espinoso.\n\nEl pez no tiene mucha carne, pero la que tiene es bastante sabrosa.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_ForsakenAnglerfish"]/label</xpath>
+          <value>
+            <!-- EN: forsaken anglerfish -->
+            <label>rape desolado</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_ForsakenAnglerfish"]/description</xpath>
+          <value>
+            <!-- EN: This fish has a bioluminiscent lure. -->
+            <description>Este pez tiene un señuelo bioluminiscente.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/PawnKindDef[defName="AB_ForsakenAnglerfish"]/label</xpath>
+          <value>
+            <!-- EN: forsaken anglerfish -->
+            <label>rape desolado</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_ForsakenAnglerfishChunks"]/label</xpath>
+          <value>
+            <!-- EN: forsaken anglerfish chunks -->
+            <label>trozos de rape desolado</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AB_ForsakenAnglerfishChunks"]/description</xpath>
+          <value>
+            <!-- EN: Raw meat from a forsaken anglerfish.\n\nThe fish doesn&apos;t have much meat, and it is a bit stringy. -->
+            <description>Carne cruda de rape desolado.\n\nEl pez no tiene mucha carne, y es un poco fibrosa.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Furniture Expanded - Power</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <match Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AB_MagmaThermalPlant_Advanced"]/label</xpath>
+            <value>
+              <!-- EN: advanced magma-thermal generator -->
+              <label>generador magmatérmico avanzado</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AB_MagmaThermalPlant_Advanced"]/description</xpath>
+            <value>
+              <!-- EN: This advanced, spacertech generator produces electricity from hyperheated geothermal steam geysers in a magma rich zone. Must be placed on a steam geyser. -->
+              <description>Este generador avanzado de tecnología espacial produce electricidad gracias a los géiseres de vapor geotérmico hipercalentado de una zona rica en magma. Debe ser colocado sobre un géiser.</description>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+</Patch>

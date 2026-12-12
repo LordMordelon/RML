@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Agarilux Prime produces harmful gas -->
+  <AB_UseAgariluxParticles>La agarilux prime produce gas dañino</AB_UseAgariluxParticles>
+  <!-- EN: The Agarilux Prime mushroom in the Mycotic Jungle produces a cloud of brutally harmful spores that will damage anything. If you dislike this mechanic you can toggle it with this option. -->
+  <AB_UseAgariluxParticlesDesc>La seta agarilux prime de la selva micótica produce una nube de esporas brutalmente dañinas que lastiman todo lo que tocan. Si no te gusta esta mecánica, puedes desactivarla con esta opción.</AB_UseAgariluxParticlesDesc>
+  <!-- EN: Create {0} on planet generation -->
+  <AB_SpawnBiome>Crear {0} al generar el planeta</AB_SpawnBiome>
+  <!-- EN: Remove all vanilla biomes -->
+  <AB_RemoveVanillaBiomes>Quitar todos los biomas del juego base</AB_RemoveVanillaBiomes>
+  <!-- EN: By enabling this option you can generate a completely alien planet, using only modded biomes. -->
+  <AB_RemoveVanillaBiomesDesc>Si activas esta opción, puedes generar un planeta completamente alienígena, solo con biomas de mods.</AB_RemoveVanillaBiomesDesc>
+  <!-- EN: Remove all Odyssey biomes -->
+  <AB_RemoveOdysseyBiomes>Quitar todos los biomas de Odyssey</AB_RemoveOdysseyBiomes>
+  <!-- EN: By enabling this option you can remove the Odyssey biomes. -->
+  <AB_RemoveOdysseyBiomesDesc>Si activas esta opción, puedes quitar los biomas de Odyssey.</AB_RemoveOdysseyBiomesDesc>
+  <!-- EN: Brighter Forsaken Crags -->
+  <AB_BrighterCrags>Peñascos desolados más claros</AB_BrighterCrags>
+  <!-- EN: Makes the Forsaken Crags quite brighter, for those with a PC screen that makes the Crags WAY too dark. This change takes effect on the next weather change on the map, or on savegame reload. -->
+  <AB_BrighterCragsDescription>Hace los peñascos desolados bastante más claros, para quienes tienen una pantalla de PC que los muestra DEMASIADO oscuros. El cambio se aplica con el próximo cambio de clima del mapa o al volver a cargar la partida.</AB_BrighterCragsDescription>
+  <!-- EN: Show &quot;biome structures&quot; button in Furniture -->
+  <AB_ShowBuildingsButton>Mostrar el botón "estructuras del bioma" en Mobiliario</AB_ShowBuildingsButton>
+  <!-- EN: By default, there will be a &quot;build biome structures&quot; button in the Furniture architect menu. You can use this to build biome specific buildings. But you can also hide it, because reeeee bloat, and then you won&apos;t see it. You also won&apos;t be able to build them. That&apos;s the price to pay.\n\nRequires game reload. -->
+  <AB_ShowBuildingsButtonDescription>Por defecto, hay un botón "construir estructuras del bioma" en el menú Mobiliario de Arquitecto. Sirve para construir edificios propios de cada bioma. Pero también puedes ocultarlo, porque reeeee, relleno, y entonces no lo verás. Tampoco podrás construirlos. Es el precio a pagar.\n\nHay que reiniciar el juego.</AB_ShowBuildingsButtonDescription>
+  <!-- EN: Biome commonalities. Set to 0 to disable the biome from generating: -->
+  <AB_BiomeCommonalities>Frecuencia de los biomas. Ponla en 0 para que el bioma no se genere:</AB_BiomeCommonalities>
+  <!-- EN: Map feature commonality (requires new world) -->
+  <AB_MutatorMultiplier>Frecuencia de rasgos del mapa (requiere un mundo nuevo)</AB_MutatorMultiplier>
+  <!-- EN: The commonality of map features in a non-landmark map will be multiplied by this number (20 means a given map feature will be 20 times as common). Requires making a new planet! -->
+  <AB_MutatorMultiplierTooltip>La frecuencia de los rasgos de mapa en un mapa que no es punto de interés se multiplica por este número (20 significa que un rasgo será 20 veces más común). ¡Hay que crear un planeta nuevo!</AB_MutatorMultiplierTooltip>
+  <!-- EN: Landmark feature commonality (requires new world) -->
+  <AB_LandmarkMutatorMultiplier>Frecuencia de rasgos de punto de interés (requiere un mundo nuevo)</AB_LandmarkMutatorMultiplier>
+  <!-- EN: The commonality of map features in landmark maps will be multiplied by this number (20 means a given landmark feature will be 20 times as common). Requires making a new planet! -->
+  <AB_LandmarkMutatorMultiplierTooltip>La frecuencia de los rasgos de mapa en los mapas de punto de interés se multiplica por este número (20 significa que un rasgo de punto de interés será 20 veces más común). ¡Hay que crear un planeta nuevo!</AB_LandmarkMutatorMultiplierTooltip>
+  <!-- EN: Specific mutator commonalities: -->
+  <AB_SpecificMutatorCommonalities>Frecuencia de cada rasgo:</AB_SpecificMutatorCommonalities>
+  <!-- EN: The pump needs to be built on a solid propane ground -->
+  <AB_TerrainCannotSupport_Propane>La bomba se tiene que construir sobre un suelo de propano sólido</AB_TerrainCannotSupport_Propane>
+  <!-- EN: Porpane pumps need to be at least 12 tiles apart -->
+  <AB_Distance_Propane>Las bombas de propano deben estar al menos a 12 celdas de distancia entre sí</AB_Distance_Propane>
+  <!-- EN: This device will only work in an ocular forest -->
+  <AB_OcularForestOnly>Este dispositivo solo funciona en un bosque ocular</AB_OcularForestOnly>
+  <!-- EN: Spawning a new Bumbledrone in {0} -->
+  <AB_SpawningNextBumbledrone>Aparecerá un nuevo abejadrón en {0}</AB_SpawningNextBumbledrone>
+  <!-- EN: Since Alpha Animals is not installed, this hive is inactive -->
+  <AB_AlphaAnimalsNotInstalled>Como Alpha Animals no está instalado, esta colmena está inactiva</AB_AlphaAnimalsNotInstalled>
+  <!-- EN: The pump must be built on top of tarred mud or a tar hole -->
+  <AB_MustPlaceOnTarPit>La bomba se tiene que construir sobre barro alquitranado o sobre un agujero de alquitrán</AB_MustPlaceOnTarPit>
+  <!-- EN: Pump acting in low efficiency mode due to absence of Tar Hole -->
+  <AB_WarningLowEfficiency>La bomba funciona en modo de baja eficiencia porque no hay un agujero de alquitrán</AB_WarningLowEfficiency>
+  <!-- EN: Convert solar panel -->
+  <AB_ConvertToAlcyonite>Convertir panel solar</AB_ConvertToAlcyonite>
+  <!-- EN: Convert this solar panel to an Alcyonite solar panel that performs 50% better under the red fog weather. -->
+  <AB_ConvertToAlcyoniteDesc>Convierte este panel solar en un panel solar de alcionita, que rinde un 50% más bajo la niebla roja.</AB_ConvertToAlcyoniteDesc>
+  <!-- EN: In this biome. you can convert solar panels to Alcyonite solar panels that perform 50% better under the red fog weather. -->
+  <AB_AlcyoniteSolarPanelsDescription>En este bioma puedes convertir los paneles solares en paneles solares de alcionita, que rinden un 50% más bajo la niebla roja.</AB_AlcyoniteSolarPanelsDescription>
+  <!-- EN: Upgrade solar panels -->
+  <AB_AlcyoniteSolarPanels>Mejorar paneles solares</AB_AlcyoniteSolarPanels>
+  <!-- EN: To build these, make a solar panel and use the &quot;Convert solar panel&quot; button -->
+  <AB_AlcyoniteSolarPanels_NotBuildable>Para construirlos, haz un panel solar y usa el botón "Convertir panel solar"</AB_AlcyoniteSolarPanels_NotBuildable>
+  <!-- EN: Switches propane flow on/off. -->
+  <AB_PropaneValve>Abre o cierra el flujo de propano.</AB_PropaneValve>
+  <!-- EN: Switches propane flow on/off. A colonist will come open/close the valve. -->
+  <AB_PropaneValveDesc>Abre o cierra el flujo de propano. Un colono vendrá a abrir o cerrar la válvula.</AB_PropaneValveDesc>
+  <!-- EN: Extract 150 propane -->
+  <AB_ExtractPropane>Extraer 150 de propano</AB_ExtractPropane>
+  <!-- EN: Extract 150 propane from the tank. A colonist will come to extract it. -->
+  <AB_ExtractPropaneDesc>Extrae 150 de propano del tanque. Un colono vendrá a extraerlo.</AB_ExtractPropaneDesc>
+  <!-- EN: This building needs to be at least 15 tiles apart from a similar building -->
+  <AB_Distance_Generic_Fifteen>Este edificio debe estar al menos a 15 celdas de otro edificio parecido</AB_Distance_Generic_Fifteen>
+  <!-- EN: The ancient freezing vents have become active, lowering temperatures. -->
+  <AB_AncientFreezingVentStartUp>Los respiraderos congelantes antiguos se activaron y están bajando la temperatura.</AB_AncientFreezingVentStartUp>
+  <!-- EN: The ancient freezing vents are stopping. -->
+  <AB_AncientFreezingVentShutdown>Los respiraderos congelantes antiguos se están deteniendo.</AB_AncientFreezingVentShutdown>
+  <!-- EN: venting freezing air. -->
+  <AB_AncientFreezingVentActive>ventilando aire helado.</AB_AncientFreezingVentActive>
+  <!-- EN: The ancient gray pall vents have become active, spewing a sickly looking smoke. -->
+  <AB_AncientGreyPallVentStartUp>Los respiraderos de velo gris antiguos se activaron y expulsan un humo de aspecto enfermizo.</AB_AncientGreyPallVentStartUp>
+  <!-- EN: The ancient gray pall vents are stopping. -->
+  <AB_AncientGreyPallVentShutdown>Los respiraderos de velo gris antiguos se están deteniendo.</AB_AncientGreyPallVentShutdown>
+  <!-- EN: venting sickly looking smoke. -->
+  <AB_AncientGreyPallVentActive>ventilando humo de aspecto enfermizo.</AB_AncientGreyPallVentActive>
+  <!-- EN: The ancient blood rain vents have become active, spewing a thick blood-red vapor. -->
+  <AB_AncientBloodRainVentStartUp>Los respiraderos de lluvia sangrienta antiguos se activaron y expulsan un espeso vapor rojo sangre.</AB_AncientBloodRainVentStartUp>
+  <!-- EN: The ancient blood rain vents are stopping. -->
+  <AB_AncientBloodRainVentShutdown>Los respiraderos de lluvia sangrienta antiguos se están deteniendo.</AB_AncientBloodRainVentShutdown>
+  <!-- EN: venting blood-red vapor. -->
+  <AB_AncientBloodRainVentActive>ventilando vapor rojo sangre.</AB_AncientBloodRainVentActive>
+  <!-- EN: The ancient death pall vents have become active, spewing a rancid cloud of corpse reanimating archites. -->
+  <AB_AncientDeathPallVentStartUp>Los respiraderos de velo mortal antiguos se activaron y expulsan una nube rancia de arquitas que reaniman cadáveres.</AB_AncientDeathPallVentStartUp>
+  <!-- EN: The ancient death pall vents are stopping. -->
+  <AB_AncientDeathPallVentShutdown>Los respiraderos de velo mortal antiguos se están deteniendo.</AB_AncientDeathPallVentShutdown>
+  <!-- EN: venting cloud of corpse reanimating archites. -->
+  <AB_AncientDeathPallVentActive>ventilando una nube de arquitas que reaniman cadáveres.</AB_AncientDeathPallVentActive>
+  <!-- EN: This slime compressor is not working at the moment -->
+  <AB_SlimeCompressorNotWorking>Este compresor de baba no está funcionando en este momento</AB_SlimeCompressorNotWorking>
+  <!-- EN: This is just a disgusting puddle of smelly tar -->
+  <AB_NotReallyAPlant>Esto es solo un asqueroso charco de alquitrán maloliente</AB_NotReallyAPlant>
+  <!-- EN: Need less fertile terrain. -->
+  <AB_MessageWarningTooHighFertility>Necesita un terreno menos fértil.</AB_MessageWarningTooHighFertility>
+  <!-- EN: build biome structures -->
+  <AB_BiomeBuildings>construir estructuras del bioma</AB_BiomeBuildings>
+  <!-- EN: Open a menu to build biome-specific buildings. -->
+  <AB_BiomeBuildingsDesc>Abre un menú para construir edificios propios del bioma.</AB_BiomeBuildingsDesc>
+  <!-- EN: Current biome:  -->
+  <AM_CurrentBiome>Bioma actual: </AM_CurrentBiome>
+  <!-- EN: Available structures for this biome: -->
+  <AM_AvailableStructures>Estructuras disponibles para este bioma:</AM_AvailableStructures>
+  <!-- EN: None -->
+  <AM_None>Ninguna</AM_None>
+  <!-- EN: Can&apos;t be built until {0} has been researched by the colony -->
+  <AB_ResearchNeeded>No se puede construir hasta que la colonia haya investigado {0}</AB_ResearchNeeded>
+  <!-- EN: Features in this tile: -->
+  <AB_FeaturesInThisTile>Rasgos de esta celda:</AB_FeaturesInThisTile>
+  <!-- EN: Ambient radiation mutation for {0} -->
+  <AB_AmbientRadiationLabel>Mutación por radiación ambiental de {0}</AB_AmbientRadiationLabel>
+  <!-- EN: Due to the ambient radiation in this place, {0} has received the following mutation: {1} -->
+  <AB_AmbientRadiationDesc>Por la radiación ambiental de este lugar, {0} recibió la siguiente mutación: {1}</AB_AmbientRadiationDesc>
+  <!-- EN: Drill for Marble Chunks -->
+  <AB_ChunkMarbleMine>Perforar para obtener trozos de mármol</AB_ChunkMarbleMine>
+  <!-- EN: Drill for Sandstone Chunks -->
+  <AB_ChunkSandstoneMine>Perforar para obtener trozos de arenisca</AB_ChunkSandstoneMine>
+  <!-- EN: Drill for Limestone Chunks -->
+  <AB_ChunkLimestoneMine>Perforar para obtener trozos de caliza</AB_ChunkLimestoneMine>
+  <!-- EN: Drill for Granite Chunks -->
+  <AB_ChunkGraniteMine>Perforar para obtener trozos de granito</AB_ChunkGraniteMine>
+  <!-- EN: Drill for Slate Chunks -->
+  <AB_ChunkSlateMine>Perforar para obtener trozos de pizarra</AB_ChunkSlateMine>
+  <!-- EN: Drill for Random Chunks -->
+  <AB_ChunkRandomMine>Perforar para obtener trozos aleatorios</AB_ChunkRandomMine>
+  <!-- EN: Choose chunk type to drill -->
+  <AB_ChooseMine>Elegir tipo de trozo a perforar</AB_ChooseMine>
+  <!-- EN: Choose chunk type to drill. You can choose any of the base game rock types, or random -->
+  <AB_ChooseMineDesc>Elige el tipo de trozo a perforar. Puedes elegir cualquiera de los tipos de roca del juego base, o al azar</AB_ChooseMineDesc>
+  <!-- EN: Drilling stone type:  -->
+  <AB_DrillingStoneType>Tipo de piedra que se perfora: </AB_DrillingStoneType>
+  <!-- EN: Drilling stone type: Random -->
+  <AB_DrillingStoneTypeRandom>Tipo de piedra que se perfora: al azar</AB_DrillingStoneTypeRandom>
+  <!-- EN: Progress to next chunk -->
+  <AB_ProgressToNextPortion>Avance hasta el próximo trozo</AB_ProgressToNextPortion>
+  <!-- EN: {0} commonality multiplier -->
+  <AB_BiomeMultiplier>Multiplicador de frecuencia de {0}</AB_BiomeMultiplier>
+  <!-- EN: This multiplier will affect the spawn changes (commonality) of the {0} when creating a world. Bear in mind that commonalities in biomes are not linear, so you will have to experiment and tweak until you get a biome density that suits your needs. Bear in mind too that this could be affected by other mods that either add new biomes or modify the way the game creates a world. -->
+  <AB_MultiplierTooltip>Este multiplicador afecta la probabilidad de aparición (frecuencia) de {0} al crear un mundo. Ten en cuenta que la frecuencia de los biomas no es lineal, así que tendrás que experimentar y ajustar hasta conseguir una densidad de biomas que te sirva. Ten en cuenta también que esto puede verse afectado por otros mods que agreguen biomas nuevos o cambien la forma en que el juego crea un mundo.</AB_MultiplierTooltip>
+  <!-- EN: Reset {0} -->
+  <AB_Reset>Restablecer {0}</AB_Reset>
+  <!-- EN: Reset -->
+  <AB_Reset_Plain>Restablecer</AB_Reset_Plain>
+  <!-- EN: Image -->
+  <AB_TabImage>Imagen</AB_TabImage>
+</LanguageData>

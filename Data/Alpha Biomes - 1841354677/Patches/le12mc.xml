@@ -1,0 +1,399 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Empire</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_FeraliskInfestedJungle"]/label</xpath>
+          <value>
+            <!-- EN: Feralisk Infested Jungle -->
+            <label>Selva infestada de feraliscos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_MycoticJungle"]/label</xpath>
+          <value>
+            <!-- EN: Mycotic Jungle -->
+            <label>Selva micótica</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_OcularForest"]/label</xpath>
+          <value>
+            <!-- EN: Ocular Forest -->
+            <label>Bosque ocular</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_GelatinousSuperorganism"]/label</xpath>
+          <value>
+            <!-- EN: Gelatinous Superorganism -->
+            <label>Superorganismo gelatinoso</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_GallatrossGraveyard"]/label</xpath>
+          <value>
+            <!-- EN: Gallatross Graveyard -->
+            <label>Cementerio de gallatross</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_MechanoidIntrusion"]/label</xpath>
+          <value>
+            <!-- EN: Mechanoid Intrusion -->
+            <label>Intrusión mecanoide</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_PropaneLakes"]/label</xpath>
+          <value>
+            <!-- EN: Propane Lakes -->
+            <label>Lagos de propano</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_TarPits"]/label</xpath>
+          <value>
+            <!-- EN: Tar Pits -->
+            <label>Pozos de alquitrán</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/FactionColonies.BiomeResourceDef[defName="AB_RockyCrags"]/label</xpath>
+          <value>
+            <!-- EN: Forsaken Crags -->
+            <label>Peñascos desolados</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_AbyssalEel"]/label</xpath>
+          <value>
+            <!-- EN: abyssal eel -->
+            <label>anguila abisal</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_AbyssalEel"]/description</xpath>
+          <value>
+            <!-- EN: Raw abyssal eel. This elongated fish has adapted to life at very low temperatures. Abyssal eel have an incredibly slow metabolism, only needing to feed every few weeks. -->
+            <description>Anguila abisal cruda. Este pez alargado se adaptó a vivir a temperaturas muy bajas. La anguila abisal tiene un metabolismo increíblemente lento y solo necesita alimentarse cada pocas semanas.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_BloodLeech"]/label</xpath>
+          <value>
+            <!-- EN: blood leech -->
+            <label>sanguijuela de sangre</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_BloodLeech"]/description</xpath>
+          <value>
+            <!-- EN: Raw blood leech. This bright red lamprey-like creature feeds almost exclusively on the blood of larger aquatic organisms, although it is not adverse to taking a bite from some terrestrial ones that come near the water. It tastes metallic and unappealing. -->
+            <description>Sanguijuela de sangre cruda. Esta criatura de color rojo intenso, parecida a una lamprea, se alimenta casi solo de la sangre de organismos acuáticos más grandes, aunque no le hace asco a morder a algunos terrestres que se acercan al agua. Tiene un sabor metálico y poco apetecible.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_BorealSardine"]/label</xpath>
+          <value>
+            <!-- EN: boreal sardine -->
+            <label>sardina boreal</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_BorealSardine"]/description</xpath>
+          <value>
+            <!-- EN: Raw boreal sardine. This small, oily forage fish in the herring family is well adapted to very cold climates. -->
+            <description>Sardina boreal cruda. Este pequeño pez forrajero y aceitoso, de la familia del arenque, está bien adaptado a los climas muy fríos.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_DuskySprat"]/label</xpath>
+          <value>
+            <!-- EN: dusky sprat -->
+            <label>espadín oscuro</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_DuskySprat"]/description</xpath>
+          <value>
+            <!-- EN: Raw dusky sprat. The dusky sprat is a nocturnal marine forage fish, although they can also be found in freshwater estuaries. Like most forage fishes, dusky sprats are highly active, small, oily fish. They travel in large schools with other fish and swim continuously throughout the night. -->
+            <description>Espadín oscuro crudo. El espadín oscuro es un pez forrajero marino nocturno, aunque también se encuentra en estuarios de agua dulce. Como la mayoría de los peces forrajeros, los espadines oscuros son peces pequeños, aceitosos y muy activos. Viajan en grandes cardúmenes con otros peces y nadan sin parar durante toda la noche.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_ForsakenAnglerfish"]/label</xpath>
+          <value>
+            <!-- EN: forsaken anglerfish -->
+            <label>rape desolado</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_ForsakenAnglerfish"]/description</xpath>
+          <value>
+            <!-- EN: Raw forsaken anglerfish. Anglerfish are bony fish named for their characteristic mode of predation, a bioluminiscent lure that attracts and guides prey into its mouth. This anglerfish has a dark scale tone that allows it to camouflage perfectly in the dark brackish waters. -->
+            <description>Rape desolado crudo. Los rapes son peces óseos que deben su nombre en inglés a su forma característica de cazar: un señuelo bioluminiscente que atrae y guía a la presa hasta su boca. Este rape tiene escamas de tono oscuro que le permiten camuflarse a la perfección en las aguas salobres y oscuras.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_FrigidSwimmer"]/label</xpath>
+          <value>
+            <!-- EN: frigid swimmer -->
+            <label>nadador gélido</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_FrigidSwimmer"]/description</xpath>
+          <value>
+            <!-- EN: Raw frigid swimmer. A large species of fish with a voracious appetite. It has adapted to low temperatures, and feeds mainly on other small fish like boreal sardines. -->
+            <description>Nadador gélido crudo. Una especie grande de pez de apetito voraz. Se adaptó a las bajas temperaturas y se alimenta sobre todo de otros peces pequeños, como las sardinas boreales.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_GiantPolarPrawn"]/label</xpath>
+          <value>
+            <!-- EN: giant polar prawn -->
+            <label>langostino polar gigante</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_GiantPolarPrawn"]/description</xpath>
+          <value>
+            <!-- EN: Raw giant polar prawn. A medium sized aquatic crustacean with an exoskeleton and ten legs. -->
+            <description>Langostino polar gigante crudo. Un crustáceo acuático mediano, con exoesqueleto y diez patas.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_HabdakLongfin"]/label</xpath>
+          <value>
+            <!-- EN: habdak longfin -->
+            <label>aleta larga habdak</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_HabdakLongfin"]/description</xpath>
+          <value>
+            <!-- EN: Raw habdak longfin. A large species of pelagic fish. They are found mostly in tropical seas. -->
+            <description>Aleta larga habdak cruda. Una especie grande de pez pelágico. Se encuentra sobre todo en mares tropicales.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Jellyfungus"]/label</xpath>
+          <value>
+            <!-- EN: jellyfungus -->
+            <label>hongomedusa</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Jellyfungus"]/description</xpath>
+          <value>
+            <!-- EN: Raw jellyfungus. This strange organism seems to be part jellyfish and part fungus. Its taste has been described as &quot;mushroom sprinkled with salty water&quot;. -->
+            <description>Hongomedusa cruda. Este extraño organismo parece ser en parte medusa y en parte hongo. Su sabor se ha descrito como "seta rociada con agua salada".</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_MudSplasherCarp"]/label</xpath>
+          <value>
+            <!-- EN: mud splasher carp -->
+            <label>carpa salpicabarro</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_MudSplasherCarp"]/description</xpath>
+          <value>
+            <!-- EN: Raw mud splasher carp. A species of oily freshwater fish from the family Cyprinidae. These carps are fond of mud-saturated waters, where they remain motionless, buried in the mud, and wait for prey to come within ambush distance before pouncing. -->
+            <description>Carpa salpicabarro cruda. Una especie de pez aceitoso de agua dulce de la familia de los ciprínidos. A estas carpas les gustan las aguas saturadas de barro, donde se quedan inmóviles, enterradas en el barro, esperando a que una presa se acerque lo suficiente para emboscarla.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_MutantFlatfish"]/label</xpath>
+          <value>
+            <!-- EN: mutant flatfish -->
+            <label>pez plano mutante</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_MutantFlatfish"]/description</xpath>
+          <value>
+            <!-- EN: Raw mutant flatfish. A relative of the oceanic sole, this three-eyed flatfish is a bottom-dwelling species feeding on small crustaceans and other invertebrates. It inhabits both saltwater and brackish waters. -->
+            <description>Pez plano mutante crudo. Pariente del lenguado oceánico, este pez plano de tres ojos vive en el fondo y se alimenta de pequeños crustáceos y otros invertebrados. Habita tanto en agua salada como en aguas salobres.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_OcularFish"]/label</xpath>
+          <value>
+            <!-- EN: ocular fish -->
+            <label>pez ocular</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_OcularFish"]/description</xpath>
+          <value>
+            <!-- EN: Raw ocular fish. A completely alien breed of fish. Its single, huge yellowed eye seems to be looking in all directions simultaneously. -->
+            <description>Pez ocular crudo. Una raza de pez completamente alienígena. Su único ojo, enorme y amarillento, parece mirar en todas direcciones a la vez.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_PinkBlobfish"]/label</xpath>
+          <value>
+            <!-- EN: pink blobfish -->
+            <label>pez borrón rosado</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_PinkBlobfish"]/description</xpath>
+          <value>
+            <!-- EN: Raw pink blobfish. Usually considered one of the ugliest fish in the Rim, the pink blobfish&apos;s quasi-humanoid features give it a very strange tragicomical visage. -->
+            <description>Pez borrón rosado crudo. Considerado por lo general uno de los peces más feos del Borde, el pez borrón rosado tiene rasgos casi humanoides que le dan un aspecto tragicómico muy extraño.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_PropaneBag"]/label</xpath>
+          <value>
+            <!-- EN: propane bag -->
+            <label>bolsa de propano</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_PropaneBag"]/description</xpath>
+          <value>
+            <!-- EN: Raw propane bag. These jellyfish have a propane-based metabolism, and are able to survive, and even thrive, in unbelievably extreme conditions. They are not very edible, though, and consuming them could lead to experiencing some painful stomach cramps. -->
+            <description>Bolsa de propano cruda. Estas medusas tienen un metabolismo basado en el propano y son capaces de sobrevivir, e incluso prosperar, en condiciones increíblemente extremas. Pero no son muy comestibles, y comerlas puede causar dolorosos calambres de estómago.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_ShadowFry"]/label</xpath>
+          <value>
+            <!-- EN: shadow fry -->
+            <label>alevín de sombra</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_ShadowFry"]/description</xpath>
+          <value>
+            <!-- EN: Raw shadow fry. Small river fish that move in large schools around fishing banks and near riverbanks, tending to hide from sunlight in darkened crevices. -->
+            <description>Alevín de sombra crudo. Pequeños peces de río que se mueven en grandes cardúmenes por los bancos de pesca y cerca de las orillas, y que tienden a esconderse del sol en grietas oscuras.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Slimefish"]/label</xpath>
+          <value>
+            <!-- EN: slimefish -->
+            <label>pez baba</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Slimefish"]/description</xpath>
+          <value>
+            <!-- EN: Raw slimefish. A bottom-dwelling species that feeds by filtering the organic residue found in slimy ponds. Chewy, gelatinous and insipid. Similar in texture to gelatin. -->
+            <description>Pez baba crudo. Una especie que vive en el fondo y se alimenta filtrando los residuos orgánicos de los estanques babosos. Correoso, gelatinoso e insípido. De textura parecida a la gelatina.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Spiderfish"]/label</xpath>
+          <value>
+            <!-- EN: spiderfish -->
+            <label>pez araña</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Spiderfish"]/description</xpath>
+          <value>
+            <!-- EN: Raw spiderfish. This strange mutant creature seems to be part fish, part spider. It weaves intricate spider webs underwater, trapping its prey and weaving cocoons around it. -->
+            <description>Pez araña crudo. Esta extraña criatura mutante parece ser en parte pez y en parte araña. Teje intrincadas telarañas bajo el agua, en las que atrapa a sus presas y las envuelve en crisálidas.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Spinyfish"]/label</xpath>
+          <value>
+            <!-- EN: spinyfish -->
+            <label>pez espinoso</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Spinyfish"]/description</xpath>
+          <value>
+            <!-- EN: Raw spinyfish. This fish has protruding spines that it uses as a defensive measure. It doesn&apos;t have much meat, but what it does have is quite tasty. -->
+            <description>Pez espinoso crudo. Este pez tiene espinas salientes que usa para defenderse. No tiene mucha carne, pero la que tiene es bastante sabrosa.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Sturgeon"]/label</xpath>
+          <value>
+            <!-- EN: sturgeon -->
+            <label>esturión</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VCEF_Sturgeon"]/description</xpath>
+          <value>
+            <!-- EN: Raw sturgeon. Sturgeons are huge ,long-lived fishes with distinctive characteristics, such as a caudal fin similar to those of sharks, and an elongated, spindle-like body that is smooth-skinned, scaleless, and armored with five lateral rows of bony plates called scutes. -->
+            <description>Esturión crudo. Los esturiones son peces enormes y longevos con rasgos distintivos, como una aleta caudal parecida a la de los tiburones y un cuerpo alargado y fusiforme de piel lisa, sin escamas y protegido por cinco filas laterales de placas óseas llamadas escudos.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
