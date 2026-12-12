@@ -94,3 +94,19 @@ Nombres inventados por el autor: se adaptan solo si suenan bien en español, com
 | bandwidth / mechlink / band node | banda ancha / mecaenlace / nodo de banda | of. |
 | psylink | psicoenlace | of. |
 | cosmetic - X (categoría) | cosmético - X | of. («cosmético - tipo de cuerpo») |
+
+## Segunda mitad (12-dic-2026)
+
+| Inglés | Español | Origen |
+|---|---|---|
+| X shambler (genes) | caminante X («caminante veloz como el rayo», «caminante perdurable») | nuevo; «caminante», of. |
+| Forsaken (equipo: forge, hood, cloak, helmet, rifle…) | desolado/a («fragua desolada», «capa desolada infantil») | Alpha Biomes |
+| ultima fabric / septimum / gamma | tela de ultima / septimum / gamma; «gamma oscura» | nuevo; plantas sin traducir como en Alpha Biomes |
+| darklight | luz oscura | of. |
+| chemfuel | biocombustible en los genes y quimbustible en los charcos | RML («charco de quimbustible», of.) |
+| mechanitor | mecanitor | of. |
+| the Rim / rimworld | el Borde / mundo del borde | nuevo; of. usa «borde exterior» |
+| kit genético (gene toolkit) | kit genético | nuevo |
+| killer / worker / servant droid head | cabeza de droide asesino / obrero / sirviente | nuevo |
+| eldritch | sobrenatural | RML |
+| «He's dead, Jim» | «Está muerto, Jim» | nuevo; guiño de Star Trek |
