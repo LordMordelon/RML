@@ -127,7 +127,7 @@ Son traducciones enteras desde cero. Cada uno con su glosario nuevo en su carpet
 los términos del mod cotejados contra la oficial y contra `GLOSARIO-ALPHA-PREFABS.md`:
 
 - [x] Alpha Implants — 1.041 (`!Sarg Bjornson/`, `GLOSARIO-ALPHA-IMPLANTS.md`) ✅ a450f7b7
-- [ ] Alpha Biomes — 1.488
+- [x] Alpha Biomes — 1.486 (`GLOSARIO-ALPHA-BIOMES.md`) ✅ 7e99194f
 - [ ] Alpha Genes — 2.610
 - [ ] Alpha Animals — 2.907 (`!Sarg Bjornson/`)
 
@@ -145,32 +145,32 @@ Ascension (15). Siguen en sus propios planes.
 2. Preguntarle a Angel antes del push.
 3. Borrar este plan en un commit aparte.
 
-## Próxima sesión (18-nov-2026, actualizada al cerrar la sesión de Alpha Implants)
+## Próxima sesión (12-dic-2026, al cerrar la sesión de Alpha Biomes)
 
-**Objetivo:** el paso 3, los tres mods Alpha que faltan, y el cierre.
+**Objetivo:** Alpha Genes entero, después Alpha Animals, y el cierre.
 
-**Estado:** rama `master` de RML, sin push. Pasos 0, 1 y 2 terminados (55 mods). Del paso 3, Alpha Implants
-terminado (`a450f7b7`, con `GLOSARIO-ALPHA-IMPLANTS.md`). `traducir.py ingles --desde fb45e847` solo muestra los
-casos que se dejaron a propósito (mayúsculas o erratas del inglés). Sin commitear quedan los otros 3 Alpha, el
-borrado de Alpha Mechs: Re-Examined y los generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
-
-**Alpha Biomes, lo que ya está:** su glosario, `Data/Alpha Biomes - 1841354677/GLOSARIO-ALPHA-BIOMES.md` (sin
-commitear: va en el commit del mod), con los nombres oficiales de terrenos, puntos de interés y mutadores ya
-cotejados. Falta decidir los nombres de las criaturas de Alpha Animals que aparecen en los biomas (al final del
-glosario hay una propuesta) y, con eso, cambiar si hace falta «baba» y «aeroflota» en Alpha Implants.
+**Estado:** rama `master` de RML, sin push. Pasos 0, 1 y 2 terminados. Del paso 3, Alpha Implants (`a450f7b7`) y
+Alpha Biomes (`7e99194f`, con su glosario puesto al día) terminados. Sin commitear quedan Alpha Genes, Alpha Animals,
+el borrado de Alpha Mechs: Re-Examined y los generados (`About.xml`, `LoadFolders.xml`, `ModList.tsv`, `docs/index.html`).
 
 **Al empezar (Claude):**
-1. Paso 3, de chico a grande (contados el 17-nov): Alpha Biomes 1.486 `TODO` (17.516 palabras), Alpha Genes 2.610
-   (24.171), Alpha Animals 2.907 (32.636). Son unas tres o cuatro sesiones; Alpha Biomes entero es una sesión.
-   Antes de cada uno, un `GLOSARIO-<MOD>.md` en su carpeta con los términos cotejados contra la oficial
-   (`Herramientas/oficial/buscar.py Data "<término>"`) y contra `!Sarg Bjornson/Alpha Prefabs/GLOSARIO-ALPHA-PREFABS.md`.
-2. Con tabla, por trozos: `partir.py <tabla> 110 <prefijo>` deja trozos de 110 entradas y su vista compacta; se
-   escriben los valores en orden, uno por renglón, y `zip.py <trozo.tsv> <valores.txt> <salida/ID.tsv>` los junta y
-   muestra muestras para revisar la alineación; después `aplica.sh <carpeta>`. Commit por mod al terminarlo (o por
-   tandas grandes si el mod no entra en una sesión, anotando acá dónde quedó).
-3. Al final: `dotnet run --project Source/LoadFoldersBuilder -c Release -- -build`, las cinco comprobaciones, commit de
-   los generados (con el borrado de Alpha Mechs: Re-Examined), preguntarle a Angel por el push y borrar este plan y la
-   carpeta de ayudantes.
+1. Alpha Genes (`2891845502`): 2.610 `TODO`, 24.171 palabras (contados el 12-dic). Primero su `GLOSARIO-ALPHA-GENES.md`,
+   con los términos de genes y xenotipos cotejados contra la oficial de Biotech (`Herramientas/oficial/`, y el clon
+   `../RimWorld-SpanishLatin/Biotech/DefInjected/GeneDef`). La tabla da 24 trozos de 110: son unas dos sesiones; si no
+   entra, commit por tandas, anotando acá dónde quedó.
+2. Alpha Animals (`1541721856`): 2.907 `TODO`, 32.636 palabras. Confirmar ahí los nombres de criaturas que ya usa Alpha
+   Biomes (sección «Criaturas de Alpha Animals» de su glosario): feralisco, dunalisco, ventisco, gallatross, abejadrón.
+3. Al final: `-build`, las cinco comprobaciones, commit de los generados (con el borrado de Alpha Mechs: Re-Examined),
+   preguntarle a Angel por el push y borrar este plan y la carpeta de ayudantes.
+
+**Cómo se hizo Alpha Biomes (sirve igual):** `tabla <id>` → `partir.py <tabla> 110 t` → leer cada `t-N.txt`, escribir
+`v-N.txt` (un valor por renglón, con Write) → `zip.py t-N.tsv v-N.txt out/<id>-NN.tsv` → `aplicar <id> <out>` de a uno
+(`aplica.sh` no sirve con nombres `<id>-NN`). Un espacio final que pide `[ESPACIO]` se escribe como `␣` y se repone con
+`sed -i 's/␣$/ /'`. Para cambiar valores ya aplicados, `fijar.py` con solo las claves que no se repiten en el mod.
+Antes de cada trozo, mirar las sugerencias `||` (vienen de otros mods de RML, a veces contra la oficial: gana la oficial).
+
+**Decisiones de Angel:** ninguna pendiente. Para mirar en el juego: «abejadrón» (bumbledrone) y «seta» para
+*mushroom* (como la oficial), en Alpha Biomes.
 
 **Ayudantes** (en `Traducciones RimWorld/ayudantes-extraccion-17-nov/`, se corren desde `RML/`): `partir.py`, `zip.py`,
 `aplica.sh`, `cm.sh <id> <título> [líneas]` (commit solo de esa carpeta), `fijar.py <carpeta> <tsv>` (reemplaza
