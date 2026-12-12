@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: acid burn -->
+  <AA_AcidBuildup_AgainstMechs.label>quemadura de ácido</AA_AcidBuildup_AgainstMechs.label>
+  <!-- EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. This will affect even mechanoids which are usually immune to acid! -->
+  <AA_AcidBuildup_AgainstMechs.description>Una salpicadura de ácido que sigue causando quemaduras durante bastante tiempo después del ataque. ¡Afecta incluso a los mecanoides, que por lo general son inmunes al ácido!</AA_AcidBuildup_AgainstMechs.description>
+  <!-- EN: minor, receiving burns -->
+  <AA_AcidBuildup_AgainstMechs.stages.0.label>leve, recibiendo quemaduras</AA_AcidBuildup_AgainstMechs.stages.0.label>
+  <!-- EN: moderate, receiving burns -->
+  <AA_AcidBuildup_AgainstMechs.stages.1.label>moderada, recibiendo quemaduras</AA_AcidBuildup_AgainstMechs.stages.1.label>
+  <!-- EN: serious, receiving burns -->
+  <AA_AcidBuildup_AgainstMechs.stages.2.label>grave, recibiendo quemaduras</AA_AcidBuildup_AgainstMechs.stages.2.label>
+  <!-- EN: {0} in the {1} -->
+  <AA_PermanentBurn.labelNounPretty>{0} en {1}</AA_PermanentBurn.labelNounPretty>
+  <!-- EN: permanent burn -->
+  <AA_PermanentBurn.label>quemadura permanente</AA_PermanentBurn.label>
+  <!-- EN: A permanent burn scar that cannot be treated. -->
+  <AA_PermanentBurn.description>Una cicatriz de quemadura permanente que no se puede tratar.</AA_PermanentBurn.description>
+  <!-- EN: a permanent burn -->
+  <AA_PermanentBurn.labelNoun>una quemadura permanente</AA_PermanentBurn.labelNoun>
+  <!-- EN: Burned off -->
+  <AA_PermanentBurn.injuryProps.destroyedLabel>Quemado</AA_PermanentBurn.injuryProps.destroyedLabel>
+  <!-- EN: Burned out -->
+  <AA_PermanentBurn.injuryProps.destroyedOutLabel>quemado</AA_PermanentBurn.injuryProps.destroyedOutLabel>
+  <!-- EN: permanent burn -->
+  <AA_PermanentBurn.comps.HediffComp_GetsPermanent.permanentLabel>quemadura permanente</AA_PermanentBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: stalking -->
+  <AA_InvisibleArcticLion.label>acechando</AA_InvisibleArcticLion.label>
+  <!-- EN: This arctic lion is stalking its prey and... Hey, how are you reading this, you cheater?? -->
+  <AA_InvisibleArcticLion.description>Este león ártico está acechando a su presa y... Oye, ¿cómo estás leyendo esto, tramposo?</AA_InvisibleArcticLion.description>
+  <!-- EN: crushing everything on its path -->
+  <AA_CrushingEverything.label>aplastando todo a su paso</AA_CrushingEverything.label>
+  <!-- EN: If I were you, I wouldn&apos;t get in the path of a rampaging Summit Crab... -->
+  <AA_CrushingEverything.description>Si yo fuera tú, no me pondría en el camino de un cangrejo de cumbre desbocado...</AA_CrushingEverything.description>
+  <!-- EN: nocturnal animal -->
+  <AA_Nocturnal.label>animal nocturno</AA_Nocturnal.label>
+  <!-- EN: Deprecated nocturnal animal Hediff. This shouldn&apos;t ever appear in-game. -->
+  <AA_Nocturnal.description>Hediff obsoleto de animal nocturno. No debería aparecer nunca en el juego.</AA_Nocturnal.description>
+  <!-- EN: A painful and uncomfortable disease that inflames the jaw, making it very hard to eat or talk. The disease will go away after it has been successfully treated a set number of times. -->
+  <AA_LockJawDisease.description>Una enfermedad dolorosa y molesta que inflama la mandíbula y hace muy difícil comer o hablar. Se cura después de tratarla con éxito una cantidad fija de veces.</AA_LockJawDisease.description>
+  <!-- EN: lockjaw disease -->
+  <AA_LockJawDisease.label>enfermedad del trabamandíbulas</AA_LockJawDisease.label>
+  <!-- EN: A fast acting toxin is coursing through this creature&apos;s veins, paralyzing his muscles. It will wear off after a while. -->
+  <AA_Paralysis.description>Una toxina de acción rápida recorre las venas de esta criatura y le paraliza los músculos. Se le pasará al cabo de un rato.</AA_Paralysis.description>
+  <!-- EN: paralysis -->
+  <AA_Paralysis.label>parálisis</AA_Paralysis.label>
+  <!-- EN: initial -->
+  <AA_Paralysis.stages.0.label>inicial</AA_Paralysis.stages.0.label>
+  <!-- EN: stunned -->
+  <AA_Paralysis.stages.1.label>aturdido</AA_Paralysis.stages.1.label>
+  <!-- EN: very stunned -->
+  <AA_Paralysis.stages.2.label>muy aturdido</AA_Paralysis.stages.2.label>
+  <!-- EN: paralysed -->
+  <AA_Paralysis.stages.3.label>paralizado</AA_Paralysis.stages.3.label>
+  <!-- EN: A dangerous electric shock. It might damage the heart, and higher intensities increase the possibility of a heart attack. -->
+  <AA_Electric.description>Una descarga eléctrica peligrosa. Podría dañar el corazón, y las intensidades más altas aumentan la posibilidad de un ataque al corazón.</AA_Electric.description>
+  <!-- EN: electric shock -->
+  <AA_Electric.label>descarga eléctrica</AA_Electric.label>
+  <!-- EN: initial -->
+  <AA_Electric.stages.0.label>inicial</AA_Electric.stages.0.label>
+  <!-- EN: shocked -->
+  <AA_Electric.stages.1.label>electrocutado</AA_Electric.stages.1.label>
+  <!-- EN: very shocked -->
+  <AA_Electric.stages.2.label>muy electrocutado</AA_Electric.stages.2.label>
+  <!-- EN: paralysed -->
+  <AA_Electric.stages.3.label>paralizado</AA_Electric.stages.3.label>
+  <!-- EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.
+\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.
+\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten. -->
+  <AA_ToxicBuildup.description>Toxinas en la sangre. Pueden venir de varias fuentes, como las toxinas del ambiente, las mordeduras venenosas o las armas envenenadas.\n\nEn dosis altas, la acumulación tóxica es mortal. Incluso en dosis bajas puede causar cáncer.\n\nA diferencia de la acumulación tóxica del juego base, las criaturas que mueren con este daño tóxico se pueden comer.</AA_ToxicBuildup.description>
+  <!-- EN: toxic buildup -->
+  <AA_ToxicBuildup.label>acumulación tóxica</AA_ToxicBuildup.label>
+  <!-- EN: initial -->
+  <AA_ToxicBuildup.stages.0.label>inicial</AA_ToxicBuildup.stages.0.label>
+  <!-- EN: initial -->
+  <AA_ToxicBuildup.stages.1.label>inicial</AA_ToxicBuildup.stages.1.label>
+  <!-- EN: minor -->
+  <AA_ToxicBuildup.stages.2.label>leve</AA_ToxicBuildup.stages.2.label>
+  <!-- EN: moderate -->
+  <AA_ToxicBuildup.stages.3.label>moderada</AA_ToxicBuildup.stages.3.label>
+  <!-- EN: serious -->
+  <AA_ToxicBuildup.stages.4.label>grave</AA_ToxicBuildup.stages.4.label>
+  <!-- EN: extreme -->
+  <AA_ToxicBuildup.stages.5.label>extrema</AA_ToxicBuildup.stages.5.label>
+  <!-- EN: Due to their poor genetics, this creature has the same need to sleep as any other animal. -->
+  <AA_LowRest_LowestRank.description>Por su mala genética, esta criatura necesita dormir lo mismo que cualquier otro animal.</AA_LowRest_LowestRank.description>
+  <!-- EN: normal sleep needs -->
+  <AA_LowRest_LowestRank.label>necesidad de sueño normal</AA_LowRest_LowestRank.label>
+  <!-- EN: This creature has less need for sleep than other animals, and can stay awake for a bit longer. -->
+  <AA_LowRest_LowRank.description>Esta criatura necesita dormir menos que otros animales y puede quedarse despierta un poco más.</AA_LowRest_LowRank.description>
+  <!-- EN: needs less sleep -->
+  <AA_LowRest_LowRank.label>necesita dormir menos</AA_LowRest_LowRank.label>
+  <!-- EN: This creature has little need for sleep, and can stay awake for a long time. -->
+  <AA_LowRest.description>Esta criatura necesita dormir poco y puede quedarse despierta mucho tiempo.</AA_LowRest.description>
+  <!-- EN: needs little sleep -->
+  <AA_LowRest.label>necesita dormir poco</AA_LowRest.label>
+  <!-- EN: This creature has very little need for sleep, and can stay awake for a long time. -->
+  <AA_LowRest_HighRank.description>Esta criatura necesita dormir muy poco y puede quedarse despierta mucho tiempo.</AA_LowRest_HighRank.description>
+  <!-- EN: needs very little sleep -->
+  <AA_LowRest_HighRank.label>necesita dormir muy poco</AA_LowRest_HighRank.label>
+  <!-- EN: This creature has almost no need for sleep, and can stay awake for an incredibly long time. -->
+  <AA_LowRest_HighestRank.description>Esta criatura casi no necesita dormir y puede quedarse despierta muchísimo tiempo.</AA_LowRest_HighestRank.description>
+  <!-- EN: needs almost no sleep -->
+  <AA_LowRest_HighestRank.label>casi no necesita dormir</AA_LowRest_HighestRank.label>
+  <!-- EN: Blessed by an Animus Vox. -->
+  <AA_PsionicallyNuzzled.description>Bendecido por un animus vox.</AA_PsionicallyNuzzled.description>
+  <!-- EN: psionically nuzzled -->
+  <AA_PsionicallyNuzzled.label>acariciado psiónicamente</AA_PsionicallyNuzzled.label>
+  <!-- EN: This colonist has recently gathered an animal resource. -->
+  <AA_GatheredResource.description>Este colono recolectó hace poco un recurso animal.</AA_GatheredResource.description>
+  <!-- EN: gathered animal resource -->
+  <AA_GatheredResource.label>recolectó un recurso animal</AA_GatheredResource.label>
+  <!-- EN: This animal has recently fed on decaying human corpses. The tastiest meat. -->
+  <AA_CorpseFeast.description>Este animal se alimentó hace poco de cadáveres humanos en descomposición. La carne más sabrosa.</AA_CorpseFeast.description>
+  <!-- EN: feasted on human corpses -->
+  <AA_CorpseFeast.label>se dio un festín de cadáveres humanos</AA_CorpseFeast.label>
+  <!-- EN: This Angel Moth has recently consumed clothes of Legendary quality. -->
+  <AA_AteFinestClothes.description>Esta polilla ángel consumió hace poco ropa de calidad legendaria.</AA_AteFinestClothes.description>
+  <!-- EN: feasted on legendary clothing -->
+  <AA_AteFinestClothes.label>se dio un festín de ropa legendaria</AA_AteFinestClothes.label>
+  <!-- EN: This creature has recently recharged a nearby battery. -->
+  <AA_RechargingBatteries.description>Esta criatura recargó hace poco una batería cercana.</AA_RechargingBatteries.description>
+  <!-- EN: recharging batteries -->
+  <AA_RechargingBatteries.label>recargando baterías</AA_RechargingBatteries.label>
+  <!-- EN: This Sand Squid has recently fertilized some sandy terrain. -->
+  <AA_FertilizedTerrain.description>Este calamar de arena fertilizó hace poco un terreno arenoso.</AA_FertilizedTerrain.description>
+  <!-- EN: fertilized terrain -->
+  <AA_FertilizedTerrain.label>terreno fertilizado</AA_FertilizedTerrain.label>
+  <!-- EN: swarmling implantation -->
+  <AA_SwarmlingImplantation.label>implantación de enjambrador</AA_SwarmlingImplantation.label>
+  <!-- EN: Affected by Swarmling implantation. If the disease is not properly treated, or if the creature dies when it is sufficiently advanced, Swarmling larvae will devour it from inside and hatch from its corpse. -->
+  <AA_SwarmlingImplantation.description>Afectado por una implantación de enjambrador. Si la enfermedad no se trata bien, o si la criatura muere cuando está muy avanzada, las larvas de enjambrador la devorarán por dentro y saldrán de su cadáver.</AA_SwarmlingImplantation.description>
+  <!-- EN: minor -->
+  <AA_SwarmlingImplantation.stages.0.label>leve</AA_SwarmlingImplantation.stages.0.label>
+  <!-- EN: major -->
+  <AA_SwarmlingImplantation.stages.1.label>grave</AA_SwarmlingImplantation.stages.1.label>
+  <!-- EN: extreme -->
+  <AA_SwarmlingImplantation.stages.2.label>extrema</AA_SwarmlingImplantation.stages.2.label>
+  <!-- EN: extreme -->
+  <AA_SwarmlingImplantation.stages.3.label>extrema</AA_SwarmlingImplantation.stages.3.label>
+  <!-- EN: rise from your grave! -->
+  <AA_Resurrection.label>¡levántate de tu tumba!</AA_Resurrection.label>
+  <!-- EN: This animal can survive up to 9 fatal wounds, coming back from the dead. -->
+  <AA_Resurrection.description>Este animal puede sobrevivir hasta a 9 heridas mortales y volver de entre los muertos.</AA_Resurrection.description>
+  <!-- EN: hiding in plain sight -->
+  <AA_MimeHediff.label>escondido a plena vista</AA_MimeHediff.label>
+  <!-- EN: This colonist may not be a real person after all... -->
+  <AA_MimeHediff.description>Puede que este colono no sea una persona de verdad, después de todo...</AA_MimeHediff.description>
+  <!-- EN: This Sand Prowler is burrowing under the sand, making it very resistant to damage. I hate sand. Its course, and ruff, and irritating. And it gets everywhere. -->
+  <AA_BurrowingUnderSand.description>Este merodeador de arena se está enterrando bajo la arena, lo que lo hace muy resistente al daño. Odio la arena. Es áspera, tosca e irritante. Y se mete en todas partes.</AA_BurrowingUnderSand.description>
+  <!-- EN: burrowing under sand -->
+  <AA_BurrowingUnderSand.label>enterrado bajo la arena</AA_BurrowingUnderSand.label>
+  <!-- EN: virulent fungal infection -->
+  <AA_VirulentFungalInfection.label>infección fúngica virulenta</AA_VirulentFungalInfection.label>
+  <!-- EN: a virulent fungal infection -->
+  <AA_VirulentFungalInfection.labelNoun>una infección fúngica virulenta</AA_VirulentFungalInfection.labelNoun>
+  <!-- EN: Fungal infection in a wound. Without treatment, the infection will advance at an astonishing rate, killing the afflicted in a few hours. Luckily, it is very easy to treat, and it will be kept contained and disappear as long as a medic treats it fast and with a decent treatment quality. -->
+  <AA_VirulentFungalInfection.description>Infección fúngica en una herida. Sin tratamiento, la infección avanzará a una velocidad asombrosa y matará al afectado en pocas horas. Por suerte, es muy fácil de tratar: quedará contenida y desaparecerá siempre que un médico la trate rápido y con una calidad de tratamiento decente.</AA_VirulentFungalInfection.description>
+  <!-- EN: minor -->
+  <AA_VirulentFungalInfection.stages.0.label>leve</AA_VirulentFungalInfection.stages.0.label>
+  <!-- EN: major -->
+  <AA_VirulentFungalInfection.stages.1.label>grave</AA_VirulentFungalInfection.stages.1.label>
+  <!-- EN: extreme -->
+  <AA_VirulentFungalInfection.stages.2.label>extrema</AA_VirulentFungalInfection.stages.2.label>
+  <!-- EN: extreme -->
+  <AA_VirulentFungalInfection.stages.3.label>extrema</AA_VirulentFungalInfection.stages.3.label>
+  <!-- EN: explosive growth -->
+  <AA_AnoleGrown.label>crecimiento explosivo</AA_AnoleGrown.label>
+  <!-- EN: An unstable cocktail of growth hormones and biomechanical mechanites is causing a runaway growth of this creature&apos;s cells. This will greatly increase its metabolism, fighting power and resistance for a few hours. Afterwards it will be exhausted and require some extra food to recover its energy. -->
+  <AA_AnoleGrown.description>Un cóctel inestable de hormonas del crecimiento y mecanitas biomecánicas está causando un crecimiento descontrolado de las células de esta criatura. Esto aumentará mucho su metabolismo, su poder de combate y su resistencia durante unas horas. Después quedará agotada y necesitará comida extra para recuperar energía.</AA_AnoleGrown.description>
+  <!-- EN: claws -->
+  <AA_AnoleGrown.comps.HediffComp_VerbGiver.tools.0.label>garras</AA_AnoleGrown.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: explosive growth (exhausted) -->
+  <AA_AnoleGrownExhausted.label>crecimiento explosivo (agotado)</AA_AnoleGrownExhausted.label>
+  <!-- EN: This creature has recently been subject to anomalous growth, exhausting it and making it ravenously hungry. It won&apos;t be able to activate this explosive growth again until this condition has passed. -->
+  <AA_AnoleGrownExhausted.description>Esta criatura pasó hace poco por un crecimiento anómalo que la dejó agotada y con un hambre voraz. No podrá volver a activar el crecimiento explosivo hasta que se le pase.</AA_AnoleGrownExhausted.description>
+  <!-- EN: eaten a corpse -->
+  <AA_EatenACorpse.label>comió un cadáver</AA_EatenACorpse.label>
+  <!-- EN: Erins love a good, tasty corpse. Eating a fresh corpse will provide the Erin with a considerable boost to its health for almost half a day. -->
+  <AA_EatenACorpse.description>A los erin les encanta un buen cadáver sabroso. Comer un cadáver fresco le da al erin un aumento considerable de salud durante casi medio día.</AA_EatenACorpse.description>
+  <!-- EN: winter pelt -->
+  <AA_WinterPelt.label>pelaje de invierno</AA_WinterPelt.label>
+  <!-- EN: This animal is sporting a nice winter pelt, giving it good resistance against the cold. -->
+  <AA_WinterPelt.description>Este animal luce un buen pelaje de invierno, que le da una buena resistencia al frío.</AA_WinterPelt.description>
+  <!-- EN: jungle pelt -->
+  <AA_JunglePelt.label>pelaje de selva</AA_JunglePelt.label>
+  <!-- EN: This animal is sporting a nice jungle pelt, giving it slight resistance against the heat. -->
+  <AA_JunglePelt.description>Este animal luce un buen pelaje de selva, que le da algo de resistencia al calor.</AA_JunglePelt.description>
+  <!-- EN: desert pelt -->
+  <AA_DesertPelt.label>pelaje de desierto</AA_DesertPelt.label>
+  <!-- EN: This animal is sporting a nice desert pelt, giving it great resistance against the heat. -->
+  <AA_DesertPelt.description>Este animal luce un buen pelaje de desierto, que le da una gran resistencia al calor.</AA_DesertPelt.description>
+  <!-- EN: This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain. -->
+  <AA_NoPain.description>Esta criatura tiene una sensibilidad al dolor reducida y tarda más en caer derribada por el dolor.</AA_NoPain.description>
+  <!-- EN: no pain sensitivity -->
+  <AA_NoPain.label>sin sensibilidad al dolor</AA_NoPain.label>
+  <!-- EN: sudden detonation -->
+  <AA_Kamikaze.label>detonación repentina</AA_Kamikaze.label>
+  <!-- EN: Boom. -->
+  <AA_Kamikaze.description>Bum.</AA_Kamikaze.description>
+  <!-- EN: initial-hidden -->
+  <AA_Kamikaze.stages.0.label>inicial (oculto)</AA_Kamikaze.stages.0.label>
+  <!-- EN: critical -->
+  <AA_Kamikaze.stages.1.label>crítico</AA_Kamikaze.stages.1.label>
+  <!-- EN: consumed black truffle (from meal) -->
+  <AA_AteBlackTruffleIngredient.label>consumió trufa negra (en una comida)</AA_AteBlackTruffleIngredient.label>
+  <!-- EN: Ate black truffles. A delicious and valuable variety of fungus. -->
+  <AA_AteBlackTruffleIngredient.description>Comió trufas negras. Una variedad de hongo deliciosa y valiosa.</AA_AteBlackTruffleIngredient.description>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight1.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight1.description>
+  <!-- EN: extra carry weight (awful) -->
+  <AA_CarryWeight1.label>peso de carga extra (horrible)</AA_CarryWeight1.label>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight2.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight2.description>
+  <!-- EN: extra carry weight (poor) -->
+  <AA_CarryWeight2.label>peso de carga extra (mediocre)</AA_CarryWeight2.label>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight3.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight3.description>
+  <!-- EN: extra carry weight (normal) -->
+  <AA_CarryWeight3.label>peso de carga extra (normal)</AA_CarryWeight3.label>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight4.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight4.description>
+  <!-- EN: extra carry weight (good) -->
+  <AA_CarryWeight4.label>peso de carga extra (bueno)</AA_CarryWeight4.label>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight5.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight5.description>
+  <!-- EN: extra carry weight (excellent) -->
+  <AA_CarryWeight5.label>peso de carga extra (excelente)</AA_CarryWeight5.label>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight6.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight6.description>
+  <!-- EN: extra carry weight (masterwork) -->
+  <AA_CarryWeight6.label>peso de carga extra (magistral)</AA_CarryWeight6.label>
+  <!-- EN: This creature can carry extra weight both while hauling and on caravans. -->
+  <AA_CarryWeight7.description>Esta criatura puede llevar peso extra, tanto al transportar como en las caravanas.</AA_CarryWeight7.description>
+  <!-- EN: extra carry weight (legendary) -->
+  <AA_CarryWeight7.label>peso de carga extra (legendario)</AA_CarryWeight7.label>
+  <!-- EN: This leg seems to be covered in a slick secretion that constantly drips from every pore. Something seems... off about it, as if it wasn&apos;t a completely natural creation. -->
+  <AA_MutantLeg.description>Esta pierna parece cubierta de una secreción resbaladiza que gotea sin parar de cada poro. Algo en ella no está... bien, como si no fuera una creación del todo natural.</AA_MutantLeg.description>
+  <!-- EN: mutant leg -->
+  <AA_MutantLeg.label>pierna mutante</AA_MutantLeg.label>
+  <!-- EN: a mutant leg -->
+  <AA_MutantLeg.labelNoun>una pierna mutante</AA_MutantLeg.labelNoun>
+  <!-- EN: mutant arm -->
+  <AA_MutantArm.label>brazo mutante</AA_MutantArm.label>
+  <!-- EN: This arm twitches and bends in strange unnatural ways, as if it had a mind of its own. Something seems... off about it, as if it wasn&apos;t a completely natural creation. -->
+  <AA_MutantArm.description>Este brazo se crispa y se dobla de formas extrañas y antinaturales, como si tuviera voluntad propia. Algo en él no está... bien, como si no fuera una creación del todo natural.</AA_MutantArm.description>
+  <!-- EN: a mutant arm -->
+  <AA_MutantArm.labelNoun>un brazo mutante</AA_MutantArm.labelNoun>
+  <!-- EN: fist -->
+  <AA_MutantArm.comps.HediffComp_VerbGiver.tools.0.label>puño</AA_MutantArm.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: mutant eye -->
+  <AA_MutantEye.label>ojo mutante</AA_MutantEye.label>
+  <!-- EN: a mutant eye -->
+  <AA_MutantEye.labelNoun>un ojo mutante</AA_MutantEye.labelNoun>
+  <!-- EN: This eye constantly blinks on its own, like a nervous tic, and a second set of vertical eyelids seems to be present behind the normal, human ones. Something seems... off about it, as if it wasn&apos;t a completely natural creation. -->
+  <AA_MutantEye.description>Este ojo parpadea solo todo el tiempo, como un tic nervioso, y detrás de los párpados humanos normales parece haber un segundo par de párpados verticales. Algo en él no está... bien, como si no fuera una creación del todo natural.</AA_MutantEye.description>
+  <!-- EN: the omniscient eye -->
+  <AA_TheOmniscientEye.label>el ojo omnisciente</AA_TheOmniscientEye.label>
+  <!-- EN: an omniscient eye -->
+  <AA_TheOmniscientEye.labelNoun>un ojo omnisciente</AA_TheOmniscientEye.labelNoun>
+  <!-- EN: A bloodshot eye with a triangular pupil. This horrible mutant eye confers the gift of an improved psychic sight. -->
+  <AA_TheOmniscientEye.description>Un ojo inyectado en sangre con la pupila triangular. Este horrible ojo mutante concede el don de una vista psíquica mejorada.</AA_TheOmniscientEye.description>
+  <!-- EN: the recalcitrant eye -->
+  <AA_TheRecalcitrantEye.label>el ojo recalcitrante</AA_TheRecalcitrantEye.label>
+  <!-- EN: a recalcitrant eye -->
+  <AA_TheRecalcitrantEye.labelNoun>un ojo recalcitrante</AA_TheRecalcitrantEye.labelNoun>
+  <!-- EN: A weird mutant eye that is never fully open, being most of the time partially covered by a sickly looking eyelid. Strangely enough, it provides normal sight while at the same time protecting its host from psychic attacks. -->
+  <AA_TheRecalcitrantEye.description>Un extraño ojo mutante que nunca se abre del todo y casi siempre está tapado a medias por un párpado de aspecto enfermizo. Por raro que parezca, da una vista normal y al mismo tiempo protege a su portador de los ataques psíquicos.</AA_TheRecalcitrantEye.description>
+  <!-- EN: the quiescent eye -->
+  <AA_TheQuiescentEye.label>el ojo quiescente</AA_TheQuiescentEye.label>
+  <!-- EN: a quiescent eye -->
+  <AA_TheQuiescentEye.labelNoun>un ojo quiescente</AA_TheQuiescentEye.labelNoun>
+  <!-- EN: An eye that never blinks, keeping itself moist by unknown means. It pervades its host with a sense of preternatural calmness. -->
+  <AA_TheQuiescentEye.description>Un ojo que nunca parpadea y se mantiene húmedo por medios desconocidos. Llena a su portador de una calma sobrenatural.</AA_TheQuiescentEye.description>
+  <!-- EN: the numbing eye -->
+  <AA_TheNumbingEye.label>el ojo insensible</AA_TheNumbingEye.label>
+  <!-- EN: a numbing eye -->
+  <AA_TheNumbingEye.labelNoun>un ojo insensible</AA_TheNumbingEye.labelNoun>
+  <!-- EN: This strange mutant eye is covered by dense plates of bone instead of a normal fleshy eyelid, and seems to be almost impervious to pain. -->
+  <AA_TheNumbingEye.description>Este extraño ojo mutante está cubierto por densas placas de hueso en lugar de un párpado de carne normal, y parece casi inmune al dolor.</AA_TheNumbingEye.description>
+  <!-- EN: the spasmodic eye -->
+  <AA_TheSpasmodicEye.label>el ojo espasmódico</AA_TheSpasmodicEye.label>
+  <!-- EN: an spasmodic eye -->
+  <AA_TheSpasmodicEye.labelNoun>un ojo espasmódico</AA_TheSpasmodicEye.labelNoun>
+  <!-- EN: An eye that can&apos;t stop blinking uncontrollably. While extremely distracting and disconcerting, it allows its host to cast more psychic powers before exhaustion. -->
+  <AA_TheSpasmodicEye.description>Un ojo que no puede dejar de parpadear sin control. Aunque distrae y desconcierta muchísimo, le permite a su portador lanzar más poderes psíquicos antes de agotarse.</AA_TheSpasmodicEye.description>
+  <!-- EN: the meretricious eye -->
+  <AA_TheMeretriciousEye.label>el ojo meretricio</AA_TheMeretriciousEye.label>
+  <!-- EN: a meretricious eye -->
+  <AA_TheMeretriciousEye.labelNoun>un ojo meretricio</AA_TheMeretriciousEye.labelNoun>
+  <!-- EN: This gaudy looking eye seems to have a life of its own, trying to catch the attention of other people with carefully directed winks and furtive, sultry glances that beckon with a false allure. It allows its host to recover quicker from psychic exhaustion. -->
+  <AA_TheMeretriciousEye.description>Este ojo de aspecto chillón parece tener vida propia: intenta llamar la atención de los demás con guiños bien dirigidos y miradas furtivas y sensuales que atraen con un falso encanto. Le permite a su portador recuperarse más rápido del agotamiento psíquico.</AA_TheMeretriciousEye.description>
+  <!-- EN: the heuristic eye -->
+  <AA_TheHeuristicEye.label>el ojo heurístico</AA_TheHeuristicEye.label>
+  <!-- EN: a heuristic eye -->
+  <AA_TheHeuristicEye.labelNoun>un ojo heurístico</AA_TheHeuristicEye.labelNoun>
+  <!-- EN: This eye analyzes its surroundings with carefully planned discipline, missing no details. -->
+  <AA_TheHeuristicEye.description>Este ojo analiza lo que lo rodea con una disciplina cuidadosamente planificada, sin que se le escape ningún detalle.</AA_TheHeuristicEye.description>
+  <!-- EN: insectoid strengthened -->
+  <AAVPE_StrengthenBlackHive.label>insectoide fortalecido</AAVPE_StrengthenBlackHive.label>
+  <!-- EN: This Black Hive insect has been strengthened and will be more proficient in combat. -->
+  <AAVPE_StrengthenBlackHive.description>Este insecto de la Colmena Negra fue fortalecido y será más diestro en combate.</AAVPE_StrengthenBlackHive.description>
+  <!-- EN: malevolent eye -->
+  <AA_MalevolentEye.label>ojo malévolo</AA_MalevolentEye.label>
+  <!-- EN: a malevolent eye -->
+  <AA_MalevolentEye.labelNoun>un ojo malévolo</AA_MalevolentEye.labelNoun>
+  <!-- EN: A malevolent looking, bloodshot eye is emerging from this wound, blinking and peering wildly around it. Without treatment, it will cause rotting of the local tissue, eventually causing blood poisoning and death. They will however allow the afflicted to see through them. -->
+  <AA_MalevolentEye.description>De esta herida está brotando un ojo inyectado en sangre de aspecto malévolo, que parpadea y mira frenético a su alrededor. Sin tratamiento, pudrirá el tejido de la zona y terminará causando una septicemia y la muerte. Sin embargo, estos ojos le permiten al afectado ver a través de ellos.</AA_MalevolentEye.description>
+  <!-- EN: minor -->
+  <AA_MalevolentEye.stages.0.label>leve</AA_MalevolentEye.stages.0.label>
+  <!-- EN: major -->
+  <AA_MalevolentEye.stages.1.label>grave</AA_MalevolentEye.stages.1.label>
+  <!-- EN: extreme -->
+  <AA_MalevolentEye.stages.2.label>extrema</AA_MalevolentEye.stages.2.label>
+  <!-- EN: extreme -->
+  <AA_MalevolentEye.stages.3.label>extrema</AA_MalevolentEye.stages.3.label>
+  <!-- EN: knocked out -->
+  <AAVPE_KO.label>noqueado</AAVPE_KO.label>
+  <!-- EN: knocked out -->
+  <AAVPE_KO.labelNoun>noqueado</AAVPE_KO.labelNoun>
+  <!-- EN: This person was struck by such psychic energy that they are unable to move. -->
+  <AAVPE_KO.description>Esta persona recibió un golpe de energía psíquica tan fuerte que no puede moverse.</AAVPE_KO.description>
+  <!-- EN: chemfuel nodules -->
+  <AAVPE_Exploder.label>nódulos de quimbustible</AAVPE_Exploder.label>
+  <!-- EN: Psychically implanted nodules of chemfuel will cause this person or animal to blow up when killed. -->
+  <AAVPE_Exploder.description>Nódulos de quimbustible implantados psíquicamente harán que esta persona o este animal estalle al morir.</AAVPE_Exploder.description>
+  <!-- EN: hover -->
+  <AAVPE_Hover.label>flotar</AAVPE_Hover.label>
+  <!-- EN: Limited psychic flight that allows this colonist or animal to hop and glide small distances over terrain. They will ignore terrain movement costs for the duration of the ability. -->
+  <AAVPE_Hover.description>Un vuelo psíquico limitado que le permite a este colono o animal saltar y planear distancias cortas sobre el terreno. Ignorará el costo de movimiento del terreno mientras dure la habilidad.</AAVPE_Hover.description>
+  <!-- EN: fungal skin -->
+  <AAVPE_FungalSkin.label>piel fúngica</AAVPE_FungalSkin.label>
+  <!-- EN: Several giant fungi are sprouting from this person or animal&apos;s skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire. -->
+  <AAVPE_FungalSkin.description>De la piel de esta persona o este animal brotan varios hongos gigantes. No le causan dolor y le dan bastante armadura natural, a cambio de hacerlo MUY vulnerable al fuego.</AAVPE_FungalSkin.description>
+  <!-- EN: reduced need to eat -->
+  <AAVPE_LightSustenance.label>menos necesidad de comer</AAVPE_LightSustenance.label>
+  <!-- EN: This colonist or animal has had part of its skin replaced with plant material, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. This change is permanent, and quite traumatic. -->
+  <AAVPE_LightSustenance.description>A este colono o animal le reemplazaron parte de la piel por material vegetal, lo que le quita casi por completo la necesidad de comer, pero lo obliga a estar siempre expuesto a la luz para alimentarse. Este cambio es permanente y bastante traumático.</AAVPE_LightSustenance.description>
+  <!-- EN: electrified -->
+  <AAVPE_Electrified.label>electrificado</AAVPE_Electrified.label>
+  <!-- EN: This colonist or animal had its blood charged with reverse entropy potential, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic. -->
+  <AAVPE_Electrified.description>A este colono o animal le cargaron la sangre con potencial de entropía inversa, lo que le permite recargar baterías eléctricas con solo estar cerca de ellas. Este cambio es permanente y bastante traumático.</AAVPE_Electrified.description>
+  <!-- EN: regeneration -->
+  <AAVPE_Regeneration.label>regeneración</AAVPE_Regeneration.label>
+  <!-- EN: This colonist or animal has a psychically active field of regeneration, allowing them to heal their wounds much faster than usual. -->
+  <AAVPE_Regeneration.description>Este colono o animal tiene un campo de regeneración psíquicamente activo, que le permite curar sus heridas mucho más rápido de lo normal.</AAVPE_Regeneration.description>
+  <!-- EN: A primal sense of fear and terror caused by the presence of a grotesque fangsquid nearby. -->
+  <AA_HorrifyingDread.description>Una sensación primitiva de miedo y terror causada por la presencia de un grotesco calamar colmillo cerca.</AA_HorrifyingDread.description>
+  <!-- EN: horrifying dread -->
+  <AA_HorrifyingDread.label>pavor horripilante</AA_HorrifyingDread.label>
+  <!-- EN: mechanoid rending claws -->
+  <AA_MechanoidRendingClaws.label>garras desgarradoras mecanoides</AA_MechanoidRendingClaws.label>
+  <!-- EN: Razor-sharp claws specially designed to tear through metal and electronics, inflicting extra EMP damage to mechanoids, temporarily disrupting their systems and causing additional electrical damage. -->
+  <AA_MechanoidRendingClaws.description>Garras afiladas como navajas, diseñadas especialmente para desgarrar metal y electrónica, que les infligen daño PEM extra a los mecanoides: interrumpen sus sistemas por un tiempo y les causan daño eléctrico adicional.</AA_MechanoidRendingClaws.description>
+  <!-- EN: mechanoid rending claws -->
+  <AA_MechanoidRendingClaws.comps.HediffComp_VerbGiver.tools.0.label>garras desgarradoras mecanoides</AA_MechanoidRendingClaws.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: mech disruption -->
+  <AA_MechDisruption.label>interrupción meca</AA_MechDisruption.label>
+  <!-- EN: This mechanoid&apos;s targeting, speed and agility are being dirupted by a nearby bio mechanoid disruptor building. -->
+  <AA_MechDisruption.description>La puntería, la velocidad y la agilidad de este mecanoide están alteradas por un disruptor biomecanoide cercano.</AA_MechDisruption.description>
+  <!-- EN: echolocative feedback loop -->
+  <AA_EcholocativeFeedbackLoop.label>bucle de retroalimentación ecolocativa</AA_EcholocativeFeedbackLoop.label>
+  <!-- EN: This person relies on echolocation instead of regular sight but environmental factors such as loud explosions can cause a debilitating feedback loop, causing sensory overload and confusion and driving them into a catatonic state. -->
+  <AA_EcholocativeFeedbackLoop.description>Esta persona se guía por ecolocalización en lugar de la vista normal, pero factores del entorno como las explosiones fuertes pueden causarle un bucle de retroalimentación debilitante, con sobrecarga sensorial y confusión, que la deja en estado catatónico.</AA_EcholocativeFeedbackLoop.description>
+  <!-- EN: black empress spawn -->
+  <VFEI2_BlackEmpressSpawn.label>engendro de emperatriz negra</VFEI2_BlackEmpressSpawn.label>
+  <!-- EN: A gestating, insectoid spawn. Starting from a small egg, it will quickly absorb nutrients and grow, slowly causing more pain to the host. It will quickly take control of the nervous system, grow, and extend throughout the host&apos;s body until it is ready to emerge through the rib cage, ultimately killing the host. During its growth, the spawn absorbs memories of the host, which will make the insectoid friendly to your colony. -->
+  <VFEI2_BlackEmpressSpawn.description>Un engendro insectoide en gestación. Comenzando desde un huevo pequeño, absorberá rápidamente nutrientes y crecerá, causando lentamente más dolor al huésped. Rápidamente tomará el control del sistema nervioso, crecerá y se extenderá por todo el cuerpo del huésped hasta que esté listo para emerger a través de la caja torácica, matando finalmente al huésped. Durante su crecimiento, el engendro absorbe los recuerdos del huésped, lo que hará que el insectoide sea amigable con tu colonia.</VFEI2_BlackEmpressSpawn.description>
+  <!-- EN: egg -->
+  <VFEI2_BlackEmpressSpawn.stages.0.label>huevo</VFEI2_BlackEmpressSpawn.stages.0.label>
+  <!-- EN: larva -->
+  <VFEI2_BlackEmpressSpawn.stages.1.label>larva</VFEI2_BlackEmpressSpawn.stages.1.label>
+  <!-- EN: pupa -->
+  <VFEI2_BlackEmpressSpawn.stages.2.label>pupa</VFEI2_BlackEmpressSpawn.stages.2.label>
+  <!-- EN: juvenile -->
+  <VFEI2_BlackEmpressSpawn.stages.3.label>joven</VFEI2_BlackEmpressSpawn.stages.3.label>
+</LanguageData>
