@@ -1,0 +1,631 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: chemfuel nodules -->
+  <AG_Exploder.label>TODO</AG_Exploder.label>
+  <!-- EN: Genetically grown nodules of chemfuel will cause this person to blow up when killed. -->
+  <AG_Exploder.description>TODO</AG_Exploder.description>
+  <!-- EN: acidic blood -->
+  <AG_AcidicExploder.label>TODO</AG_AcidicExploder.label>
+  <!-- EN: An unstable, acidic blood will cause this person to blow up in a cloud of caustic acid when killed. -->
+  <AG_AcidicExploder.description>TODO</AG_AcidicExploder.description>
+  <!-- EN: lung rot strength -->
+  <AG_LungRotStrengthHediff.label>TODO</AG_LungRotStrengthHediff.label>
+  <!-- EN: Special structures in this person&apos;s lungs strengthen their bodies when they are affected by lung rot, making piles of corpses... a pleasant prospect.. -->
+  <AG_LungRotStrengthHediff.description>TODO</AG_LungRotStrengthHediff.description>
+  <!-- EN: electrified -->
+  <AG_Electrified.label>TODO</AG_Electrified.label>
+  <!-- EN: This colonist had its blood genetically modified to accumulate electrical energy, allowing them to recharge electrical batteries merely by being close to them. This change is permanent, and quite traumatic. -->
+  <AG_Electrified.description>TODO</AG_Electrified.description>
+  <!-- EN: A dangerous electric shock. It might have damaged the heart, and the higher the intensity the higher the possibility of a heart attack. -->
+  <AG_Electric.description>TODO</AG_Electric.description>
+  <!-- EN: electric shock -->
+  <AG_Electric.label>TODO</AG_Electric.label>
+  <!-- EN: initial -->
+  <AG_Electric.stages.0.label>TODO</AG_Electric.stages.0.label>
+  <!-- EN: shocked -->
+  <AG_Electric.stages.1.label>TODO</AG_Electric.stages.1.label>
+  <!-- EN: very shocked -->
+  <AG_Electric.stages.2.label>TODO</AG_Electric.stages.2.label>
+  <!-- EN: paralysed -->
+  <AG_Electric.stages.3.label>TODO</AG_Electric.stages.3.label>
+  <!-- EN: The victim&apos;s skin is hardening and turning into brittle stone. This condition is reversible and will naturally dissipate after a few hours, but if it reaches a severity of 1 it will kill its victim. -->
+  <AG_Petrification.description>TODO</AG_Petrification.description>
+  <!-- EN: petrification -->
+  <AG_Petrification.label>TODO</AG_Petrification.label>
+  <!-- EN: initial -->
+  <AG_Petrification.stages.0.label>TODO</AG_Petrification.stages.0.label>
+  <!-- EN: stiff joints -->
+  <AG_Petrification.stages.1.label>TODO</AG_Petrification.stages.1.label>
+  <!-- EN: rocky skin -->
+  <AG_Petrification.stages.2.label>TODO</AG_Petrification.stages.2.label>
+  <!-- EN: brittle bones -->
+  <AG_Petrification.stages.3.label>TODO</AG_Petrification.stages.3.label>
+  <!-- EN: turned to stone -->
+  <AG_Petrification.stages.4.label>TODO</AG_Petrification.stages.4.label>
+  <!-- EN: insect rally -->
+  <AG_InsectRally.label>TODO</AG_InsectRally.label>
+  <!-- EN: This person is secreting a cloud of pheromonal compounds that are irresistible to all insects. They&apos;ll feel re-invigorated and strengthened when close to the carrier. -->
+  <AG_InsectRally.description>TODO</AG_InsectRally.description>
+  <!-- EN: insect rally -->
+  <AG_InsectRally_Buff.label>TODO</AG_InsectRally_Buff.label>
+  <!-- EN: This insect feels strengthened by being immersed in a pheromonal cloud. -->
+  <AG_InsectRally_Buff.description>TODO</AG_InsectRally_Buff.description>
+  <!-- EN: summoned -->
+  <AG_TemporarySummon.label>TODO</AG_TemporarySummon.label>
+  <!-- EN: This creature has been summoned via innate psychic means, and will vanish after a period of 4 hours. -->
+  <AG_TemporarySummon.description>TODO</AG_TemporarySummon.description>
+  <!-- EN: summoned -->
+  <AG_TemporarySummonMech.label>TODO</AG_TemporarySummonMech.label>
+  <!-- EN: This mech has been summoned via innate psychic means, and will vanish after a period of 1 day. -->
+  <AG_TemporarySummonMech.description>TODO</AG_TemporarySummonMech.description>
+  <!-- EN: scrambled IFF -->
+  <AG_ScrambledIFF.label>TODO</AG_ScrambledIFF.label>
+  <!-- EN: This mechanoid&apos;s IFF sensors have been scrambled, making it unable to properly identify its foes. It will fight on the side of the colony for a day, and after that it will revert to its former allegiance. -->
+  <AG_ScrambledIFF.description>TODO</AG_ScrambledIFF.description>
+  <!-- EN: temporary bandwidth -->
+  <AG_TempNodeEffect.label>TODO</AG_TempNodeEffect.label>
+  <!-- EN: This person is receiving a boost to their bandwidth due to the presence of a temporary band node. -->
+  <AG_TempNodeEffect.description>TODO</AG_TempNodeEffect.description>
+  <!-- EN: affected by sterilizing breath -->
+  <AG_SterilizingBreath.label>TODO</AG_SterilizingBreath.label>
+  <!-- EN: This person has been affected by a sterilizing breath, increasing it&apos;s immunity gain rate while at the same time adversely affecting their fertility. Effects will go away after 12 hours. -->
+  <AG_SterilizingBreath.description>TODO</AG_SterilizingBreath.description>
+  <!-- EN: affected by banshee scream -->
+  <AG_BansheeScream.label>TODO</AG_BansheeScream.label>
+  <!-- EN: This person has been affected by a banshee scream, reducing its hearing, ranged accuracy and melee dodge. Effects will go away after 12 hours. -->
+  <AG_BansheeScream.description>TODO</AG_BansheeScream.description>
+  <!-- EN: affected by freezing breath -->
+  <AG_FreezingBreath.label>TODO</AG_FreezingBreath.label>
+  <!-- EN: This person has been affected by freezing breath, reducing their movement speed. Effects will go away after 12 hours. -->
+  <AG_FreezingBreath.description>TODO</AG_FreezingBreath.description>
+  <!-- EN: affected by noxious breath -->
+  <AG_NoxiousBreath.label>TODO</AG_NoxiousBreath.label>
+  <!-- EN: This person has been affected by noxious breath. The foul stench forces affected targets to vomit uncontrollably. Effects will go away after 12 hours. -->
+  <AG_NoxiousBreath.description>TODO</AG_NoxiousBreath.description>
+  <!-- EN: fungal skin -->
+  <AG_FungalSkin.label>TODO</AG_FungalSkin.label>
+  <!-- EN: Several fungal clumps are sprouting from this person&apos;s skin. These fungi cause them no pain and provide a considerable amount of natural armor, at the cost of making them VERY vulnerable to fire. -->
+  <AG_FungalSkin.description>TODO</AG_FungalSkin.description>
+  <!-- EN: bark skin -->
+  <AG_ArmourMinor.label>TODO</AG_ArmourMinor.label>
+  <!-- EN: Hard, bark-like skin. This confers a small amount of natural armour. -->
+  <AG_ArmourMinor.description>TODO</AG_ArmourMinor.description>
+  <!-- EN: ferrous skin -->
+  <AG_ArmourMedium.label>TODO</AG_ArmourMedium.label>
+  <!-- EN: Skin strengthened by a nano-lattice of metallic compounds. This confers a medium amount of natural armour. -->
+  <AG_ArmourMedium.description>TODO</AG_ArmourMedium.description>
+  <!-- EN: plasteel skin -->
+  <AG_ArmourMajor.label>TODO</AG_ArmourMajor.label>
+  <!-- EN: Skin strengthened by a plasteel nano-lattice. This confers a great amount of natural armour. -->
+  <AG_ArmourMajor.description>TODO</AG_ArmourMajor.description>
+  <!-- EN: oversized horns -->
+  <AG_HornAttack.label>TODO</AG_HornAttack.label>
+  <!-- EN: These horns can be used in melee attacks. -->
+  <AG_HornAttack.description>TODO</AG_HornAttack.description>
+  <!-- EN: horns -->
+  <AG_HornAttack.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_HornAttack.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: chainsaw hand -->
+  <AG_ChainsawHands.label>TODO</AG_ChainsawHands.label>
+  <!-- EN: It&apos;s a chainsaw. For hand. It&apos;s not a difficult concept to grasp, to be honest. -->
+  <AG_ChainsawHands.description>TODO</AG_ChainsawHands.description>
+  <!-- EN: chainsaw -->
+  <AG_ChainsawHands.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_ChainsawHands.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: scyther blade -->
+  <AG_ScytherHands.label>TODO</AG_ScytherHands.label>
+  <!-- EN: A sharp scyther blade. -->
+  <AG_ScytherHands.description>TODO</AG_ScytherHands.description>
+  <!-- EN: scyther blade -->
+  <AG_ScytherHands.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_ScytherHands.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: clawed hand -->
+  <AG_ClawedHands.label>TODO</AG_ClawedHands.label>
+  <!-- EN: Clawed hands that can be used as a fast melee attack. -->
+  <AG_ClawedHands.description>TODO</AG_ClawedHands.description>
+  <!-- EN: clawed hand -->
+  <AG_ClawedHands.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_ClawedHands.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: crab claw -->
+  <AG_CrabClaw.label>TODO</AG_CrabClaw.label>
+  <!-- EN: A gigantic, but surprisingly versatile, crab claw. -->
+  <AG_CrabClaw.description>TODO</AG_CrabClaw.description>
+  <!-- EN: claw -->
+  <AG_CrabClaw.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_CrabClaw.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: venom fangs -->
+  <AG_VenomFangs.label>TODO</AG_VenomFangs.label>
+  <!-- EN: Large fangs that can be used in melee combat to inject a powerful venom. -->
+  <AG_VenomFangs.description>TODO</AG_VenomFangs.description>
+  <!-- EN: venom fangs -->
+  <AG_VenomFangs.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_VenomFangs.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: acid fangs -->
+  <AG_AcidFangs.label>TODO</AG_AcidFangs.label>
+  <!-- EN: Large fangs that can be used in melee combat to inject a powerful acid. -->
+  <AG_AcidFangs.description>TODO</AG_AcidFangs.description>
+  <!-- EN: acid fangs -->
+  <AG_AcidFangs.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_AcidFangs.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: acid fangs -->
+  <AG_SlowerAcidFangs.label>TODO</AG_SlowerAcidFangs.label>
+  <!-- EN: Large fangs that can be used in melee combat to inject a powerful acid. -->
+  <AG_SlowerAcidFangs.description>TODO</AG_SlowerAcidFangs.description>
+  <!-- EN: acid fangs -->
+  <AG_SlowerAcidFangs.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_SlowerAcidFangs.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: devoured brain: shooting -->
+  <AG_DevouredShooting.label>TODO</AG_DevouredShooting.label>
+  <!-- EN: Devoured a brain that was skilled in Shooting. Buff lasts for 2 days -->
+  <AG_DevouredShooting.description>TODO</AG_DevouredShooting.description>
+  <!-- EN: devoured brain: melee -->
+  <AG_DevouredMelee.label>TODO</AG_DevouredMelee.label>
+  <!-- EN: Devoured a brain that was skilled in Melee. Buff lasts for 2 days -->
+  <AG_DevouredMelee.description>TODO</AG_DevouredMelee.description>
+  <!-- EN: devoured brain: construction -->
+  <AG_DevouredConstruction.label>TODO</AG_DevouredConstruction.label>
+  <!-- EN: Devoured a brain that was skilled in Construction. Buff lasts for 2 days -->
+  <AG_DevouredConstruction.description>TODO</AG_DevouredConstruction.description>
+  <!-- EN: devoured brain: mining -->
+  <AG_DevouredMining.label>TODO</AG_DevouredMining.label>
+  <!-- EN: Devoured a brain that was skilled in Mining. Buff lasts for 2 days -->
+  <AG_DevouredMining.description>TODO</AG_DevouredMining.description>
+  <!-- EN: devoured brain: cooking -->
+  <AG_DevouredCooking.label>TODO</AG_DevouredCooking.label>
+  <!-- EN: Devoured a brain that was skilled in Cooking. Buff lasts for 2 days -->
+  <AG_DevouredCooking.description>TODO</AG_DevouredCooking.description>
+  <!-- EN: devoured brain: plants -->
+  <AG_DevouredPlants.label>TODO</AG_DevouredPlants.label>
+  <!-- EN: Devoured a brain that was skilled in Plants. Buff lasts for 2 days -->
+  <AG_DevouredPlants.description>TODO</AG_DevouredPlants.description>
+  <!-- EN: devoured brain: animals -->
+  <AG_DevouredAnimals.label>TODO</AG_DevouredAnimals.label>
+  <!-- EN: Devoured a brain that was skilled in Animals. Buff lasts for 2 days -->
+  <AG_DevouredAnimals.description>TODO</AG_DevouredAnimals.description>
+  <!-- EN: devoured brain: crafting -->
+  <AG_DevouredCrafting.label>TODO</AG_DevouredCrafting.label>
+  <!-- EN: Devoured a brain that was skilled in Crafting. Buff lasts for 2 days -->
+  <AG_DevouredCrafting.description>TODO</AG_DevouredCrafting.description>
+  <!-- EN: devoured brain: artistic -->
+  <AG_DevouredArtistic.label>TODO</AG_DevouredArtistic.label>
+  <!-- EN: Devoured a brain that was skilled in Artistic. Buff lasts for 2 days. This particular buff allows the colonist to make art with +1 quality. This will stack with similar effects from other mods, potentially doing Very Silly Things. weeeee. -->
+  <AG_DevouredArtistic.description>TODO</AG_DevouredArtistic.description>
+  <!-- EN: devoured brain: medical -->
+  <AG_DevouredMedical.label>TODO</AG_DevouredMedical.label>
+  <!-- EN: Devoured a brain that was skilled in Medical. Buff lasts for 2 days -->
+  <AG_DevouredMedical.description>TODO</AG_DevouredMedical.description>
+  <!-- EN: devoured brain: social -->
+  <AG_DevouredSocial.label>TODO</AG_DevouredSocial.label>
+  <!-- EN: Devoured a brain that was skilled in Social. Buff lasts for 2 days -->
+  <AG_DevouredSocial.description>TODO</AG_DevouredSocial.description>
+  <!-- EN: devoured brain: intellectual -->
+  <AG_DevouredIntellectual.label>TODO</AG_DevouredIntellectual.label>
+  <!-- EN: Devoured a brain that was skilled in Intellectual. Buff lasts for 2 days -->
+  <AG_DevouredIntellectual.description>TODO</AG_DevouredIntellectual.description>
+  <!-- EN: gene tampering coma -->
+  <AG_GeneRemovalComa.label>TODO</AG_GeneRemovalComa.label>
+  <!-- EN: The genes of this person were artificailly tampered with. This is greatly taxing on the organism and it will put them into a coma for 3 days. -->
+  <AG_GeneRemovalComa.description>TODO</AG_GeneRemovalComa.description>
+  <!-- EN: forceful implantation coma -->
+  <AG_XenogerminationComa.label>TODO</AG_XenogerminationComa.label>
+  <!-- EN: A xenogerm was implanted in this person by force. This will keep them in a coma for 4 days. -->
+  <AG_XenogerminationComa.description>TODO</AG_XenogerminationComa.description>
+  <!-- EN: germline implantation coma -->
+  <AG_EndoimplantationComa.label>TODO</AG_EndoimplantationComa.label>
+  <!-- EN: An new germline was implanted in this person by force. This will keep them in a coma for 4 days. -->
+  <AG_EndoimplantationComa.description>TODO</AG_EndoimplantationComa.description>
+  <!-- EN: unstable mind -->
+  <AG_UnstableMind.label>TODO</AG_UnstableMind.label>
+  <!-- EN: Mental instability that makes this person prone to mental breaks, and greatly increases their psychic sensitivity. -->
+  <AG_UnstableMind.description>TODO</AG_UnstableMind.description>
+  <!-- EN: corpse feeding -->
+  <AG_Helixien.label>TODO</AG_Helixien.label>
+  <!-- EN: Constantly secretes a foul-smelling, corrosive gas that produces an uncomfortable, itchy sensation in living beings. This gas is mostly harmless, unless it comes into contact with decaying organic matter: it greatly accelerates corpse rotting, liberating a black putrid liquid known as &quot;purge fluid&quot; or corpse bile. The carrier is fed through the skin by contacting the liquid sludge, although they can also feed on other organic matter if needed. -->
+  <AG_Helixien.description>TODO</AG_Helixien.description>
+  <!-- EN: extremely low hunger -->
+  <AG_NoFood.label>TODO</AG_NoFood.label>
+  <!-- EN: This person doesn&apos;t feel hunger, only needing to eat every few weeks. -->
+  <AG_NoFood.description>TODO</AG_NoFood.description>
+  <!-- EN: photosynthesis -->
+  <AG_LightSustenance.label>TODO</AG_LightSustenance.label>
+  <!-- EN: This colonist has chlorophyll pigments in their skin that allows them to absorb nutrients from sunlight, eliminating almost entirely their need to eat, but requiring them to be constantly exposed to light for sustenance. -->
+  <AG_LightSustenance.description>TODO</AG_LightSustenance.description>
+  <!-- EN: smoke producer -->
+  <AG_SmokeProducer.label>TODO</AG_SmokeProducer.label>
+  <!-- EN: This person is periodically exhaling clouds of dense smoke, providing a deterence to ranged attacks, both against them and produced by them. -->
+  <AG_SmokeProducer.description>TODO</AG_SmokeProducer.description>
+  <!-- EN: rot stink producer -->
+  <AG_RotStinkProducer.label>TODO</AG_RotStinkProducer.label>
+  <!-- EN: This person is periodically exhaling clouds of rot stink. Nasty!. -->
+  <AG_RotStinkProducer.description>TODO</AG_RotStinkProducer.description>
+  <!-- EN: tox gas producer -->
+  <AG_ToxGasProducer.label>TODO</AG_ToxGasProducer.label>
+  <!-- EN: This person is periodically exhaling clouds of tox gas. -->
+  <AG_ToxGasProducer.description>TODO</AG_ToxGasProducer.description>
+  <!-- EN: polluter -->
+  <AG_Polluter.label>TODO</AG_Polluter.label>
+  <!-- EN: This person is periodically polluting the surrounding terrain, eventually turning the landscape into a desolate wasteland. -->
+  <AG_Polluter.description>TODO</AG_Polluter.description>
+  <!-- EN: regeneration -->
+  <AG_Regeneration.label>TODO</AG_Regeneration.label>
+  <!-- EN: This person has a distributed network of specialized mechanites on their bloodstream that periodically tend to internal wounds, regenerating them without any need for rest. -->
+  <AG_Regeneration.description>TODO</AG_Regeneration.description>
+  <!-- EN: regeneration, minor -->
+  <AG_RegenerationMinor.label>TODO</AG_RegenerationMinor.label>
+  <!-- EN: This person has a faint distributed network of specialized mechanites on their bloodstream that periodically tend to internal wounds, regenerating them without any need for rest. -->
+  <AG_RegenerationMinor.description>TODO</AG_RegenerationMinor.description>
+  <!-- EN: water regeneration -->
+  <AG_WaterRegeneration.label>TODO</AG_WaterRegeneration.label>
+  <!-- EN: This person will slowly regenerate health whenever they are on watery terrain. -->
+  <AG_WaterRegeneration.description>TODO</AG_WaterRegeneration.description>
+  <!-- EN: passive regenerator -->
+  <AG_PassiveRegenerator.label>TODO</AG_PassiveRegenerator.label>
+  <!-- EN: This person constantly releases an invisible cloud of specialized mechanites that periodically tend to the wounds of nearby people and animals, regenerating them without any need for rest. -->
+  <AG_PassiveRegenerator.description>TODO</AG_PassiveRegenerator.description>
+  <!-- EN: lethal instability -->
+  <AG_LethalInstability.label>TODO</AG_LethalInstability.label>
+  <!-- EN: This person needs considerably less metabolic energy to stay alive, at the cost of outrageously-reduced stability in their cell-replication machinery, and a very, VERY limited lifespan that can&apos;t be expanded in any way. -->
+  <AG_LethalInstability.description>TODO</AG_LethalInstability.description>
+  <!-- EN: unstable mutation -->
+  <AG_UnstableMutation.label>TODO</AG_UnstableMutation.label>
+  <!-- EN: Forces an unstable mutation on this person. This mutation will activate a new random gene for 12 hours. After that period passes, the gene will deactivate. -->
+  <AG_UnstableMutation.description>TODO</AG_UnstableMutation.description>
+  <!-- EN: unstable mutation, major -->
+  <AG_UnstableMutationMajor.label>TODO</AG_UnstableMutationMajor.label>
+  <!-- EN: Forces an uncontrollable and unstable mutation on this person every day. This mutation will activate two new random genes for a whole day. Next day, the genes will deactivate and two new ones will take their place. -->
+  <AG_UnstableMutationMajor.description>TODO</AG_UnstableMutationMajor.description>
+  <!-- EN: unstable mutation, catastrophic -->
+  <AG_UnstableMutationCatastrophic.label>TODO</AG_UnstableMutationCatastrophic.label>
+  <!-- EN: Forces an uncontrollable and unstable mutation on this person every day. This mutation will activate ten new random genes for a whole day. Next day, the genes will deactivate and ten new ones will take their place. -->
+  <AG_UnstableMutationCatastrophic.description>TODO</AG_UnstableMutationCatastrophic.description>
+  <!-- EN: near blindness -->
+  <AG_NearBlindness.label>TODO</AG_NearBlindness.label>
+  <!-- EN: This person has almost completely useless eyes, with close to total blindness. -->
+  <AG_NearBlindness.description>TODO</AG_NearBlindness.description>
+  <!-- EN: deafness -->
+  <AG_Deafness.label>TODO</AG_Deafness.label>
+  <!-- EN: This person has a complete lack of hearing. -->
+  <AG_Deafness.description>TODO</AG_Deafness.description>
+  <!-- EN: teratogenesis -->
+  <AG_Teratogenesis.label>TODO</AG_Teratogenesis.label>
+  <!-- EN: The genes of this person constantly generate tumors all over their body. They are not immune to dead from these tumors.\n\nA new carcinoma will be generated every 42000 to 72000 ticks (0.7 to 1.2 days), and no more than ten carcinomas may be present at the same time on the body. -->
+  <AG_Teratogenesis.description>TODO</AG_Teratogenesis.description>
+  <!-- EN: limb regeneration -->
+  <AG_LimbRegeneration.label>TODO</AG_LimbRegeneration.label>
+  <!-- EN: This person has improved regenerating factors in their DNA, allowing them to slowly regenerate limbs that may even be completely missing. The process is slow, and will prioritize healing existing, but damaged, limbs. -->
+  <AG_LimbRegeneration.description>TODO</AG_LimbRegeneration.description>
+  <!-- EN: insectoid leg -->
+  <AG_VFEI_InsectoidLeg.label>TODO</AG_VFEI_InsectoidLeg.label>
+  <!-- EN: an insectoid leg -->
+  <AG_VFEI_InsectoidLeg.labelNoun>TODO</AG_VFEI_InsectoidLeg.labelNoun>
+  <!-- EN: A jointed appendage of an insectoid, consisting of several chitin covered segments. Whilst it’s an extremely painful mutation, this leg has much higher resistance to damage. -->
+  <AG_VFEI_InsectoidLeg.description>TODO</AG_VFEI_InsectoidLeg.description>
+  <!-- EN: insectoid arm -->
+  <AG_VFEI_InsectoidArm.label>TODO</AG_VFEI_InsectoidArm.label>
+  <!-- EN: an insectoid arm -->
+  <AG_VFEI_InsectoidArm.labelNoun>TODO</AG_VFEI_InsectoidArm.labelNoun>
+  <!-- EN: A jointed appendage of an insectoid, consisting of several chitin covered segments. Whilst it’s an extremely painful mutation, this arm has much higher resistance to damage. -->
+  <AG_VFEI_InsectoidArm.description>TODO</AG_VFEI_InsectoidArm.description>
+  <!-- EN: compound eye -->
+  <AG_VFEI_SegmentedEye.label>TODO</AG_VFEI_SegmentedEye.label>
+  <!-- EN: a compound eye -->
+  <AG_VFEI_SegmentedEye.labelNoun>TODO</AG_VFEI_SegmentedEye.labelNoun>
+  <!-- EN: An eye consisting of thousands of individual photoreceptor units, compound eyes have a large field of view and help with detecting fast movement, however its visibility range is significantly reduced. Whilst it’s an extremely painful mutation, this eye has a higher resistance to damage. -->
+  <AG_VFEI_SegmentedEye.description>TODO</AG_VFEI_SegmentedEye.description>
+  <!-- EN: mandibles -->
+  <AG_VFEI_Mandibles.label>TODO</AG_VFEI_Mandibles.label>
+  <!-- EN: mandible -->
+  <AG_VFEI_Mandibles.labelNoun>TODO</AG_VFEI_Mandibles.labelNoun>
+  <!-- EN: A pair of appendages situated on the sides of the mouth, Helping to crush and cut the food. Whilst it’s significantly less comfortable than normal jaw, insectoid mandibles significantly increase eating speed. -->
+  <AG_VFEI_Mandibles.description>TODO</AG_VFEI_Mandibles.description>
+  <!-- EN: venom gland -->
+  <AG_VFEI_VenomGland.label>TODO</AG_VFEI_VenomGland.label>
+  <!-- EN: venom gland -->
+  <AG_VFEI_VenomGland.labelNoun>TODO</AG_VFEI_VenomGland.labelNoun>
+  <!-- EN: A sack-like gland tucked under the tongue that secretes acid, liquifying and allowing to safely consume even the most dangerous foods. The overstimulation of this gland enables the user to throw a short range acid spitting attack, effective at going through armor. -->
+  <AG_VFEI_VenomGland.description>TODO</AG_VFEI_VenomGland.description>
+  <!-- EN: venom gland -->
+  <AG_VFEI_VenomGland.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_VFEI_VenomGland.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: pneumatic claw -->
+  <AG_VFEI_PneumaticClaw.label>TODO</AG_VFEI_PneumaticClaw.label>
+  <!-- EN: pneumatic claw -->
+  <AG_VFEI_PneumaticClaw.labelNoun>TODO</AG_VFEI_PneumaticClaw.labelNoun>
+  <!-- EN: A powerful pneumatic pincer arm, capable of repeatedly exerting great pressure on the target at the cost of refined motor skills. -->
+  <AG_VFEI_PneumaticClaw.description>TODO</AG_VFEI_PneumaticClaw.description>
+  <!-- EN: claw -->
+  <AG_VFEI_PneumaticClaw.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_VFEI_PneumaticClaw.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: adrenal secretor -->
+  <AG_VFEI_AdrenalSecretor.label>TODO</AG_VFEI_AdrenalSecretor.label>
+  <!-- EN: adrenal secretor -->
+  <AG_VFEI_AdrenalSecretor.labelNoun>TODO</AG_VFEI_AdrenalSecretor.labelNoun>
+  <!-- EN: An insectoid kidney with a hyperactive adrenal gland. Subjects with this mutation may find newfound pleasure in inflicting pain. However, it does bring the side effect of unwarranted aggression. -->
+  <AG_VFEI_AdrenalSecretor.description>TODO</AG_VFEI_AdrenalSecretor.description>
+  <!-- EN: antenna -->
+  <AG_VFEI_Antenna.label>TODO</AG_VFEI_Antenna.label>
+  <!-- EN: antenna -->
+  <AG_VFEI_Antenna.labelNoun>TODO</AG_VFEI_Antenna.labelNoun>
+  <!-- EN: A slender, mobile sensory organ that serves to compliment vision and locational awareness. A subject with this mutation will no longer suffer from darkness penalties, however sensory overload makes it very difficult to socialize. -->
+  <AG_VFEI_Antenna.description>TODO</AG_VFEI_Antenna.description>
+  <!-- EN: predator stomach -->
+  <AG_VFEI_PredatorStomach.label>TODO</AG_VFEI_PredatorStomach.label>
+  <!-- EN: predator stomach -->
+  <AG_VFEI_PredatorStomach.labelNoun>TODO</AG_VFEI_PredatorStomach.labelNoun>
+  <!-- EN: A highly efficient, although basic stomach alternative. Subjects with this mutation will be able to live longer with less food. Increases nutrition of non-raw food by 10%. -->
+  <AG_VFEI_PredatorStomach.description>TODO</AG_VFEI_PredatorStomach.description>
+  <!-- EN: pheromone secretor -->
+  <AG_VFEI_PheromoneSecretor.label>TODO</AG_VFEI_PheromoneSecretor.label>
+  <!-- EN: Insectoid glands that slowly leak colorless, odorless, but sticky pheromone, notable for inducing a mild euphoria in those nearby. -->
+  <AG_VFEI_PheromoneSecretor.description>TODO</AG_VFEI_PheromoneSecretor.description>
+  <!-- EN: ventricular sleeve -->
+  <AG_VFEI_VentricularSleeve.label>TODO</AG_VFEI_VentricularSleeve.label>
+  <!-- EN: ventricular sleeve -->
+  <AG_VFEI_VentricularSleeve.labelNoun>TODO</AG_VFEI_VentricularSleeve.labelNoun>
+  <!-- EN: A barely understood heart and artery mutation, causes blood to coagulate into oxygen-rich gel-like material. Upon laceration or even loss of limbs, the gel will cauterize the wound immediately. Unfortunately puts heavy strain on human cardiovascular biology. -->
+  <AG_VFEI_VentricularSleeve.description>TODO</AG_VFEI_VentricularSleeve.description>
+  <!-- EN: synaptic cerebellum -->
+  <AG_VFEI_SynapticCerebellum.label>TODO</AG_VFEI_SynapticCerebellum.label>
+  <!-- EN: An insectoid brain particularly sensitive to residual psychic synapse. A creature with this mutation possesses profound collective thought and psychic sensitivity, however is barely able to form cohesive sentences. -->
+  <AG_VFEI_SynapticCerebellum.description>TODO</AG_VFEI_SynapticCerebellum.description>
+  <!-- EN: increased command range -->
+  <AG_IncreasedCommandRange.label>TODO</AG_IncreasedCommandRange.label>
+  <!-- EN: This person has an increased range when commanding drafted mechanoids. -->
+  <AG_IncreasedCommandRange.description>TODO</AG_IncreasedCommandRange.description>
+  <!-- EN: decreased command range -->
+  <AG_DecreasedCommandRange.label>TODO</AG_DecreasedCommandRange.label>
+  <!-- EN: This person has a decreased range when commanding drafted mechanoids. -->
+  <AG_DecreasedCommandRange.description>TODO</AG_DecreasedCommandRange.description>
+  <!-- EN: repair boost -->
+  <AG_MechRepairBoost.label>TODO</AG_MechRepairBoost.label>
+  <!-- EN: This mechanoid&apos;s capacities have been boosted by a mechanitor with genetically enhanced mech repair capabilities. -->
+  <AG_MechRepairBoost.description>TODO</AG_MechRepairBoost.description>
+  <!-- EN: mineral craving -->
+  <AG_MineralCraving.label>TODO</AG_MineralCraving.label>
+  <!-- EN: Due to a lack of minerals, this person&apos;s body can no longer sustain their metabolism. Their hunger is insatiable -->
+  <AG_MineralCraving.description>TODO</AG_MineralCraving.description>
+  <!-- EN: minor -->
+  <AG_MineralCraving.stages.0.label>TODO</AG_MineralCraving.stages.0.label>
+  <!-- EN: moderate -->
+  <AG_MineralCraving.stages.1.label>TODO</AG_MineralCraving.stages.1.label>
+  <!-- EN: major -->
+  <AG_MineralCraving.stages.2.label>TODO</AG_MineralCraving.stages.2.label>
+  <!-- EN: mineral fueled -->
+  <AG_MineralFueled.label>TODO</AG_MineralFueled.label>
+  <!-- EN: Hidden: mineral fueled -->
+  <AG_MineralFueled.description>TODO</AG_MineralFueled.description>
+  <!-- EN: off -->
+  <AG_MineralFueled.stages.0.label>TODO</AG_MineralFueled.stages.0.label>
+  <!-- EN: on -->
+  <AG_MineralFueled.stages.1.label>TODO</AG_MineralFueled.stages.1.label>
+  <!-- EN: reactive armour -->
+  <AG_ReactiveArmourHediff.label>TODO</AG_ReactiveArmourHediff.label>
+  <!-- EN: Their minerals are hardening their skin against attacks by how strong their mineral reserves are. -->
+  <AG_ReactiveArmourHediff.description>TODO</AG_ReactiveArmourHediff.description>
+  <!-- EN: minimal armour -->
+  <AG_ReactiveArmourHediff.stages.0.label>TODO</AG_ReactiveArmourHediff.stages.0.label>
+  <!-- EN: wavering armour -->
+  <AG_ReactiveArmourHediff.stages.1.label>TODO</AG_ReactiveArmourHediff.stages.1.label>
+  <!-- EN: hardened armour -->
+  <AG_ReactiveArmourHediff.stages.2.label>TODO</AG_ReactiveArmourHediff.stages.2.label>
+  <!-- EN: impenetrable armour -->
+  <AG_ReactiveArmourHediff.stages.3.label>TODO</AG_ReactiveArmourHediff.stages.3.label>
+  <!-- EN: mineral overdrive -->
+  <AG_MineralOverdriveHediff.label>TODO</AG_MineralOverdriveHediff.label>
+  <!-- EN: Their mineral reserves are being rapidly consumed to work at break neck pace! -->
+  <AG_MineralOverdriveHediff.description>TODO</AG_MineralOverdriveHediff.description>
+  <!-- EN: overdrive -->
+  <AG_MineralOverdriveHediff.stages.0.label>TODO</AG_MineralOverdriveHediff.stages.0.label>
+  <!-- EN: glide -->
+  <AG_Hover.label>TODO</AG_Hover.label>
+  <!-- EN: Limited flight that allows this colonist to hop and glide small distances over terrain. They will ignore terrain movement costs when moving. -->
+  <AG_Hover.description>TODO</AG_Hover.description>
+  <!-- EN: water striding -->
+  <AG_WaterStriding.label>TODO</AG_WaterStriding.label>
+  <!-- EN: This person moves without movement penalties through water. They will ignore terrain movement costs when moving through watery terrains. -->
+  <AG_WaterStriding.description>TODO</AG_WaterStriding.description>
+  <!-- EN: hydrogen hover -->
+  <AG_HoverExploder.label>TODO</AG_HoverExploder.label>
+  <!-- EN: Limited flight that allows this colonist to hover over terrain. They will ignore terrain movement costs when moving. The hydrogen inside the gas bags will cause this person to blow up when killed. -->
+  <AG_HoverExploder.description>TODO</AG_HoverExploder.description>
+  <!-- EN: affected by speed burst -->
+  <AG_SpeedBurst.label>TODO</AG_SpeedBurst.label>
+  <!-- EN: This person has been affected by a speed burst, making it move faster for a while. Effects will go away after 1 hour. -->
+  <AG_SpeedBurst.description>TODO</AG_SpeedBurst.description>
+  <!-- EN: fission -->
+  <AG_AsexualFission.label>TODO</AG_AsexualFission.label>
+  <!-- EN: Will periodically generate small clumps of organic matter on their backs that gradually develop into full human beings, and separate from their host / parent via a process of strobilation. This will provide an endless source of new colonists, at the risk of flooding the colony with newborns. -->
+  <AG_AsexualFission.description>TODO</AG_AsexualFission.description>
+  <!-- EN: oviparous -->
+  <AG_HumanEggLaying.label>TODO</AG_HumanEggLaying.label>
+  <!-- EN: Females with this gene will periodically lay eggs when fertilized. -->
+  <AG_HumanEggLaying.description>TODO</AG_HumanEggLaying.description>
+  <!-- EN: parasitic implantation -->
+  <AG_ParasiticImplantation.label>TODO</AG_ParasiticImplantation.label>
+  <!-- EN: Affected by parasitic implantation. If the implantation advances to severity 1, or if the creature dies when it is sufficiently advanced (more than 90%), the human larvae inside the parasitic eggs will devour the victim from inside and hatch from its corpse. Gestation time is 15 days. -->
+  <AG_ParasiticImplantation.description>TODO</AG_ParasiticImplantation.description>
+  <!-- EN: minor -->
+  <AG_ParasiticImplantation.stages.0.label>TODO</AG_ParasiticImplantation.stages.0.label>
+  <!-- EN: major -->
+  <AG_ParasiticImplantation.stages.1.label>TODO</AG_ParasiticImplantation.stages.1.label>
+  <!-- EN: extreme -->
+  <AG_ParasiticImplantation.stages.2.label>TODO</AG_ParasiticImplantation.stages.2.label>
+  <!-- EN: extreme -->
+  <AG_ParasiticImplantation.stages.3.label>TODO</AG_ParasiticImplantation.stages.3.label>
+  <!-- EN: jelly production -->
+  <AG_InsectJellyProduction.label>TODO</AG_InsectJellyProduction.label>
+  <!-- EN: The skin of this person constantly exudes and produces globs of insect jelly, which provides some extra food for the colony. -->
+  <AG_InsectJellyProduction.description>TODO</AG_InsectJellyProduction.description>
+  <!-- EN: vicious UV sensitivity -->
+  <AG_Sensitivity_Vicious_Hediff.label>TODO</AG_Sensitivity_Vicious_Hediff.label>
+  <!-- EN: This person will be knocked unconscious under direct sunlight. -->
+  <AG_Sensitivity_Vicious_Hediff.description>TODO</AG_Sensitivity_Vicious_Hediff.description>
+  <!-- EN: minor UV sensitivity -->
+  <AG_UVSensitivity_Minor_Hediff.label>TODO</AG_UVSensitivity_Minor_Hediff.label>
+  <!-- EN: This person&apos;s eyes will hurt slightly under direct sunlight. -->
+  <AG_UVSensitivity_Minor_Hediff.description>TODO</AG_UVSensitivity_Minor_Hediff.description>
+  <!-- EN: lethal UV sensitivity -->
+  <AG_Sensitivity_Lethal_Hediff.label>TODO</AG_Sensitivity_Lethal_Hediff.label>
+  <!-- EN: This person will quickly burn to death under direct sunlight. -->
+  <AG_Sensitivity_Lethal_Hediff.description>TODO</AG_Sensitivity_Lethal_Hediff.description>
+  <!-- EN: heat radiating -->
+  <AG_HeatRadiating.label>TODO</AG_HeatRadiating.label>
+  <!-- EN: Generates intense heat up to 80ºC. Bear in mind this condition itself doesn&apos;t make the carrier heat resistant. -->
+  <AG_HeatRadiating.description>TODO</AG_HeatRadiating.description>
+  <!-- EN: cold radiating -->
+  <AG_ColdRadiating.label>TODO</AG_ColdRadiating.label>
+  <!-- EN: Generates intense cold up to -20ºC. Bear in mind this condition itself doesn&apos;t make the carrier cold resistant. -->
+  <AG_ColdRadiating.description>TODO</AG_ColdRadiating.description>
+  <!-- EN: thermal speed -->
+  <AG_SpeedByTemperature.label>TODO</AG_SpeedByTemperature.label>
+  <!-- EN: Moves fast at high temperatures, at the cost of getting much more tired. -->
+  <AG_SpeedByTemperature.description>TODO</AG_SpeedByTemperature.description>
+  <!-- EN: teratogenic coordination -->
+  <AG_TeratogenicManipulation.label>TODO</AG_TeratogenicManipulation.label>
+  <!-- EN: This person has increased manipulation and manual dexterity. -->
+  <AG_TeratogenicManipulation.description>TODO</AG_TeratogenicManipulation.description>
+  <!-- EN: teratogenic swiftness -->
+  <AG_TeratogenicSwiftness.label>TODO</AG_TeratogenicSwiftness.label>
+  <!-- EN: This person has increased movement and working speed. -->
+  <AG_TeratogenicSwiftness.description>TODO</AG_TeratogenicSwiftness.description>
+  <!-- EN: teratogenic stamina -->
+  <AG_TeratogenicStamina.label>TODO</AG_TeratogenicStamina.label>
+  <!-- EN: This person has a huge boost to their immune system, and overall stamina. -->
+  <AG_TeratogenicStamina.description>TODO</AG_TeratogenicStamina.description>
+  <!-- EN: unfathomably ugly -->
+  <AG_Disgust.label>TODO</AG_Disgust.label>
+  <!-- EN: There are no words to describe how revolting this person is. -->
+  <AG_Disgust.description>TODO</AG_Disgust.description>
+  <!-- EN: angelic beauty -->
+  <AG_Awe.label>TODO</AG_Awe.label>
+  <!-- EN: This person emanates an aura of preternatural beauty. -->
+  <AG_Awe.description>TODO</AG_Awe.description>
+  <!-- EN: psychic drone -->
+  <AG_PsychicDrone.label>TODO</AG_PsychicDrone.label>
+  <!-- EN: Being close to this person causes a soothing feeling. -->
+  <AG_PsychicDrone.description>TODO</AG_PsychicDrone.description>
+  <!-- EN: fogger -->
+  <AG_Fogger.label>TODO</AG_Fogger.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of influencing the humidity levels of the surrounding atmosphere, causing a deep, thick fog to coalesce around. -->
+  <AG_Fogger.description>TODO</AG_Fogger.description>
+  <!-- EN: rainmaker -->
+  <AG_RainMaker.label>TODO</AG_RainMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of drastically lowering the atmospheric pressure around, causing constant precipitation. -->
+  <AG_RainMaker.description>TODO</AG_RainMaker.description>
+  <!-- EN: foggy rainmaker -->
+  <AG_FoggyRainMaker.label>TODO</AG_FoggyRainMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of drastically lowering the atmospheric pressure around, causing constant precipitation and a deep, thick fog to coalesce. -->
+  <AG_FoggyRainMaker.description>TODO</AG_FoggyRainMaker.description>
+  <!-- EN: rainy thunderstorm maker -->
+  <AG_RainyThunderstormMaker.label>TODO</AG_RainyThunderstormMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of drastically increasing electrostatic energy and lowering atmospheric pressure, causing a violent rainy thunderstorm to form. -->
+  <AG_RainyThunderstormMaker.description>TODO</AG_RainyThunderstormMaker.description>
+  <!-- EN: dry thunderstorm maker -->
+  <AG_DryThunderstormMaker.label>TODO</AG_DryThunderstormMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of drastically increasing electrostatic energy in the atmosphere, causing a violent dry thunderstorm to form. This does not make the carrier immune to lightning strikes! -->
+  <AG_DryThunderstormMaker.description>TODO</AG_DryThunderstormMaker.description>
+  <!-- EN: snow maker -->
+  <AG_SnowMaker.label>TODO</AG_SnowMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of drastically lowering temperature in the upper atmosphere, causing snow to fall. -->
+  <AG_SnowMaker.description>TODO</AG_SnowMaker.description>
+  <!-- EN: red fogger -->
+  <AG_RedFogger.label>TODO</AG_RedFogger.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of warping space via a psychic pinhole, causing an extradimensional red fog to coalesce around the carrier. -->
+  <AG_RedFogger.description>TODO</AG_RedFogger.description>
+  <!-- EN: ashmaker -->
+  <AG_VolcanicAshMaker.label>TODO</AG_VolcanicAshMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of attracting the ashy cinders of close volcanoees, causing volcanic ash to fall, sometimes along with rain. -->
+  <AG_VolcanicAshMaker.description>TODO</AG_VolcanicAshMaker.description>
+  <!-- EN: acid rainmaker -->
+  <AG_AcidRainMaker.label>TODO</AG_AcidRainMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of drastically lowering the atmospheric pressure around and increasing acidity of the rain, causing constant acidic rain precipitation. -->
+  <AG_AcidRainMaker.description>TODO</AG_AcidRainMaker.description>
+  <!-- EN: nightmaker -->
+  <AG_ForsakenNightMaker.label>TODO</AG_ForsakenNightMaker.label>
+  <!-- EN: A distributed cloud of mechanites is interwoven with the DNA of this person. These mechanites have the ability of almost completely covering the sun, causing constant forsaken night weathers. -->
+  <AG_ForsakenNightMaker.description>TODO</AG_ForsakenNightMaker.description>
+  <!-- EN: blue gel production -->
+  <AG_BlueGel.label>TODO</AG_BlueGel.label>
+  <!-- EN: The skin of this person constantly exudes and produces globs of blue gel, which are very energy dense and can be used to power blue gel machinery. -->
+  <AG_BlueGel.description>TODO</AG_BlueGel.description>
+  <!-- EN: psychic invisibility -->
+  <AG_Invisibility.label>TODO</AG_Invisibility.label>
+  <!-- EN: This person has psychically shift their skin tones to camouflage in almost any surroundings. -->
+  <AG_Invisibility.description>TODO</AG_Invisibility.description>
+  <!-- EN: psychic sight -->
+  <AG_PsychicSight.label>TODO</AG_PsychicSight.label>
+  <!-- EN: This person is completely blind... until they gain psychic powers. They can direct their inner psychic sight and gain even better insight the more power they acquire. -->
+  <AG_PsychicSight.description>TODO</AG_PsychicSight.description>
+  <!-- EN: psychic insanity -->
+  <AG_PsychicInsanity.label>TODO</AG_PsychicInsanity.label>
+  <!-- EN: This person has psychic powers that depend on their mood. With low moods, and thus higher break risk, they&apos;ll have psychic bonuses. With a Catharsis, these bonuses will be even higher (even if the mood is increased during Catharsis). -->
+  <AG_PsychicInsanity.description>TODO</AG_PsychicInsanity.description>
+  <!-- EN: no effect -->
+  <AG_PsychicInsanity.stages.0.label>TODO</AG_PsychicInsanity.stages.0.label>
+  <!-- EN: cathartic -->
+  <AG_PsychicInsanity.stages.1.label>TODO</AG_PsychicInsanity.stages.1.label>
+  <!-- EN: extreme -->
+  <AG_PsychicInsanity.stages.2.label>TODO</AG_PsychicInsanity.stages.2.label>
+  <!-- EN: major -->
+  <AG_PsychicInsanity.stages.3.label>TODO</AG_PsychicInsanity.stages.3.label>
+  <!-- EN: minor -->
+  <AG_PsychicInsanity.stages.4.label>TODO</AG_PsychicInsanity.stages.4.label>
+  <!-- EN: plagued claw -->
+  <AG_PlaguedClaws_Hands.label>TODO</AG_PlaguedClaws_Hands.label>
+  <!-- EN: A plagued claw that will transmit the shambler plague. -->
+  <AG_PlaguedClaws_Hands.description>TODO</AG_PlaguedClaws_Hands.description>
+  <!-- EN: plagued claw -->
+  <AG_PlaguedClaws_Hands.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_PlaguedClaws_Hands.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: greater toughspikes -->
+  <AG_GreaterToughspikes.label>TODO</AG_GreaterToughspikes.label>
+  <!-- EN: Four functional toughspike claws growing from the back that can be used in melee attacks. -->
+  <AG_GreaterToughspikes.description>TODO</AG_GreaterToughspikes.description>
+  <!-- EN: greater toughspikes -->
+  <AG_GreaterToughspikes.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_GreaterToughspikes.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: greater flesh whip -->
+  <AG_GreaterFleshWhip.label>TODO</AG_GreaterFleshWhip.label>
+  <!-- EN: Two fleshy, muscled tentacles with blades at the end. These flesh whips make for excellent melee weapons. -->
+  <AG_GreaterFleshWhip.description>TODO</AG_GreaterFleshWhip.description>
+  <!-- EN: greater flesh whip -->
+  <AG_GreaterFleshWhip.comps.HediffComp_VerbGiver.tools.0.label>TODO</AG_GreaterFleshWhip.comps.HediffComp_VerbGiver.tools.0.label>
+  <!-- EN: flesh spitter -->
+  <AG_FleshSpitter.label>TODO</AG_FleshSpitter.label>
+  <!-- EN: A grotesque, cancerous growth on the shoulder than can spit acid on its own volition. -->
+  <AG_FleshSpitter.description>TODO</AG_FleshSpitter.description>
+  <!-- EN: acid spit -->
+  <AG_FleshSpitter.comps.HediffComp_ExtendedVerbGiver.verbs.Verb_Shoot.label>TODO</AG_FleshSpitter.comps.HediffComp_ExtendedVerbGiver.verbs.Verb_Shoot.label>
+  <!-- EN: acid spit -->
+  <AG_FleshSpitter.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>TODO</AG_FleshSpitter.comps.HediffComp_ExtendedVerbGiver.verbProps.0.label>
+  <!-- EN: deadlife dust producer -->
+  <AG_DeadlifeProducer.label>TODO</AG_DeadlifeProducer.label>
+  <!-- EN: This person is periodically exhale clouds of deadlife dust that will raise nearby corpses as shamblers. -->
+  <AG_DeadlifeProducer.description>TODO</AG_DeadlifeProducer.description>
+  <!-- EN: pseudo deadlife -->
+  <AG_PseudoDeadlife.label>TODO</AG_PseudoDeadlife.label>
+  <!-- EN: This person has a cloud of microscopic archites that induce a state of pseudo deadlife, granting great resilience without outright killing them. -->
+  <AG_PseudoDeadlife.description>TODO</AG_PseudoDeadlife.description>
+  <!-- EN: shambler plague -->
+  <AG_PlaguedClaws.label>TODO</AG_PlaguedClaws.label>
+  <!-- EN: a shambler plague -->
+  <AG_PlaguedClaws.labelNoun>TODO</AG_PlaguedClaws.labelNoun>
+  <!-- EN: A virulent disease that causes severe debilitation. If a victim dies and it is more than 80% advanced when they die, they will rise as a shambler, spreading the infection further. -->
+  <AG_PlaguedClaws.description>TODO</AG_PlaguedClaws.description>
+  <!-- EN: minor -->
+  <AG_PlaguedClaws.stages.0.label>TODO</AG_PlaguedClaws.stages.0.label>
+  <!-- EN: major -->
+  <AG_PlaguedClaws.stages.1.label>TODO</AG_PlaguedClaws.stages.1.label>
+  <!-- EN: extreme -->
+  <AG_PlaguedClaws.stages.2.label>TODO</AG_PlaguedClaws.stages.2.label>
+  <!-- EN: extreme -->
+  <AG_PlaguedClaws.stages.3.label>TODO</AG_PlaguedClaws.stages.3.label>
+  <!-- EN: sunlight regeneration -->
+  <AG_Regeneration_InTheSun.label>TODO</AG_Regeneration_InTheSun.label>
+  <!-- EN: This shambler gets healed by sunlight. -->
+  <AG_Regeneration_InTheSun.description>TODO</AG_Regeneration_InTheSun.description>
+  <!-- EN: meat burst -->
+  <AG_MeatBurst.label>TODO</AG_MeatBurst.label>
+  <!-- EN: This person will explode on death, liberating a small amount of fleshbeasts. -->
+  <AG_MeatBurst.description>TODO</AG_MeatBurst.description>
+  <!-- EN: flesh catharsis -->
+  <AG_FleshPower.label>TODO</AG_FleshPower.label>
+  <!-- EN: The exhilaration caused after absorbing a fleshbeast is causing this person to have increased pain tolerance and strength. This will last for about a day. -->
+  <AG_FleshPower.description>TODO</AG_FleshPower.description>
+  <!-- EN: royal jelly production -->
+  <AG_RoyalJellyProduction.label>TODO</AG_RoyalJellyProduction.label>
+  <!-- EN: The skin of this person constantly exudes and produces globs of royal jelly, which provides some extra food for the colony. -->
+  <AG_RoyalJellyProduction.description>TODO</AG_RoyalJellyProduction.description>
+  <!-- EN: fungal speed -->
+  <VRE_FungalSpeed.label>TODO</VRE_FungalSpeed.label>
+  <!-- EN: This person has fungal mycelium woven into their muscles, allowing them faster movement. The effects increase in severity with time. -->
+  <VRE_FungalSpeed.description>TODO</VRE_FungalSpeed.description>
+</LanguageData>
