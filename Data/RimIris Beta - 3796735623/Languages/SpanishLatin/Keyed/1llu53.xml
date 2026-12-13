@@ -22,8 +22,6 @@
   <RimIris_Pack_Builtin_Short>Integrado</RimIris_Pack_Builtin_Short>
   <!-- EN: Shader Packs -->
   <RimIris_Screen_Title>Paquetes de shaders</RimIris_Screen_Title>
-  <!-- EN: STATUS: -->
-  <RimIris_Screen_StatusPrefix>ESTADO:</RimIris_Screen_StatusPrefix>
   <!-- EN: Lighting: enabled · {0} -->
   <RimIris_Screen_StatusOn>Iluminación: activada · {0}</RimIris_Screen_StatusOn>
   <!-- EN:  · +{0} add-on(s) -->
@@ -263,8 +261,6 @@ The threshold auto-normalizes to the terrain types actually present on this map 
   <RimIris_Post_ACESPreGain_Tip>Ganancia lineal antes de ACES que calibra el brillo general. 1,9 = el valor calibrado (el gris medio vuelve al brillo que tenía antes de ACES).\nMás alto = todo más claro (las luces altas se suavizan en el hombro de ACES sin quemarse); más bajo = un aspecto de cine más oscuro y denso.\nFrente a la exposición: la exposición es el control de sensación en el dominio gamma; este es una ganancia lineal en la entrada de ACES, y moverlo nunca altera la exposición que ya ajustaste.</RimIris_Post_ACESPreGain_Tip>
   <!-- EN: Dusk Calm -->
   <RimIris_Post_DuskCalm>Calma del atardecer</RimIris_Post_DuskCalm>
-  <!-- EN: God rays intensity -->
-  <RimIris_Post_GodRay>Intensidad de los rayos de sol</RimIris_Post_GodRay>
   <!-- EN: During the golden dusk/dawn window the mod automatically pulls back its own ACES brightness gain (up to -45%), staying close to the vanilla look — the vanilla golden multiply + our gain stacked on top reads as eye-straining glare.\n0 = off, 0.7 = strongly conservative (default), 1 = max. Only affects the golden window; noon and night are untouched. -->
   <RimIris_Post_DuskCalm_Tip>Durante el atardecer y el amanecer dorados, el mod reduce solo su propia ganancia de brillo ACES (hasta un -45%) para quedar cerca del aspecto original: el dorado del juego más nuestra ganancia encima resulta en un resplandor que cansa la vista.\n0 = apagado, 0,7 = muy moderado (por defecto), 1 = máximo. Solo afecta la franja dorada; el mediodía y la noche no se tocan.</RimIris_Post_DuskCalm_Tip>
   <!-- EN: Color Temp -->
@@ -299,6 +295,26 @@ Applied to the final frame after tone mapping; the UI is unaffected. -->
   <RimIris_Post_Contrast_Tip>Contraste de toda la imagen. 1 = normal; más de 1 = oscuros más profundos y claros más brillantes, 0,5 = plano.\nSe aplica a la imagen final, después del mapeo de tonos; la interfaz no cambia.</RimIris_Post_Contrast_Tip>
   <!-- EN: Vignette -->
   <RimIris_Post_Vignette>Viñeta</RimIris_Post_Vignette>
+  <!-- EN: Tint -->
+  <RimIris_Post_Tint>Tinte</RimIris_Post_Tint>
+  <!-- EN: White-balance second axis: negative = green cast, 0 = neutral, positive = magenta cast.
+Combine with Color Temp to neutralize mixed lighting; applied to the final frame after tone mapping. -->
+  <RimIris_Post_Tint_Tip>Segundo eje del balance de blancos: negativo = tono verde, 0 = neutro, positivo = tono magenta.\nCombínalo con Temperatura de color para neutralizar una iluminación mixta; se aplica a la imagen final, después del mapeo de tonos.</RimIris_Post_Tint_Tip>
+  <!-- EN: Vibrance -->
+  <RimIris_Post_Vibrance>Intensidad</RimIris_Post_Vibrance>
+  <!-- EN: Smart saturation: boosts muted colors more and already-saturated colors (and skin) less.
+Negative mutes muted tones without washing out vivid ones; pair with Saturation — Saturation pushes everything, Vibrance protects the brights. -->
+  <RimIris_Post_Vibrance_Tip>Saturación inteligente: realza más los colores apagados y menos los que ya están saturados (y la piel).\nEn negativo atenúa los tonos apagados sin desteñir los vivos; combínalo con Saturación: Saturación empuja todo, Intensidad protege los brillantes.</RimIris_Post_Vibrance_Tip>
+  <!-- EN: Highlights -->
+  <RimIris_Post_Highlight>Luces</RimIris_Post_Highlight>
+  <!-- EN: Lift or recover only the bright end: positive brightens lights/sky, negative pulls blown highlights back.
+Shadows and midtones are left alone (smooth luminance mask). -->
+  <RimIris_Post_Highlight_Tip>Sube o recupera solo el extremo claro: en positivo aclara las luces y el cielo; en negativo recupera las luces quemadas.\nLas sombras y los tonos medios no cambian (máscara de luminancia suave).</RimIris_Post_Highlight_Tip>
+  <!-- EN: Shadows -->
+  <RimIris_Post_Shadow>Sombras</RimIris_Post_Shadow>
+  <!-- EN: Lift or sink only the dark end: positive opens up shadow detail, negative deepens darks.
+Highlights and midtones are left alone (smooth luminance mask). -->
+  <RimIris_Post_Shadow_Tip>Sube o hunde solo el extremo oscuro: en positivo abre el detalle de las sombras; en negativo oscurece los oscuros.\nLas luces y los tonos medios no cambian (máscara de luminancia suave).</RimIris_Post_Shadow_Tip>
   <!-- EN: Naturally darkens the corners of the frame. -->
   <RimIris_Post_Vignette_Tip>Oscurece de forma natural las esquinas de la imagen.</RimIris_Post_Vignette_Tip>
   <!-- EN: Vignette intensity -->
@@ -343,10 +359,6 @@ Pure post-processing, UI unaffected; computed at half resolution — cheap. The 
   <RimIris_Post_Dof_BokehThreshold>Umbral del bokeh</RimIris_Post_Dof_BokehThreshold>
   <!-- EN: How much a light must stand out from its surround to spawn a bokeh (isolation measure — independent of day/night brightness). Higher = only the most isolated dots; lower = more sources. -->
   <RimIris_Post_Dof_BokehThreshold_Tip>Cuánto tiene que destacar una luz sobre lo que la rodea para generar bokeh (una medida de aislamiento, que no depende del brillo del día o la noche). Más alto = solo los puntos más aislados; más bajo = más fuentes.</RimIris_Post_Dof_BokehThreshold_Tip>
-  <!-- EN: Bokeh debug view (fullscreen bokeh buffer) -->
-  <RimIris_Dof_KernelDebug>Vista de depuración del bokeh (búfer de bokeh a pantalla completa)</RimIris_Dof_KernelDebug>
-  <!-- EN: Draws the raw bokeh buffer fullscreen, bypassing the composite mix: gated lights should appear as flat-top hexagons. For shape verification; turn off after checking. -->
-  <RimIris_Dof_KernelDebug_Tip>Dibuja a pantalla completa el búfer de bokeh en bruto, sin pasar por la mezcla final: las luces que pasan el umbral deberían verse como hexágonos de borde plano. Sirve para comprobar la forma; apágalo después de revisar.</RimIris_Dof_KernelDebug_Tip>
   <!-- EN: Sharpen -->
   <RimIris_Post_Sharpen>Enfocar</RimIris_Post_Sharpen>
   <!-- EN: Unsharp-mask micro sharpening (PS Sharpen): crisper fine contours, a &quot;snappier&quot; image.
@@ -400,10 +412,6 @@ The strength slider accepts negative values: below 0 brightens the night (nightf
   <RimIris_Water_Column>Columna de luz del sol y la luna</RimIris_Water_Column>
   <!-- EN: Strength of the sun/moon reflection column on the water. 0.7 = natural; bluish moon tint at night. -->
   <RimIris_Water_Column_Tip>Fuerza del reflejo en columna del sol o la luna sobre el agua. 0,7 = natural; de noche, la luna le da un tono azulado.</RimIris_Water_Column_Tip>
-  <!-- EN: Absorption density -->
-  <RimIris_Jelly_Absorb>Densidad de absorción</RimIris_Jelly_Absorb>
-  <!-- EN: How fast light dies with depth — higher reads as a thicker medium that turns to full water color sooner. -->
-  <RimIris_Jelly_Absorb_Tip>Qué tan rápido se apaga la luz con la profundidad: más alto se ve como un medio más espeso, que llega antes al color pleno del agua.</RimIris_Jelly_Absorb_Tip>
   <!-- EN: Scatter strength -->
   <RimIris_Jelly_Scatter>Fuerza de la dispersión</RimIris_Jelly_Scatter>
   <!-- EN: How strongly the water column itself glows with scattered light (the jelly body). Low = clear, high = rich. -->
@@ -412,10 +420,6 @@ The strength slider accepts negative values: below 0 brightens the night (nightf
   <RimIris_Jelly_NightFloor>Mínimo nocturno del agua</RimIris_Jelly_NightFloor>
   <!-- EN: Minimum night visibility of the water body (moonlit scatter floor). 0 = fully physical (near-black); raise to keep deep water readable at night. -->
   <RimIris_Jelly_NightFloor_Tip>Lo mínimo que se ve el cuerpo del agua de noche (dispersión mínima con luz de luna). 0 = del todo físico (casi negro); súbelo para que el agua profunda se siga viendo de noche.</RimIris_Jelly_NightFloor_Tip>
-  <!-- EN: Shore clear-zone width -->
-  <RimIris_Jelly_Shelf>Ancho de la franja clara de la orilla</RimIris_Jelly_Shelf>
-  <!-- EN: How far offshore the shallow water stays see-through before it darkens. 1.0 = default wide shelf; 0 ≈ vanilla-like gradient; negative = steeper than vanilla (-1 = opaque right at the waterline); higher = wider clear band. Fixes bright-sand maps where shallow channels read as dry sand. -->
-  <RimIris_Jelly_Shelf_Tip>Hasta dónde mar adentro se sigue viendo a través del agua baja antes de que se oscurezca. 1,0 = plataforma ancha por defecto; 0 ≈ un degradado como el del juego; negativo = más abrupto que el del juego (-1 = opaco justo en la orilla); más alto = franja clara más ancha. Arregla los mapas de arena clara donde los canales poco profundos se ven como arena seca.</RimIris_Jelly_Shelf_Tip>
   <!-- EN: River hue -->
   <RimIris_River_Hue>Matiz del río</RimIris_River_Hue>
   <!-- EN: Hue of the RIVER&apos;s water colour (0-360°). It is only the river-side endpoint of the fresh/sea gradient: the open sea keeps its own colour and the estuary transition keeps its structure - - the whole blend simply follows the river&apos;s new hue (the sea yields to the river near the mouth). Applies live. -->
@@ -456,86 +460,18 @@ The strength slider accepts negative values: below 0 brightens the night (nightf
   <RimIris_Water_DeepToggle>Agua profunda</RimIris_Water_DeepToggle>
   <!-- EN: When on, deep-water terrain regions (the ocean deep tier and chest-deep river channels) dim slightly into a continuous depth gradient (fixed strength = vanilla&apos;s own deep-ramp luminance ratio); off restores the shipped look. Applies live. -->
   <RimIris_Water_DeepToggle_Tip>Encendido: las zonas de terreno de agua profunda (el nivel profundo del océano y los cauces de río que llegan al pecho) se oscurecen un poco en un degradado de profundidad continuo (con una fuerza fija igual a la proporción de luminosidad que usa el propio juego para lo profundo); apagado devuelve el aspecto que trae el mod. Se aplica en vivo.</RimIris_Water_DeepToggle_Tip>
-  <!-- EN: Water debug -->
-  <RimIris_Diag_Water>Depuración del agua</RimIris_Diag_Water>
-  <!-- EN: Real water depth -->
-  <RimIris_Jelly_DeepDepth>Profundidad real del agua</RimIris_Jelly_DeepDepth>
-  <!-- EN: Fixes narrow DEEP channels (river mouths: the throat reads as a sandbar). Uses the terrain&apos;s actual deep-water defs, not just distance to shore. 0 = disabled (old behavior); raise to make deep terrain read as opaque water. -->
-  <RimIris_Jelly_DeepDepth_Tip>Arregla los cauces PROFUNDOS angostos (en las desembocaduras, el paso se ve como un banco de arena). Usa los defs de agua profunda que de verdad tiene el terreno, no solo la distancia a la orilla. 0 = desactivado (comportamiento anterior); súbelo para que el terreno profundo se vea como agua opaca.</RimIris_Jelly_DeepDepth_Tip>
-  <!-- EN: Jelly debug view -->
-  <RimIris_Jelly_Debug>Vista de depuración del agua gelatinosa</RimIris_Jelly_Debug>
-  <!-- EN: Diagnostic tool: 1 = depth-field, 2 = water alpha, 3 = tint, 4 = bed dominant-terrain regions (palette), 5 = runner-up terrain, 6 = region blend weight (red = deep-sea fallback zone), 7 = shore cover coverage, 8 = shore albedo field. Keep 0 for normal play. -->
-  <RimIris_Jelly_Debug_Tip>Herramienta de diagnóstico: 1 = campo de profundidad, 2 = alfa del agua, 3 = tinte, 4 = zonas del terreno dominante del fondo (paleta), 5 = segundo terreno, 6 = peso de la mezcla de zonas (rojo = zona de respaldo de mar profundo), 7 = cobertura de la orilla, 8 = campo de albedo de la orilla. Déjalo en 0 para jugar normal.</RimIris_Jelly_Debug_Tip>
-  <!-- EN: Off -->
-  <RimIris_Jelly_Debug0>Apagado</RimIris_Jelly_Debug0>
-  <!-- EN: Distance field -->
-  <RimIris_Jelly_Debug1>Campo de distancia</RimIris_Jelly_Debug1>
-  <!-- EN: Alpha -->
-  <RimIris_Jelly_Debug2>Alfa</RimIris_Jelly_Debug2>
-  <!-- EN: Medium tint -->
-  <RimIris_Jelly_Debug3>Tinte del medio</RimIris_Jelly_Debug3>
-  <!-- EN: Bed regions -->
-  <RimIris_Jelly_Debug4>Zonas del fondo</RimIris_Jelly_Debug4>
-  <!-- EN: Runner-up -->
-  <RimIris_Jelly_Debug5>Segundo terreno</RimIris_Jelly_Debug5>
-  <!-- EN: Blend weight -->
-  <RimIris_Jelly_Debug6>Peso de la mezcla</RimIris_Jelly_Debug6>
-  <!-- EN: Cover coverage -->
-  <RimIris_Jelly_Debug7>Cobertura de la orilla</RimIris_Jelly_Debug7>
-  <!-- EN: Albedo field -->
-  <RimIris_Jelly_Debug8>Campo de albedo</RimIris_Jelly_Debug8>
   <!-- EN: Tide run-up (water film &amp; wet sand) -->
   <RimIris_Tide_Enable>Avance de la marea (película de agua y arena mojada)</RimIris_Tide_Enable>
   <!-- EN: Purely visual: tides periodically wash ashore, each wave runs up the beach and retreats; sand below the high-water line darkens and stretches with the tide. Never modifies the map; unaffected under roofs. -->
   <RimIris_Tide_Enable_Tip>Solo visual: las mareas llegan a la orilla cada cierto tiempo, y cada ola sube por la playa y se retira; la arena bajo la línea de marea alta se oscurece y se extiende con la marea. Nunca cambia el mapa; bajo techo no se ve.</RimIris_Tide_Enable_Tip>
+  <!-- EN: Wave strength -->
+  <RimIris_Wave_Strength>Fuerza de las olas</RimIris_Wave_Strength>
+  <!-- EN: Intensity of the classic white surf line: 1 = classic waves (default), 0 = completely calm sea. Applies instantly. -->
+  <RimIris_Wave_Strength_Tip>Intensidad de la clásica línea blanca de espuma: 1 = olas clásicas (por defecto), 0 = mar completamente en calma. Se aplica al instante.</RimIris_Wave_Strength_Tip>
   <!-- EN: Run-up strength -->
   <RimIris_Tide_Strength>Fuerza del avance</RimIris_Tide_Strength>
   <!-- EN: Overall strength of the water film and wet sand. 0 = invisible, 0.8 = natural, 1.0 = strongest. Applies instantly. -->
   <RimIris_Tide_Strength_Tip>Fuerza general de la película de agua y la arena mojada. 0 = invisible, 0,8 = natural, 1,0 = lo más fuerte. Se aplica al instante.</RimIris_Tide_Strength_Tip>
-  <!-- EN: Ocean current (directional waves &amp; swash) -->
-  <RimIris_Current_Enable>Corriente marina (olas con dirección y resaca)</RimIris_Current_Enable>
-  <!-- EN: Visual physics only: the sea gets one dominant flow direction per map. The whole wave pattern sweeps along that direction (waves roll toward windward shores), with-current shores stay strong while lee shores weaken to about 15-35%. Rivers follow the game&apos;s real flow field (bends included, sweeping downstream); the open sea follows the map&apos;s ocean-side geography. Never modifies the map. -->
-  <RimIris_Current_Enable_Tip>Solo física visual: el mar recibe una dirección de corriente dominante por mapa. Todo el patrón de olas avanza en esa dirección (las olas rompen hacia las costas de barlovento); las costas a favor de la corriente siguen fuertes y las de sotavento bajan a un 15-35%. Los ríos siguen el campo de corriente real del juego (con las curvas, río abajo); el mar abierto sigue la geografía del lado del océano del mapa. Nunca cambia el mapa.</RimIris_Current_Enable_Tip>
-  <!-- EN: Current directional gain -->
-  <RimIris_Current_Strength>Ganancia de la dirección de la corriente</RimIris_Current_Strength>
-  <!-- EN: How strongly the current skews the wave sweep, foam brightness, swash reach, wet sand and the sea&apos;s drift. 0 = uniform (old behaviour), 0.75 = natural, 1.0 = strongest contrast. -->
-  <RimIris_Current_Strength_Tip>Cuánto inclina la corriente el avance de las olas, el brillo de la espuma, el alcance de la resaca, la arena mojada y la deriva del mar. 0 = uniforme (comportamiento anterior), 0,75 = natural, 1,0 = el mayor contraste.</RimIris_Current_Strength_Tip>
-  <!-- EN: Current debug view (red/green=flow, blue=strength) -->
-  <RimIris_Current_Debug>Vista de depuración de la corriente (rojo/verde = flujo, azul = fuerza)</RimIris_Current_Debug>
-  <!-- EN: Diagnostic view: the SEA is painted with the gain field - red = shore alignment (white/red = windward shore gets full waves, black = lee shore gets none), green = strength x dial, blue = combined. Around an island red should fade from the windward side to the lee side; if red is uniform everywhere the input field is broken. The beach band shows the baked flow direction (hue) instead. Remove after verification. -->
-  <RimIris_Current_Debug_Tip>Vista de diagnóstico: el MAR se pinta con el campo de ganancia. Rojo = orientación de la costa (blanco/rojo = la costa de barlovento recibe todas las olas, negro = la de sotavento no recibe ninguna), verde = fuerza x control, azul = combinado. Alrededor de una isla, el rojo debería desvanecerse del lado de barlovento al de sotavento; si el rojo es igual en todas partes, el campo de entrada está roto. La franja de la playa muestra en cambio la dirección de corriente calculada (como matiz). Quítalo después de comprobarlo.</RimIris_Current_Debug_Tip>
-  <!-- EN: Seabed depth undulation -->
-  <RimIris_Sea_Relief>Ondulación de la profundidad del fondo marino</RimIris_Sea_Relief>
-  <!-- EN: World-anchored undulation of the seabed&apos;s depth shading: sandbars read lighter, troughs darker. Purely visual (the water medium is untouched). 0 = off. -->
-  <RimIris_Sea_Relief_Tip>Ondulación fija al mundo en el sombreado de profundidad del fondo marino: los bancos de arena se ven más claros y las hondonadas más oscuras. Solo visual (el medio del agua no cambia). 0 = apagado.</RimIris_Sea_Relief_Tip>
-  <!-- EN: Reefs -->
-  <RimIris_Sea_Reef>Arrecifes</RimIris_Sea_Reef>
-  <!-- EN: Rocky reef outcrops in the shallow offshore band of saltwater bodies (rivers and ponds stay clear). Purely visual — no terrain, no gameplay. 0 = off. -->
-  <RimIris_Sea_Reef_Tip>Afloramientos de arrecife rocoso en la franja poco profunda cerca de la costa de las masas de agua salada (los ríos y estanques quedan despejados). Solo visual: sin terreno ni efecto en el juego. 0 = apagado.</RimIris_Sea_Reef_Tip>
-  <!-- EN: Bed neighbour mixing -->
-  <RimIris_Bed_FreshMix>Mezcla del fondo con el vecino</RimIris_Bed_FreshMix>
-  <!-- EN: TEMPORARY diagnostic: cap on the seabed&apos;s &quot;neighbour-material mixing&quot; — how much of the dominant bed texture may be mixed with the real share of a neighbouring shore material (soil/gravel/limestone). 0 = old behaviour (one texture per region = the &quot;white film&quot;); 0.30 = shipped; 0.5 = strong mixing. Changing it re-bakes the bed (~1 s). -->
-  <RimIris_Bed_FreshMix_Tip>Diagnóstico TEMPORAL: límite de la «mezcla con el material vecino» del fondo marino, es decir, cuánto de la textura dominante del fondo se puede mezclar con la parte real de un material de orilla vecino (tierra, grava, caliza). 0 = comportamiento anterior (una textura por región = la «película blanca»); 0,30 = el valor publicado; 0,5 = mezcla fuerte. Al cambiarlo se vuelve a generar el fondo (~1 s).</RimIris_Bed_FreshMix_Tip>
-  <!-- EN: Flow modulation (temp) -->
-  <RimIris_Bed_FlowGain>Modulación por la corriente (temp.)</RimIris_Bed_FlowGain>
-  <!-- EN: TEMPORARY diagnostic: the fresh surface&apos;s flow-drifting zebra brightness modulation (plasma, features 8/3.2/1.6 cells, drifts 0.48 cells/s along the river). 1 = shipped, 0 = layer fully off (flat water). Use it to identify the moving texture. -->
-  <RimIris_Bed_FlowGain_Tip>Diagnóstico TEMPORAL: la modulación de brillo en franjas de cebra de la superficie de agua dulce, que se desplaza con la corriente (plasma, detalles de 8/3,2/1,6 celdas, avanza 0,48 celdas/s a lo largo del río). 1 = el valor publicado, 0 = capa apagada del todo (agua plana). Sirve para identificar la textura en movimiento.</RimIris_Bed_FlowGain_Tip>
-  <!-- EN: Bed sediment mottle (temp) -->
-  <RimIris_Bed_Sediment>Manchas de sedimento del fondo (temp.)</RimIris_Bed_Sediment>
-  <!-- EN: TEMPORARY diagnostic: the bed&apos;s slowly CRAWLING sediment mottle (plasma, feature ~33 cells, drifts ~0.13 cells/s along +X, 12% amplitude) which previously had no gate at all. 1 = shipped, 0 = off. Use it to identify the moving texture seen at 4x speed. -->
-  <RimIris_Bed_Sediment_Tip>Diagnóstico TEMPORAL: las manchas de sedimento del fondo que AVANZAN lentamente (plasma, detalle de ~33 celdas, avanza ~0,13 celdas/s hacia +X, amplitud del 12%), que antes no se podían apagar con nada. 1 = el valor publicado, 0 = apagado. Sirve para identificar la textura en movimiento que se ve a velocidad x4.</RimIris_Bed_Sediment_Tip>
-  <!-- EN: Bed caustic web (temp) -->
-  <RimIris_Bed_Caustic>Red cáustica del fondo (temp.)</RimIris_Bed_Caustic>
-  <!-- EN: TEMPORARY diagnostic: the bed&apos;s caustic interference web (double plasma sample + abs fold, feature ~8 cells, jitters back and forth) which previously had no gate at all. 1 = shipped, 0 = off. Use it to identify the back-and-forth crawling texture. -->
-  <RimIris_Bed_Caustic_Tip>Diagnóstico TEMPORAL: la red de interferencia cáustica del fondo (doble muestra de plasma + pliegue con valor absoluto, detalle de ~8 celdas, tiembla de un lado a otro), que antes no se podía apagar con nada. 1 = el valor publicado, 0 = apagado. Sirve para identificar la textura que avanza de un lado a otro.</RimIris_Bed_Caustic_Tip>
-  <!-- EN: Seabed underwater brightness (temp) -->
-  <RimIris_Bed_WaterBright>Brillo del fondo marino bajo el agua (temp.)</RimIris_Bed_WaterBright>
-  <!-- EN: TEMP A/B for the pale-film report: the seabed&apos;s overall underwater brightness. 1 = shipped (the bright sand bed shows at full strength = the pale film). Drag down to dim the bed until it reads as water over a partly-visible bed. Live. -->
-  <RimIris_Bed_WaterBright_Tip>A/B TEMPORAL para el reporte de la película pálida: el brillo general del fondo marino bajo el agua. 1 = el valor publicado (el fondo de arena clara se ve con toda su fuerza = la película pálida). Bájalo para oscurecer el fondo hasta que se vea como agua sobre un fondo que se ve a medias. En vivo.</RimIris_Bed_WaterBright_Tip>
-  <!-- EN: Bed texture density (temp) -->
-  <RimIris_Bed_UVScale>Densidad de la textura del fondo (temp.)</RimIris_Bed_UVScale>
-  <!-- EN: TEMP A/B: the bed texture&apos;s tiling scale (UV per world cell; 0.0625 = one tile per 16 cells). If the zebra-stripe period follows this dial, the bands are texture tiling; if not, they come from something else. Live. -->
-  <RimIris_Bed_UVScale_Tip>A/B TEMPORAL: la escala de repetición de la textura del fondo (UV por celda del mundo; 0,0625 = una repetición cada 16 celdas). Si el ancho de las franjas de cebra sigue a este control, las bandas son la repetición de la textura; si no, vienen de otra cosa. En vivo.</RimIris_Bed_UVScale_Tip>
   <!-- EN: Terrain relief (normal-shaded ground) -->
   <RimIris_Terrain_Enable>Relieve del terreno (suelo sombreado por normales)</RimIris_Terrain_Enable>
   <!-- EN: Treats the terrain texture&apos;s brightness as a heightfield and lights it with the sun/moon direction: raking daylight sweeps visible micro-relief across the ground over the day, and breaks the mechanical 16-cell texture repetition. Multiply-only — can never exceed the original color. Strength 0 is pixel-exact vanilla. Polluted/burned terrain keeps the vanilla look. -->
@@ -665,6 +601,24 @@ Overwrites all picture settings; does not touch the pack slot, frosted glass or 
   <RimIris_Preset_ExportedCopied>Preajuste guardado y código copiado: {0}</RimIris_Preset_ExportedCopied>
   <!-- EN: Apply -->
   <RimIris_Preset_Apply>Aplicar</RimIris_Preset_Apply>
+  <!-- EN: Undo -->
+  <RimIris_History_UndoBtn>Deshacer</RimIris_History_UndoBtn>
+  <!-- EN: Redo -->
+  <RimIris_History_RedoBtn>Rehacer</RimIris_History_RedoBtn>
+  <!-- EN: Undo the last picture change ({0} left, Ctrl+Z) -->
+  <RimIris_History_UndoTip>Deshace el último cambio de la imagen (quedan {0}, Ctrl+Z)</RimIris_History_UndoTip>
+  <!-- EN: Redo the undone change ({0} left, Ctrl+Y) -->
+  <RimIris_History_RedoTip>Rehace el cambio deshecho (quedan {0}, Ctrl+Y)</RimIris_History_RedoTip>
+  <!-- EN: Nothing to undo yet -->
+  <RimIris_History_NoneTip>Todavía no hay nada que deshacer</RimIris_History_NoneTip>
+  <!-- EN: Nothing to redo yet -->
+  <RimIris_History_NoneRedoTip>Todavía no hay nada que rehacer</RimIris_History_NoneRedoTip>
+  <!-- EN: Undone ({0} left) -->
+  <RimIris_History_Undone>Deshecho (quedan {0})</RimIris_History_Undone>
+  <!-- EN: Redone ({0} left) -->
+  <RimIris_History_Redone>Rehecho (quedan {0})</RimIris_History_Redone>
+  <!-- EN: A scenario branch owns the picture right now — undo unavailable -->
+  <RimIris_History_Locked>Una rama de escena controla la imagen ahora: no se puede deshacer</RimIris_History_Locked>
   <!-- EN: Delete -->
   <RimIris_Preset_Delete>Borrar</RimIris_Preset_Delete>
   <!-- EN: Currently active preset -->
@@ -677,6 +631,18 @@ Overwrites all picture settings; does not touch the pack slot, frosted glass or 
   <RimIris_Preset_OpenFolder>Abrir carpeta</RimIris_Preset_OpenFolder>
   <!-- EN: Opens the RimIrisPresets save folder in File Explorer (created on demand). -->
   <RimIris_Preset_OpenFolder_Tip>Abre en el Explorador de archivos la carpeta RimIrisPresets, donde se guardan (se crea si hace falta).</RimIris_Preset_OpenFolder_Tip>
+  <!-- EN: Share your presets! -->
+  <RimIris_Preset_SharePromo_Btn>¡Comparte tus preajustes!</RimIris_Preset_SharePromo_Btn>
+  <!-- EN: Opens the QR dialog for the Iris Core preset sheet — scan it or jump straight there. Accepted presets ship with future mod updates in the built-in preset library. -->
+  <RimIris_Preset_SharePromo_Btn_Tip>Abre el código QR de la planilla de preajustes de Iris Core: escanéalo o ve directo. Los preajustes aceptados llegan con las próximas actualizaciones del mod, en la biblioteca de preajustes integrada.</RimIris_Preset_SharePromo_Btn_Tip>
+  <!-- EN: Share your presets! -->
+  <RimIris_Preset_SharePromo_Title>¡Comparte tus preajustes!</RimIris_Preset_SharePromo_Title>
+  <!-- EN: Submit to the Iris Core preset sheet — accepted presets ship with future mod updates in the built-in preset library. -->
+  <RimIris_Preset_SharePromo_Desc>Envíalos a la planilla de preajustes de Iris Core: los aceptados llegan con las próximas actualizaciones del mod, en la biblioteca de preajustes integrada.</RimIris_Preset_SharePromo_Desc>
+  <!-- EN: Scan to open the Iris Core preset sheet -->
+  <RimIris_Preset_SharePromo_Scan>Escanea para abrir la planilla de preajustes de Iris Core</RimIris_Preset_SharePromo_Scan>
+  <!-- EN: Open the Iris Core preset sheet -->
+  <RimIris_Preset_SharePromo_Open>Abrir la planilla de preajustes de Iris Core</RimIris_Preset_SharePromo_Open>
   <!-- EN: ▸ Show diagnostics -->
   <RimIris_Diag_ToggleShow>▸ Mostrar diagnóstico</RimIris_Diag_ToggleShow>
   <!-- EN: ▾ Hide diagnostics -->
@@ -685,14 +651,6 @@ Overwrites all picture settings; does not touch the pack slot, frosted glass or 
   <RimIris_Diag_Pipeline>Estado del proceso de renderizado:</RimIris_Diag_Pipeline>
   <!-- EN: Status of the rendering subsystems. -->
   <RimIris_Diag_Pipeline_Tip>Estado de las partes del renderizado.</RimIris_Diag_Pipeline_Tip>
-  <!-- EN: Diag view: darkness glow field (grey) -->
-  <RimIris_Diag_GlowView>Vista de diagnóstico: campo de brillo de la oscuridad (gris)</RimIris_Diag_GlowView>
-  <!-- EN: Shows the darkness glow field as grayscale. Grey above ~0.6 = fully darkness-exempt cells. After building a wall at night, a whole 17x17-section patch lighting up here = the exemption bake is the culprit; if it stays black, switch to the weight view. -->
-  <RimIris_Diag_GlowView_Tip>Muestra en escala de grises el campo de brillo de la oscuridad. Gris sobre ~0,6 = celdas del todo exentas de oscuridad. Si después de construir un muro de noche se ilumina aquí un parche entero de 17x17 celdas, el culpable es el cálculo de la exención; si sigue negro, cambia a la vista de pesos.</RimIris_Diag_GlowView_Tip>
-  <!-- EN: Diag view: ground-glow weight field (red) -->
-  <RimIris_Diag_FieldView>Vista de diagnóstico: campo de pesos del resplandor del suelo (rojo)</RimIris_Diag_FieldView>
-  <!-- EN: Shows the ground-glow GPU weight field in red (post-process read, day/night identical). A section-sized red patch while the rest of the map is uniform = the weight bake is the culprit; if both views look normal, the suspect moves elsewhere. -->
-  <RimIris_Diag_FieldView_Tip>Muestra en rojo el campo de pesos del resplandor del suelo en la GPU (lo que lee el posprocesado; igual de día y de noche). Un parche rojo del tamaño de una sección con el resto del mapa uniforme = el culpable es el cálculo de pesos; si las dos vistas se ven normales, el problema está en otra parte.</RimIris_Diag_FieldView_Tip>
   <!-- EN: • Custom shader bundle: -->
   <RimIris_Diag_ShaderPack>• Paquete de shaders propio:</RimIris_Diag_ShaderPack>
   <!-- EN: Loaded ({0} shaders) -->
@@ -701,18 +659,6 @@ Overwrites all picture settings; does not touch the pack slot, frosted glass or 
   <RimIris_Diag_ShaderPack_Missing>No cargado</RimIris_Diag_ShaderPack_Missing>
   <!-- EN: The asset bundle required by material-level shaders (thing enhancements). -->
   <RimIris_Diag_ShaderPack_Tip>El paquete de recursos que necesitan los shaders de material (las mejoras de las cosas).</RimIris_Diag_ShaderPack_Tip>
-  <!-- EN: IsoRim: -->
-  <RimIris_Diag_IsoRim>IsoRim:</RimIris_Diag_IsoRim>
-  <!-- EN: Auto-detects the IsoRim Waylith mod (isometric/3D camera) and its 3D-view state. Our composite post-processing adapts to its view and any heading automatically; without the mod or with its view off, behaviour is vanilla. -->
-  <RimIris_Diag_IsoRim_Tip>Detecta solo el mod IsoRim Waylith (cámara isométrica/3D) y el estado de su vista 3D. Nuestro posprocesado final se adapta solo a su vista y a cualquier orientación; sin el mod o con su vista apagada, todo funciona como en el juego original.</RimIris_Diag_IsoRim_Tip>
-  <!-- EN: not detected -->
-  <RimIris_Diag_IsoRim_Absent>no detectado</RimIris_Diag_IsoRim_Absent>
-  <!-- EN: 3D view off (vanilla camera) -->
-  <RimIris_Diag_IsoRim_Off>vista 3D apagada (cámara original)</RimIris_Diag_IsoRim_Off>
-  <!-- EN: isometric · heading {0:F0}° -->
-  <RimIris_Diag_IsoRim_Iso>isométrica · orientación {0:F0}°</RimIris_Diag_IsoRim_Iso>
-  <!-- EN: perspective · heading {0:F0}° -->
-  <RimIris_Diag_IsoRim_Persp>perspectiva · orientación {0:F0}°</RimIris_Diag_IsoRim_Persp>
   <!-- EN: Currently loaded picture parameters: -->
   <RimIris_Diag_LoadedParams>Parámetros de imagen cargados ahora:</RimIris_Diag_LoadedParams>
   <!-- EN: Reflects the values actually loaded from the settings file — check here first if the picture looks wrong.
@@ -784,6 +730,16 @@ The path is resolved from the mod&apos;s actual install location. -->
   <RimIris_Changelog_Button>Registro de cambios</RimIris_Changelog_Button>
   <!-- EN: View the RimIris changelog.\nPops up automatically once, the first time you open the Iris screen after each update. -->
   <RimIris_Changelog_Button_Tip>Muestra el registro de cambios de RimIris.\nAparece solo una vez, la primera vez que abres la ventana de Iris después de cada actualización.</RimIris_Changelog_Button_Tip>
+  <!-- EN: Tip the author 🧋 -->
+  <RimIris_Donate_Btn>Dale una propina al autor 🧋</RimIris_Donate_Btn>
+  <!-- EN: Buy the author a bubble tea. Tipping is entirely optional - RimIris stays free forever! -->
+  <RimIris_Donate_Btn_Tip>Invítale un té de burbujas al autor. La propina es totalmente opcional: ¡RimIris seguirá siendo gratis para siempre!</RimIris_Donate_Btn_Tip>
+  <!-- EN: (¥500+ of the author&apos;s own money already put into this project) -->
+  <RimIris_Donate_Cost>(el autor ya puso más de ¥500 de su propio dinero en este proyecto)</RimIris_Donate_Cost>
+  <!-- EN: If you feel like treating me to two cups of bubble tea, thank you, friend - one for RimWorld, and one for the big fat fish. -->
+  <RimIris_Donate_Quote>Si te dan ganas de invitarme dos tés de burbujas, gracias, amigo: uno por RimWorld y otro por el pez grande y gordo.</RimIris_Donate_Quote>
+  <!-- EN: TuBao&apos;s appreciation code -->
+  <RimIris_Donate_BottomBar>Código de agradecimiento de TuBao</RimIris_Donate_BottomBar>
   <!-- EN: Fast start -->
   <RimIris_FastStart_Label>Inicio rápido</RimIris_FastStart_Label>
   <!-- EN: How the composite returns after a map load/switch (applies from the next transition).\n\nOff (default): the first frame stays vanilla, then the effects fade in over ~8 frames. WHY the wait: post-processing reads the PREVIOUS frame&apos;s async screen capture — on the switch frame it has not landed yet, and freshly loaded render resources may still hold transitional data (black/magenta flashes); the fade masks those transitions.\n\nOn: aggressive first-frame start — only the single capture-landing frame is skipped, then the full composite shows immediately; in rare cases one transitional frame may flash. -->
@@ -850,14 +806,6 @@ The path is resolved from the mod&apos;s actual install location. -->
   <RimIris_Report_DevMode>Activar el modo desarrollador (grabar las cajas negras)</RimIris_Report_DevMode>
   <!-- EN: Turns on RimWorld&apos;s developer mode so the black-box probes (Diagnostics/*.log) record while you reproduce the problem, then package it with the button above. -->
   <RimIris_Report_DevMode_Tip>Enciende el modo desarrollador de RimWorld para que las sondas de caja negra (Diagnostics/*.log) graben mientras repites el problema; después, empaquétalo con el botón de arriba.</RimIris_Report_DevMode_Tip>
-  <!-- EN: Tide debug view (red=offshore field, green=gate, blue=relief U) -->
-  <RimIris_Tide_Debug>Vista de depuración de la marea (rojo = campo mar adentro, verde = compuerta, azul = relieve U)</RimIris_Tide_Debug>
-  <!-- EN: Renders the water film&apos;s internal fields as colors: red = offshore distance (dark at the waterline -&gt; full red at 4 cells), green = gate, blue = the sampled relief U (blue varying with position = the relief field is alive; constant = flat field). Remove after verification. -->
-  <RimIris_Tide_Debug_Tip>Muestra en colores los campos internos de la película de agua: rojo = distancia mar adentro (oscuro en la orilla -&gt; rojo pleno a 4 celdas), verde = compuerta, azul = el relieve U muestreado (si el azul cambia según la posición, el campo de relieve funciona; si es constante, el campo es plano). Quítalo después de comprobarlo.</RimIris_Tide_Debug_Tip>
-  <!-- EN: Drag the bottom-right grip to resize the window -->
-  <RimIris_Tut_Grip>Arrastra la esquina de abajo a la derecha para cambiar el tamaño de la ventana</RimIris_Tut_Grip>
-  <!-- EN: Drag the top edge of the window to move it -->
-  <RimIris_Tut_Drag>Arrastra el borde de arriba de la ventana para moverla</RimIris_Tut_Drag>
   <!-- EN: Bake on GPU -->
   <RimIris_Darkness_GpuBake>Calcular en la GPU</RimIris_Darkness_GpuBake>
   <!-- EN: Uploads the vanilla glow grid and computes the darkness/glow texture on the GPU. -->
@@ -866,12 +814,6 @@ The path is resolved from the mod&apos;s actual install location. -->
   <RimIris_Darkness_GpuBake_Banned>El cálculo en la GPU falló en esta partida cargada: se usa la CPU</RimIris_Darkness_GpuBake_Banned>
   <!-- EN: The GPU bake hit an error in this save cycle, so the CPU path took over automatically (cause in the log). Loading a save or starting a new game re-arms the GPU path. -->
   <RimIris_Darkness_GpuBake_Banned_Tip>El cálculo en la GPU tuvo un error desde que se cargó esta partida, así que la CPU se encargó sola (la causa está en el registro). Al cargar una partida o empezar una nueva, se vuelve a probar la GPU.</RimIris_Darkness_GpuBake_Banned_Tip>
-  <!-- EN: Collapse / expand the left sidebar -->
-  <RimIris_Screen_CollapseTip>Contraer o expandir la barra lateral izquierda</RimIris_Screen_CollapseTip>
-  <!-- EN: Use legacy menu (compatibility mode) -->
-  <RimIris_Esc_LegacyMenu>Usar el menú anterior (modo de compatibilidad)</RimIris_Esc_LegacyMenu>
-  <!-- EN: Hide the new menu and use the pre-2026-10-09 legacy screen. Takes effect immediately; the new UI stays compiled and can be switched back at any time. -->
-  <RimIris_Esc_LegacyMenu_Tip>Oculta el menú nuevo y usa la pantalla anterior al 09-10-2026. Se aplica de inmediato; la interfaz nueva sigue incluida y se puede volver a ella en cualquier momento.</RimIris_Esc_LegacyMenu_Tip>
   <!-- EN: The scenario branch owns the picture: main lighting dials are locked. Edit them under Scenarios. -->
   <RimIris_Scenario_LockBanner>La rama de escena controla la imagen: los controles principales de iluminación están bloqueados. Edítalos en «Iluminación por escena».</RimIris_Scenario_LockBanner>
   <!-- EN: Scenario branch is locked: main lighting settings can&apos;t be changed right now. -->
@@ -1038,10 +980,6 @@ The path is resolved from the mod&apos;s actual install location. -->
   <RimIris_Scn_EditHint>Administra las reglas abajo: captura una desde esta escena; elígela, edita sus condiciones con «Editar condiciones» y dale un aspecto con «Preajuste / escena».</RimIris_Scn_EditHint>
   <!-- EN: no events -->
   <RimIris_Scn_NoEvents>sin eventos</RimIris_Scn_NoEvents>
-  <!-- EN: Scenario lighting (rules / census / cheats) moved to the 「Optional features」 page in the left column. -->
-  <RimIris_Diag_ScenarioMoved>La iluminación por escena (reglas / censo / trucos) se movió a la página «Funciones opcionales» de la columna izquierda.</RimIris_Diag_ScenarioMoved>
-  <!-- EN: Base picture -->
-  <RimIris_Screen_GroupCore>Imagen base</RimIris_Screen_GroupCore>
   <!-- EN: Scenario lighting -->
   <RimIris_Screen_ScenarioToggle>Iluminación por escena</RimIris_Screen_ScenarioToggle>
   <!-- EN: On: scenario rules own the picture; main lighting settings are locked -->
@@ -1156,8 +1094,6 @@ The path is resolved from the mod&apos;s actual install location. -->
   <RimIris_Scn_WetTag>Lluvia/nieve</RimIris_Scn_WetTag>
   <!-- EN: Each rule picks its look in 「Preset / scenario」 below. -->
   <RimIris_Scn_LookPerRule>Cada regla elige su aspecto en «Preajuste / escena», abajo.</RimIris_Scn_LookPerRule>
-  <!-- EN: Scenario lighting owns the picture: this window can only manage preset FILES. To use one, pick it in the rule&apos;s 「Look」 row. -->
-  <RimIris_Preset_BranchLocked>La iluminación por escena controla la imagen: esta ventana solo puede administrar ARCHIVOS de preajustes. Para usar uno, elígelo en la fila «Preajuste / escena» de la regla.</RimIris_Preset_BranchLocked>
   <!-- EN: Update this preset to the current picture -->
   <RimIris_Scn_UpdatePreset>Actualizar este preajuste a la imagen actual</RimIris_Scn_UpdatePreset>
   <!-- EN: Preset updated: {0} -->
@@ -1293,7 +1229,7 @@ The path is resolved from the mod&apos;s actual install location. -->
   <!-- EN: events {0} · raised {1}/{2} · flooded {3} -->
   <RimIris_Scn_CheatFloodStatus>eventos {0} · subida {1}/{2} · inundadas {3}</RimIris_Scn_CheatFloodStatus>
   <!-- EN: Needs Odyssey + unroofed fresh water (salt-only or fully roofed bodies never flood); the torrential-rain weather with &quot;use transition&quot; runs the vanilla path. -->
-  <RimIris_Scn_CheatFloodHint>Necesita Odyssey y agua dulce sin techo (las masas solo de agua salada o techadas por completo nunca se inundan); el clima de lluvia torrencial con &quot;usar transición&quot; sigue el camino del juego base.</RimIris_Scn_CheatFloodHint>
+  <RimIris_Scn_CheatFloodHint>Necesita Odyssey y agua dulce sin techo (las masas solo de agua salada o techadas por completo nunca se inundan); el clima de lluvia torrencial con "usar transición" sigue el camino del juego base.</RimIris_Scn_CheatFloodHint>
   <!-- EN: Step -->
   <RimIris_Scn_CheatFloodStep>Paso</RimIris_Scn_CheatFloodStep>
   <!-- EN: Rain flood unavailable: Odyssey is not installed -->

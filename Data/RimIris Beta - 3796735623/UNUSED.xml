@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UnusedTranslations>
+  <entry class="Keyed" node="RimIris_Bed_Caustic">Red cáustica del fondo (temp.)</entry>
+  <entry class="Keyed" node="RimIris_Bed_Caustic_Tip">Diagnóstico TEMPORAL: la red de interferencia cáustica del fondo (doble muestra de plasma + pliegue con valor absoluto, detalle de ~8 celdas, tiembla de un lado a otro), que antes no se podía apagar con nada. 1 = el valor publicado, 0 = apagado. Sirve para identificar la textura que avanza de un lado a otro.</entry>
+  <entry class="Keyed" node="RimIris_Bed_FlowGain">Modulación por la corriente (temp.)</entry>
+  <entry class="Keyed" node="RimIris_Bed_FlowGain_Tip">Diagnóstico TEMPORAL: la modulación de brillo en franjas de cebra de la superficie de agua dulce, que se desplaza con la corriente (plasma, detalles de 8/3,2/1,6 celdas, avanza 0,48 celdas/s a lo largo del río). 1 = el valor publicado, 0 = capa apagada del todo (agua plana). Sirve para identificar la textura en movimiento.</entry>
+  <entry class="Keyed" node="RimIris_Bed_FreshMix">Mezcla del fondo con el vecino</entry>
+  <entry class="Keyed" node="RimIris_Bed_FreshMix_Tip">Diagnóstico TEMPORAL: límite de la «mezcla con el material vecino» del fondo marino, es decir, cuánto de la textura dominante del fondo se puede mezclar con la parte real de un material de orilla vecino (tierra, grava, caliza). 0 = comportamiento anterior (una textura por región = la «película blanca»); 0,30 = el valor publicado; 0,5 = mezcla fuerte. Al cambiarlo se vuelve a generar el fondo (~1 s).</entry>
+  <entry class="Keyed" node="RimIris_Bed_Sediment">Manchas de sedimento del fondo (temp.)</entry>
+  <entry class="Keyed" node="RimIris_Bed_Sediment_Tip">Diagnóstico TEMPORAL: las manchas de sedimento del fondo que AVANZAN lentamente (plasma, detalle de ~33 celdas, avanza ~0,13 celdas/s hacia +X, amplitud del 12%), que antes no se podían apagar con nada. 1 = el valor publicado, 0 = apagado. Sirve para identificar la textura en movimiento que se ve a velocidad x4.</entry>
+  <entry class="Keyed" node="RimIris_Bed_UVScale">Densidad de la textura del fondo (temp.)</entry>
+  <entry class="Keyed" node="RimIris_Bed_UVScale_Tip">A/B TEMPORAL: la escala de repetición de la textura del fondo (UV por celda del mundo; 0,0625 = una repetición cada 16 celdas). Si el ancho de las franjas de cebra sigue a este control, las bandas son la repetición de la textura; si no, vienen de otra cosa. En vivo.</entry>
+  <entry class="Keyed" node="RimIris_Bed_WaterBright">Brillo del fondo marino bajo el agua (temp.)</entry>
+  <entry class="Keyed" node="RimIris_Bed_WaterBright_Tip">A/B TEMPORAL para el reporte de la película pálida: el brillo general del fondo marino bajo el agua. 1 = el valor publicado (el fondo de arena clara se ve con toda su fuerza = la película pálida). Bájalo para oscurecer el fondo hasta que se vea como agua sobre un fondo que se ve a medias. En vivo.</entry>
+  <entry class="Keyed" node="RimIris_Current_Debug">Vista de depuración de la corriente (rojo/verde = flujo, azul = fuerza)</entry>
+  <entry class="Keyed" node="RimIris_Current_Debug_Tip">Vista de diagnóstico: el MAR se pinta con el campo de ganancia. Rojo = orientación de la costa (blanco/rojo = la costa de barlovento recibe todas las olas, negro = la de sotavento no recibe ninguna), verde = fuerza x control, azul = combinado. Alrededor de una isla, el rojo debería desvanecerse del lado de barlovento al de sotavento; si el rojo es igual en todas partes, el campo de entrada está roto. La franja de la playa muestra en cambio la dirección de corriente calculada (como matiz). Quítalo después de comprobarlo.</entry>
+  <entry class="Keyed" node="RimIris_Current_Enable">Corriente marina (olas con dirección y resaca)</entry>
+  <entry class="Keyed" node="RimIris_Current_Enable_Tip">Solo física visual: el mar recibe una dirección de corriente dominante por mapa. Todo el patrón de olas avanza en esa dirección (las olas rompen hacia las costas de barlovento); las costas a favor de la corriente siguen fuertes y las de sotavento bajan a un 15-35%. Los ríos siguen el campo de corriente real del juego (con las curvas, río abajo); el mar abierto sigue la geografía del lado del océano del mapa. Nunca cambia el mapa.</entry>
+  <entry class="Keyed" node="RimIris_Current_Strength">Ganancia de la dirección de la corriente</entry>
+  <entry class="Keyed" node="RimIris_Current_Strength_Tip">Cuánto inclina la corriente el avance de las olas, el brillo de la espuma, el alcance de la resaca, la arena mojada y la deriva del mar. 0 = uniforme (comportamiento anterior), 0,75 = natural, 1,0 = el mayor contraste.</entry>
+  <entry class="Keyed" node="RimIris_Diag_FieldView">Vista de diagnóstico: campo de pesos del resplandor del suelo (rojo)</entry>
+  <entry class="Keyed" node="RimIris_Diag_FieldView_Tip">Muestra en rojo el campo de pesos del resplandor del suelo en la GPU (lo que lee el posprocesado; igual de día y de noche). Un parche rojo del tamaño de una sección con el resto del mapa uniforme = el culpable es el cálculo de pesos; si las dos vistas se ven normales, el problema está en otra parte.</entry>
+  <entry class="Keyed" node="RimIris_Diag_GlowView">Vista de diagnóstico: campo de brillo de la oscuridad (gris)</entry>
+  <entry class="Keyed" node="RimIris_Diag_GlowView_Tip">Muestra en escala de grises el campo de brillo de la oscuridad. Gris sobre ~0,6 = celdas del todo exentas de oscuridad. Si después de construir un muro de noche se ilumina aquí un parche entero de 17x17 celdas, el culpable es el cálculo de la exención; si sigue negro, cambia a la vista de pesos.</entry>
+  <entry class="Keyed" node="RimIris_Diag_IsoRim">IsoRim:</entry>
+  <entry class="Keyed" node="RimIris_Diag_IsoRim_Absent">no detectado</entry>
+  <entry class="Keyed" node="RimIris_Diag_IsoRim_Iso">isométrica · orientación {0:F0}°</entry>
+  <entry class="Keyed" node="RimIris_Diag_IsoRim_Off">vista 3D apagada (cámara original)</entry>
+  <entry class="Keyed" node="RimIris_Diag_IsoRim_Persp">perspectiva · orientación {0:F0}°</entry>
+  <entry class="Keyed" node="RimIris_Diag_IsoRim_Tip">Detecta solo el mod IsoRim Waylith (cámara isométrica/3D) y el estado de su vista 3D. Nuestro posprocesado final se adapta solo a su vista y a cualquier orientación; sin el mod o con su vista apagada, todo funciona como en el juego original.</entry>
+  <entry class="Keyed" node="RimIris_Diag_ScenarioMoved">La iluminación por escena (reglas / censo / trucos) se movió a la página «Funciones opcionales» de la columna izquierda.</entry>
+  <entry class="Keyed" node="RimIris_Diag_Water">Depuración del agua</entry>
+  <entry class="Keyed" node="RimIris_Dof_KernelDebug">Vista de depuración del bokeh (búfer de bokeh a pantalla completa)</entry>
+  <entry class="Keyed" node="RimIris_Dof_KernelDebug_Tip">Dibuja a pantalla completa el búfer de bokeh en bruto, sin pasar por la mezcla final: las luces que pasan el umbral deberían verse como hexágonos de borde plano. Sirve para comprobar la forma; apágalo después de revisar.</entry>
+  <entry class="Keyed" node="RimIris_Esc_LegacyMenu">Usar el menú anterior (modo de compatibilidad)</entry>
+  <entry class="Keyed" node="RimIris_Esc_LegacyMenu_Tip">Oculta el menú nuevo y usa la pantalla anterior al 09-10-2026. Se aplica de inmediato; la interfaz nueva sigue incluida y se puede volver a ella en cualquier momento.</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Absorb">Densidad de absorción</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Absorb_Tip">Qué tan rápido se apaga la luz con la profundidad: más alto se ve como un medio más espeso, que llega antes al color pleno del agua.</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug">Vista de depuración del agua gelatinosa</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug_Tip">Herramienta de diagnóstico: 1 = campo de profundidad, 2 = alfa del agua, 3 = tinte, 4 = zonas del terreno dominante del fondo (paleta), 5 = segundo terreno, 6 = peso de la mezcla de zonas (rojo = zona de respaldo de mar profundo), 7 = cobertura de la orilla, 8 = campo de albedo de la orilla. Déjalo en 0 para jugar normal.</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug0">Apagado</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug1">Campo de distancia</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug2">Alfa</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug3">Tinte del medio</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug4">Zonas del fondo</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug5">Segundo terreno</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug6">Peso de la mezcla</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug7">Cobertura de la orilla</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Debug8">Campo de albedo</entry>
+  <entry class="Keyed" node="RimIris_Jelly_DeepDepth">Profundidad real del agua</entry>
+  <entry class="Keyed" node="RimIris_Jelly_DeepDepth_Tip">Arregla los cauces PROFUNDOS angostos (en las desembocaduras, el paso se ve como un banco de arena). Usa los defs de agua profunda que de verdad tiene el terreno, no solo la distancia a la orilla. 0 = desactivado (comportamiento anterior); súbelo para que el terreno profundo se vea como agua opaca.</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Shelf">Ancho de la franja clara de la orilla</entry>
+  <entry class="Keyed" node="RimIris_Jelly_Shelf_Tip">Hasta dónde mar adentro se sigue viendo a través del agua baja antes de que se oscurezca. 1,0 = plataforma ancha por defecto; 0 ≈ un degradado como el del juego; negativo = más abrupto que el del juego (-1 = opaco justo en la orilla); más alto = franja clara más ancha. Arregla los mapas de arena clara donde los canales poco profundos se ven como arena seca.</entry>
+  <entry class="Keyed" node="RimIris_Post_GodRay">Intensidad de los rayos de sol</entry>
+  <entry class="Keyed" node="RimIris_Preset_BranchLocked">La iluminación por escena controla la imagen: esta ventana solo puede administrar ARCHIVOS de preajustes. Para usar uno, elígelo en la fila «Preajuste / escena» de la regla.</entry>
+  <entry class="Keyed" node="RimIris_Screen_CollapseTip">Contraer o expandir la barra lateral izquierda</entry>
+  <entry class="Keyed" node="RimIris_Screen_GroupCore">Imagen base</entry>
+  <entry class="Keyed" node="RimIris_Screen_StatusPrefix">ESTADO:</entry>
+  <entry class="Keyed" node="RimIris_Sea_Reef">Arrecifes</entry>
+  <entry class="Keyed" node="RimIris_Sea_Reef_Tip">Afloramientos de arrecife rocoso en la franja poco profunda cerca de la costa de las masas de agua salada (los ríos y estanques quedan despejados). Solo visual: sin terreno ni efecto en el juego. 0 = apagado.</entry>
+  <entry class="Keyed" node="RimIris_Sea_Relief">Ondulación de la profundidad del fondo marino</entry>
+  <entry class="Keyed" node="RimIris_Sea_Relief_Tip">Ondulación fija al mundo en el sombreado de profundidad del fondo marino: los bancos de arena se ven más claros y las hondonadas más oscuras. Solo visual (el medio del agua no cambia). 0 = apagado.</entry>
+  <entry class="Keyed" node="RimIris_Tide_Debug">Vista de depuración de la marea (rojo = campo mar adentro, verde = compuerta, azul = relieve U)</entry>
+  <entry class="Keyed" node="RimIris_Tide_Debug_Tip">Muestra en colores los campos internos de la película de agua: rojo = distancia mar adentro (oscuro en la orilla -&gt; rojo pleno a 4 celdas), verde = compuerta, azul = el relieve U muestreado (si el azul cambia según la posición, el campo de relieve funciona; si es constante, el campo es plano). Quítalo después de comprobarlo.</entry>
+  <entry class="Keyed" node="RimIris_Tut_Drag">Arrastra el borde de arriba de la ventana para moverla</entry>
+  <entry class="Keyed" node="RimIris_Tut_Grip">Arrastra la esquina de abajo a la derecha para cambiar el tamaño de la ventana</entry>
+</UnusedTranslations>
