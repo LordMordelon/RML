@@ -1,11 +1,33 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: post-transfer safe period -->
-  <DMSE_TransferGrace.label>periodo seguro tras la transferencia</DMSE_TransferGrace.label>
-  <!-- EN: The ship has just completed a transfer flight and nobody here has noticed it yet. No events, including raids, will occur on this map until this ends. Smaller ships stay unnoticed for longer.\n\nEvents forced by quests are not prevented. -->
-  <DMSE_TransferGrace.description>La nave acaba de completar un vuelo de transferencia y nadie por aquí la ha notado todavía. Hasta que esto termine no ocurrirá ningún evento en este mapa, ni siquiera asaltos. Las naves más pequeñas pasan desapercibidas por más tiempo.\n\nNo se impiden los eventos que fuerzan las misiones.</DMSE_TransferGrace.description>
-  <!-- EN: The post-transfer safe period has ended. Events can occur on this map again. -->
-  <DMSE_TransferGrace.endMessage>Terminó el periodo seguro tras la transferencia. Ya pueden volver a ocurrir eventos en este mapa.</DMSE_TransferGrace.endMessage>
+  <!-- EN: nuclear fallout -->
+  <DMSE_NuclearFallout.label>lluvia radiactiva</DMSE_NuclearFallout.label>
+  <!-- EN: Radioactive dust from a nuclear detonation is settling over this region. Any living thing not under a roof will slowly sicken, and items left outside will corrode. -->
+  <DMSE_NuclearFallout.description>El polvo radiactivo de una detonación nuclear se está asentando sobre esta región. Todo ser vivo que no esté bajo techo enfermará poco a poco, y los objetos que queden afuera se corroerán.</DMSE_NuclearFallout.description>
+  <!-- EN: radioactive fallout will blanket the area around [map_definite] for [gameConditionDuration_duration], killing outdoor plant and animal life -->
+  <DMSE_NuclearFallout.descriptionFuture>una lluvia radiactiva cubrirá la zona alrededor de [map_definite] durante [gameConditionDuration_duration] y matará la vida vegetal y animal al aire libre</DMSE_NuclearFallout.descriptionFuture>
+  <!-- EN: The worst of the nuclear fallout has settled. -->
+  <DMSE_NuclearFallout.endMessage>Lo peor de la lluvia radiactiva ya se asentó.</DMSE_NuclearFallout.endMessage>
+  <!-- EN: A nuclear detonation has thrown a plume of radioactive dust into the sky over this region.\n\nAny person or creature not under a roof will be slowly sickened by the fallout settling out of the atmosphere. -->
+  <DMSE_NuclearFallout.letterText>Una detonación nuclear lanzó al cielo de esta región una columna de polvo radiactivo.\n\nCualquier persona o criatura que no esté bajo techo enfermará poco a poco por la lluvia radiactiva que cae de la atmósfera.</DMSE_NuclearFallout.letterText>
+  <!-- EN: nuclear winter -->
+  <DMSE_NuclearWinter.label>invierno nuclear</DMSE_NuclearWinter.label>
+  <!-- EN: Soot from nuclear fires is choking the upper atmosphere, cutting the sunlight that reaches the surface. Temperatures will be colder and plants will grow slower. -->
+  <DMSE_NuclearWinter.description>El hollín de los incendios nucleares está ahogando la alta atmósfera y reduce la luz del sol que llega a la superficie. Las temperaturas serán más frías y las plantas crecerán más lento.</DMSE_NuclearWinter.description>
+  <!-- EN: soot from nuclear fires will darken the sky around [map_definite] for [gameConditionDuration_duration], seriously harming the local ecosystem -->
+  <DMSE_NuclearWinter.descriptionFuture>el hollín de los incendios nucleares oscurecerá el cielo alrededor de [map_definite] durante [gameConditionDuration_duration] y dañará gravemente el ecosistema local</DMSE_NuclearWinter.descriptionFuture>
+  <!-- EN: The soot in the upper atmosphere has mostly cleared. -->
+  <DMSE_NuclearWinter.endMessage>El hollín de la alta atmósfera ya casi se despejó.</DMSE_NuclearWinter.endMessage>
+  <!-- EN: Firestorms from a nuclear detonation have lifted massive amounts of soot into the upper atmosphere.\n\nThe sky will darken, temperatures will drop and plants will suffer for lack of sunlight. -->
+  <DMSE_NuclearWinter.letterText>Las tormentas de fuego de una detonación nuclear levantaron enormes cantidades de hollín hasta la alta atmósfera.\n\nEl cielo se oscurecerá, las temperaturas bajarán y las plantas sufrirán por la falta de luz solar.</DMSE_NuclearWinter.letterText>
+  <!-- EN: nuclear electromagnetic pulse -->
+  <DMSE_NuclearEMP.label>pulso electromagnético nuclear</DMSE_NuclearEMP.label>
+  <!-- EN: The electromagnetic pulse of a nuclear detonation has overloaded the electrical grid in this area. Most electrical devices will not work until it passes. -->
+  <DMSE_NuclearEMP.description>El pulso electromagnético de una detonación nuclear sobrecargó la red eléctrica de esta zona. La mayoría de los aparatos eléctricos no funcionarán hasta que pase.</DMSE_NuclearEMP.description>
+  <!-- EN: The electromagnetic interference is fading. -->
+  <DMSE_NuclearEMP.endMessage>La interferencia electromagnética se está disipando.</DMSE_NuclearEMP.endMessage>
+  <!-- EN: A nuclear detonation has released a powerful electromagnetic pulse.\n\nMost electrical devices in the area will stop working for a while. -->
+  <DMSE_NuclearEMP.letterText>Una detonación nuclear liberó un potente pulso electromagnético.\n\nLa mayoría de los aparatos eléctricos de la zona dejarán de funcionar por un tiempo.</DMSE_NuclearEMP.letterText>
   <!-- EN: solar radiation shield -->
   <DMSE_SolarShield.label>escudo contra la radiación solar</DMSE_SolarShield.label>
   <!-- EN: A shielding device protects this area from solar flares. -->

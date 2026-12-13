@@ -1,17 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: light missile body -->
-  <DMSE_MissileBody_Light.label>cuerpo de misil ligero</DMSE_MissileBody_Light.label>
-  <!-- EN: A compact single-stage missile airframe. It flies faster and farther than a loitering munition, but carries less than a cruise missile.\n\nHas slots for a warhead, guidance and payload. -->
-  <DMSE_MissileBody_Light.description>Un fuselaje compacto de misil de una sola etapa. Vuela más rápido y más lejos que una munición merodeadora, pero lleva menos carga que un misil de crucero.\n\nTiene ranuras para ojiva, guiado y carga útil.</DMSE_MissileBody_Light.description>
-  <!-- EN: anti-ship loitering munition -->
-  <DMSE_MissileBody_Loiter.label>munición merodeadora antibuque</DMSE_MissileBody_Loiter.label>
-  <!-- EN: A folding-wing anti-ship loitering munition powered by a small turbojet. It is slow and easy to detect, but its own radar seeker picks the impact point on the final approach and keeps chasing a moving ship.\n\nCan strike targets on other map layers. -->
-  <DMSE_MissileBody_Loiter.description>Una munición merodeadora antibuque de alas plegables, impulsada por un pequeño turborreactor. Es lenta y fácil de detectar, pero su propio buscador de radar elige el punto de impacto en la aproximación final y sigue persiguiendo a una nave en movimiento.\n\nPuede atacar objetivos en otras capas del mapa.</DMSE_MissileBody_Loiter.description>
-  <!-- EN: legacy ballistic missile body -->
-  <DMSE_MissileBody_LegacyBallistic.label>cuerpo de misil balístico antiguo</DMSE_MissileBody_LegacyBallistic.label>
-  <!-- EN: An early liquid-fueled ballistic rocket. It is slow to prepare and wildly inaccurate, but it can be built from industrial materials long before modern guidance exists.\n\nAssembled directly on a launch tower or in a silo. -->
-  <DMSE_MissileBody_LegacyBallistic.description>Un cohete balístico de primera generación, de combustible líquido. Es lento de preparar y tremendamente impreciso, pero se puede fabricar con materiales industriales mucho antes de que exista el guiado moderno.\n\nSe monta directamente en una torre de lanzamiento o en un silo.</DMSE_MissileBody_LegacyBallistic.description>
   <!-- EN: legacy loitering munition -->
   <DMSE_MissileBody_LegacyLoiter.label>munición merodeadora antigua</DMSE_MissileBody_LegacyLoiter.label>
   <!-- EN: An early pulsejet loitering munition flown along a preset heading by a clockwork autopilot. It is slow, loud and inaccurate, but simple enough to build from little more than steel and fuel.\n\nComes in a fixed configuration and cannot be customized. -->
@@ -20,6 +8,26 @@
   <DMSE_MissileBody_LegacyInterceptor.label>munición merodeadora interceptora antigua</DMSE_MissileBody_LegacyInterceptor.label>
   <!-- EN: An early guided interceptor with four oversized fins and a radio command link. After launch it circles over the target area until an operator steers it onto an incoming threat. It is slow, short-ranged and inaccurate, but it is a true guided interceptor.\n\nComes in a fixed configuration and cannot be customized. -->
   <DMSE_MissileBody_LegacyInterceptor.description>Un interceptor guiado de primera generación, con cuatro aletas enormes y un enlace de mando por radio. Tras el lanzamiento vuela en círculos sobre la zona objetivo hasta que un operador lo dirige contra una amenaza entrante. Es lento, de corto alcance e impreciso, pero es un verdadero interceptor guiado.\n\nViene con una configuración fija y no se puede personalizar.</DMSE_MissileBody_LegacyInterceptor.description>
+  <!-- EN: light missile body -->
+  <DMSE_MissileBody_Light.label>cuerpo de misil ligero</DMSE_MissileBody_Light.label>
+  <!-- EN: A compact single-stage missile airframe. It flies faster and farther than a loitering munition, but carries less than a cruise missile.\n\nHas slots for a warhead, guidance and payload. -->
+  <DMSE_MissileBody_Light.description>Un fuselaje compacto de misil de una sola etapa. Vuela más rápido y más lejos que una munición merodeadora, pero lleva menos carga que un misil de crucero.\n\nTiene ranuras para ojiva, guiado y carga útil.</DMSE_MissileBody_Light.description>
+  <!-- EN: anti-ship loitering munition -->
+  <DMSE_MissileBody_Loiter.label>munición merodeadora antibuque</DMSE_MissileBody_Loiter.label>
+  <!-- EN: A folding-wing anti-ship loitering munition powered by a small turbojet. It is slow and easy to detect, but its own radar seeker picks the impact point on the final approach and keeps chasing a moving ship.\n\nCan strike targets on other map layers. -->
+  <DMSE_MissileBody_Loiter.description>Una munición merodeadora antibuque de alas plegables, impulsada por un pequeño turborreactor. Es lenta y fácil de detectar, pero su propio buscador de radar elige el punto de impacto en la aproximación final y sigue persiguiendo a una nave en movimiento.\n\nPuede atacar objetivos en otras capas del mapa.</DMSE_MissileBody_Loiter.description>
+  <!-- EN: re-entry vehicle -->
+  <DMSE_MissileBody_ReentryVehicle.label>vehículo de reentrada</DMSE_MissileBody_ReentryVehicle.label>
+  <!-- EN: A single warhead released from a strategic missile&apos;s post-boost bus. It falls on a ballistic path with the warhead and guidance of the missile that carried it. -->
+  <DMSE_MissileBody_ReentryVehicle.description>Una ojiva suelta que libera el bus de postimpulso de un misil estratégico. Cae en una trayectoria balística con la ojiva y el guiado del misil que la llevaba.</DMSE_MissileBody_ReentryVehicle.description>
+  <!-- EN: light decoy -->
+  <DMSE_MissileBody_DecoyLight.label>señuelo ligero</DMSE_MissileBody_DecoyLight.label>
+  <!-- EN: An inflatable radar reflector shaped like a warhead. In space it looks just like the real thing to enemy radars, but it is far too light to survive re-entry and burns up before it reaches the target. -->
+  <DMSE_MissileBody_DecoyLight.description>Un reflector de radar inflable con forma de ojiva. En el espacio, para los radares enemigos se ve igual que una de verdad, pero es demasiado liviano para soportar la reentrada y se quema antes de llegar al objetivo.</DMSE_MissileBody_DecoyLight.description>
+  <!-- EN: heavy decoy -->
+  <DMSE_MissileBody_DecoyHeavy.label>señuelo pesado</DMSE_MissileBody_DecoyHeavy.label>
+  <!-- EN: A ballasted dummy re-entry vehicle with the same shape and weight as a warhead. It survives re-entry and falls all the way to the target, drawing fire from close-in defenses, but carries no explosive. -->
+  <DMSE_MissileBody_DecoyHeavy.description>Un vehículo de reentrada falso, lastrado, con la misma forma y el mismo peso que una ojiva. Soporta la reentrada y cae hasta el objetivo, atrayendo el fuego de las defensas cercanas, pero no lleva explosivo.</DMSE_MissileBody_DecoyHeavy.description>
   <!-- EN: advanced general-purpose missile body -->
   <DMSE_MissileBody_AdvancedLight.label>cuerpo de misil avanzado de propósito general</DMSE_MissileBody_AdvancedLight.label>
   <!-- EN: A compact multi-role missile airframe. It is small enough for portable and vehicle launchers, yet more accurate and able to carry more than older light missiles.\n\nHas slots for a warhead, guidance and payload. -->
@@ -60,6 +68,10 @@
   <DMSE_MissileBody_Tochka.label>cuerpo de misil balístico táctico</DMSE_MissileBody_Tochka.label>
   <!-- EN: A solid-fuel tactical ballistic missile. It is more accurate and much quicker to prepare than early rockets, but its range falls well short of a strategic missile.\n\nHas slots for a warhead, guidance, propulsion and payload. Comes with inertial guidance. -->
   <DMSE_MissileBody_Tochka.description>Un misil balístico táctico de combustible sólido. Es más preciso y mucho más rápido de preparar que los cohetes de primera generación, pero su alcance queda muy por debajo del de un misil estratégico.\n\nTiene ranuras para ojiva, guiado, propulsión y carga útil. Viene con guiado inercial.</DMSE_MissileBody_Tochka.description>
+  <!-- EN: legacy ballistic missile body -->
+  <DMSE_MissileBody_LegacyBallistic.label>cuerpo de misil balístico antiguo</DMSE_MissileBody_LegacyBallistic.label>
+  <!-- EN: An early liquid-fueled ballistic rocket. It is slow to prepare and wildly inaccurate, but it can be built from industrial materials long before modern guidance exists.\n\nAssembled directly on a launch tower or in a silo. -->
+  <DMSE_MissileBody_LegacyBallistic.description>Un cohete balístico de primera generación, de combustible líquido. Es lento de preparar y tremendamente impreciso, pero se puede fabricar con materiales industriales mucho antes de que exista el guiado moderno.\n\nSe monta directamente en una torre de lanzamiento o en un silo.</DMSE_MissileBody_LegacyBallistic.description>
   <!-- EN: light loitering munition -->
   <DMSE_MissileBody_Sabre.label>munición merodeadora ligera</DMSE_MissileBody_Sabre.label>
   <!-- EN: A tube-launched loitering munition with folding wings and an image-recognition seeker. It is short-ranged and carries a small warhead, but it is light enough to fire from a shoulder launcher.\n\nIts seeker dives on the most dangerous enemy creature in the open. If it sees none, its loiter flight control holds it over the target area and keeps looking before it falls back to inertial guidance. Comes in a fixed configuration. -->

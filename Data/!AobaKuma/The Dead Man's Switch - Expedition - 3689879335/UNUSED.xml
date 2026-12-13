@@ -1,15 +1,1062 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <UnusedTranslations>
+  <entry class="ConceptDef" node="DMSE_BallisticPlatforms.helpText" original="Ballistic missiles are assembled on the platform and never exist as items. The sealed silo launches safely; the open tower rack burns pawns and ignites flammables within 3.5 tiles without damaging buildings. Both accept any fitting ballistic body, and swapping one charges a new assembly.">Los misiles balísticos se montan en la plataforma y nunca existen como objetos. El silo sellado lanza sin peligro; el soporte abierto de la torre quema a los personajes y enciende lo inflamable a menos de 3,5 celdas, sin dañar los edificios. Los dos aceptan cualquier cuerpo balístico que quepa, y cambiarlo cobra un montaje nuevo.</entry>
+  <entry class="ConceptDef" node="DMSE_BallisticPlatforms.label" original="Ballistic launch platforms">Plataformas de lanzamiento balístico</entry>
+  <entry class="ConceptDef" node="DMSE_BVRChain.helpText" original="Search radars detect incoming waves and set the warning time. Fire-control radars lock targets, one channel per lock, and SAM launchers fire real interceptor missiles. CIWS is the last line, and artillery borrows the same channels. If any link is missing, the wave lands.">Los radares de búsqueda detectan las oleadas entrantes y fijan el tiempo de aviso. Los radares de control de tiro fijan los objetivos, un canal por cada uno, y los lanzadores de misiles tierra-aire disparan misiles interceptores de verdad. El CIWS es la última línea, y la artillería usa los mismos canales. Si falta cualquier eslabón, la oleada llega a destino.</entry>
+  <entry class="ConceptDef" node="DMSE_BVRChain.label" original="Air-defence chain">Cadena de defensa antiaérea</entry>
+  <entry class="ConceptDef" node="DMSE_ElectronicWarfare.helpText" original="Anti-radiation missiles home on operating radars. Shut a radar down, or use a passive acoustic radar they cannot see. Chaff is a finite countermeasure: it can break a fire-control lock or lower hit chance, but it never reloads in flight. Stealth shortens search range and lowers fire-control hit chance.">Los misiles antirradiación se dirigen a los radares encendidos. Apaga el radar o usa un radar acústico pasivo, que no pueden ver. El chaff es una contramedida limitada: puede romper un fijado por control de tiro o bajar la probabilidad de impacto, pero nunca se recarga en vuelo. El sigilo acorta el alcance de búsqueda y baja la probabilidad de impacto del control de tiro.</entry>
+  <entry class="ConceptDef" node="DMSE_ElectronicWarfare.label" original="Electronic warfare">Guerra electrónica</entry>
+  <entry class="ConceptDef" node="DMSE_EnemyMissileBases.helpText" original="Some hostile sites are mobile missile bases. They fire at your colony, resupply by drop pod, and relocate. Destroy their launchers and radars to end the site; killing only the crew is not enough.">Algunos sitios hostiles son bases móviles de misiles. Disparan contra tu colonia, se reabastecen por cápsula de escape y cambian de lugar. Destruye sus lanzadores y radares para acabar con el sitio; matar solo a la dotación no alcanza.</entry>
+  <entry class="ConceptDef" node="DMSE_EnemyMissileBases.label" original="Enemy missile bases">Bases de misiles enemigas</entry>
+  <entry class="ConceptDef" node="DMSE_MissileAssembly.helpText" original="A missile is a body plus parts. The body sets size class, launch mode, fuel and slots; parts set range, damage, accuracy and countermeasures. Item missiles come with default parts already paid for. Silos and racks start empty and charge for every part.">Un misil es un cuerpo más sus piezas. El cuerpo fija la clase de tamaño, el modo de lanzamiento, el combustible y las ranuras; las piezas fijan el alcance, el daño, la precisión y las contramedidas. Los misiles que son objetos traen piezas por defecto ya pagadas. Los silos y los soportes empiezan vacíos y cobran cada pieza.</entry>
+  <entry class="ConceptDef" node="DMSE_MissileAssembly.label" original="Missile assembly">Montaje de misiles</entry>
+  <entry class="ConceptDef" node="DMSE_NPCAirDefenseCircles.helpText" original="With a radar detection network in place, factions above industrial can detect long-range strikes, raise their alert level, and intercept missiles from defended locations. Detection, interception, alert, and blockade circles are now shown on the world map.">Con una red de detección por radar en funcionamiento, las facciones de nivel superior al industrial pueden detectar los ataques de largo alcance, subir su nivel de alerta e interceptar misiles desde los lugares defendidos. Los círculos de detección, de intercepción, de alerta y de bloqueo ahora se muestran en el mapa del mundo.</entry>
+  <entry class="ConceptDef" node="DMSE_NPCAirDefenseCircles.label" original="Radar detection and air-defence radius">Radio de detección por radar y de defensa antiaérea</entry>
+  <entry class="ConceptDef" node="DMSE_SeekerTargeting.helpText" original="A strike missile chooses its target after arrival, not at launch. Each seeker has its own rule: inertial hits a random hostile building, heat seeks the hottest room or largest pawn, anti-radiation hunts operating radars, and TV lets you choose. If it finds nothing, it falls back to inertial. Seekers do not coordinate, so two missiles can hit the same target.">Un misil de ataque elige su objetivo al llegar, no al lanzarse. Cada buscador tiene su propia regla: el inercial golpea un edificio hostil al azar, el térmico busca la habitación más caliente o el personaje más grande, el antirradiación persigue los radares encendidos y el de TV te deja elegir. Si no encuentra nada, recurre al apuntado inercial. Los buscadores no se coordinan, así que dos misiles pueden golpear el mismo objetivo.</entry>
+  <entry class="ConceptDef" node="DMSE_SeekerTargeting.label" original="Seeker target selection">Selección de objetivo del buscador</entry>
+  <entry class="ConceptDef" node="DMSE_StrikePlanning.helpText" original="Strike missiles are launched in waves, not one at a time. Wave size is limited by free fire-control channels; radio-command, semi-active fire-control and TV guidance reserve one, ballistic missiles reserve two, and TV adds one more. Auto-assign sends cheap missiles first to draw interceptors.">Los misiles de ataque se lanzan por oleadas, no de a uno. El tamaño de la oleada lo limitan los canales de control de tiro libres: el guiado por mando de radio, el de control de tiro semiactivo y el de TV reservan uno, los misiles balísticos reservan dos y el de TV suma uno más. La asignación automática manda primero los misiles baratos para gastar los interceptores.</entry>
+  <entry class="ConceptDef" node="DMSE_StrikePlanning.label" original="Strike planning">Planificación de ataques</entry>
   <entry class="DMSE.MissileBodyDef" node="DMSE_MissileBody_Ballistic.description" original="A long-range ballistic missile chassis that lofts its warhead to the edge of the atmosphere. Assembled directly in the silo; the airframe never exists as an item. Range and payload are far greater than any cruise missile.">Un chasis de misil balístico de largo alcance que eleva su ojiva hasta el borde de la atmósfera. Se monta directamente en el silo; el fuselaje nunca existe como objeto. Su alcance y su carga son muy superiores a los de cualquier misil de crucero.</entry>
   <entry class="DMSE.MissileBodyDef" node="DMSE_MissileBody_Ballistic.label" original="ballistic missile body">cuerpo de misil balístico</entry>
   <entry class="DMSE.MissileBodyDef" node="DMSE_MissileBody_Cruise.description" original="The standard chassis of the Scorer cruise missile. Provides four assembly slots for warhead, guidance, propulsion, and special payload.">El chasis estándar del misil de crucero Scorer. Tiene cuatro ranuras de montaje: ojiva, guiado, propulsión y carga útil especial.</entry>
   <entry class="DMSE.MissileBodyDef" node="DMSE_MissileBody_Cruise.label" original="cruise missile body">cuerpo de misil de crucero</entry>
+  <entry class="DMSE.MissileBodyDef" node="DMSE_MissileBody_Sparrow.description" original="A slender semi-active radar-homing missile. It keeps following the fire-control radar&amp;apos;s signal even through hard turns, making it a much more accurate interceptor than older missiles.\n\nHas slots for a warhead, guidance and payload.">Un misil esbelto con guiado por radar semiactivo. Sigue la señal del radar de control de tiro incluso en los giros bruscos, lo que lo hace un interceptor mucho más preciso que los misiles anteriores.\n\nTiene ranuras para ojiva, guiado y carga útil.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvBallistic_Payload_MIRV.description" original="Several separate warheads released before the final dive. They spread out and land around a single impact point.">Varias ojivas independientes que se liberan antes de la caída final. Se separan y caen alrededor de un solo punto de impacto.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvBallistic_Warhead_LowYield.description" original="A smaller strategic warhead scaled down for tactical use. It does less damage than a full thermonuclear warhead, but it is much cheaper.">Una ojiva estratégica más pequeña, rebajada para uso táctico. Hace menos daño que una ojiva termonuclear completa, pero es mucho más barata.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Guidance_AntiShip.description" original="An active radar seeker built for moving targets, such as ships and other mobile bases on the world map. It updates its aim more often than a normal seeker, but the missile still misses if the target moves out of its remaining range.">Un buscador de radar activo hecho para objetivos en movimiento: naves y cualquier otra base móvil del mapa del mundo. Sigue reapuntando mientras el objetivo se mueve, y lo hace más seguido que un buscador normal; aun así, el misil falla si el objetivo sale de su alcance restante.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Guidance_AntiShip.label" original="anti-ship radar seeker">buscador de radar antibuque</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Guidance_Datalink.description" original="A two-way satellite datalink. The missile can be retargeted in flight, and when it reaches the target map the game pauses so you can pick the impact point. The most accurate option, and the only one that can chase a moving target mid-flight.">Un enlace de datos bidireccional por satélite. Al misil se le puede cambiar el objetivo en vuelo, y cuando llega al mapa objetivo el juego se pausa para que elijas el punto de impacto. Es la opción más precisa, y la única que puede perseguir un objetivo en movimiento a mitad del vuelo.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Guidance_TerrainMatch.description" original="Guidance that compares the ground below with a stored map, giving very tight dispersion. It cannot be retargeted in flight and has no terminal guidance, so a moving target is simply missed. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures.">Un guiado que compara el suelo de abajo con un mapa guardado, lo que da una dispersión muy baja. No se le puede cambiar el objetivo en vuelo y no tiene guiado terminal, así que un objetivo en movimiento simplemente se falla. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_BunkerBuster.description" original="A hardened penetrator charge with a delayed fuze. It bores through thick rock roofs and detonates inside, wrecking nearby structures.\n\nWithout this or a penetrator warhead, a missile that hits a mountain detonates on the rock surface, and its seeker ignores targets under thick roofs.">Una carga penetradora reforzada con espoleta de retardo. Perfora techos gruesos de roca y detona adentro, destrozando las estructuras cercanas.\n\nSin esta carga ni una ojiva penetrante, un misil que da en una montaña detona en la superficie de la roca, y su buscador ignora los objetivos que están bajo techos gruesos.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_BunkerBuster.label" original="bunker buster payload">carga rompebúnkeres</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_Chaff.description" original="A larger dispenser of chaff and radar-absorbing streamers. Each bundle can break one enemy fire-control lock. It holds more bundles than the light version, but they cannot be reloaded in flight.">Un dispensador más grande de chaff y tiras absorbentes de radar. Cada paquete puede romper el fijado de un control de tiro enemigo. Lleva más paquetes que la versión ligera, pero no se pueden recargar en vuelo.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_Chaff.label" original="chaff dispenser">dispensador de chaff</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_Decoy.description" original="Radar reflectors and a signal booster in place of a secondary charge. The missile looks twice as large on enemy radar, so it is detected earlier and drawn fire from air defenses that rank threats by size. Adds no damage.">Reflectores de radar y un amplificador de señal en lugar de una carga secundaria. En el radar enemigo, el misil parece del doble de su tamaño: se detecta antes, y las defensas antiaéreas que ordenan las amenazas por tamaño lo atacan primero. No hace daño adicional.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_Decoy.label" original="decoy payload">carga señuelo</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_Graphite.description" original="A payload of carbon fibers that shorts out the power grid around the impact instead of exploding. It disables powered buildings and stuns mechanoids over a wide area.">Una carga de fibras de carbono que, en vez de explotar, pone en cortocircuito la red eléctrica alrededor del impacto. Inutiliza los edificios con energía y aturde a los mecanoides en una zona amplia.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_None.description" original="No secondary charge. The warhead and fuel tank get all the space.">Sin carga secundaria. La ojiva y el tanque de combustible se quedan con todo el espacio.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_None.label" original="no payload">sin carga útil</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Payload_Submunition.description" original="A dispenser that opens over the target and scatters small bomblets across the area instead of one concentrated blast.">Un dispensador que se abre sobre el objetivo y esparce submuniciones pequeñas por la zona, en vez de una sola explosión concentrada.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Propulsion_Booster.description" original="A solid rocket booster that pushes the missile to high speed, then burns out. It is very fast and very easy to spot, and its weight cuts the missile&amp;apos;s range.">Un acelerador de combustible sólido que lleva el misil a gran velocidad y después se agota. Es muy rápido y muy fácil de ver, y su peso le resta alcance al misil.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvCruise_Warhead_Penetrator.description" original="A dense tungsten penetrator that punches through thick roofs and overhead mountain before detonating inside. Underground shelters offer no protection against it.">Un denso penetrador de tungsteno que atraviesa techos gruesos, incluso de montaña, antes de detonar adentro. Los refugios subterráneos no protegen contra él.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Guidance_Inertial.description" original="Cheap inertial guidance with no seeker and no terminal guidance. Cannot strike other map layers. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures.">Guiado inercial barato, sin buscador ni guiado terminal. No puede atacar otras capas del mapa. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Guidance_Inertial.label" original="inertial guidance">guiado inercial</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Guidance_Laser.description" original="A semi-active laser seeker that homes on the most recent point your colony marked on the target map with a laser target designator. The most accurate seeker for this missile, but someone has to mark the target.">Un buscador láser semiactivo que se dirige al punto más reciente que tu colonia haya marcado en el mapa objetivo con un designador láser de objetivos. Es el buscador más preciso de este misil, pero alguien tiene que marcar el objetivo.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Guidance_Laser.label" original="semi-active laser seeker">buscador láser semiactivo</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Payload_Chaff.description" original="A dispenser of chaff and radar-absorbing streamers. Each bundle can break one enemy fire-control lock, but the bundles run out and do nothing to hide the missile before it is locked.">Un dispensador de chaff y tiras absorbentes de radar. Cada paquete puede romper el fijado de un control de tiro enemigo, pero los paquetes se acaban y no ocultan al misil antes de que lo fijen.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Payload_Chaff.label" original="chaff dispenser">dispensador de chaff</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Payload_FragSleeve.description" original="A pre-fragmented sleeve wrapped around the warhead. It sprays dense fragments over the impact area, badly wounding exposed infantry, but its weight costs a quarter of the missile&amp;apos;s range.">Una camisa prefragmentada externa que envuelve la ojiva. Rocía fragmentos densos sobre la zona del impacto e hiere de gravedad a la infantería expuesta, pero la masa adicional le cuesta al misil un cuarto de su alcance.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Payload_None.description" original="No secondary charge. The warhead does all the work, keeping the missile light and its range long.">Sin carga secundaria. La ojiva hace todo el trabajo, lo que mantiene ligero el misil y largo su alcance.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Payload_None.label" original="no payload">sin carga útil</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Warhead_BlastFrag.description" original="A blast-fragmentation warhead with a heavy pre-fragmented casing. It gives up penetration for a wider lethal radius against infantry and light structures.">Una ojiva de explosión y fragmentación con una carcasa prefragmentada pesada. Cambia penetración por un radio letal más amplio contra la infantería y las estructuras ligeras.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Warhead_Kinetic.description" original="An inert warhead with pop-out blades and almost no explosive. It kills the creature it hits and leaves the surroundings mostly intact.">Una ojiva inerte con hojas desplegables y casi sin explosivo. Mata a la criatura en la que impacta y deja el entorno casi intacto.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_AdvLight_Warhead_Thermobaric.description" original="A thermobaric warhead that burns instead of fragmenting. The blast is small, but its burns and fires are far worse inside a room or bunker than in the open.">Una ojiva termobárica que quema en vez de fragmentarse. La explosión es pequeña, pero sus quemaduras e incendios son mucho peores dentro de una habitación o un búnker que al aire libre.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Guidance_FireControl.description" original="Terminal guidance assisted by the colony&amp;apos;s fire-control radar network. It greatly tightens impact dispersion.">Guiado terminal asistido por la red de radares de control de tiro de la colonia. Reduce mucho la dispersión del impacto.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Guidance_Inertial.description" original="Basic inertial guidance. With a big enough warhead, precision hardly matters. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures.">Guiado inercial básico. Con una ojiva lo bastante grande, la precisión casi no importa. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Guidance_Laser.description" original="A semi-active laser seeker. It homes on the most recent point your colony marked on the target map with a laser target designator, and falls back to inertial guidance if there is none.">Un buscador láser semiactivo. Se dirige al punto más reciente que tu colonia haya marcado en el mapa objetivo con un designador láser de objetivos, y si no hay ninguno, recurre al guiado inercial.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Guidance_Laser.label" original="laser terminal seeker">buscador láser terminal</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Payload_Antiparticle.description" original="A secondary antiparticle burst that destroys almost everything in range. The most destructive payload available.">Un estallido secundario de antipartículas que destruye casi todo lo que tiene a su alcance. La carga útil más destructiva que hay.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Payload_Cluster.description" original="Scatters submunitions across a wide area, trading concentrated blast for coverage.">Libera una nube de submuniciones sobre una zona amplia. Cambia concentración de la explosión por cobertura de área.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Warhead_Airburst.description" original="A warhead that detonates above the target to spread fragments over a wide area. When used on an interceptor, it gets extra chances to hit in each engagement.">Una ojiva que detona por encima del objetivo para esparcir fragmentos sobre una zona amplia. Usada en un interceptor, gana oportunidades adicionales de impacto en cada enfrentamiento.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Warhead_ClusterBomblet.description" original="A warhead that opens over the target and scatters many small fragmentation bomblets. Each bomblet falls on its own, spreading damage across a whole compound instead of a single point.">Una ojiva que se abre sobre el objetivo y esparce muchas submuniciones pequeñas de fragmentación. Cada submunición cae por su cuenta y reparte el daño por todo un recinto en vez de concentrarlo en un solo punto.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Warhead_Thermonuclear.description" original="A thermonuclear warhead. It has no special effects. It does not need any.">Una ojiva termonuclear. No tiene efectos especiales. No le hacen falta.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Ballistic_Warhead_TungstenPenetrator.description" original="A dense tungsten rod that punches through thick roofs before detonating inside. Underground shelters offer no protection against it.">Una densa varilla de tungsteno que atraviesa techos gruesos antes de detonar adentro, así que los refugios subterráneos dejan de proteger.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Guidance_EMSignal.description" original="A passive seeker that homes on electrical activity. It targets the powered enemy building drawing the most electricity, and falls back to inertial guidance if nothing is powered.">Un buscador pasivo que se dirige a la actividad eléctrica. Fija el edificio enemigo con energía que más electricidad consume, y si nada tiene energía, recurre al guiado inercial.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Guidance_Inertial.label" original="inertial guidance">guiado inercial</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Guidance_Laser.description" original="A semi-active laser seeker. It homes on the most recent point your colony marked on the target map with a laser target designator, and falls back to inertial guidance if there is none.">Un buscador láser semiactivo. Se dirige al punto más reciente que tu colonia haya marcado en el mapa objetivo con un designador láser de objetivos, y si no hay ninguno, recurre al guiado inercial.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Guidance_Laser.label" original="laser seeker">buscador láser</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Guidance_Precision.description" original="An operator-guided TV seeker with a datalink to the launch site. When the missile reaches the target map, the game pauses and you choose the impact point. Greatly tightens dispersion. Enemy TV missiles have no operator and use inertial guidance instead.">Un buscador de TV guiado por un operador, con un enlace de datos hasta el sitio de lanzamiento. Cuando el misil llega al mapa objetivo, el juego se pausa y eliges libremente el punto de impacto. Reduce muchísimo la dispersión del impacto. Los misiles de TV que lanza el enemigo no tienen operador y recurren al apuntado inercial.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Guidance_AntiRadiation.description" original="A seeker that homes on radar emissions. It targets the most powerful enemy radar that is switched on, then the building drawing the most power, then falls back to inertial guidance. Passive acoustic mirrors are invisible to it.">Un buscador que se dirige a las emisiones de radar. Fija el radar enemigo encendido más potente; si no hay, el edificio que más energía consume, y por último recurre al guiado inercial. Los espejos acústicos pasivos le son invisibles.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Guidance_Inertial.description" original="Basic inertial guidance with no seeker. The missile follows a preset path. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures.">Guiado inercial básico, sin buscador. El misil sigue una trayectoria preprogramada. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Guidance_Inertial.label" original="inertial guidance">guiado inercial</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Guidance_IR.description" original="A passive infrared seeker that homes on heat. It targets the hottest indoor room if it is at least 15°C warmer than outside, otherwise the largest creature on the map, and falls back to inertial guidance if it finds neither.">Un buscador infrarrojo pasivo que se dirige al calor. Fija la habitación interior más caliente si está al menos 15 °C por encima del exterior; si no, la criatura más grande del mapa. Si no encuentra ninguna de las dos, recurre al guiado inercial.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Guidance_Laser.description" original="A semi-active laser seeker. It homes on the most recent point your colony marked on the target map with a laser target designator, and falls back to inertial guidance if there is none.">Un buscador láser semiactivo. Se dirige al punto más reciente que tu colonia haya marcado en el mapa objetivo con un designador láser de objetivos, y si no hay ninguno, recurre al guiado inercial.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Payload_Chaff.description" original="A single bundle of chaff and radar-absorbing streamers. It can break one enemy fire-control lock, then it is spent.">Un solo paquete de chaff y tiras absorbentes de radar. Puede romper una vez el fijado de un control de tiro enemigo; después, se agota.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Payload_Decoy.description" original="Radar reflectors and a signal booster in place of a secondary charge. The missile looks twice as large on enemy radar, so it is detected earlier and drawn fire from air defenses that rank threats by size. Adds no damage.">Reflectores de radar y un amplificador de señal en lugar de una carga secundaria. En el radar enemigo, el misil parece del doble de su tamaño: se detecta antes, y las defensas antiaéreas que ordenan las amenazas por tamaño lo atacan primero. No hace daño adicional.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Payload_None.description" original="No secondary charge. The warhead does all the work.">Sin carga secundaria. La ojiva hace todo el trabajo.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Payload_None.label" original="no payload">sin carga útil</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Payload_ToxicGas.description" original="Releases a cloud of toxic gas that lingers long after the blast, denying the area to anyone without protection.">Libera una nube de gas tóxico que persiste mucho después de la explosión y le niega la zona a cualquiera que no tenga protección.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Warhead_ContinuousRod.description" original="A ring of steel rods that expands when it detonates, shredding aircraft. Improves the hit chance of interceptors.">Un anillo de varillas de acero que se expande al detonar y destroza aeronaves. Mejora la probabilidad de impacto de los interceptores.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Light_Warhead_Incendiary.description" original="Scatters burning thermite on impact, setting fire to everything in its radius, even behind walls.">Esparce termita ardiente al impactar y prende fuego a todo lo que está en su radio, incluso detrás de los muros.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Payload_BunkerBuster.description" original="A hardened penetrator charge with a delayed fuze. It bores through thick rock roofs and detonates inside, wrecking nearby structures.\n\nWithout this or a penetrator warhead, a missile that hits a mountain detonates on the rock surface, and its seeker ignores targets under thick roofs.">Una carga penetradora reforzada con espoleta de retardo. Perfora techos gruesos de roca y detona adentro, destrozando las estructuras cercanas.\n\nSin esta carga ni una ojiva penetrante, un misil que da en una montaña detona en la superficie de la roca, y su buscador ignora los objetivos que están bajo techos gruesos.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Payload_BunkerBuster.label" original="bunker buster payload">carga rompebúnkeres</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Payload_Cluster.description" original="Releases submunitions that cause a second blast across the impact area.">Libera submuniciones que provocan una segunda explosión sobre la zona del impacto.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Payload_EMP.description" original="A secondary EMP burst that stuns and disables electronics around the impact.">Un estallido PEM secundario que aturde e inutiliza los aparatos electrónicos alrededor del impacto.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Payload_None.description" original="No secondary charge. The warhead does all the work, keeping the missile light and its range long.">Sin carga secundaria. La ojiva hace todo el trabajo, lo que mantiene ligero el misil y largo su alcance.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Payload_None.label" original="no payload">sin carga útil</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Sabre_Guidance_Imaging.description" original="A compact camera seeker with onboard target recognition. It picks the most dangerous enemy creature in the open, then the largest, and ignores anyone under a roof. If it finds no target it reports none, leaving a loiter flight control to hold and keep looking.">Un buscador compacto con cámara y reconocimiento de objetivos a bordo. Elige a la criatura enemiga más peligrosa que esté al descubierto, después a la más grande, e ignora a quien esté bajo techo. Si no encuentra ningún objetivo, lo informa y deja que un control de vuelo de merodeo espere y siga buscando.</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Shahed_Guidance_Inertial.label" original="inertial guidance">guiado inercial</entry>
+  <entry class="DMSE.MissilePartDef" node="DMSE_Shahed_Guidance_TV.label" original="TV guidance">guiado por TV</entry>
+  <entry class="GameConditionDef" node="DMSE_TransferGrace.description" original="The ship has just completed a transfer flight and nobody here has noticed it yet. No events, including raids, will occur on this map until this ends. Smaller ships stay unnoticed for longer.\n\nEvents forced by quests are not prevented.">La nave acaba de completar un vuelo de transferencia y nadie por aquí la ha notado todavía. Hasta que esto termine no ocurrirá ningún evento en este mapa, ni siquiera asaltos. Las naves más pequeñas pasan desapercibidas por más tiempo.\n\nNo se impiden los eventos que fuerzan las misiones.</entry>
+  <entry class="GameConditionDef" node="DMSE_TransferGrace.endMessage" original="The post-transfer safe period has ended. Events can occur on this map again.">Terminó el periodo seguro tras la transferencia. Ya pueden volver a ocurrir eventos en este mapa.</entry>
+  <entry class="GameConditionDef" node="DMSE_TransferGrace.label" original="post-transfer safe period">periodo seguro tras la transferencia</entry>
+  <entry class="JobDef" node="DMSE_AssembleBallisticSilo.reportString" original="assembling ballistic missile in TargetA.">montando un misil balístico en TargetA.</entry>
+  <entry class="JobDef" node="DMSE_AssembleMissile.reportString" original="assembling TargetA.">montando TargetA.</entry>
+  <entry class="JobDef" node="DMSE_BuildPileBeam.reportString" original="building steel beam at TargetA.">construyendo una viga de acero en TargetA.</entry>
+  <entry class="JobDef" node="DMSE_ComputeFiringSolution.reportString" original="computing firing solutions at TargetA.">calculando soluciones de tiro en TargetA.</entry>
+  <entry class="JobDef" node="DMSE_DeliverMissileResource.reportString" original="delivering parts to TargetA.">llevando piezas a TargetA.</entry>
+  <entry class="JobDef" node="DMSE_FireManPortableSAM.reportString" original="aiming a surface-to-air missile.">apuntando un misil tierra-aire.</entry>
+  <entry class="JobDef" node="DMSE_HaulMissileToRack.reportString" original="hauling a missile to TargetA.">llevando un misil a TargetA.</entry>
+  <entry class="JobDef" node="DMSE_InitiateTransfer.reportString" original="running the transfer launch procedure at TargetA.">ejecutando el procedimiento de lanzamiento de la transferencia en TargetA.</entry>
+  <entry class="JobDef" node="DMSE_LoadMissileLauncher.reportString" original="loading missile into TargetA.">cargando un misil en TargetA.</entry>
+  <entry class="JobDef" node="DMSE_ManMissileLauncher.reportString" original="operating missile launcher.">operando el lanzador de misiles.</entry>
+  <entry class="JobDef" node="DMSE_OperateWarRoom.reportString" original="operating war room console.">operando la consola de la sala de guerra.</entry>
+  <entry class="JobDef" node="DMSE_RemovePlatformJob.reportString" original="removing platform.">removiendo plataforma.</entry>
+  <entry class="JobDef" node="DMSE_UnloadMissileRack.reportString" original="unloading missile from TargetA.">descargando misil de TargetA.</entry>
+  <entry class="Keyed" node="DMSE_MissileDecayedAway">{0} se degradó hasta quedar inservible y se deshizo.</entry>
+  <entry class="Keyed" node="DMSE_MissileDecaySheltered">A cubierto: durabilidad estable</entry>
+  <entry class="Keyed" node="DMSE_MissileDecayUnsheltered">A la intemperie: pierde {0} de durabilidad al día</entry>
+  <entry class="Keyed" node="DMSE_MissileRackStored">Misiles almacenados: {0} / {1}</entry>
+  <entry class="Keyed" node="DMSE_ShipWarmUpCountdown">Secuencia de lanzamiento en {0}</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.BlockadeActiveLabel">Bloqueo en vigor</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.BlockadeActiveText">{0} cerró el espacio aéreo a menos de {2} celdas de {1}. Se disparará contra las aeronaves no aliadas que lo atraviesen.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.BlockadeCancelled">{0} canceló el bloqueo de {1}.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.BlockadeLifted">{0} levantó el bloqueo de {1}.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.BlockadeNoticeLabel">Bloqueo anunciado</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.BlockadeNoticeText">En {3}, {0} cerrará el espacio aéreo a menos de {2} celdas de {1}. Su defensa aérea disparará contra cualquier aeronave no aliada que lo atraviese.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.EngagingPlayer">{1} está interceptando tu misil.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.InspectBlockadeActive">Bloqueo: {0} celdas</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.InspectBlockadePending">Bloqueo en {0}</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.InspectStage">Alerta aérea: {0} ({1})</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.InspectUnavailable">Desactivada: {0}</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.InterceptorSafed">Interceptor desarmado: {0} es aliado.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.NeutralInterceptLabel">Defensa antiaérea neutral</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.NeutralInterceptText">{1} ({0}) interceptará los misiles no aliados que entren en su espacio aéreo, incluidos los tuyos.</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Stage1">sin detección</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Stage2">alerta temprana</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Stage3">intercepción pasiva</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Stage4">intercepción activa</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Stage5">bloqueo</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.NoAmmo">sin interceptores</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.NoEquipment">sin defensa antiaérea</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.NoFireControl">sin control de tiro</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.NoNode">sin nodo de defensa antiaérea</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.NoTracking">sin cobertura de radar</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.RadarDown">radar suprimido</entry>
+  <entry class="Keyed" node="DMSE.AirAlert.Unavailable.WarmingUp">radar en arranque</entry>
+  <entry class="Keyed" node="DMSE.Airspace.Blocked">La ruta cruza el bloqueo de {0} ({1}, {2} celdas); su defensa aérea te disparará.</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.FireControl.Line">  · {0}  {1} can., energía {2}  [{3}]</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.FireControl.Occupied">  Canales ocupados: {0} / {1}</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.FireControlRadars">Radares de control de tiro:</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.Label">Sistema BVR</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.None">  (ninguno instalado)</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.SearchRadar.Line">  · {0}  alcance {1}, antisigilo {2}, energía {3}  [{4}]</entry>
+  <entry class="Keyed" node="DMSE.Alert.BVRStatus.SearchRadars">Radares de búsqueda:</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.ClickHint">Haz clic para terminar antes la observación.</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.EndEarly.Confirm">¿Terminar la observación ahora? El mapa ya no se mantendrá abierto y el juego podría limpiarlo.</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.EndEarly.Confirm.MissileBase">¿Terminar antes la observación?\n\nLa dotación enemiga tendrá la oportunidad de reagruparse: las defensas y los temporizadores de la posición de lanzamiento se restablecerán, como si la observación nunca hubiera ocurrido.\n\nEsto no se puede deshacer.</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.EnemiesAlive">Combatientes enemigos restantes: {0}</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.IsMissileBase">Esta es una posición de lanzamiento de misiles activa. Terminar antes la observación le permitirá a la dotación reagruparse y restablecer sus defensas.</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.ObservationEnded">La observación terminó antes de tiempo. Las fuerzas enemigas podrían reagruparse.</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.Observing">Observando: {0}</entry>
+  <entry class="Keyed" node="DMSE.Alert.Exist.TimeLeft">La observación termina en: {0}</entry>
+  <entry class="Keyed" node="DMSE.Alert.PlayerMissiles.ClickHint">Clic izquierdo para pasar al siguiente punto de impacto. Clic derecho para volver al anterior.</entry>
+  <entry class="Keyed" node="DMSE.Alert.PlayerMissiles.Label">{0} misiles en camino: primer impacto en {1}</entry>
+  <entry class="Keyed" node="DMSE.Alert.PlayerMissiles.MapHeader">Objetivo: {0}</entry>
+  <entry class="Keyed" node="DMSE.Alert.PlayerMissiles.Target">    · {0}  ({1},{2})  [{3}]</entry>
+  <entry class="Keyed" node="DMSE.Alert.PlayerMissiles.WaveImpact">  Impacto en {0}:</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods">{0} amenazas entrantes, ventana de intercepción: quedan {1}</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Loitering">{0} misiles merodeando sobre la zona; faltan {1} para que se lancen en picada</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Status.InFlight">interceptor en vuelo</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Status.Locking">fijando con control de tiro</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Status.Loitering">merodeando, a la espera de un objetivo</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Status.Unengaged">sin interceptar</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Target">  · {0}  [{1}]</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Window.Loitering">Tiempo de merodeo restante: {0}</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Window.Midcourse">Ventana de intercepción a mitad de trayecto: {0}</entry>
+  <entry class="Keyed" node="DMSE.Alert.Pods.Window.Terminal">Ventana terminal (CIWS): {0}</entry>
+  <entry class="Keyed" node="DMSE.Artillery.CrossLayer">Los proyectiles de artillería no son guiados y no pueden atacar entre capas orbitales.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.EffectPoint">Punto de impacto ({0}, {1}), el próximo disparo se dispersa {2} celdas</entry>
+  <entry class="Keyed" node="DMSE.Artillery.Fire">Disparar artillería</entry>
+  <entry class="Keyed" node="DMSE.Artillery.FireDesc">Selecciona un objetivo en el mapa del mundo. Sigue disparando hasta que se detenga.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.GuidanceOffline">Guiado por radar: no hay canal de control de tiro libre (sin guiado, dispersión de {0} celdas)</entry>
+  <entry class="Keyed" node="DMSE.Artillery.GuidanceOnline">Guiado por radar: disponible (dispersión de {0} celdas)</entry>
+  <entry class="Keyed" node="DMSE.Artillery.MapNotSpawned">El mapa objetivo no está cargado. La artillería solo puede bombardear un mapa que esté activo.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.Missed">La salva de artillería no encontró ningún objetivo y se desperdició.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.ModeDesc">Cambia el modo de fuego. Reglaje: dispersión alrededor del centro del mapa objetivo; cada impacto queda registrado como el punto de eficacia de ese mapa. Eficacia: dispersión alrededor del último impacto de reglaje registrado en ese mapa, compartido por todos los cañones de la misma facción que lo bombardean; cada disparo reduce la dispersión en un cuarto de la dispersión base (por cañón, mínimo 1 celda) y no se usa el guiado por radar.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.ModeEffect">Modo de fuego: eficacia</entry>
+  <entry class="Keyed" node="DMSE.Artillery.ModeRanging">Modo de fuego: reglaje</entry>
+  <entry class="Keyed" node="DMSE.Artillery.NoAmmo">No hay ningún proyectil cargado: se detuvo el fuego sostenido.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.NoBarrel">Cañón desgastado: se detuvo el fuego sostenido. Reemplaza el cañón reforzado.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.NoCrew">Necesita un artillero: haz clic derecho en el mortero y ordena a un personaje que lo maneje; el artillero carga los obuses solo.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.NoLoadedShell">No hay obús cargado: haz que un artillero cargue un obús de mortero antes de disparar.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.NoRegistration">No hay ningún impacto de reglaje registrado en este mapa: dispara primero un tiro de reglaje.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.OutOfRange">El objetivo está más allá del alcance del cañón ({0} celdas).</entry>
+  <entry class="Keyed" node="DMSE.Artillery.StateAiming">apuntando ({0}%)</entry>
+  <entry class="Keyed" node="DMSE.Artillery.StateCooldown">recargando, faltan {0}</entry>
+  <entry class="Keyed" node="DMSE.Artillery.StateReady">listo para disparar</entry>
+  <entry class="Keyed" node="DMSE.Artillery.Stop">Dejar de disparar</entry>
+  <entry class="Keyed" node="DMSE.Artillery.StopDesc">Detiene el fuego sostenido. Estado actual: {0}</entry>
+  <entry class="Keyed" node="DMSE.Artillery.TargetIsHome">No puedes bombardear tu propia celda del mapa.</entry>
+  <entry class="Keyed" node="DMSE.Artillery.WaitingForShell">Esperando que el artillero recargue: la misión está en pausa.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Block.BadName">El nombre del diseño tiene caracteres no admitidos.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Block.NoBody">Elige un cuerpo de misil.</entry>
+  <entry class="Keyed" node="DMSE.Bench.CancelOrder">Cancelar pedido</entry>
+  <entry class="Keyed" node="DMSE.Bench.CancelOrderConfirm">¿Cancelar este pedido? Los materiales ya entregados se devolverán junto al banco.</entry>
+  <entry class="Keyed" node="DMSE.Bench.CancelOrderDesc">Cancela el pedido actual. Los materiales ya entregados se devuelven junto al banco.</entry>
+  <entry class="Keyed" node="DMSE.Bench.EmptyHint">Elige un cuerpo de misil a la izquierda para empezar un diseño.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Group.Guidance">Guiado</entry>
+  <entry class="Keyed" node="DMSE.Bench.Group.Strike">Ataque</entry>
+  <entry class="Keyed" node="DMSE.Bench.Group.Survival">Supervivencia</entry>
+  <entry class="Keyed" node="DMSE.Bench.IfEquipped">Si se instala:</entry>
+  <entry class="Keyed" node="DMSE.Bench.InspectOrder">Pedido: {0} (quedan {1})</entry>
+  <entry class="Keyed" node="DMSE.Bench.InspectProgress">Avance del montaje: {0}</entry>
+  <entry class="Keyed" node="DMSE.Bench.InstantComplete">Terminar ahora</entry>
+  <entry class="Keyed" node="DMSE.Bench.LoadDesign">Cargar diseño</entry>
+  <entry class="Keyed" node="DMSE.Bench.LockedWhileOrdered">Pedido en curso. Cancela el pedido para cambiar el diseño.</entry>
+  <entry class="Keyed" node="DMSE.Bench.LockNameButtonDesc">Bloquea o desbloquea el nombre del diseño. Bloqueado, el nombre no se vuelve a generar al cambiar las partes.</entry>
+  <entry class="Keyed" node="DMSE.Bench.LockNameOff">El bloqueo del nombre del diseño está desactivado. El nombre se volverá a generar al cambiar las partes.</entry>
+  <entry class="Keyed" node="DMSE.Bench.LockNameOn">El bloqueo del nombre del diseño está activado. El nombre no se volverá a generar al cambiar las partes.</entry>
+  <entry class="Keyed" node="DMSE.Bench.MaterialTip">Por misil: {0}\nEste pedido: {1}\nEn almacén: {2}</entry>
+  <entry class="Keyed" node="DMSE.Bench.NameCandidates">Nombres sugeridos</entry>
+  <entry class="Keyed" node="DMSE.Bench.NeedsResearch">Requiere la investigación: {0}</entry>
+  <entry class="Keyed" node="DMSE.Bench.NoMaterials">No necesita materiales</entry>
+  <entry class="Keyed" node="DMSE.Bench.NotProducible">Este cuerpo de misil no se puede fabricar en un banco de montaje.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Open">Configurar montaje</entry>
+  <entry class="Keyed" node="DMSE.Bench.OpenDesc">Elige un cuerpo de misil y sus partes, ponle nombre al diseño y haz un pedido. Los colonos traen los materiales y montan los misiles aquí.</entry>
+  <entry class="Keyed" node="DMSE.Bench.OrderDone">Pedido de misiles terminado: {0}.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Output.KeepOnBench">Dejar en el banco</entry>
+  <entry class="Keyed" node="DMSE.Bench.Output.KeepOnBenchDesc">Los misiles terminados esperan en el banco. Los lanzadores que los aceptan se cargan directamente desde ahí.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Output.SendToStorageDesc">Los misiles terminados se sacan del banco y se llevan al mejor almacén.</entry>
+  <entry class="Keyed" node="DMSE.Bench.OutputFull">Soporte de salida lleno: saca los misiles terminados del banco.</entry>
+  <entry class="Keyed" node="DMSE.Bench.PlaceOrder">Hacer pedido</entry>
+  <entry class="Keyed" node="DMSE.Bench.Progress">Misil {0} de {1} · {2}</entry>
+  <entry class="Keyed" node="DMSE.Bench.SaveDesign">Guardar diseño</entry>
+  <entry class="Keyed" node="DMSE.Bench.Short">faltan {0}</entry>
+  <entry class="Keyed" node="DMSE.Bench.Size.Ballistic">Misiles balísticos</entry>
+  <entry class="Keyed" node="DMSE.Bench.Size.Light">Misiles ligeros</entry>
+  <entry class="Keyed" node="DMSE.Bench.Size.Loitering">Municiones merodeadoras</entry>
+  <entry class="Keyed" node="DMSE.Bench.Size.Medium">Misiles medianos</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Chaff">Cargas de chaff</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Channels">Canales de control de tiro</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.DamageType">Tipo de daño</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Guidance">Apuntado</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Jam">Potencia de interferencia</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Loiter">Tiempo de merodeo</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Radius">Radio de explosión</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Scatter">Dispersión</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Signature">Firma de radar</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.Speed">Velocidad en el mundo</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.TerminalUpdates">Actualizaciones terminales</entry>
+  <entry class="Keyed" node="DMSE.Bench.Stat.ThickRoof">Atraviesa techos gruesos</entry>
+  <entry class="Keyed" node="DMSE.Bench.State.Collecting">reuniendo materiales</entry>
+  <entry class="Keyed" node="DMSE.Bench.State.OutputBlocked">esperando espacio en el banco</entry>
+  <entry class="Keyed" node="DMSE.Bench.State.Ready">listo para montar</entry>
+  <entry class="Keyed" node="DMSE.Bench.State.Working">montando</entry>
+  <entry class="Keyed" node="DMSE.Bench.Summary">{0} misil(es), unas {1} h de trabajo</entry>
+  <entry class="Keyed" node="DMSE.Bench.Warn.NoLauncher">Ningún lanzador de este mapa acepta este misil todavía.</entry>
+  <entry class="Keyed" node="DMSE.Bench.Warn.Short">Todavía no hay suficiente {0} (faltan {1}); los colonos lo esperarán.</entry>
+  <entry class="Keyed" node="DMSE.Bench.WorkTimeTip">Unas {0} h con tu artesano disponible más rápido (velocidad de trabajo {1}).</entry>
+  <entry class="Keyed" node="DMSE.Blockade.Engaging">La defensa aérea de {0} en {1} disparó contra {2}.</entry>
+  <entry class="Keyed" node="DMSE.Blockade.GravshipHit">La defensa aérea de {1} alcanzó a {0}. Se dañaron {2} estructuras a bordo.</entry>
+  <entry class="Keyed" node="DMSE.Blockade.PodDown">{0}: {1} derribó un transporte. Quedan {2}.</entry>
+  <entry class="Keyed" node="DMSE.Blockade.TransferHitLabel">Nave de transferencia alcanzada</entry>
+  <entry class="Keyed" node="DMSE.Blockade.TransferHitText">La defensa aérea de {1} alcanzó a {0} mientras cruzaba su bloqueo. Las explosiones arrasaron {2} puntos a bordo.</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.Empty">Todavía no hay diseños guardados. Usa «Guardar diseño» en un banco de montaje.</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.Incompatible">La parte no cabe en este cuerpo: {0}</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.MissingDef">Falta la definición: {0}</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.OpenFolder">Abrir carpeta</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.OverwriteConfirm">Ya existe un diseño llamado «{0}». ¿Sobrescribirlo?</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.Saved">Diseño guardado: {0}</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.SaveFailed">No se pudo guardar el diseño: {0}</entry>
+  <entry class="Keyed" node="DMSE.Blueprint.Title">Diseños de misiles</entry>
+  <entry class="Keyed" node="DMSE.BVR.ArtilleryChannels">Canales de guiado de artillería: {0} / {1} libres</entry>
+  <entry class="Keyed" node="DMSE.BVR.DeviceInactive">El dispositivo está inactivo (sin energía, averiado o apagado).</entry>
+  <entry class="Keyed" node="DMSE.BVR.FireControl">Control de tiro: {0} canal(es) ({1})</entry>
+  <entry class="Keyed" node="DMSE.BVR.FireControlAltitude">Altitud de intercepción: {0} – {1}</entry>
+  <entry class="Keyed" node="DMSE.BVR.InterceptRiskDestination">El radar de defensa aérea de {1} cubre {0}. Las cápsulas de escape y los transbordadores que aterricen ahí pueden ser derribados.</entry>
+  <entry class="Keyed" node="DMSE.BVR.InterceptRiskFooter">Quien vaya a bordo de una cápsula de escape o de un transbordador derribado queda desaparecido. Las gravinaves y las naves de transferencia reciben daños en vez de destruirse.\n\n¿Lanzar de todos modos?</entry>
+  <entry class="Keyed" node="DMSE.BVR.InterceptRiskRoute">La ruta cruza el bloqueo de {0} alrededor de {1} ({2} celdas). Su defensa aérea dispara contra todo lo que vuele por ahí.</entry>
+  <entry class="Keyed" node="DMSE.BVR.Offline">fuera de línea</entry>
+  <entry class="Keyed" node="DMSE.BVR.Online">en línea</entry>
+  <entry class="Keyed" node="DMSE.BVR.PawnsMissingLabel">Cápsula derribada: colonos desaparecidos</entry>
+  <entry class="Keyed" node="DMSE.BVR.PawnsMissingText">La defensa aérea derribó un transporte que llevaba a tu gente. No se recuperaron cuerpos; quedan desaparecidos:\n\n{0}</entry>
+  <entry class="Keyed" node="DMSE.BVR.SearchRadar">Radar de búsqueda: alcance {0}, antisigilo {1} ({2})</entry>
+  <entry class="Keyed" node="DMSE.BVR.Settings.CiwsInterceptMultiplier">Tasa de intercepción del CIWS: {0}</entry>
+  <entry class="Keyed" node="DMSE.BVR.Settings.CiwsInterceptMultiplierDesc">Ajusta la probabilidad de impacto de todas las torretas de defensa cercana (CIWS). Con 100 %, cada torreta mantiene su propia tasa; con 0 %, nunca derriban nada. Los misiles balísticos siguen siendo muy difíciles de alcanzar con cualquier valor.</entry>
+  <entry class="Keyed" node="DMSE.BVR.Settings.InterceptDebrisDamage">Los restos de intercepción hacen daño</entry>
+  <entry class="Keyed" node="DMSE.BVR.Settings.InterceptDebrisDamageDesc">Los restos grandes de los misiles y las cápsulas de escape interceptados hacen un daño contundente leve donde caen. Los techos los detienen. Si está desactivado, los restos solo dejan polvo, chispas y escombros.</entry>
+  <entry class="Keyed" node="DMSE.BVR.Settings.InterceptFxDensity">Densidad de los efectos de intercepción</entry>
+  <entry class="Keyed" node="DMSE.BVR.Settings.InterceptFxDensityDesc">Cuántos fragmentos y nubes de humo, sueltas y del rastro, deja una intercepción. Bájala si las salvas grandes hacen más lento el juego. Los restos grandes caen igual con cualquier valor.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.AbstractInspect">Defensa aérea: {0}/{1} interceptores\nRadio de búsqueda: {2} celdas; canales de control de tiro: {3}</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.AbstractStrike">{0} impactó el nodo de defensa aérea en {1}: existencias dañadas y radar suprimido.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.AltitudeDenied">Fuera de la altitud de intercepción</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Chaff">{0} lanzó chaff y rompió el fijado del control de tiro.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.ChannelBreakdown">Canales: artillería {0}, local {1}, mundo {2}, ataque {3}; libres {4}</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.ClickHint">Clic izquierdo o derecho para pasar de una trayectoria de misil a otra en el mapa del mundo.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Detected">Detectado</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.DetectedLetter">Misil entrante detectado</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.DetectedLetterText">El radar detectó {0} en camino a {1}.\n\nLlegada estimada: {2}. La defensa aérea del mundo intenta interceptarlo; si algún misil sobrevive, tendrá que enfrentar las defensas terminales locales.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.EffectiveRanges">Radio efectivo: munición merodeadora {0}, misil ligero {1}, de crucero {2}, balístico {3} celdas</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Evaded">{0} cambió de rumbo y evadió al interceptor.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.IncomingAlert">Misiles entrantes detectados</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.IncomingLabel">Misiles entrantes: {0} ({1})</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.InFlight">Interceptor en camino</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Intercepted">{0}: interceptado por {1}.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.InterceptorInspect">Objetivo: {0}\nTiempo para la intercepción: {1}</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Locking">Fijado por control de tiro</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Missed">Un interceptor falló contra {0}.</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.MissileType">Tipo de misil: {0}</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.RadarRange">Radio de búsqueda en el mundo: {0} celdas (antes de los modificadores del objetivo)</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.TrackAltitude">Altitud de vuelo: {0}</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.TrackInspect">Destino: {0}\nLlegada estimada: {1}\nEstado: {2}\nIntentos de intercepción: {3}</entry>
+  <entry class="Keyed" node="DMSE.BVR.World.Undetected">Sin detectar</entry>
+  <entry class="Keyed" node="DMSE.Card.AssembleWork">Trabajo de reconfiguración</entry>
+  <entry class="Keyed" node="DMSE.Card.AssembleWorkDesc">El trabajo necesario para aplicar un cambio de configuración. Depende de la velocidad de trabajo del colono que lo hace.</entry>
+  <entry class="Keyed" node="DMSE.Card.Body">Cuerpo del misil</entry>
+  <entry class="Keyed" node="DMSE.Card.BuiltInGuidance">No hay ninguna parte de guiado instalada: usa el apuntado propio del cuerpo.</entry>
+  <entry class="Keyed" node="DMSE.Card.ChaffDesc">Cargas de chaff y potencia de interferencia. En el mapa del mundo, se gasta una carga cada vez que el control de tiro enemigo fija el misil, con una probabilidad de {0} de romper el fijado y retrasar el siguiente. Las cargas no se reponen en vuelo. Cuando se lo intercepta en un mapa, la probabilidad de acierto del enemigo baja en {1}.</entry>
+  <entry class="Keyed" node="DMSE.Card.ChannelsDesc">Canales de control de tiro que el misil ocupa durante todo el vuelo. Solo el guiado por mando de radio, el guiado por radar de control de tiro y el guiado por TV necesitan apoyo continuo desde tierra. Los buscadores autónomos y el guiado preprogramado no usan ninguno. Los misiles balísticos usan 2 canales cada uno; los demás, 1; el guiado por TV suma 1 más.</entry>
+  <entry class="Keyed" node="DMSE.Card.ChannelsPerMissile">1 por misil (2 los balísticos, TV +1)</entry>
+  <entry class="Keyed" node="DMSE.Card.CompatibleBodies">Cuerpos compatibles</entry>
+  <entry class="Keyed" node="DMSE.Card.CompatibleBodiesDesc">Los cuerpos de misil que pueden llevar esta parte (tienen que tener la ranura correspondiente). Haz clic en los enlaces de abajo para verlos.</entry>
+  <entry class="Keyed" node="DMSE.Card.Cost">Materiales de montaje</entry>
+  <entry class="Keyed" node="DMSE.Card.CostDesc">Materiales que hay que traer y gastar para instalar esta parte durante una reconfiguración. Las partes por defecto de un cuerpo ya están incluidas en su costo de fabricación. Cuando la parte se quita o se reemplaza, se devuelve un porcentaje de los materiales según la tasa de reembolso del cuerpo.</entry>
+  <entry class="Keyed" node="DMSE.Card.Customize">Se configura en</entry>
+  <entry class="Keyed" node="DMSE.Card.Customize.Item">Objeto de misil</entry>
+  <entry class="Keyed" node="DMSE.Card.Customize.Launcher">Plataforma de lanzamiento</entry>
+  <entry class="Keyed" node="DMSE.Card.Customize.None">No se puede configurar</entry>
+  <entry class="Keyed" node="DMSE.Card.Customize.StorageBuilding">Edificio de almacenamiento</entry>
+  <entry class="Keyed" node="DMSE.Card.CustomizeDesc.Item">Selecciona el objeto de misil y cambia las partes en su pestaña Montaje. Al confirmar, los colonos traen los materiales y hacen el trabajo. También puedes pedirlo armado a medida en un banco de montaje de misiles.</entry>
+  <entry class="Keyed" node="DMSE.Card.CustomizeDesc.Launcher">No existe como objeto: elige el cuerpo y configura las partes directamente en la plataforma de lanzamiento.</entry>
+  <entry class="Keyed" node="DMSE.Card.CustomizeDesc.None">Configuración fija. Las partes no se pueden cambiar.</entry>
+  <entry class="Keyed" node="DMSE.Card.CustomizeDesc.StorageBuilding">Las partes se cambian en un edificio de almacenamiento dedicado, y se gastan recursos.</entry>
+  <entry class="Keyed" node="DMSE.Card.DamageDesc">Daño y tipo de daño de la explosión principal en el punto de impacto. Las partes de ojiva pueden sumar o restar daño y reemplazar el tipo de daño.</entry>
+  <entry class="Keyed" node="DMSE.Card.DamageTypeDesc">Reemplaza el tipo de daño de la explosión principal.</entry>
+  <entry class="Keyed" node="DMSE.Card.EmptySlotDesc">No hay ninguna parte instalada en esta ranura.</entry>
+  <entry class="Keyed" node="DMSE.Card.Fuel">Combustible</entry>
+  <entry class="Keyed" node="DMSE.Card.FuelImpulseDesc">El alcance es aproximadamente combustible × impulso específico × factor de conversión del cuerpo, así que los dos aumentan el alcance.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.ActiveRadar">Dispara y olvida: se fija en el edificio enemigo más grande y después en la criatura enemiga más grande. Recurre al guiado inercial si no hay ninguno de los dos.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.AntiRadiation">Se fija en el radar enemigo activo con el mayor nivel de potencia (en caso de empate, el que consume más energía). El equipo de alerta puramente pasivo se ignora.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.AntiRadiationFallback">Sin un radar activo, apunta al edificio enemigo con energía que consume más electricidad, y si no hay, recurre al guiado inercial.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.AntiRadiationNoFallback">Sin un radar activo, no elige otro objetivo. Con control de vuelo de merodeo puede esperar sobre la zona hasta que se encienda un radar.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.AntiShip">Hecho para objetivos móviles en el mapa del mundo (barcos, bases móviles): la trayectoria se corrige más seguido, con {0} actualizaciones terminales extra. Al llegar, da primero en el edificio enemigo más resistente y después en la criatura enemiga más grande.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.ElectromagneticSignal">Se fija en el edificio enemigo con energía que consume más electricidad. Recurre al guiado inercial si no hay nada con energía.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.FireControl">Sobre todo para la intercepción antiaérea, guiado por la iluminación del radar de control de tiro. Contra objetivos terrestres apunta por guiado inercial. Ocupa un canal de control de tiro durante todo el vuelo.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.HeatSource">Se fija en la sala interior más caliente que esté al menos {0} por encima de la temperatura exterior. Si no, apunta a la criatura más grande (incluidos los animales salvajes, sin contar al atacante ni a sus aliados). Si no hay ninguna de las dos, recurre al guiado inercial.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.Imaging">Se fija solo en criaturas enemigas al descubierto (no bajo techo): prefiere el mayor poder de combate y después el mayor tamaño corporal. Recurre al guiado inercial si no encuentra ninguna.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.Inertial">No busca objetivos: los impactos se dispersan al azar alrededor del centro del mapa objetivo y nunca se fijan en edificios ni en criaturas.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.Laser">Se fija en la designación láser más reciente que tu bando puso en el mapa objetivo. Recurre al guiado inercial si no hay ninguna.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.RadioCommand">La estación en tierra envía correcciones continuas. Contra objetivos terrestres apunta por guiado inercial. Ocupa un canal de control de tiro durante todo el vuelo.</entry>
+  <entry class="Keyed" node="DMSE.Card.Guidance.TV">Cuando lo lanzas, el juego se pausa al llegar y eliges libremente el punto de impacto. Los lanzamientos enemigos no tienen operador y usan guiado inercial.</entry>
+  <entry class="Keyed" node="DMSE.Card.Impulse">Impulso específico</entry>
+  <entry class="Keyed" node="DMSE.Card.Intercept">Factor de acierto en la intercepción</entry>
+  <entry class="Keyed" node="DMSE.Card.InterceptBonus">Bonificación de la ojiva: probabilidad de acierto +{0}</entry>
+  <entry class="Keyed" node="DMSE.Card.InterceptDesc">Al dispararse como interceptor, multiplica la probabilidad de acierto que calcula el radar de control de tiro (tanto en el mapa como en el mapa del mundo).</entry>
+  <entry class="Keyed" node="DMSE.Card.InterceptRolls">Tiradas de intercepción adicionales: {0} (pueden dar en otros objetivos de la misma oleada)</entry>
+  <entry class="Keyed" node="DMSE.Card.Item">Objeto de misil</entry>
+  <entry class="Keyed" node="DMSE.Card.LaunchMode">Modo de lanzamiento</entry>
+  <entry class="Keyed" node="DMSE.Card.LaunchMode.Both">Inclinado o vertical</entry>
+  <entry class="Keyed" node="DMSE.Card.LaunchMode.Tilt">Lanzamiento inclinado</entry>
+  <entry class="Keyed" node="DMSE.Card.LaunchMode.Vertical">Lanzamiento vertical</entry>
+  <entry class="Keyed" node="DMSE.Card.LaunchModeDesc">Determina qué plataformas de lanzamiento pueden cargar este misil. Los lanzadores inclinados pueden girar y se pueden construir en gravinaves. Los verticales tienen una sola orientación y no se pueden construir en gravinaves. El modo de lanzamiento no cambia las estadísticas de vuelo.</entry>
+  <entry class="Keyed" node="DMSE.Card.LoiterOnlyLoitering">Solo las municiones merodeadoras pueden merodear. Los demás cuerpos con esta parte no lo hacen.</entry>
+  <entry class="Keyed" node="DMSE.Card.LoiterRetry">Mientras merodea, el buscador vuelve a buscar cada {0}. Las defensas terminales pueden atacarlo igual durante ese tiempo.</entry>
+  <entry class="Keyed" node="DMSE.Card.ModifierDesc">Se suma al valor base del cuerpo.</entry>
+  <entry class="Keyed" node="DMSE.Card.NGroup">N = {0} ({1})</entry>
+  <entry class="Keyed" node="DMSE.Card.NoGuidance">Sin guiado</entry>
+  <entry class="Keyed" node="DMSE.Card.PartSlot">Ranura de la parte</entry>
+  <entry class="Keyed" node="DMSE.Card.PartSlotDesc">La ranura en la que va esta parte. Cada ranura lleva una parte, y al instalar esta se reemplaza la actual.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.AirburstTungsten">El alcance pasa a {0}. Cada criatura en un radio de {1} recibe (tamaño corporal redondeado hacia arriba + 1) impactos de {2} de daño por puñalada ({3} de penetración de blindaje).</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.Antiparticle">Una explosión vaporizadora de radio {0} y {1} de daño en el punto de impacto.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.BunkerBuster">Atraviesa techos gruesos y se fija en objetivos bajo ellos. Detona dentro con radio {0} y {1} de daño ({2} de penetración de blindaje), y hace {4} de daño estructural extra a los edificios a {3} celdas o menos del centro.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.Cluster">Esparce {1} subexplosiones a {0} celdas o menos, cada una de radio {2} y {3} de daño.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.Defoliant">Cada planta a {0} celdas o menos tiene una probabilidad de {1} de morir.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.EMP">Una explosión PEM de radio {0} y {1} de daño en el punto de impacto: inutiliza la electrónica y aturde a los mecanoides.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.Extra">Una explosión extra de radio {0} y {1} de daño ({2}).</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.FireFoam">Apaga los incendios a {0} celdas o menos y cubre la zona de espuma cortafuego.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.HighExplosive">Una explosión extra de radio {0} y {1} de daño en el punto de impacto.</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.Spawn">Suelta {0} × {1} (probabilidad de {2}).</entry>
+  <entry class="Keyed" node="DMSE.Card.Payload.ToxicGas">Llena de gas tóxico cada celda a {0} celdas o menos.</entry>
+  <entry class="Keyed" node="DMSE.Card.PayloadCapacity">Capacidad de carga útil N</entry>
+  <entry class="Keyed" node="DMSE.Card.PayloadCapacityDesc">La fija el cuerpo. El área, la cantidad y la fuerza de cada efecto de ojiva y de carga útil crecen con N (por ejemplo, una ojiva incendiaria prende fuego a todo lo que esté a N celdas o menos), así que la misma parte es más fuerte en un cuerpo más grande.</entry>
+  <entry class="Keyed" node="DMSE.Card.PayloadEffect">Efecto de la carga útil</entry>
+  <entry class="Keyed" node="DMSE.Card.Platforms">Plataformas de lanzamiento</entry>
+  <entry class="Keyed" node="DMSE.Card.PlatformsDesc">Las plataformas de lanzamiento que pueden cargar este misil, según la configuración fija de almacenamiento de cada una. Haz clic en los enlaces de abajo para verlas.</entry>
+  <entry class="Keyed" node="DMSE.Card.RadiusDesc">Radio de la explosión principal, en celdas. Los efectos de ojiva y de carga útil usan la capacidad de carga útil N para su propia área y no dependen de este valor.</entry>
+  <entry class="Keyed" node="DMSE.Card.RangeDesc">Distancia máxima de ataque en el mapa del mundo.\nAlcance = (combustible × impulso específico × factor de conversión + bonificación fija + alcance de la ojiva) × factor de carga útil\n\nCombustible: {0}\nImpulso específico: {1}\nFactor de conversión: {2}\nBonificación fija: {3}\nAlcance de la ojiva: {4}\nFactor de carga útil: {5}\n\nResultado: {6}</entry>
+  <entry class="Keyed" node="DMSE.Card.RangeTiles">{0} celdas</entry>
+  <entry class="Keyed" node="DMSE.Card.Refund">Reembolso al quitar</entry>
+  <entry class="Keyed" node="DMSE.Card.RefundDesc">La proporción de los materiales de una parte que se devuelve al quitarla o reemplazarla.</entry>
+  <entry class="Keyed" node="DMSE.Card.RequiresLoitering">Solo municiones merodeadoras.</entry>
+  <entry class="Keyed" node="DMSE.Card.Research">Investigación requerida</entry>
+  <entry class="Keyed" node="DMSE.Card.ResearchDesc">Se puede elegir una vez terminados estos proyectos de investigación.</entry>
+  <entry class="Keyed" node="DMSE.Card.ScaledByN">Los valores de arriba son para una capacidad de carga útil N = {0}.</entry>
+  <entry class="Keyed" node="DMSE.Card.ScaledByNGroups">El efecto crece con la capacidad de carga útil N del cuerpo:</entry>
+  <entry class="Keyed" node="DMSE.Card.ScatterDesc">Radio de desvío aleatorio del punto de impacto respecto del punto de puntería, en celdas. Las partes de guiado lo reducen. El guiado inercial es el que más se dispersa.</entry>
+  <entry class="Keyed" node="DMSE.Card.SignatureDesc">Multiplica el nivel de alcance de detección de la trayectoria en el mapa del mundo. Por encima de 1, el misil se detecta antes y atrae a las defensas aéreas que evalúan la amenaza (un señuelo). Por debajo de 1, se detecta más tarde (penetración).</entry>
+  <entry class="Keyed" node="DMSE.Card.SizeClass">Clase de tamaño</entry>
+  <entry class="Keyed" node="DMSE.Card.SizeClassDesc.Ballistic">Misil balístico: ataque de largo alcance. Solo de lanzamiento vertical, y no se puede construir en una gravinave. Se fabrica y se configura directamente en el silo de lanzamiento.</entry>
+  <entry class="Keyed" node="DMSE.Card.SizeClassDesc.Light">Misil ligero: defensa aérea de corto a medio alcance o ataque a tierra; se carga en lanzadores de varios proyectiles.</entry>
+  <entry class="Keyed" node="DMSE.Card.SizeClassDesc.Loitering">Munición merodeadora: la primera arma más allá del alcance visual. Se lanza inclinada y se permite en las gravinaves. Es lenta, pero por su pequeña firma de radar la detectan más tarde.</entry>
+  <entry class="Keyed" node="DMSE.Card.SizeClassDesc.Medium">Misil mediano: misiones de crucero o antibalísticas. Las partes se pueden personalizar en el objeto o en un soporte de misiles.</entry>
+  <entry class="Keyed" node="DMSE.Card.Slots">Ranuras de partes</entry>
+  <entry class="Keyed" node="DMSE.Card.SlotsDesc">Las ranuras de partes que ofrece este cuerpo. Cada ranura lleva como máximo una parte. Las ranuras que el cuerpo no tiene no se pueden usar.</entry>
+  <entry class="Keyed" node="DMSE.Card.SpeedDesc">Multiplicador de la velocidad de vuelo en el mapa del mundo. Los misiles más rápidos le dan a la defensa aérea enemiga menos tiempo para atacarlos.</entry>
+  <entry class="Keyed" node="DMSE.Card.SpreadNote">Una salva de misiles con el mismo tipo de buscador reparte sus fijados entre distintos objetivos en vez de dar todos en el mismo.</entry>
+  <entry class="Keyed" node="DMSE.Card.TargetAuto">Fijado automático</entry>
+  <entry class="Keyed" node="DMSE.Card.TargetManual">Lo elige el jugador</entry>
+  <entry class="Keyed" node="DMSE.Card.TargetSelection">Punto de impacto</entry>
+  <entry class="Keyed" node="DMSE.Card.TerminalGuidance">Guiado terminal</entry>
+  <entry class="Keyed" node="DMSE.Card.TerminalGuidanceNo">Sin guiado terminal: no puede atacar a través de las capas del mapa ni seguir objetivos móviles.</entry>
+  <entry class="Keyed" node="DMSE.Card.TerminalGuidanceYes">Da guiado terminal: puede atacar a través de las capas del mapa y seguir objetivos móviles con las actualizaciones terminales del cuerpo.</entry>
+  <entry class="Keyed" node="DMSE.Card.TerminalUpdatesDesc">Con guiado terminal, cuántas veces el misil puede corregir en vuelo su punto de impacto hacia la nueva posición del objetivo (la cantidad base del cuerpo más la bonificación del buscador). Cuando se agotan, vuela a la última posición conocida y falla si el objetivo se fue.</entry>
+  <entry class="Keyed" node="DMSE.Card.ThickRoofDesc">Los misiles que atraviesan techos gruesos perforan la roca antes de detonar, y sus buscadores también se fijan en objetivos bajo techos gruesos. Los demás misiles que dan en un techo grueso solo explotan sobre la superficie de la roca.</entry>
+  <entry class="Keyed" node="DMSE.Card.TracksMobile">Hecho para objetivos móviles en el mapa del mundo: la trayectoria se corrige más seguido.</entry>
+  <entry class="Keyed" node="DMSE.Card.Unlimited">Ilimitado</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.Airburst">Contra objetivos terrestres: una explosión extra de radio {0} y {1} de daño en el punto de impacto. Como interceptor: {2} tiradas de intercepción independientes extra (N ÷ 5, redondeado hacia abajo) que pueden dar en otros objetivos de la misma oleada.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.AnimalBerserk">Todos los animales del mapa objetivo se vuelven frenéticos al instante.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.ClusterBomblets">Libera {0} submuniciones físicas ({1}) que caen a {2} celdas o menos. Las submuniciones vuelan y pueden darle a cualquiera que esté en su camino.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.ClusterGoodwill">Si la dispara el jugador, cada personaje de una facción no hostil que esté en la zona de dispersión cuesta {0} de buena voluntad con esa facción.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.ContinuousRod">Usada como interceptor, probabilidad de acierto +{0} (N × 5%). Sin efecto adicional contra objetivos terrestres.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.EMP">Ignora la línea de visión. Una explosión PEM de radio {0} y {1} de daño inutiliza la electrónica y los mecanoides.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.ExtendedFuel">Alcance +{0} celdas (N × 2). Sin efecto adicional en el punto de impacto.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.Incendiary">Ignora la línea de visión y provoca incendios a {0} celdas o menos del punto de impacto.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.KineticBlades">Casi sin explosión: golpea a la criatura más cercana a 3 celdas o menos del punto de impacto con {0} hojas, que hacen {1} de daño cortante cada una.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.Thermobaric">Cada criatura en un radio de {0} recibe {1} de daño por quemadura, y cada celda tiene una probabilidad de {2} de prenderse fuego. Es más eficaz en salas cerradas.</entry>
+  <entry class="Keyed" node="DMSE.Card.Warhead.TungstenPenetrator">Atraviesa techos gruesos y se fija en objetivos bajo ellos. Después de la explosión principal, una explosión extra de radio 2 y {0} de daño da en el punto de impacto.</entry>
+  <entry class="Keyed" node="DMSE.Card.WarheadEffect">Efecto de la ojiva</entry>
+  <entry class="Keyed" node="DMSE.EarlyLaunchSite.ArrivedLetter">Tu gente llegó a una posición enemiga de misiles. Unos espejos acústicos escuchan si vienen aeronaves, mientras un radar de control de tiro apuntado a mano y unos rieles de lanzamiento envían municiones merodeadoras lentas con pulsorreactor. Destruye su radar de control de tiro para neutralizarla; el radar deja de disparar si se pierden su dotación o sus generadores a leña. Si te retiras con un radar de control de tiro todavía en pie, el enemigo reconstruirá sus defensas y no podrás volver durante un tiempo.</entry>
+  <entry class="Keyed" node="DMSE.EW.Alert.CommsJammed">Comunicaciones interferidas</entry>
+  <entry class="Keyed" node="DMSE.EW.Alert.CommsJammedDesc">Hay un inhibidor transmitiendo en este mapa, así que sus consolas de comunicaciones no se pueden usar. Pon el inhibidor en espera o apágalo para recuperar las comunicaciones.</entry>
+  <entry class="Keyed" node="DMSE.EW.Console.NoOperator">Sin operador: sin bonificación de habilidad</entry>
+  <entry class="Keyed" node="DMSE.EW.Console.Operator">Operador: {0}</entry>
+  <entry class="Keyed" node="DMSE.EW.Group.All">Todos</entry>
+  <entry class="Keyed" node="DMSE.EW.Group.FireControlRadars">Radares de control de tiro</entry>
+  <entry class="Keyed" node="DMSE.EW.Group.Jammers">Inhibidores</entry>
+  <entry class="Keyed" node="DMSE.EW.Group.SearchRadars">Radares de búsqueda</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.ArrivedInertial">Buscador interferido: el misil cae con guiado inercial.</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.CommsBlocked">Las consolas de comunicaciones de este mapa quedan desactivadas mientras haya interferencia.</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.CommsBlockedMessage">Hay un inhibidor transmitiendo: las consolas de comunicaciones de este mapa están desactivadas.</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.CommsBlockedReason">las comunicaciones están interferidas</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.GuidanceDenied">{0} perdió su buscador por la interferencia y caerá con guiado inercial.</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.Inspect">Radio de interferencia {0} celdas del mundo, potencia {1}, cubriendo {2} trazas hostiles</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.JammedOut">{0} perdió el guiado por la interferencia de {1} y cayó fuera del mapa.</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.ShowRing">Mostrar el anillo de interferencia</entry>
+  <entry class="Keyed" node="DMSE.EW.Jammer.ShowRingDesc">Radio de interferencia de {0} celdas (anillo rojo en el mapa del mundo). Ir a esta colonia en el mapa del mundo.</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.AutoEngage">Enfrentamiento automático</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.AutoEngageDesc">Desactivado, los objetivos se siguen detectando y las alertas siguen saltando, pero no se lanzan interceptores. Las armas de defensa cercana siguen disparando.</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.CapUnlimited">Sin límite</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.ChannelCap">Límite de canales de defensa antiaérea</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.ChannelCapDesc">Limita cuántos canales de control de tiro puede ocupar la defensa antiaérea, y deja el resto para la artillería y el guiado de ataque. En 0, no se lanza ningún interceptor.</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Class.Ballistic">Misiles balísticos</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Class.DropPod">Cápsulas de escape</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Class.Loitering">Municiones merodeadoras</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Intercept">Interceptar</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Neutral">Disparar contra facciones neutrales</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Policy">Alcance del enfrentamiento</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.PolicyAll">Todos</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.PolicyDesc">Autodefensa solo ataca los misiles dirigidos contra esta colonia o un aliado y deja pasar los demás. Todos también intercepta los misiles de paso.</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.PolicySelfDefense">Autodefensa</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.Priority">Prioridad de objetivos</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.PriorityDesc">Cuando faltan canales, atacar primero lo que llega antes, o primero la mayor firma de radar.</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.PriorityFirstCome">El primero en llegar</entry>
+  <entry class="Keyed" node="DMSE.EW.Roe.PriorityLargest">El más grande</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab">Sala de guerra</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Channels">Canales AA</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.ChannelsDesc">Canales que usa la defensa antiaérea / canales que puede usar ahora. El segundo número no cuenta los canales que ocupan la artillería y el guiado de ataque, y aplica el límite de canales.</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.GroupStatus">{0}/{1} encendidos</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.JammerRow">potencia {0}, cubriendo {1} trazas</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.LocalJam">Interferencia enemiga</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.NoPower">Sin energía: no se puede usar el control a distancia ni cambiar las reglas. Las reglas actuales siguen vigentes.</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.NotDeployed">No desplegado</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Operator">Bonificación del operador</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.OperatorBonus">bonificación</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.OperatorCooldown">Disparo total {0}/{1}: recarga de los lanzadores × {2}</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.OperatorPenalty">penalización</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.OperatorRange">Intelectual total {0}/{1}: alcance de los radares × {2}</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Performance">Rendimiento de los dispositivos</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.PowerOff">Apagado</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.PowerOn">Encendido</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.RadarRange">{0} celdas</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.RadarRow">base {0} × potencia {1} × operador {2}</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.RadarsOnline">Radares encendidos</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Remote">Control a distancia</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Restore">Terminar el silencio</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.RestoreDesc">Vuelve a encender los dispositivos que estaban encendidos antes del silencio.</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Roe">Reglas de enfrentamiento</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.Silence">Silencio de emisiones</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.SilenceDesc">Apaga todos los radares e inhibidores encendidos. Puedes volver a encenderlos con un clic.</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.SilencedWarning">El silencio de emisiones está activo: los radares y los inhibidores están apagados.</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.StateAll">Automática, todos los objetivos</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.StateHold">Interceptores retenidos</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.StateLabel">Defensa antiaérea</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.StateNoRadar">Ningún radar encendido</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.StateSelfDefense">Automática, autodefensa</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.StateSilenced">Silencio de emisiones</entry>
+  <entry class="Keyed" node="DMSE.EW.Tab.ThrottleMixed">Mixta</entry>
+  <entry class="Keyed" node="DMSE.EW.Throttle.Gizmo">Potencia: {0}</entry>
+  <entry class="Keyed" node="DMSE.EW.Throttle.GizmoDesc">Fija el nivel de potencia. Menos potencia acorta el alcance y debilita el efecto, pero consume menos y a los misiles antirradiación les cuesta más encontrarlo. En espera detiene el dispositivo por completo, que igual consume energía en reposo.</entry>
+  <entry class="Keyed" node="DMSE.EW.Throttle.Inspect">Nivel de potencia: {0} ({1} W)</entry>
+  <entry class="Keyed" node="DMSE.EW.Throttle.Standby">En espera</entry>
+  <entry class="Keyed" node="DMSE.FieldLaunchSite.ArrivedLetter">Tus colonos llegaron a una posición enemiga de lanzamiento de campaña. En el centro hay un radar de búsqueda, con posiciones de lanzamiento, transportes de munición y refugios para la dotación repartidos alrededor. Las cápsulas de suministros mantienen abastecida a la guarnición mientras algún radar funcione. Destruye todos los radares de control de tiro para neutralizar la posición; si te retiras mientras quede en pie un radar de control de tiro, el enemigo se reagrupa y bloquea tu regreso durante un tiempo.</entry>
+  <entry class="Keyed" node="DMSE.FieldLaunchSite.SpawnedLetter">{0} desplegó una posición de lanzamiento de misiles de campaña a {3} celdas al {2} de {1}. Sus lanzadores pueden atacar tu colonia; las cápsulas de suministros mantendrán abastecida a su guarnición mientras sus radares funcionen.\n\nDestruye todos los radares de control de tiro para neutralizarla; inutilizar todos sus radares también le corta los suministros.</entry>
+  <entry class="Keyed" node="DMSE.Flight.Impact">Vuelo de impacto</entry>
+  <entry class="Keyed" node="DMSE.Flight.Impact.Confirm">Aunque la consola de navegación parpadea con advertencias carmesí, todavía muestra un perfil de aceleración viable.\n\nAl activar el protocolo de impacto total, el núcleo de fusión entregará toda su potencia en condiciones de sobrecarga, y los motores térmicos nucleares acelerarán esta nave hacia el planeta con el empuje máximo hasta chocar contra la superficie.\n\nEso convertirá la nave y su inercia en un arma cinética de alto rendimiento, que causará daños irreversibles al planeta.\n\n\n\n¿Seguro que quieres continuar?</entry>
+  <entry class="Keyed" node="DMSE.Flight.Impact.Header">Tus colonos saben que es una opción real, pero no una sabia.</entry>
+  <entry class="Keyed" node="DMSE.Flight.ImpactHard">Vuelo de impacto total</entry>
+  <entry class="Keyed" node="DMSE.Flight.Regular">Vuelo normal</entry>
+  <entry class="Keyed" node="DMSE.Flight.Select">Elegir modo de vuelo</entry>
+  <entry class="Keyed" node="DMSE.Flight.Select.Desc">Esta nave tiene instalado un módulo de vuelo válido. Elige un modo de vuelo:</entry>
+  <entry class="Keyed" node="DMSE.Flight.ShowAdvanced">Mostrar opciones avanzadas</entry>
+  <entry class="Keyed" node="DMSE.Flight.Transfer">Vuelo de transferencia</entry>
+  <entry class="Keyed" node="DMSE.Guidance.AutoTarget">{0}: fija un objetivo automáticamente al llegar</entry>
+  <entry class="Keyed" node="DMSE.Guidance.Inertial">guiado inercial</entry>
+  <entry class="Keyed" node="DMSE.Guidance.ManualTarget">{0}: eliges el punto de impacto al llegar</entry>
+  <entry class="Keyed" node="DMSE.Guidance.RadioCommand">guiado por mando de radio</entry>
+  <entry class="Keyed" node="DMSE.LaserMark.Inspect">Designado por: {0}\nVence en: {1}</entry>
+  <entry class="Keyed" node="DMSE.LaserMark.InspectPermanent">Designado por: {0}</entry>
+  <entry class="Keyed" node="DMSE.LaserMark.Placed">Designación láser colocada. Vence en {0}.</entry>
+  <entry class="Keyed" node="DMSE.LaserMark.PlacedPermanent">Designación láser colocada.</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.CannotIntercept">El próximo proyectil cargado ({0}) no puede interceptar. Dispáralo primero contra un objetivo terrestre.</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.Fire">disparar SAM</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.FireDesc">Fija una amenaza entrante que tu red de radares sigue en este mapa y le dispara un misil tierra-aire ligero. Quien lo porta se queda quieto mientras fija el objetivo; no usa ningún canal de control de tiro.\n\nMisiles cargados: {0}</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.NoTargets">No hay ninguna amenaza entrante seguida por radar al alcance.</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.NotReady">Quien lo porta no puede disparar ahora.</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.TargetLost">El objetivo desapareció o ya lo ataca otro interceptor.</entry>
+  <entry class="Keyed" node="DMSE.ManPortableSAM.TargetOption">{0} (llega en {1}, probabilidad de impacto {2})</entry>
+  <entry class="Keyed" node="DMSE.Missile.AssemblyQueued">Montaje en cola: los colonos empezarán en breve</entry>
+  <entry class="Keyed" node="DMSE.Missile.Body">Cuerpo del misil</entry>
+  <entry class="Keyed" node="DMSE.Missile.BodyFixed">fijado por la plataforma de lanzamiento</entry>
+  <entry class="Keyed" node="DMSE.Missile.Cat.Guidance">Guiado</entry>
+  <entry class="Keyed" node="DMSE.Missile.Cat.Payload">Carga útil</entry>
+  <entry class="Keyed" node="DMSE.Missile.Cat.Propulsion">Propulsión</entry>
+  <entry class="Keyed" node="DMSE.Missile.Cat.Warhead">Ojiva</entry>
+  <entry class="Keyed" node="DMSE.Missile.ConfirmAssembly">Poner en cola para montaje</entry>
+  <entry class="Keyed" node="DMSE.Missile.CrossLayerNeedsGuidance">Atacar entre capas orbitales requiere un misil guiado. El guiado inercial y la munición sin guiado no pueden.</entry>
+  <entry class="Keyed" node="DMSE.Missile.DesignNameLabel">{0} «{1}»</entry>
+  <entry class="Keyed" node="DMSE.Missile.EditingSlot">Editando el misil 1 de {0} del soporte</entry>
+  <entry class="Keyed" node="DMSE.Missile.GodModeInstant">Modo Dios: los cambios se montan al instante, gratis y sin investigación.</entry>
+  <entry class="Keyed" node="DMSE.Missile.IncomingLetter">Misil entrante</entry>
+  <entry class="Keyed" node="DMSE.Missile.IncomingLetterDesc">Un misil lanzado por {0} viene en camino y caerá sobre la colonia en breve.</entry>
+  <entry class="Keyed" node="DMSE.Missile.IncomingMissed">Un misil lanzado por {0} perdió su objetivo y falló.</entry>
+  <entry class="Keyed" node="DMSE.Missile.Inspect">Cuerpo: {0}\nOjiva: {1}\nExplosión: {2} / {3} de daño</entry>
+  <entry class="Keyed" node="DMSE.Missile.Locked">bloqueado</entry>
+  <entry class="Keyed" node="DMSE.Missile.Loitering">El buscador no encontró ningún objetivo: el misil merodea sobre la zona y esperará {0} antes de recurrir al guiado inercial.</entry>
+  <entry class="Keyed" node="DMSE.Missile.Missed">Nuestro misil no encontró ningún objetivo y se desperdició.</entry>
+  <entry class="Keyed" node="DMSE.Missile.NeedResources">Necesita (para el montaje): {0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.None">Ninguno</entry>
+  <entry class="Keyed" node="DMSE.Missile.NoRackAvailable">No se encontró ningún soporte con misiles compatibles</entry>
+  <entry class="Keyed" node="DMSE.Missile.NoResources">No hay recursos disponibles para el montaje</entry>
+  <entry class="Keyed" node="DMSE.Missile.ReadyToAssemble">Recursos listos: confirma para empezar el montaje</entry>
+  <entry class="Keyed" node="DMSE.Missile.ResetToCurrent">Volver a la configuración montada</entry>
+  <entry class="Keyed" node="DMSE.Missile.SeekerLocked">{0} fijó un objetivo. El misil está cayendo.</entry>
+  <entry class="Keyed" node="DMSE.Missile.Settings.GodModeInstantAssembly">Modo Dios: montaje instantáneo de misiles</entry>
+  <entry class="Keyed" node="DMSE.Missile.Settings.GodModeInstantAssemblyDesc">Con el modo Dios activo, las reconfiguraciones de misiles y de silos balísticos terminan al instante: sin confirmación, sin transporte ni trabajo de montaje, y sin gastar recursos. Las partes están disponibles sin investigación. Las partes que se quitan no se reembolsan.</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Chaff">Chaff: {0} cargas (potencia de interferencia {1})</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Damage">Ojiva: {0} ({1})</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Fuel">Combustible: {0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Impulse">Impulso específico: {0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Loiter">Control de vuelo de merodeo: espera hasta {0} antes de recurrir al guiado inercial</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.NoTerminalGuidance">Sin guiado: no puede seguir objetivos en movimiento ni atacar entre capas orbitales</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Radius">Radio de explosión: {0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Range">Alcance: {0} celdas</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Scatter">Dispersión del impacto: {0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Signature">Firma de radar: ×{0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.Speed">Velocidad de viaje: x{0}</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stat.TerminalGuidance">Guiado: puede actualizar la posición de su objetivo {0} vez (veces) en vuelo y atacar entre capas orbitales</entry>
+  <entry class="Keyed" node="DMSE.Missile.Stats">Estadísticas pendientes (tras el montaje)</entry>
+  <entry class="Keyed" node="DMSE.Missile.Tab">Montaje</entry>
+  <entry class="Keyed" node="DMSE.Missile.TerminalUpdatesRemaining">Actualizaciones terminales restantes: {0} / {1}</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.ArrivedLetter">Tu gente llegó a una posición de lanzamiento de misiles. El enemigo desplegó aquí radares de control de tiro y vehículos lanzadores, y ataca sin pausa a las colonias cercanas. Destruye todos los radares de control de tiro para neutralizar la posición; si te retiras mientras quede en pie un radar de control de tiro, el enemigo se reagrupa y bloquea tu regreso durante un tiempo.</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.Destroyed">Posición de misiles destruida</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.DestroyedDesc">Tus colonos destruyeron todos los radares de control de tiro de la posición enemiga de misiles. Sin control de tiro ya no puede lanzar, y la amenaza de misiles de esa posición quedó neutralizada.</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.ObjectivesAlert">Posición de misiles: quedan {0} radares de control de tiro</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.ObjectivesAlertDesc">Destruye todos los radares de control de tiro para neutralizar esta posición (quedan {0}). No hace falta destruir los lanzadores ni los radares de búsqueda.\n\nSi te retiras mientras quede en pie un radar de control de tiro, el enemigo se reagrupa: la posición sigue en el mapa del mundo y sigue disparando, tu regreso queda bloqueado durante un tiempo y se reconstruye por completo en tu próxima visita.\n\nHaz clic para recorrer los objetivos que quedan.</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.RackResupply">Lanzamiento enemigo de misiles: {1} misiles</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.ReentryBlocked">Acceso denegado: el enemigo se está reagrupando ({0})</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.ReentryBlockStarted">{0}: sus radares de control de tiro siguen en pie y el enemigo se está reagrupando. El acceso por tierra queda bloqueado durante {1}; la posición se reconstruirá por completo.</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.Relocated">Posición de misiles reubicada</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.RelocatedDesc">Una posición enemiga de lanzamiento de misiles completó su misión de ataque y se reubicó para evitar un contraataque.</entry>
   <entry class="Keyed" node="DMSE.MissileBase.ShuttleBlocked">Esta zona está a menos de {0} celdas de la zona de exclusión antiaérea de una posición enemiga de misiles. Aquí no pueden despegar ni aterrizar transbordadores.</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.SupplyDrop">Suministros enemigos lanzados: {0} ×{1}</entry>
+  <entry class="Keyed" node="DMSE.MissileBase.TurretAmmoDrop">Lanzamiento enemigo de munición: {1} ×{0}</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Count">Cargados: {0} / {1}</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Empty">No hay misiles cargados.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Chaff">Cargas de chaff / tiras: {0}.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.ExtraRolls">Tiradas de intercepción adicionales por enfrentamiento: {0}</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Guidance">Radio de dispersión: {0} celdas; actualizaciones de la posición en la fase terminal: {1}; {2}</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Guided">El guiado terminal puede actualizar en vuelo la posición del objetivo.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.InterceptBonus">Bonificación a la probabilidad de impacto al interceptar: {0}%</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Jamming">Potencia de interferencia: {0}%.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Mechanics">Mecánicas activas de este misil</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Payload">El efecto de la carga útil crece con la capacidad del cuerpo N = {0}; alcance efectivo: {1} celdas.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.PenetratesRoof">Puede atravesar techos gruesos de roca y atacar lo que está debajo.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Propulsion">Alcance efectivo: {0} celdas; factor de velocidad en el mundo: {1}; combustible: {2}; impulso específico: {3}.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.RangeOffset">Ajuste de alcance por la ojiva: {0} celdas</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Signature">Factor de sección transversal de radar: {0}.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Unguided">Sin guiado terminal; usa la dispersión del punto de impacto por defecto.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Feature.Warhead">Tipo de daño principal de la ojiva: {0}; daño: {1}; radio de explosión: {2} celdas. Capacidad de carga útil N = {3}.</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Features">Características</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Stat.BlastRadius">Explosión</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Stat.Damage">Daño</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Stats">Explosión {0}  ·  Daño {1}</entry>
+  <entry class="Keyed" node="DMSE.MissileInventory.Unit.Tiles">celdas</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.AwaitingAssembly">Misil balístico: esperando que los colonos lo monten</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.Fire">Disparar misil balístico</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.FireDesc">Lanza el misil balístico montado contra un objetivo del mapa del mundo. El misil sigue una trayectoria elevada y, una vez lanzado, es casi imposible de interceptar.</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.Loaded">Misil balístico: montado y listo</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.LoadedWith">Misil balístico cargado: {0}</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.NotLoaded">Misil sin montar. Configúralo en la pestaña Montaje; los colonos traerán los materiales y lo montarán.</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Ballistic.Unloaded">Silo de misiles balísticos: descargado; configúralo en la pestaña Montaje</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Interceptor.Ready">Listo para disparar</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Interceptor.Reloading">Recargando: {0}</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.LaunchCooldown">Recargando el riel de lanzamiento: {0}</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.NoTargetHere">No hay ningún objetivo en este lugar: el misil se desperdiciará</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.OutOfRange">El objetivo está fuera del alcance del misil ({0} celdas).</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.Rail.NoMissileLoaded">No hay ningún misil cargado</entry>
+  <entry class="Keyed" node="DMSE.MissileLauncher.RangeLabel">{0} / {1} celdas</entry>
+  <entry class="Keyed" node="DMSE.Pile.BuildBeam">Construir viga</entry>
+  <entry class="Keyed" node="DMSE.Pile.BuildBeamDesc">Ordena una viga de acero hacia otro pilote estructural al alcance. Solo los pilotes unidos por vigas terminadas se mueven juntos como una sola nave.\n\nCon Shift + clic sigues construyendo desde el pilote de destino.</entry>
+  <entry class="Keyed" node="DMSE.Pile.CancelAll">Cancelar todas</entry>
+  <entry class="Keyed" node="DMSE.Pile.CancelBeam">Cancelar orden de viga</entry>
+  <entry class="Keyed" node="DMSE.Pile.CancelBeamDesc">Cancela una orden de viga. Los materiales entregados se dejan junto al pilote.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Disabled.AllDismantling">Ya se están desmontando todas las vigas.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Disabled.NoLinks">Este pilote no tiene vigas terminadas.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Disabled.NoOrders">Este pilote no tiene órdenes de viga.</entry>
+  <entry class="Keyed" node="DMSE.Pile.DismantleAll">Desmontar todas</entry>
+  <entry class="Keyed" node="DMSE.Pile.DismantleBeam">Desmontar viga</entry>
+  <entry class="Keyed" node="DMSE.Pile.DismantleBeamDesc">Desmonta una viga terminada. Se reembolsa parte de los materiales.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Inspect.Building">Construcción de viga: → ({0}, {1}) {2} celdas | materiales {3} | progreso {4}</entry>
+  <entry class="Keyed" node="DMSE.Pile.Inspect.Dismantling">Desmontaje de viga: → ({0}, {1}) {2} celdas | progreso {3}</entry>
+  <entry class="Keyed" node="DMSE.Pile.Inspect.Links">Vigas: {0} terminadas, {1} / {2} contando las órdenes</entry>
+  <entry class="Keyed" node="DMSE.Pile.Inspect.LinksUnlimited">Vigas: {0} terminadas</entry>
+  <entry class="Keyed" node="DMSE.Pile.Inspect.Network">Red estructural: {0} pilotes, {1} vigas, casco de {2} celdas</entry>
+  <entry class="Keyed" node="DMSE.Pile.Inspect.Queued">{0} órdenes de viga más en cola</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.AlreadyLinked">Ya está unido u ordenado.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.CostLabel">Viga: {0} celdas · {1} · trabajo {2}</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.Locked">Las vigas no se pueden cambiar durante la cuenta regresiva.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.MaxLinks">{0} llegó a su límite de vigas ({1}, contando las órdenes).</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.NoRange">Los pilotes estructurales pequeños no se pueden unir entre sí.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.NotPile">Tiene que ser uno de tus pilotes estructurales.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Link.OutOfRange">Fuera de alcance: {0} celdas (máx. {1}).</entry>
+  <entry class="Keyed" node="DMSE.Pile.LinkOption">→ ({0}, {1}) · {2} celdas</entry>
+  <entry class="Keyed" node="DMSE.Pile.LinkSelected">Unir los pilotes seleccionados</entry>
+  <entry class="Keyed" node="DMSE.Pile.LinkSelectedDesc">Ordena una viga de acero entre los dos pilotes estructurales seleccionados.</entry>
+  <entry class="Keyed" node="DMSE.Pile.NetworkSplit">Una red estructural se dividió en naves separadas.</entry>
+  <entry class="Keyed" node="DMSE.Pile.OrderKind.Build">Construir</entry>
+  <entry class="Keyed" node="DMSE.Pile.OrderKind.Dismantle">Desmontar</entry>
+  <entry class="Keyed" node="DMSE.Pile.Place.NeedProviderRange">Tiene que colocarse dentro del alcance de unión de un pilote estructural grande o de un pilote estructural de anclaje.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Place.OverVoid">Tiene que colocarse sobre suelo firme.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Place.SpaceOnly">Solo se puede construir en el espacio.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Place.WrongTerrain">No se puede colocar sobre {0}.</entry>
+  <entry class="Keyed" node="DMSE.Pile.Report.Dismantle">desmontando una viga de acero en {0}.</entry>
+  <entry class="Keyed" node="DMSE.Pile.SelectNetwork">Seleccionar red</entry>
+  <entry class="Keyed" node="DMSE.Pile.SelectNetworkDesc">Selecciona todos los pilotes estructurales unidos a este por vigas terminadas.</entry>
+  <entry class="Keyed" node="DMSE.PlaceWorker.TooCloseSameLayer">Demasiado cerca de {0} (misma capa de colocación).</entry>
+  <entry class="Keyed" node="DMSE.Platform.Blocked">Aquí está construido: {0}.</entry>
+  <entry class="Keyed" node="DMSE.Platform.FloorOnTop">Primero quita el suelo.</entry>
+  <entry class="Keyed" node="DMSE.Platform.Remove">Quitar plataforma</entry>
+  <entry class="Keyed" node="DMSE.Platform.RemoveDesc">Quita plataformas espaciales o suelo de vaciorita; deja espacio abierto y recupera parte de los materiales.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.Apply">Aplicar</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.Button">Ajustar oleadas</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.Cancel">Cancelar ajuste</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.ClearPending">Quitar los no lanzados</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.FixedRemoved">Los misiles lanzados u omitidos no se pueden quitar</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.Launching">Hay misiles en lanzamiento; espera a que termine la salva</entry>
+  <entry class="Keyed" node="DMSE.Strike.Adjust.Title">Ajustar oleadas: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Alert.ComputationPending">Soluciones de tiro en espera</entry>
+  <entry class="Keyed" node="DMSE.Strike.Alert.ComputationPendingDesc">Una misión de ataque espera que un investigador calcule sus soluciones de tiro en una mesa de planificación de ataques, pero ningún colono de ese mapa puede hacer trabajo de investigación.\n\nActiva el trabajo de investigación para un colono de ese mapa.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Alert.WaveLine">{0}, oleada {1}: {2} en vuelo, llegan en {3}–{4}; detectados {5}, atacados {6}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Alert.WaveReady">Oleada de ataque lista</entry>
+  <entry class="Keyed" node="DMSE.Strike.Alert.WaveReadyDesc">Estas misiones de ataque ya pueden disparar su siguiente oleada. Esta alerta se puede desactivar en la configuración del mod.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Alert.WaveReadyLine">{0}: oleada {1} sobre {2}</entry>
+  <entry class="Keyed" node="DMSE.Strike.AllRoundsReserved">Todos los misiles cargados están reservados para una misión de ataque</entry>
+  <entry class="Keyed" node="DMSE.Strike.ChannelCost">Canales de guiado por misil: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Computing">Calculando soluciones de tiro (faltan {0})</entry>
+  <entry class="Keyed" node="DMSE.Strike.ComputingManual">Soluciones de tiro calculadas: {0}; un investigador tiene que terminar esta oleada en la mesa de planificación</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.Cancel">Cancelar misión de ataque</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.CancelConfirm">¿Cancelar {0}? Los misiles que aún no se lanzaron quedan liberados.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.CancelDesc">Cancela la misión de ataque actual. Los misiles ya lanzados siguen volando; los demás quedan liberados.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.FireWave">Disparar oleada {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.FireWaveDesc">Lanza ahora la siguiente oleada. Con Shift + clic se lanza solo lo que permiten los canales libres y los lanzadores listos; el resto se queda en la oleada.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.Open">Abrir plan de ataque</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.OpenDesc">Muestra las oleadas de la misión de ataque actual y permite dispararlas.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.Plan">Planificar ataque por oleadas</entry>
+  <entry class="Keyed" node="DMSE.Strike.Console.PlanDesc">Elige un objetivo en el mundo y después asigna a oleadas los misiles de ataque cargados en los lanzadores de este mapa. Cada oleada está limitada por los canales de guiado libres de los radares de control de tiro de este mapa.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.CancelMission">Cancelar misión</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.Fire">Disparar</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.FireTip">Con Shift + clic se lanza solo lo que permiten los canales libres y los lanzadores listos; el resto se queda en la oleada.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.NextRelease">(el próximo canal se libera en {0})</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.State">Estado: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.Title">Ataque por oleadas: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.Wave">Oleada {0}: {1}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.WaveLaunched">lanzados {0}/{1}, {2} en vuelo</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.WavePending">en espera {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.WaveQueued">en lanzamiento {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Exec.WaveSkipped">omitidos {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Inspect.Channels">Canales de guiado de ataque: {0} libres de {1}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Inspect.Mission">{0} sobre {1}: {2}, lanzados {3}/{4}</entry>
+  <entry class="Keyed" node="DMSE.Strike.MissionDefault">Misión de ataque n.º {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Adjusted">{0} ajustada: {1} misiles en {2} oleadas ({3} agregados).</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.AutoFire">{0}: lanzamiento sincronizado de la oleada {1}.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Cancelled">{0} cancelada; los misiles que aún no se lanzaron quedan liberados.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Completed">{0} completada: {1} lanzados, {2} omitidos.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Confirmed">{0}: {1} misiles reservados en {2} oleadas; calculando soluciones de tiro.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.ConfirmedManual">{0}: {1} misiles reservados en {2} oleadas; un investigador tiene que calcular las soluciones de tiro en la {3}.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.ConsoleLost">{0} cancelada: se quitó su centro de mando de ataques.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Deferred">{0}: {1} todavía no pudo lanzarse y se queda en la oleada {2}.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Ready">{0}: soluciones de tiro listas.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.Skipped">{0}: {1} omitido ({2}).</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.TargetLost">{0} cancelada: el objetivo desapareció.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.TargetMoved">{0}: el objetivo se movió {1} celdas; {2} misiles sin lanzar necesitan nuevas soluciones de tiro.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.WaveFired">{0}, oleada {1}: {2} en lanzamiento, {3} omitidos.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Msg.WaveSolved">{0}: las soluciones de tiro de la oleada {1} están listas.</entry>
+  <entry class="Keyed" node="DMSE.Strike.NoFireControl">Ningún radar de control de tiro operativo en este mapa puede guiar misiles de ataque</entry>
+  <entry class="Keyed" node="DMSE.Strike.NoRoundReaches">Ningún misil de ataque cargado llega a este objetivo</entry>
+  <entry class="Keyed" node="DMSE.Strike.NoRoundsAssigned">Asigna al menos un misil a una oleada</entry>
+  <entry class="Keyed" node="DMSE.Strike.NoStrikeRounds">No hay ningún misil de ataque cargado en este mapa</entry>
+  <entry class="Keyed" node="DMSE.Strike.NotEnoughChannels">No hay suficientes canales de guiado: {0} libres, {1} necesarios</entry>
+  <entry class="Keyed" node="DMSE.Strike.NotEnoughChannelsRelease">No hay suficientes canales de guiado: {0} libres, {1} necesarios; el próximo se libera en {2}</entry>
+  <entry class="Keyed" node="DMSE.Strike.NotReady">Las soluciones de tiro no están listas</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.AddHint">Haz clic en una fila para agregar uno a la oleada seleccionada; con Shift + clic agregas todos los que quepan. Las filas amarillas no están listas ahora y se vuelven a comprobar al lanzar.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.AddWave">+ Agregar oleada</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Arrival">lanzamiento {0} · llegada {1}–{2}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.ArrivalFlying">en vuelo · llegada {0}–{1}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.AutoAssign">Asignar automáticamente</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.AutoAssignDesc">Llena las oleadas empezando por los misiles más baratos, para que los más valiosos queden en la última.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.AutoFire">Sincronizado</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.AutoFireTip">Lanzamiento sincronizado: dispara esta oleada sola cuando le toque, pero solo cuando vaya a llegar después de las oleadas anteriores (más un breve intervalo).</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Available">Misiles disponibles: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Channels">Canales de guiado: {0} (libres {1}) · periodo de guiado {2}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Clear">Vaciar</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.ComputeWork">Trabajo de cálculo: {0} (unos {1} para el investigador más rápido de aquí)</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Confirm">Confirmar plan</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.EarlyWarning">Llega antes que la oleada {0}; retrásala unos {1}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Flight">vuelo {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Margin">alcance +{0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.NoResearcher">ningún colono de aquí puede investigar</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.NotReadyTag">No listos ahora:</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Now">ahora</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.ReservedElsewhere">{0} más reservados por otras misiones de ataque</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.SiteWarning">Este sitio todavía no tiene mapa. El primer misil que llegue lo genera, y entonces la defensa aérea del propio sitio, con los SAM a plena carga, ataca a los misiles que sigan en vuelo.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Target">Objetivo: {0} ({1} celdas)</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.TimelineTip">Cronograma estimado si cada oleada dispara en cuanto lo permitan los canales de guiado y los lanzadores. Las marcas indican los lanzamientos, y las barras, las ventanas de llegada. Una barra amarilla llega antes que una oleada anterior, así que no la cubrirían los señuelos de esa oleada.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Title">Plan de ataque por oleadas: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.Unavailable">No disponibles {0}: {1}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.WaveChannelsTip">Usa {0} de {1} canales de guiado de ataque. Los misiles comunes cuestan 1; los balísticos, 2; el guiado por TV suma 1. Una oleada necesita canales suficientes para todos sus misiles pendientes.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.WaveRoundLimit">Límite por oleada: {0} misiles</entry>
+  <entry class="Keyed" node="DMSE.Strike.Plan.WaveTitle">Oleada {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.PlatformsNotReady">{0} lanzador(es) no están listos (sin energía, apagados, sin operador o recargando)</entry>
+  <entry class="Keyed" node="DMSE.Strike.RenameTip">Cambia el nombre de esta misión de ataque (puedes sortear un nombre al azar).</entry>
+  <entry class="Keyed" node="DMSE.Strike.Report.Header">{0} sobre {1}, lanzada desde {2}:</entry>
+  <entry class="Keyed" node="DMSE.Strike.Report.Label">Resultados de {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.Report.Unknown">{0} llegaron, pero se desconoce su resultado.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Report.Wave">Oleada {0}: {1} lanzados: {2} interceptados en vuelo, {3} impactos, {4} derribados en el objetivo, {5} fallidos</entry>
+  <entry class="Keyed" node="DMSE.Strike.Report.WaveShieldBlocked">, {0} detenidos por escudos</entry>
+  <entry class="Keyed" node="DMSE.Strike.ReservedInspect">Reservados para misiones de ataque: {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.ReservedNoEdit">Reservado para una misión de ataque: este misil no se puede reconfigurar hasta que termine la misión.</entry>
+  <entry class="Keyed" node="DMSE.Strike.RoundTaken">Otra misión de ataque ya reservó un misil</entry>
+  <entry class="Keyed" node="DMSE.Strike.RoundUnavailable">Un misil ya no está cargado o ya no llega al objetivo</entry>
+  <entry class="Keyed" node="DMSE.Strike.Settings.WaveReadyAlert">Alerta de oleada de ataque lista</entry>
+  <entry class="Keyed" node="DMSE.Strike.Settings.WaveReadyAlertDesc">Muestra una alerta cuando una misión de ataque puede disparar su siguiente oleada.</entry>
+  <entry class="Keyed" node="DMSE.Strike.Skip.Refitted">el misil se reconfiguró</entry>
+  <entry class="Keyed" node="DMSE.Strike.Skip.RoundGone">el misil ya no está en su lanzador</entry>
+  <entry class="Keyed" node="DMSE.Strike.Slot.Launched">lanzado</entry>
+  <entry class="Keyed" node="DMSE.Strike.Slot.Queued">en lanzamiento</entry>
+  <entry class="Keyed" node="DMSE.Strike.Slot.Skipped">omitido</entry>
+  <entry class="Keyed" node="DMSE.Strike.State.Computing">calculando soluciones de tiro (faltan {0})</entry>
+  <entry class="Keyed" node="DMSE.Strike.State.ComputingManual">esperando el cálculo de las soluciones de tiro ({0})</entry>
+  <entry class="Keyed" node="DMSE.Strike.State.Executing">en curso</entry>
+  <entry class="Keyed" node="DMSE.Strike.State.ExecutingComputing">en curso; soluciones de tiro {0}</entry>
+  <entry class="Keyed" node="DMSE.Strike.State.Ready">listo para disparar</entry>
+  <entry class="Keyed" node="DMSE.Strike.TargetLabel.Distance">Distancia: {0} celdas</entry>
+  <entry class="Keyed" node="DMSE.Strike.TargetLabel.Reach">Al alcance: {0} de {1} cargados</entry>
+  <entry class="Keyed" node="DMSE.Strike.TooManyRounds">Como máximo {0} misiles por misión</entry>
+  <entry class="Keyed" node="DMSE.Strike.TooManyWaves">Como máximo {0} oleadas por misión</entry>
+  <entry class="Keyed" node="DMSE.Strike.WaveDone">A esta oleada no le queda nada que lanzar</entry>
+  <entry class="Keyed" node="DMSE.Strike.WaveOverCap">La oleada {0} requiere {1} canales de guiado; la capacidad es {2}</entry>
+  <entry class="Keyed" node="DMSE.Strike.WaveRoundLimit">Como máximo {0} misiles por oleada</entry>
+  <entry class="Keyed" node="DMSE.Tab.MissileInventory">Inventario</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Abort.NetworkChanged">La estructura de la nave cambió durante la cuenta regresiva.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Abort.NoFreeTile">No hay ninguna celda libre donde estacionar.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Abort.NoPlan">No hay ningún plan de transferencia.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Alert.CountdownDesc">Una nave está en cuenta regresiva para el lanzamiento.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Alert.ExhaustDanger">En el escape de un motor</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Alert.ExhaustDangerDesc">Estas personas están en la zona de escape de un motor y se quemarán cuando los motores se enciendan.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Alert.PawnsOutside">Gente fuera de la nave que parte</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Alert.PawnsOutsideDesc">Estas personas están fuera de la nave que parte y se quedarán atrás.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Abort">Abortar transferencia</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.AbortDesc">Descarta el plan de transferencia actual.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.AlreadyLaunching">Ya hay una transferencia en curso.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.AwaitingOperatorMsg">Secuencia de lanzamiento iniciada. Esperando a un operador.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Backup">Consola de respaldo</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Launch">Iniciar lanzamiento</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.LaunchDesc">Inicia la secuencia de lanzamiento. Cuando un colono opere esta consola, la nave hará la cuenta regresiva y partirá.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.NotOnShip">No está en una nave.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Plan">Planificar transferencia</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.PlanDesc">Elige un destino y revisa el combustible, el tiempo de viaje y la preparación.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.PlanImpact">Planificar vuelo de impacto</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.PlanImpactDesc">Estrella esta nave contra la superficie del planeta. Se perderán todos los que estén a bordo y la partida termina.\n\nRequiere {0} propulsores térmicos nucleares operativos; con {1} o más, destruirá el planeta.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.PlanSummary">Transferencia planificada a la celda {0} ({1} celdas)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.PlanSummaryImpact">Impacto planificado en la celda {0} ({1} celdas)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Primary">Consola de mando de la nave</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Rename">Nombrar nave</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.RenameDesc">Ponle un nombre a esta nave. El nombre se guarda en todas sus consolas y se conserva en cada vuelo de transferencia.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.ShipName">Nombre de la nave: {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.ShipSummary">Nave: {0} pilotes, {1} motores operativos, empuje/peso {2}, combustible {3}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.ShowFootprint">Mostrar casco</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.ShowFootprintDesc">Muestra siempre el área del casco de esta nave y las zonas de escape de los motores.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.StateAwaitingOperator">Esperando a un operador.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.StateCountdown">Partida en {0}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Console.Unnamed">Sin nombre (recibe uno automáticamente al lanzar)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dest.ImpactHasMap">No se puede apuntar a un sitio con mapa.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dest.Invalid">Elige otra celda.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dest.NotSurface">Tiene que estar en la superficie del planeta.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dest.Occupied">Ocupada, sin celdas libres cerca.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dest.OtherLayer">Tiene que estar en la misma órbita.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dest.OutOfRange">Fuera de alcance ({0} celdas).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.Confirm">Confirmar plan</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.ConfirmBlocked">Primero resuelve los errores.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.ConfirmImpact">Confirmar impacto</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.ImpactPlanetkiller">{0} propulsores térmicos nucleares: el impacto destruirá el planeta.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.ImpactRoute">Punto de impacto: celda {0}, {1} celdas de vuelo</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.ImpactTitle">Vuelo de impacto</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.ImpactWarning">La nave no frenará. Se perderán todos los que estén a bordo y la partida termina.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.PlanSet">Plan de transferencia fijado.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.Reselect">Elegir de nuevo</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.Route">Celda {0} → celda {1}, {2} celdas</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Dialog.Title">Plan de transferencia</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.BoosterStats">Empuje de partida {0}: se suma a la relación empuje/peso del lanzamiento, no usa combustible de la nave y se agota cuando termina el encendido de partida</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.PlacedBlocked">{0}: {1} bloquea la zona de escape.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.RequiresReactor">Requiere el soporte de un reactor de fusión.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Stats">Empuje de transferencia {0}, consumo de combustible {1}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.BrokenDown">Averiado</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.ExhaustBlocked">Escape bloqueado por {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.NoPower">Sin energía</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.NoReactorSupport">Sin soporte del reactor de fusión</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.NotOnShip">No está en una nave</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.Operational">Listo</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Engine.Status.SwitchedOff">Apagado</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.ArrivalBurnBegin">{0} inicia su encendido de llegada.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.ArrivedLabel">Transferencia completada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.ArrivedText">{0} llegó a destino.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.BoostersBurnedOut">{0}: se agotaron {1} acelerador(es) cohete.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.CoastBegin">{0} está en vuelo inercial.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.ImpactCourseBegin">{0} está en rumbo de impacto. Impacto en {1}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.ImpactProgress">Progreso {0} hacia el impacto en la celda {1}, impacto en {2}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.NoThrustLabel">Sin empuje para la llegada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.NoThrustText">{0} no tiene motores operativos y frenará con los propulsores de maniobra ({1}).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.Progress">Progreso {0} hacia la celda {1}, llegada en {2}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.Rerouted">El destino de {0} está ocupado. Estacionará cerca.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Flight.Status">Vuelo de transferencia: {0}, quedan {1} en esta fase</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Grace.Begin">{0} llegó sin que nadie lo notara: no ocurrirá ningún evento en este mapa durante {1} (casco: {2} celdas).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.ConsoleNotOnShip">La consola no está en una nave.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.ConsoleUnavailable">La consola no tiene energía, está apagada o está averiada.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.Contested">Toma {0} celdas de otras naves ({1} edificios, {2} pilotes).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.ImpactEngines">Necesita {1} propulsores térmicos nucleares operativos ({0}).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.InFlight">La nave está en vuelo.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.LowTWR">La relación empuje/peso {0} está por debajo de {1}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.NearbyUnlinkedPiles">{0} pilotes cercanos no están unidos a esta nave.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.NoEngines">No hay motores de transferencia operativos.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.NotCarried">{0} objetos no se pueden llevar y se perderán.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.NotEnoughFuel">No hay combustible suficiente ({0}/{1}).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.NotInSpace">La nave tiene que estar en órbita.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.OtherShipDeparting">Otra nave de aquí ya está partiendo.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.PawnsInExhaust">{0} personas están en una zona de escape.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.PawnsLeftBehind">{0} personas fuera del casco se quedarán atrás.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.PendingBeamOrders">{0} pilotes tienen vigas sin terminar.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.TornApart">{0} edificios cruzan el borde del casco y se destruirán.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Issue.TornApartWithPawns">{0} de ellos tienen gente adentro.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.ArrivedText">{0} espera para aterrizar en {1}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.Auto">Aterrizar automáticamente</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.AutoDesc">Aterriza en el lugar libre más cercano al centro del mapa.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.Cancel">Cancelar aterrizaje</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.CancelDesc">Se queda estacionada aquí.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.Designator">Elegir sitio de aterrizaje</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.DesignatorDesc">Elige dónde aterriza la nave en este mapa.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.Gizmo">Aterrizar en {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.GizmoDesc">Elige un sitio de aterrizaje en {0}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.LandedLabel">Nave aterrizada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.LandedText">{0} aterrizó en {1}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.Moved">El lugar elegido estaba bloqueado, así que aterrizó en el lugar libre más cercano.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.NoRoom">No hay espacio para aterrizar en {0}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.SiteGone">El sitio de aterrizaje ya no existe.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Land.WillMove">La nave aterrizará en el lugar libre más cercano.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Landing">Aterrizaje</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.AbortedLabel">Transferencia abortada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.AbortedText">Se abortó el lanzamiento: {0}\n\nEl plan se conservó.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.BrokenLinks">Vigas rotas: {0}. Órdenes de viga canceladas: {1}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.Destroyed">Destruido en el borde del casco:</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.LeftBehind">Quedó atrás:</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.LostThings">Perdido: {0} objetos que no se pudieron llevar.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.OriginAbandoned">Se abandonó el sitio anterior.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.SeparatedLabel">Nave separada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Letter.SeparatedText">{0} se separó y ahora es una nave aparte.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Phase.ArrivalBurn">Encendido de llegada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Phase.Arrived">En destino</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Phase.Coast">Vuelo inercial</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Phase.DepartureBurn">Encendido de partida</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Phase.ImpactCourse">Rumbo de impacto</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Reactor.NotOnShip">Soporta {0} propulsores térmicos nucleares en una nave.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Reactor.Support">Soporta {0} propulsores térmicos nucleares (nave: {1} necesarios / {2} disponibles).</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Separating">Separando la nave</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Ship.Abandon">Abandonar nave</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Ship.AbandonConfirm">¿Abandonar {0}? Se perderá todo lo que hay a bordo.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Ship.AbandonDesc">Abandona esta nave y todo lo que hay en ella.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Ship.AbandonHasColonists">Todavía hay colonos a bordo.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Ship.DefaultName">Nave de transferencia {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Ship.Inspect">Pilotes estructurales: {0}, redes: {1}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.ShuttleBlockedBurn">No se puede despegar mientras los motores de la nave están encendidos.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.Tab">Transferencia</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ArrivalIn">Llegada en</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Beams">Vigas</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.BurnTime">Cada encendido</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.CannotDepart">No puede partir</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.CoastTime">Vuelo inercial</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Contested">Celdas tomadas de otras redes</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Destination">Celda de destino</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Distance">Distancia (celdas)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ErrorPrefix">[Error]</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.EstimateHeader">Capacidad de transferencia</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Eta">Factor de consumo de combustible</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.FlightHeader">En vuelo: {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.FlightProgress">Progreso</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Footprint">Celdas del casco</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.FuelAvailable">Combustible a bordo</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.FuelHeader">Combustible</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.FuelRequired">Combustible necesario</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.GracePeriod">Periodo seguro tras la llegada</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ImpactIn">Impacto en</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ImpactPlanHeader">Plan: impacto en la celda {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.IssuesHeader">Preparación</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.LandOnSite">Aterrizará en {0}.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.MassWeight">Masa</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.MassWeightValue">{0} ({1} pilotes)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.MaxDistance">Alcance (celdas)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.NetworkHeader">Red estructural</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.NoEngines">Esta nave no tiene motores de transferencia.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.NoFuelSources">Esta nave no tiene tanques de combustible.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.NoIssues">Lista.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ParkedAtNeighbor">Celda ocupada; la nave estacionará a su lado.</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.PendingOrders">Pilotes con órdenes de viga</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Phase">Fase</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.PhaseLeft">Tiempo restante de la fase</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Piles">Pilotes</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.PlanHeader">Plan: a la celda {0}</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.PropulsionHeader">Propulsión</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ReactorSupport">Soporte del reactor de fusión (necesario / disponible)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.Thrust">Empuje</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.ThrustWithBoosters">{0} (+{1} de aceleradores, solo al partir)</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.TornApart">Edificios arrancados al partir</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.TotalTime">Tiempo total de viaje</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.TWR">Empuje/peso (mín. {0})</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.UnlinkedPiles">Pilotes cercanos sin unir</entry>
+  <entry class="Keyed" node="DMSE.Transfer.UI.WarningPrefix">[Advertencia]</entry>
+  <entry class="Keyed" node="DMSE.TurretGun.BarrelBusy">El cañón está ocupado bombardeando un objetivo del mapa del mundo.</entry>
+  <entry class="Keyed" node="DMSE.TurretGun.Engaging">Atacando: {0}</entry>
+  <entry class="Keyed" node="DMSE.TurretGun.OutOfRange">El objetivo está fuera de alcance: el alcance máximo es de {0} celdas.</entry>
+  <entry class="Keyed" node="DMSE.TurretGun.RangeBand">Alcance: de {0} a {1} celdas. No se puede atacar a los objetivos dentro del alcance mínimo.</entry>
+  <entry class="Keyed" node="DMSE.TurretGun.TooClose">El objetivo está demasiado cerca: el alcance mínimo es de {0} celdas.</entry>
+  <entry class="Keyed" node="DMSE.UI.ActiveConfig">Configuración activa</entry>
+  <entry class="Keyed" node="DMSE.UI.AddToWave">Agregando a la oleada {0}</entry>
+  <entry class="Keyed" node="DMSE.UI.AllAssigned">Todos los misiles disponibles están asignados. Selecciona una oleada para revisar su contenido, o quita misiles para reasignarlos.</entry>
+  <entry class="Keyed" node="DMSE.UI.AllowPartialFire">Permitir lanzamiento parcial: disparar solo los misiles listos (también con Shift + clic)</entry>
+  <entry class="Keyed" node="DMSE.UI.Comparison">Activa ahora → tras el montaje</entry>
+  <entry class="Keyed" node="DMSE.UI.DamageChange">Daño</entry>
+  <entry class="Keyed" node="DMSE.UI.HideStats">▾ Ocultar rendimiento completo</entry>
+  <entry class="Keyed" node="DMSE.UI.NoAvailableMissiles">No se puede asignar ningún misil. Revisa abajo los misiles no disponibles; puede que otra misión tenga algunos reservados.</entry>
+  <entry class="Keyed" node="DMSE.UI.NoMissiles">No hay misiles candidatos. Carga misiles compatibles en los lanzadores para empezar.</entry>
+  <entry class="Keyed" node="DMSE.UI.PendingConfig">Montaje pendiente: todavía no está activo</entry>
+  <entry class="Keyed" node="DMSE.UI.RangeChange">Alcance</entry>
+  <entry class="Keyed" node="DMSE.UI.ShowStats">▸ Rendimiento completo tras el montaje</entry>
+  <entry class="Keyed" node="ScorerLaunch">Lanzar misil</entry>
+  <entry class="Keyed" node="ScorerLaunchDesc">Lanza el misil táctico cargado contra un objetivo fuera de este mapa. El mapa objetivo queda visible durante 2 días para evaluar los daños; lanzar de nuevo reinicia el contador.</entry>
+  <entry class="MapGeneratorDef" node="DMSE_ShipVoid.label" original="transfer ship">nave de transferencia</entry>
+  <entry class="RulePackDef" node="DMSE_NamerMissileDesign.rulePack.rulesStrings.0" original="r_name-&amp;gt;[guidance] [propulsion] [body]">r_name(p=3)-&gt;[body] [warhead]</entry>
+  <entry class="RulePackDef" node="DMSE_NamerMissileDesign.rulePack.rulesStrings.1" original="r_name-&amp;gt;[guidance] [propulsion] [body]">r_name(p=2)-&gt;[body] [warhead] [guidance]</entry>
+  <entry class="RulePackDef" node="DMSE_NamerMissileDesign.rulePack.rulesStrings.2" original="r_name-&amp;gt;[guidance] [propulsion] [body]">r_name-&gt;[body]-[guidance]</entry>
+  <entry class="RulePackDef" node="DMSE_NamerMissileDesign.rulePack.rulesStrings.3" original="r_name-&amp;gt;[guidance] [propulsion] [body]">r_name-&gt;[warhead] [payload] [body]</entry>
+  <entry class="RulePackDef" node="DMSE_NamerMissileDesign.rulePack.rulesStrings.4" original="r_name-&amp;gt;[guidance] [propulsion] [body]">r_name-&gt;[guidance] [propulsion] [body]</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.0" original="second-&amp;gt;Verdict">r_name-&gt;Operación [second] [first]</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.1" original="second-&amp;gt;Verdict">first-&gt;de Hierro</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.10" original="second-&amp;gt;Verdict">first-&gt;Espectral</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.11" original="second-&amp;gt;Verdict">first-&gt;Final</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.12" original="second-&amp;gt;Verdict">first-&gt;del Vacío</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.13" original="second-&amp;gt;Verdict">first-&gt;Brillante</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.14" original="second-&amp;gt;Verdict">first-&gt;de Ceniza</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.15" original="second-&amp;gt;Verdict">first-&gt;Distante</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.16" original="second-&amp;gt;Verdict">first-&gt;Fulminante</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.17" original="second-&amp;gt;Verdict">first-&gt;Boreal</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.18" original="second-&amp;gt;Verdict">first-&gt;Rodante</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.19" original="second-&amp;gt;Verdict">second-&gt;Lluvia</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.2" original="second-&amp;gt;Verdict">first-&gt;Carmesí</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.20" original="second-&amp;gt;Verdict">second-&gt;Martillo</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.21" original="second-&amp;gt;Verdict">second-&gt;Lanza</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.22" original="second-&amp;gt;Verdict">second-&gt;Alba</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.23" original="second-&amp;gt;Verdict">second-&gt;Tempestad</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.24" original="second-&amp;gt;Verdict">second-&gt;Venablo</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.25" original="second-&amp;gt;Verdict">second-&gt;Cosecha</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.26" original="second-&amp;gt;Verdict">second-&gt;Velo</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.27" original="second-&amp;gt;Verdict">second-&gt;Yunque</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.28" original="second-&amp;gt;Verdict">second-&gt;Vendaval</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.29" original="second-&amp;gt;Verdict">second-&gt;Cometa</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.3" original="second-&amp;gt;Verdict">first-&gt;Silente</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.30" original="second-&amp;gt;Verdict">second-&gt;Réquiem</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.31" original="second-&amp;gt;Verdict">second-&gt;Telón</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.32" original="second-&amp;gt;Verdict">second-&gt;Flecha</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.33" original="second-&amp;gt;Verdict">second-&gt;Marea</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.34" original="second-&amp;gt;Verdict">second-&gt;Brasa</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.35" original="second-&amp;gt;Verdict">second-&gt;Cielo</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.36" original="second-&amp;gt;Verdict">second-&gt;Veredicto</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.4" original="second-&amp;gt;Verdict">first-&gt;en Pedazos</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.5" original="second-&amp;gt;Verdict">first-&gt;Descendente</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.6" original="second-&amp;gt;Verdict">first-&gt;de Medianoche</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.7" original="second-&amp;gt;Verdict">first-&gt;de Trueno</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.8" original="second-&amp;gt;Verdict">first-&gt;de Hielo</entry>
+  <entry class="RulePackDef" node="DMSE_NamerStrikeMission.rulePack.rulesStrings.9" original="second-&amp;gt;Verdict">first-&gt;Ardiente</entry>
+  <entry class="ScenarioDef" node="DMSE_Deviant.scenario.name" original="(WIP) The Deviant">(en desarrollo) El disidente</entry>
+  <entry class="StatCategoryDef" node="DMSE_MissileMechanics.label" original="guidance and effects">guiado y efectos</entry>
+  <entry class="StatCategoryDef" node="DMSE_MissilePart.label" original="missile part">parte del misil</entry>
+  <entry class="StatCategoryDef" node="DMSE_MissileProfile.label" original="missile profile">perfil del misil</entry>
+  <entry class="TerrainAffordanceDef" node="DMSE_Platform.label" original="platform">plataforma</entry>
+  <entry class="ThingDef" node="DMSE_Bullet_Shell_Empero.label" original="long-range shell">obús de largo alcance</entry>
+  <entry class="ThingDef" node="DMSE_Bullet_Shell_EmperoReduced.label" original="reduced-charge shell">obús de carga reducida</entry>
+  <entry class="ThingDef" node="DMSE_Filth_MetalScrap.label" original="scattered metal scrap">chatarra dispersa</entry>
   <entry class="ThingDef" node="DMSE_Incoming_BallisticMissile.label" original="ballistic missile (incoming)">misil balístico (llegando)</entry>
   <entry class="ThingDef" node="DMSE_Incoming_CruiseMissile.label" original="cruise missile (incoming)">misil de crucero (llegando)</entry>
+  <entry class="ThingDef" node="DMSE_InterceptDebrisChunk.label" original="intercept debris">restos de intercepción</entry>
   <entry class="ThingDef" node="DMSE_InterceptProjectile.label" original="intercepting projectile">proyectil interceptor</entry>
   <entry class="ThingDef" node="DMSE_Launch_Ballistic.label" original="ballistic missile (launching)">misil balístico (en lanzamiento)</entry>
   <entry class="ThingDef" node="DMSE_Launch_Cruise.label" original="cruise missile (launching)">misil de crucero (en lanzamiento)</entry>
   <entry class="ThingDef" node="DMSE_SkyFaller_BallisticMissile.label" original="ballistic missile (leaving)">misil balístico (saliendo)</entry>
   <entry class="ThingDef" node="DMSE_SkyFaller_CruiseMissile.label" original="cruise missile (leaving)">misil de crucero (saliendo)</entry>
+  <entry class="ThingDef" node="DMSE_SkyFaller_Interceptor.label" original="interceptor missile">misil interceptor</entry>
+  <entry class="ThingDef" node="DMSE_SkyFaller_LightMissile.label" original="light missile (leaving)">misil ligero (saliendo)</entry>
+  <entry class="ThingDef" node="DMSE_SkyFaller_Loiter.label" original="loitering munition (leaving)">munición merodeadora (saliendo)</entry>
+  <entry class="WorkGiverDef" node="DMSE_AssembleBallisticSilo.gerund" original="assembling">montando</entry>
+  <entry class="WorkGiverDef" node="DMSE_AssembleBallisticSilo.label" original="assemble ballistic missiles">montar misiles balísticos</entry>
+  <entry class="WorkGiverDef" node="DMSE_AssembleBallisticSilo.verb" original="assemble">montar</entry>
+  <entry class="WorkGiverDef" node="DMSE_AssembleMissile.gerund" original="assembling">montando</entry>
+  <entry class="WorkGiverDef" node="DMSE_AssembleMissile.label" original="assemble missiles">montar misiles</entry>
+  <entry class="WorkGiverDef" node="DMSE_AssembleMissile.verb" original="assemble">montar</entry>
+  <entry class="WorkGiverDef" node="DMSE_BuildPileBeam.gerund" original="working on beam at">trabajando en la viga de</entry>
+  <entry class="WorkGiverDef" node="DMSE_BuildPileBeam.label" original="build steel beams">construir vigas de acero</entry>
+  <entry class="WorkGiverDef" node="DMSE_BuildPileBeam.verb" original="work on beam at">trabajar en la viga de</entry>
+  <entry class="WorkGiverDef" node="DMSE_ComputeFiringSolution.gerund" original="computing firing solutions at">calculando soluciones de tiro en</entry>
+  <entry class="WorkGiverDef" node="DMSE_ComputeFiringSolution.label" original="compute firing solutions">calcular soluciones de tiro</entry>
+  <entry class="WorkGiverDef" node="DMSE_ComputeFiringSolution.verb" original="compute firing solutions at">calcular soluciones de tiro en</entry>
+  <entry class="WorkGiverDef" node="DMSE_ConstructRemovePlatform.gerund" original="removing platform">removiendo plataforma</entry>
+  <entry class="WorkGiverDef" node="DMSE_ConstructRemovePlatform.label" original="remove platforms">remover plataformas</entry>
+  <entry class="WorkGiverDef" node="DMSE_ConstructRemovePlatform.verb" original="remove platform">remover plataforma</entry>
+  <entry class="WorkGiverDef" node="DMSE_DeliverPileBeamMaterials.gerund" original="delivering materials to">llevando materiales a</entry>
+  <entry class="WorkGiverDef" node="DMSE_DeliverPileBeamMaterials.label" original="deliver steel beam materials">llevar materiales para vigas de acero</entry>
+  <entry class="WorkGiverDef" node="DMSE_DeliverPileBeamMaterials.verb" original="deliver materials to">llevar materiales a</entry>
+  <entry class="WorkGiverDef" node="DMSE_InitiateTransfer.gerund" original="running launch procedure at">ejecutando el procedimiento de lanzamiento en</entry>
+  <entry class="WorkGiverDef" node="DMSE_InitiateTransfer.label" original="run transfer launch procedures">ejecutar los procedimientos de lanzamiento de la transferencia</entry>
+  <entry class="WorkGiverDef" node="DMSE_InitiateTransfer.verb" original="run launch procedure at">ejecutar el procedimiento de lanzamiento en</entry>
+  <entry class="WorkGiverDef" node="DMSE_LoadMissileLauncher.gerund" original="loading">cargando</entry>
+  <entry class="WorkGiverDef" node="DMSE_LoadMissileLauncher.label" original="load missile launchers">cargar lanzadores de misiles</entry>
+  <entry class="WorkGiverDef" node="DMSE_LoadMissileLauncher.verb" original="load">cargar</entry>
+  <entry class="WorkGiverDef" node="DMSE_UnloadMissileRack.gerund" original="unloading">descargando</entry>
+  <entry class="WorkGiverDef" node="DMSE_UnloadMissileRack.label" original="unload disallowed missiles">descargar misiles no permitidos</entry>
+  <entry class="WorkGiverDef" node="DMSE_UnloadMissileRack.verb" original="unload">descargar</entry>
+  <entry class="WorldObjectDef" node="DMSE_BlockadeInterceptor.description" original="A surface-to-air interceptor fired at a craft flying through a closed airspace.">Un interceptor tierra-aire disparado contra una aeronave que atraviesa un espacio aéreo cerrado.</entry>
+  <entry class="WorldObjectDef" node="DMSE_BlockadeInterceptor.label" original="blockade interceptor">interceptor de bloqueo</entry>
+  <entry class="WorldObjectDef" node="DMSE_DropPodTrack.description" original="Hostile drop pods tracked by world radar on their way in.">Cápsulas de escape hostiles que el radar mundial sigue en su aproximación.</entry>
+  <entry class="WorldObjectDef" node="DMSE_DropPodTrack.label" original="incoming drop pods">cápsulas de escape entrantes</entry>
+  <entry class="WorldObjectDef" node="DMSE_Interceptor.description" original="A surface-to-air interceptor heading toward a predicted meeting point.">Un interceptor tierra-aire que se dirige hacia un punto de encuentro previsto.</entry>
+  <entry class="WorldObjectDef" node="DMSE_Interceptor.label" original="interceptor missile">misil interceptor</entry>
+  <entry class="WorldObjectDef" node="DMSE_TransferShip.description" original="A section of ground carried off by a structural network, now a ship of its own.">Un trozo de terreno arrancado por una red estructural, que ahora es una nave por derecho propio.</entry>
+  <entry class="WorldObjectDef" node="DMSE_TransferShip.label" original="transfer ship">nave de transferencia</entry>
 </UnusedTranslations>

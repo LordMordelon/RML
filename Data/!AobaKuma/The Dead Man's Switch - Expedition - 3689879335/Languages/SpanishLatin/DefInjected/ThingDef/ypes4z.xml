@@ -1,15 +1,35 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <!-- EN: intercept debris -->
-  <DMSE_InterceptDebrisChunk.label>restos de intercepción</DMSE_InterceptDebrisChunk.label>
-  <!-- EN: scattered metal scrap -->
-  <DMSE_Filth_MetalScrap.label>chatarra dispersa</DMSE_Filth_MetalScrap.label>
-  <!-- EN: legacy ballistic missile (incoming) -->
-  <DMSE_Incoming_LegacyBallisticMissile.label>misil balístico antiguo (llegando)</DMSE_Incoming_LegacyBallisticMissile.label>
+  <!-- EN: asteroid ice -->
+  <DMSE_AsteroidIce.label>hielo de asteroide</DMSE_AsteroidIce.label>
+  <!-- EN: Ancient ice locked inside an asteroid, hard-frozen by the cold of space. Besides water it holds frozen methane, ammonia and carbon dioxide, dulled grey by dust. Mining it yields ice chunks, which can be refined into chemfuel. -->
+  <DMSE_AsteroidIce.description>Hielo antiguo encerrado en un asteroide, congelado por el frío del espacio. Además de agua, tiene metano, amoníaco y dióxido de carbono congelados, opacados a gris por el polvo. Al minarlo da trozos de hielo, que se pueden refinar en quimbustible.</DMSE_AsteroidIce.description>
+  <!-- EN: smoothed asteroid ice -->
+  <DMSE_SmoothedAsteroidIce.label>hielo de asteroide pulido</DMSE_SmoothedAsteroidIce.label>
+  <!-- EN: Ancient asteroid ice, polished to a pale grey-white sheen. Mining it still yields ice chunks. -->
+  <DMSE_SmoothedAsteroidIce.description>Hielo de asteroide antiguo, pulido hasta un brillo gris blanquecino pálido. Al minarlo sigue dando trozos de hielo.</DMSE_SmoothedAsteroidIce.description>
+  <!-- EN: ice chunk -->
+  <DMSE_IceChunk.label>trozo de hielo</DMSE_IceChunk.label>
+  <!-- EN: A chunk of grey-white ice cut from an icy asteroid: water ice mixed with frozen methane, ammonia and carbon dioxide. A biofuel refinery can separate the volatiles and synthesize them into chemfuel.
+
+In air above 0°C it melts away, leaving puddles and chipped ice while the boiling volatiles release smoke. It keeps in vacuum or a freezer. -->
+  <DMSE_IceChunk.description>Un trozo de hielo gris blanquecino cortado de un asteroide helado: hielo de agua mezclado con metano, amoníaco y dióxido de carbono congelados. Una refinería de biocombustible puede separar los volátiles y sintetizarlos en quimbustible.\n\nAl aire, por encima de 0 °C, se derrite y deja charcos y hielo picado, mientras los volátiles que hierven sueltan humo. Se conserva en el vacío o en un congelador.</DMSE_IceChunk.description>
+  <!-- EN: orbital data terminal -->
+  <DMSE_OrbitalDataTerminal.label>terminal de datos orbitales</DMSE_OrbitalDataTerminal.label>
+  <!-- EN: A navigation and survey terminal left behind by the colonization pioneers. Its archive still holds orbital tracking data on nearby stations and asteroids.\n\nHack it to decrypt the archive and reveal the location of an orbital site. The location can only be reached for a limited time before its orbit drifts out of range. -->
+  <DMSE_OrbitalDataTerminal.description>Una terminal de navegación y reconocimiento que dejaron los pioneros de la colonización. Su archivo todavía guarda datos de seguimiento orbital de estaciones y asteroides cercanos.\n\nHackéala para descifrar el archivo y revelar la ubicación de un lugar orbital. Solo se puede llegar a ese lugar por un tiempo limitado, antes de que su órbita lo deje fuera de alcance.</DMSE_OrbitalDataTerminal.description>
+  <!-- EN: platform pillar -->
+  <DMSE_SeaPlatformPillar.label>pilar de plataforma</DMSE_SeaPlatformPillar.label>
+  <!-- EN: A steel-and-concrete pillar that supports sea platforms. It holds up the sea platforms within its radius; if it is destroyed, any platform in range left without support collapses into the sea. -->
+  <DMSE_SeaPlatformPillar.description>Un pilar de acero y concreto que sostiene las plataformas marítimas. Sostiene las plataformas que están dentro de su radio; si se destruye, toda plataforma a su alcance que quede sin soporte se derrumba en el mar.</DMSE_SeaPlatformPillar.description>
   <!-- EN: legacy loitering munition (incoming) -->
   <DMSE_Incoming_LegacyLoiter.label>munición merodeadora antigua (llegando)</DMSE_Incoming_LegacyLoiter.label>
   <!-- EN: legacy interceptor (incoming) -->
   <DMSE_Incoming_LegacyInterceptor.label>interceptor antiguo (llegando)</DMSE_Incoming_LegacyInterceptor.label>
+  <!-- EN: legacy loitering munition (launching) -->
+  <DMSE_Launch_LegacyLoiter.label>munición merodeadora antigua (en lanzamiento)</DMSE_Launch_LegacyLoiter.label>
+  <!-- EN: re-entry vehicle (incoming) -->
+  <DMSE_Incoming_ReentryVehicle.label>vehículo de reentrada (llegando)</DMSE_Incoming_ReentryVehicle.label>
   <!-- EN: advanced light missile (incoming) -->
   <DMSE_Incoming_AdvancedLightMissile.label>misil ligero avanzado (llegando)</DMSE_Incoming_AdvancedLightMissile.label>
   <!-- EN: advanced ballistic missile (incoming) -->
@@ -30,14 +50,12 @@
   <DMSE_Incoming_Yj.label>misil antibuque hipersónico (llegando)</DMSE_Incoming_Yj.label>
   <!-- EN: tactical ballistic missile (incoming) -->
   <DMSE_Incoming_Tochka.label>misil balístico táctico (llegando)</DMSE_Incoming_Tochka.label>
+  <!-- EN: legacy ballistic missile (incoming) -->
+  <DMSE_Incoming_LegacyBallisticMissile.label>misil balístico antiguo (llegando)</DMSE_Incoming_LegacyBallisticMissile.label>
   <!-- EN: light missile (launching) -->
   <DMSE_Launch_Light.label>misil ligero (en lanzamiento)</DMSE_Launch_Light.label>
   <!-- EN: loitering munition (launching) -->
   <DMSE_Launch_Loiter.label>munición merodeadora (en lanzamiento)</DMSE_Launch_Loiter.label>
-  <!-- EN: legacy ballistic missile (launching) -->
-  <DMSE_Launch_LegacyBallistic.label>misil balístico antiguo (en lanzamiento)</DMSE_Launch_LegacyBallistic.label>
-  <!-- EN: legacy loitering munition (launching) -->
-  <DMSE_Launch_LegacyLoiter.label>munición merodeadora antigua (en lanzamiento)</DMSE_Launch_LegacyLoiter.label>
   <!-- EN: long-range loitering munition (launching) -->
   <DMSE_Launch_Shahed.label>munición merodeadora de largo alcance (en lanzamiento)</DMSE_Launch_Shahed.label>
   <!-- EN: light loitering munition (launching) -->
@@ -64,48 +82,76 @@
   <DMSE_Launch_Yj.label>misil antibuque hipersónico (en lanzamiento)</DMSE_Launch_Yj.label>
   <!-- EN: tactical ballistic missile (launching) -->
   <DMSE_Launch_Tochka.label>misil balístico táctico (en lanzamiento)</DMSE_Launch_Tochka.label>
+  <!-- EN: legacy ballistic missile (launching) -->
+  <DMSE_Launch_LegacyBallistic.label>misil balístico antiguo (en lanzamiento)</DMSE_Launch_LegacyBallistic.label>
   <!-- EN: Sabre light loitering munition -->
   <DMSE_Missile_Sabre.label>munición merodeadora ligera Sabre</DMSE_Missile_Sabre.label>
-  <!-- EN: A tube-launched loitering munition with folding wings and an image-recognition seeker. It fits a man-portable SAM launcher, which fires it at ground targets well beyond the reach of a surface-to-air missile. It can also be fired from a launch rail for a short-range strike: its seeker hunts the most dangerous enemy creature in the open, and its loiter flight control keeps it circling until one shows up.\n\nCannot intercept incoming threats. Comes in a fixed configuration and cannot be modified. -->
-  <DMSE_Missile_Sabre.description>Una munición merodeadora lanzada desde tubo, con alas plegables y un buscador de reconocimiento de imagen. Cabe en un lanzador de misiles tierra-aire portátil, que la dispara contra objetivos terrestres mucho más allá del alcance de un misil tierra-aire. También se puede disparar desde un riel de lanzamiento para un ataque de corto alcance: su buscador caza a la criatura enemiga más peligrosa que esté al descubierto, y su control de vuelo de merodeo la mantiene dando vueltas hasta que aparezca una.\n\nNo puede interceptar amenazas entrantes. Viene con una configuración fija y no se puede modificar.</DMSE_Missile_Sabre.description>
+  <!-- EN: A tube-launched loitering munition with folding wings and an image-recognition seeker. It can be fired from a man-portable SAM launcher: it climbs straight up, comes back down over the chosen spot and looks for enemies nearby. If it sees none, it loiters briefly until a target appears, then falls on the spot. -->
+  <DMSE_Missile_Sabre.description>Una munición merodeadora lanzada desde tubo, con alas plegables y un buscador de reconocimiento de imagen. Se puede disparar desde un lanzador de misiles tierra-aire portátil: sube en vertical, vuelve a bajar sobre el punto elegido y busca enemigos cerca. Si no ve ninguno, merodea un rato hasta que aparezca un objetivo, y después cae sobre el punto.</DMSE_Missile_Sabre.description>
   <!-- EN: light loitering munition (incoming) -->
   <DMSE_Incoming_Sabre.label>munición merodeadora ligera (llegando)</DMSE_Incoming_Sabre.label>
   <!-- EN: light loitering munition -->
   <DMSE_Projectile_Sabre.label>munición merodeadora ligera</DMSE_Projectile_Sabre.label>
   <!-- EN: long-range loitering munition -->
   <DMSE_Missile_Shahed.label>munición merodeadora de largo alcance</DMSE_Missile_Shahed.label>
-  <!-- EN: A cheap delta-wing attack drone with a pusher propeller, launched from a rail. It flies a long way with a small warhead, but it is slow and easy to shoot down.\n\nComes with inertial guidance, which scatters impacts around the center of the target map. An optional TV guidance module lets you pick the impact point, but uses an extra fire-control channel. -->
-  <DMSE_Missile_Shahed.description>Un dron de ataque barato, de ala delta y hélice propulsora, que se lanza desde un riel. Vuela lejos con una ojiva pequeña, pero es lento y fácil de derribar.\n\nViene con guiado inercial, que dispersa los impactos alrededor del centro del mapa objetivo. Un módulo opcional de guiado por TV te deja elegir el punto de impacto, pero ocupa un canal de control de tiro más.</DMSE_Missile_Shahed.description>
+  <!-- EN: A cheap delta-wing attack drone driven by a pusher propeller. It can fly a long way, but is easy to shoot down. -->
+  <DMSE_Missile_Shahed.description>Un dron de ataque barato, de ala delta, impulsado por una hélice propulsora. Puede volar lejos, pero es fácil de derribar.</DMSE_Missile_Shahed.description>
   <!-- EN: long-range loitering munition (incoming) -->
   <DMSE_Incoming_Shahed.label>munición merodeadora de largo alcance (llegando)</DMSE_Incoming_Shahed.label>
+  <!-- EN: dual-purpose bomblet -->
+  <DMSE_Bullet_ClusterBomblet.label>submunición de doble propósito</DMSE_Bullet_ClusterBomblet.label>
   <!-- EN: passive acoustic radar -->
   <DMSE_AcousticEarlyWarningRadar.label>radar acústico pasivo</DMSE_AcousticEarlyWarningRadar.label>
   <!-- EN: A concrete acoustic mirror that listens for distant engine noise. It needs no power and emits nothing, so anti-radiation missiles cannot find it. Its warnings come early but are vague, and it struggles to hear fast or stealthy targets.\n\nDetects incoming threats only, and cannot guide interceptors. -->
   <DMSE_AcousticEarlyWarningRadar.description>Un espejo acústico de hormigón que escucha el ruido de motores lejanos. No necesita energía ni emite nada, así que los misiles antirradiación no lo pueden encontrar. Sus avisos llegan temprano pero son vagos, y le cuesta oír los objetivos rápidos o furtivos.\n\nSolo detecta amenazas entrantes y no puede guiar interceptores.</DMSE_AcousticEarlyWarningRadar.description>
   <!-- EN: ballistic launch tower -->
   <DMSE_Building_BallisticRack.label>torre de lanzamiento balístico</DMSE_Building_BallisticRack.label>
-  <!-- EN: An old open truss tower that holds a ballistic missile upright. It is cheap, but has no flame trench: at launch, the blast sets nearby grass on fire and injures anyone standing too close.\n\nMissiles are assembled on the tower from raw materials and never exist as items. Switch airframes in the assembly tab; newer airframes require research.\n\nCannot be built on a gravship. -->
-  <DMSE_Building_BallisticRack.description>Una vieja torre de celosía abierta que sostiene un misil balístico en posición vertical. Es barata, pero no tiene foso de llamas: al lanzar, el escape prende fuego a la hierba cercana y hiere a quien esté demasiado cerca.\n\nLos misiles se montan en la torre a partir de materias primas y nunca existen como objeto. Los fuselajes se cambian en la pestaña Montaje; los más nuevos necesitan investigación.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_BallisticRack.description>
+  <!-- EN: An open truss tower that holds a ballistic missile upright. It is cheap, but has no flame trench, so a launch sets nearby flammables on fire.\n\nMissiles are assembled directly on the tower.\n\nDetonates when badly damaged while loaded.\n\nCannot be built on a gravship. -->
+  <DMSE_Building_BallisticRack.description>Una torre de celosía abierta que sostiene un misil balístico en posición vertical. Es barata, pero no tiene foso de llamas, así que un lanzamiento prende fuego a lo inflamable que haya cerca.\n\nLos misiles se montan directamente en la torre.\n\nDetona si sufre daños graves mientras está cargada.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_BallisticRack.description>
   <!-- EN: strategic missile silo -->
   <DMSE_Building_BallisticSilo.label>silo de misiles estratégicos</DMSE_Building_BallisticSilo.label>
-  <!-- EN: A semi-buried strategic missile silo with heavy concrete hatches and blast suppression, so a launch does not harm its surroundings. It is very expensive and very tough, and holds a single missile.\n\nMissiles are assembled in the silo from raw materials, then launched at a target on the world map.\n\nCannot be built on a gravship. -->
-  <DMSE_Building_BallisticSilo.description>Un silo semienterrado de misiles estratégicos, con pesadas compuertas de hormigón y supresión de la onda expansiva, para que un lanzamiento no dañe los alrededores. Es muy caro y muy resistente, y guarda un solo misil.\n\nLos misiles se montan en el silo a partir de materias primas y después se lanzan contra un objetivo del mapa del mundo.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_BallisticSilo.description>
+  <!-- EN: A semi-buried strategic missile silo with heavy armored hatches and blast suppression, so a launch does not harm its surroundings. It is very expensive and very tough, but holds only a single large missile.\n\nMissiles are assembled directly in the silo, then launched at a target on the world map.\n\nIts armor and blast venting keep a loaded missile from cooking off until it is nearly destroyed, and contain the blast.\n\nCannot be built on a gravship. -->
+  <DMSE_Building_BallisticSilo.description>Un silo semienterrado de misiles estratégicos, con pesadas compuertas blindadas y supresión de la onda expansiva, para que un lanzamiento no dañe los alrededores. Es muy caro y muy resistente, pero guarda un solo misil grande.\n\nLos misiles se montan directamente en el silo y después se lanzan contra un objetivo del mapa del mundo.\n\nSu blindaje y sus respiraderos de explosión impiden que un misil cargado detone por calor hasta que el silo está casi destruido, y contienen la explosión.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_BallisticSilo.description>
   <!-- EN: early fire control radar -->
   <DMSE_EarlyFireControlRadar.label>radar de control de tiro temprano</DMSE_EarlyFireControlRadar.label>
   <!-- EN: An early fire-control radar, aimed by hand with handwheels and an optical sight. It can guide only one interceptor at a time, locks on slowly and is not very accurate.\n\nRequires an operator. -->
   <DMSE_EarlyFireControlRadar.description>Un radar de control de tiro temprano, que se apunta a mano con volantes de mano y una mira óptica. Solo puede guiar un interceptor a la vez, tarda en fijar y no es muy preciso.\n\nNecesita un operador.</DMSE_EarlyFireControlRadar.description>
+  <!-- EN: rotary launch rail -->
+  <DMSE_Building_RotaryLauncher.label>riel de lanzamiento giratorio</DMSE_Building_RotaryLauncher.label>
+  <!-- EN: An old launch rail that turns a full circle by hand crank. It fires early loitering munitions and light missiles, and reloads one round at a time.\n\nNeeds no power, but requires an operator at all times. Detonates when badly damaged while loaded. -->
+  <DMSE_Building_RotaryLauncher.description>Un viejo riel de lanzamiento que gira una vuelta completa con una manivela. Dispara municiones merodeadoras de primera generación y misiles ligeros, y se recarga de un proyectil a la vez.\n\nNo necesita energía, pero requiere un operador en todo momento. Detona si sufre daños graves mientras está cargado.</DMSE_Building_RotaryLauncher.description>
+  <!-- EN: legacy flak gun -->
+  <DMSE_Turret_LegacyFlak.label>cañón antiaéreo antiguo</DMSE_Turret_LegacyFlak.label>
+  <!-- EN: A crew-served 37 mm anti-aircraft autocannon based on the 3.7 cm Flak 43. Its gas-operated action feeds from eight-round clips; a gunner turns the handwheels and aims through an optical sight. Small high-explosive shells and rapid bursts make it useful against slow, low-flying targets, but it has no radar, electrical drive or automatic fire control.\n\nNeeds a gunner. Fires steel-supplied 37 mm rounds at ground targets and at incoming missiles in their final approach. Requires Radar and gas operation research. -->
+  <DMSE_Turret_LegacyFlak.description>Un cañón automático antiaéreo de 37 mm servido por dotación, basado en el 3.7 cm Flak 43. Su mecanismo accionado por gases se alimenta con peines de ocho cartuchos; un artillero gira los volantes de mano y apunta con una mira óptica. Sus pequeños proyectiles explosivos y sus ráfagas rápidas lo hacen útil contra objetivos lentos que vuelan bajo, pero no tiene radar, accionamiento eléctrico ni control de tiro automático.\n\nNecesita un artillero. Dispara proyectiles de 37 mm hechos con acero contra objetivos de tierra y contra los misiles que llegan en su aproximación final. Requiere las investigaciones de radar y de manejo de gas.</DMSE_Turret_LegacyFlak.description>
+  <!-- EN: 37 mm rounds -->
+  <DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelLabel>Proyectiles de 37 mm</DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelLabel>
+  <!-- EN: 37 mm rounds -->
+  <DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelGizmoLabel>Proyectiles de 37 mm</DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Cannot fire: no shells. -->
+  <DMSE_Turret_LegacyFlak.comps.CompRefuelable.outOfFuelMessage>No puede disparar: no hay proyectiles.</DMSE_Turret_LegacyFlak.comps.CompRefuelable.outOfFuelMessage>
+  <!-- EN: 37 mm flak autocannon -->
+  <DMSE_Gun_LegacyFlak.label>cañón automático antiaéreo de 37 mm</DMSE_Gun_LegacyFlak.label>
+  <!-- EN: A crew-served, gas-operated 37 mm anti-aircraft autocannon based on the 3.7 cm Flak 43, fed from eight-round clips. -->
+  <DMSE_Gun_LegacyFlak.description>Un cañón automático antiaéreo de 37 mm servido por dotación y accionado por gases, basado en el 3.7 cm Flak 43 y alimentado con peines de ocho cartuchos.</DMSE_Gun_LegacyFlak.description>
+  <!-- EN: 37 mm flak autocannon -->
+  <DMSE_Gun_LegacyFlak.verbs.Verb_Shoot.label>cañón automático antiaéreo de 37 mm</DMSE_Gun_LegacyFlak.verbs.Verb_Shoot.label>
+  <!-- EN: 37 mm HE round -->
+  <DMSE_Bullet_LegacyFlak.label>proyectil HE de 37 mm</DMSE_Bullet_LegacyFlak.label>
+  <!-- EN: 37 mm tracer round -->
+  <DMSE_Bullet_LegacyFlak_CIWS.label>proyectil trazador de 37 mm</DMSE_Bullet_LegacyFlak_CIWS.label>
   <!-- EN: war room console -->
   <DMSE_WarRoomConsole.label>consola de la sala de guerra</DMSE_WarRoomConsole.label>
-  <!-- EN: A command console for this map&apos;s air defense. It sets rules of engagement for both local and world-map interception, and remotely switches and throttles every radar and jammer on the map, including one-touch emissions silence. None of that needs a crew.\n\nAn operator adds a skill bonus while seated: Intellectual extends radar search range, Shooting shortens missile launcher cooldown. Operators at several consoles add their skill levels together, up to a total of 40.\n\nThe rules only apply while a console stands on the map. -->
-  <DMSE_WarRoomConsole.description>Una consola de mando para la defensa antiaérea de este mapa. Fija las reglas de enfrentamiento para la intercepción local y la del mapa del mundo, y enciende, apaga y regula a distancia todos los radares e inhibidores del mapa, incluido el silencio de emisiones con un solo botón. Nada de eso necesita dotación.\n\nUn operador sentado suma una bonificación según su habilidad: Intelectual alarga el alcance de búsqueda de los radares y Disparo acorta la recarga de los lanzadores de misiles. Los operadores de varias consolas suman sus niveles de habilidad, hasta un total de 40.\n\nLas reglas solo se aplican mientras haya una consola en el mapa.</DMSE_WarRoomConsole.description>
+  <!-- EN: A command console for air-defense identification and radar control. It sets rules of engagement and remotely switches and throttles the radars and jammers on the map.\n\nA seated operator grants extra skill bonuses, such as longer radar search range and shorter missile launch cooldowns. Operators at several consoles add their skill levels together. -->
+  <DMSE_WarRoomConsole.description>Una consola de mando para la identificación de la defensa antiaérea y el control de los radares. Fija las reglas de enfrentamiento y enciende, apaga y regula a distancia los radares e inhibidores del mapa.\n\nUn operador sentado da bonificaciones de habilidad adicionales, como un mayor alcance de búsqueda de los radares y una recarga más corta de los lanzamientos de misiles. Los operadores de varias consolas suman sus niveles de habilidad.</DMSE_WarRoomConsole.description>
   <!-- EN: electronic jammer station -->
   <DMSE_JammerStation.label>estación de interferencia electrónica</DMSE_JammerStation.label>
-  <!-- EN: A high-power ground jammer. While transmitting it projects a red ring on the world map, 8 tiles around this colony&apos;s tile. A hostile missile entering the ring is rolled once: its seeker may be knocked out, and it then either vanishes off-map or falls on inertial guidance alone. Anti-radiation and inertial missiles are immune. Enemy radars inside the ring also lose range and lock speed.\n\nComms consoles on this map stop working while it transmits, with no exceptions. It draws 6000 W at full power and 600 W on standby, fails at once when the power fails, and anti-radiation missiles home on it. -->
-  <DMSE_JammerStation.description>Un inhibidor terrestre de alta potencia. Mientras transmite, proyecta un anillo rojo en el mapa del mundo, a 8 celdas alrededor de la celda de esta colonia. A cada misil hostil que entra en el anillo se le tira una vez: su buscador puede quedar inutilizado, y entonces o desaparece fuera del mapa o cae solo con guiado inercial. Los misiles antirradiación y los inerciales son inmunes. Los radares enemigos dentro del anillo también pierden alcance y velocidad de fijado.\n\nMientras transmite, las consolas de comunicaciones de este mapa dejan de funcionar, sin excepción. Consume 6000 W a plena potencia y 600 W en espera, falla en el acto si se corta la energía, y los misiles antirradiación se dirigen a él.</DMSE_JammerStation.description>
+  <!-- EN: A high-power ground jamming station. While active, it can make missiles across a wide area lose their targets. Anti-radiation and inertially guided missiles are immune to this jamming.\n\nIt interferes with the comms consoles on this map while transmitting. -->
+  <DMSE_JammerStation.description>Una estación de interferencia terrestre de alta potencia. Mientras está activa, puede hacer que los misiles de una gran área pierdan sus objetivos. Los misiles antirradiación y los de guiado inercial son inmunes a esta interferencia.\n\nMientras transmite, interfiere con las consolas de comunicaciones de este mapa.</DMSE_JammerStation.description>
   <!-- EN: long-range warning radar -->
   <DMSE_OTHWarningRadar.label>radar de alerta de largo alcance</DMSE_OTHWarningRadar.label>
-  <!-- EN: A huge over-the-horizon array that bounces signals off the ionosphere to spot incoming threats up to 40 world tiles away. Its resolution is poor: small targets shrink out of its range, and it has no fire-control channels at all. It buys decision time, not interceptions.\n\nDraws 12000 W at full power. -->
-  <DMSE_OTHWarningRadar.description>Una enorme antena sobre el horizonte que hace rebotar señales en la ionosfera para detectar amenazas entrantes a hasta 40 celdas del mundo. Su resolución es mala: los objetivos pequeños se le escapan antes, y no tiene ningún canal de control de tiro. Da tiempo para decidir, no intercepciones.\n\nConsume 12000 W a plena potencia.</DMSE_OTHWarningRadar.description>
+  <!-- EN: An over-the-horizon radar array that bounces signals off the ionosphere to spot incoming threats at long range. Its scan resolution is poor: it has limited ability to detect small targets and cannot serve as a fire-control radar. -->
+  <DMSE_OTHWarningRadar.description>Una antena de radar sobre el horizonte que hace rebotar señales en la ionosfera para detectar amenazas entrantes a gran distancia. Su resolución de barrido es mala: tiene una capacidad limitada para detectar objetivos pequeños y no puede servir como radar de control de tiro.</DMSE_OTHWarningRadar.description>
   <!-- EN: structural frame -->
   <DMSE_StructuralFrame_Section.label>armazón estructural</DMSE_StructuralFrame_Section.label>
   <!-- EN: No description....yet. -->
@@ -154,8 +200,8 @@
   <DMSE_FieldStructure_ExtinguisherUnit.comps.CompUsable.useLabel>Activar {0_label}</DMSE_FieldStructure_ExtinguisherUnit.comps.CompUsable.useLabel>
   <!-- EN: field ammo storage -->
   <DMSE_FieldStructure_AmmoStorage.label>depósito de munición de campaña</DMSE_FieldStructure_AmmoStorage.label>
-  <!-- EN: A sealed ammunition locker for field structures. Holds up to eight missiles. -->
-  <DMSE_FieldStructure_AmmoStorage.description>Un armario de munición sellado para estructuras de campaña. Guarda hasta ocho misiles.</DMSE_FieldStructure_AmmoStorage.description>
+  <!-- EN: A sealed ammunition locker for field structures. Holds up to eight missiles. Detonates when badly damaged while loaded. -->
+  <DMSE_FieldStructure_AmmoStorage.description>Un armario de munición sellado para estructuras de campaña. Guarda hasta ocho misiles. Detona si sufre daños graves mientras está cargado.</DMSE_FieldStructure_AmmoStorage.description>
   <!-- EN: rotary part -->
   <DMSE_lathedeco.label>pieza giratoria</DMSE_lathedeco.label>
   <!-- EN: No description....yet. -->
@@ -200,14 +246,10 @@
   <DMSE_StaircaseExit_White.label>salida de escalera</DMSE_StaircaseExit_White.label>
   <!-- EN: A ladder which links to the surface above. -->
   <DMSE_StaircaseExit_White.description>Una escalera de mano que lleva a la superficie.</DMSE_StaircaseExit_White.description>
-  <!-- EN: rotary launch rail -->
-  <DMSE_Building_RotaryLauncher.label>riel de lanzamiento giratorio</DMSE_Building_RotaryLauncher.label>
-  <!-- EN: An old launch rail that turns a full circle by hand crank. It fires early loitering munitions and light missiles, and reloads one round at a time.\n\nNeeds no power, but requires an operator at all times. -->
-  <DMSE_Building_RotaryLauncher.description>Un viejo riel de lanzamiento que gira una vuelta completa con una manivela. Dispara municiones merodeadoras de primera generación y misiles ligeros, y se recarga de un proyectil a la vez.\n\nNo necesita energía, pero requiere un operador en todo momento.</DMSE_Building_RotaryLauncher.description>
   <!-- EN: field air-defence system -->
   <DMSE_Building_FieldAirDefense.label>sistema de defensa antiaérea de campaña</DMSE_Building_FieldAirDefense.label>
-  <!-- EN: A self-contained air-defense turret with twin autocannons, four short-range missiles and its own search and tracking radar. It engages targets with missiles first, then finishes them off with its guns.\n\nFully automatic. The cannons also fire on ground enemies and use steel as ammunition. The radar uses a lot of power, and its emissions can be tracked by anti-radiation missiles. -->
-  <DMSE_Building_FieldAirDefense.description>Una torreta de defensa antiaérea autónoma con dos cañones automáticos, cuatro misiles de corto alcance y su propio radar de búsqueda y seguimiento. Ataca primero con los misiles y después remata con los cañones.\n\nEs totalmente automática. Los cañones también disparan contra los enemigos de tierra y usan acero como munición. El radar consume mucha energía, y los misiles antirradiación pueden rastrear sus emisiones.</DMSE_Building_FieldAirDefense.description>
+  <!-- EN: An air-defense turret with twin autocannons, four short-range missiles and a fire-control radar. It engages with missiles first, then uses its cannons for terminal interception.\n\nFully automatic. The cannons can also be used for ground defense. The radar&apos;s emissions can be tracked by anti-radiation missiles while it operates. Detonates when badly damaged while loaded. -->
+  <DMSE_Building_FieldAirDefense.description>Una torreta de defensa antiaérea con dos cañones automáticos, cuatro misiles de corto alcance y un radar de control de tiro. Ataca primero con los misiles y después usa los cañones para la intercepción terminal.\n\nEs totalmente automática. Los cañones también sirven para la defensa terrestre. Mientras el radar funciona, los misiles antirradiación pueden rastrear sus emisiones. Detona si sufre daños graves mientras está cargada.</DMSE_Building_FieldAirDefense.description>
   <!-- EN: Cannon rounds -->
   <DMSE_Building_FieldAirDefense.comps.CompRefuelable.fuelLabel>Proyectiles de cañón</DMSE_Building_FieldAirDefense.comps.CompRefuelable.fuelLabel>
   <!-- EN: Cannon rounds -->
@@ -224,40 +266,24 @@
   <DMSE_Bullet_FieldAirDefense.label>proyectil de 30 mm</DMSE_Bullet_FieldAirDefense.label>
   <!-- EN: search radar -->
   <DMSE_SearchRadar.label>radar de búsqueda</DMSE_SearchRadar.label>
-  <!-- EN: An active search radar with a rotating antenna. It finds and tracks incoming threats for the whole air-defense network, but cannot guide interceptors by itself.\n\nUses a lot of power. Its emissions can be tracked by anti-radiation missiles. -->
-  <DMSE_SearchRadar.description>Un radar de búsqueda activo con antena giratoria. Encuentra y sigue las amenazas entrantes para toda la red de defensa antiaérea, pero no puede guiar interceptores por sí solo.\n\nConsume mucha energía. Los misiles antirradiación pueden rastrear sus emisiones.</DMSE_SearchRadar.description>
+  <!-- EN: A search radar that sweeps for air targets with a mechanically scanned antenna. It gives early warning and tracks incoming threats for the whole air-defense network, but cannot guide interceptors.\n\nThe radar&apos;s emissions can be tracked by anti-radiation missiles while it operates. -->
+  <DMSE_SearchRadar.description>Un radar de búsqueda que barre el cielo en busca de objetivos aéreos con una antena de barrido mecánico. Da alerta temprana y sigue las amenazas entrantes para toda la red de defensa antiaérea, pero no puede guiar interceptores.\n\nMientras el radar funciona, los misiles antirradiación pueden rastrear sus emisiones.</DMSE_SearchRadar.description>
   <!-- EN: fire control radar -->
   <DMSE_FireControlRadar.label>radar de control de tiro</DMSE_FireControlRadar.label>
-  <!-- EN: A dedicated fire-control radar. It turns search radar tracks into firing solutions and guides several interceptors at once, much faster and more accurately than early sets.\n\nNeeds a steady power supply. Its emissions can be tracked by anti-radiation missiles. -->
-  <DMSE_FireControlRadar.description>Un radar de control de tiro dedicado. Convierte las trazas del radar de búsqueda en soluciones de tiro y guía varios interceptores a la vez, mucho más rápido y con más precisión que los equipos tempranos.\n\nNecesita un suministro estable de energía. Los misiles antirradiación pueden rastrear sus emisiones.</DMSE_FireControlRadar.description>
+  <!-- EN: A fire-control radar for locking onto targets. It guides surface-to-air missiles up to intercept them.\n\nThe radar&apos;s emissions can be tracked by anti-radiation missiles while it operates. -->
+  <DMSE_FireControlRadar.description>Un radar de control de tiro para fijar objetivos. Guía los misiles tierra-aire hasta interceptarlos.\n\nMientras el radar funciona, los misiles antirradiación pueden rastrear sus emisiones.</DMSE_FireControlRadar.description>
   <!-- EN: vertical launch silo -->
   <DMSE_Building_MediumVLS.label>silo de lanzamiento vertical</DMSE_Building_MediumVLS.label>
-  <!-- EN: A vertical launcher with four cells for medium missiles. Each missile is pushed out of its tube before igniting, and a built-in flame trench allows repeated launches. It is costly to build.\n\nCannot be built on a gravship. -->
-  <DMSE_Building_MediumVLS.description>Un lanzador vertical con cuatro celdas de lanzamiento para misiles medianos. Cada misil sale expulsado de su tubo antes del encendido, y un foso de llamas integrado permite lanzamientos repetidos. Es caro de construir.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_MediumVLS.description>
-  <!-- EN: legacy flak gun -->
-  <DMSE_Turret_LegacyFlak.label>cañón antiaéreo antiguo</DMSE_Turret_LegacyFlak.label>
-  <!-- EN: A crew-served 37 mm anti-aircraft autocannon based on the 3.7 cm Flak 43. Its gas-operated action feeds from eight-round clips; a gunner turns the handwheels and aims through an optical sight. Small high-explosive shells and rapid bursts make it useful against slow, low-flying targets, but it has no radar, electrical drive or automatic fire control.\n\nNeeds a gunner. Fires steel-supplied 37 mm rounds at ground targets and at incoming missiles in their final approach. Requires Radar and gas operation research. -->
-  <DMSE_Turret_LegacyFlak.description>Un cañón automático antiaéreo de 37 mm servido por dotación, basado en el 3.7 cm Flak 43. Su mecanismo accionado por gases se alimenta con peines de ocho cartuchos; un artillero gira los volantes de mano y apunta con una mira óptica. Sus pequeños proyectiles explosivos y sus ráfagas rápidas lo hacen útil contra objetivos lentos que vuelan bajo, pero no tiene radar, accionamiento eléctrico ni control de tiro automático.\n\nNecesita un artillero. Dispara proyectiles de 37 mm hechos con acero contra objetivos de tierra y contra los misiles que llegan en su aproximación final. Requiere las investigaciones de radar y de manejo de gas.</DMSE_Turret_LegacyFlak.description>
-  <!-- EN: 37 mm rounds -->
-  <DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelLabel>Proyectiles de 37 mm</DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelLabel>
-  <!-- EN: 37 mm rounds -->
-  <DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelGizmoLabel>Proyectiles de 37 mm</DMSE_Turret_LegacyFlak.comps.CompRefuelable.fuelGizmoLabel>
-  <!-- EN: Cannot fire: no shells. -->
-  <DMSE_Turret_LegacyFlak.comps.CompRefuelable.outOfFuelMessage>No puede disparar: no hay proyectiles.</DMSE_Turret_LegacyFlak.comps.CompRefuelable.outOfFuelMessage>
-  <!-- EN: 37 mm flak autocannon -->
-  <DMSE_Gun_LegacyFlak.label>cañón automático antiaéreo de 37 mm</DMSE_Gun_LegacyFlak.label>
-  <!-- EN: A crew-served, gas-operated 37 mm anti-aircraft autocannon based on the 3.7 cm Flak 43, fed from eight-round clips. -->
-  <DMSE_Gun_LegacyFlak.description>Un cañón automático antiaéreo de 37 mm servido por dotación y accionado por gases, basado en el 3.7 cm Flak 43 y alimentado con peines de ocho cartuchos.</DMSE_Gun_LegacyFlak.description>
-  <!-- EN: 37 mm flak autocannon -->
-  <DMSE_Gun_LegacyFlak.verbs.Verb_Shoot.label>cañón automático antiaéreo de 37 mm</DMSE_Gun_LegacyFlak.verbs.Verb_Shoot.label>
-  <!-- EN: 37 mm HE round -->
-  <DMSE_Bullet_LegacyFlak.label>proyectil HE de 37 mm</DMSE_Bullet_LegacyFlak.label>
-  <!-- EN: 37 mm tracer round -->
-  <DMSE_Bullet_LegacyFlak_CIWS.label>proyectil trazador de 37 mm</DMSE_Bullet_LegacyFlak_CIWS.label>
+  <!-- EN: A vertical launch unit that holds four medium missiles. Each missile is pushed out of its tube by high-pressure gas before igniting, and a built-in flame trench allows repeated launches.\n\nIts armor and blast venting keep a loaded missile from cooking off until it is nearly destroyed, and contain the blast.\n\nCannot be built on a gravship. -->
+  <DMSE_Building_MediumVLS.description>Una unidad de lanzamiento vertical que carga cuatro misiles medianos. Cada misil sale expulsado de su tubo por gas a alta presión antes del encendido, y un foso de llamas integrado permite lanzamientos repetidos.\n\nSu blindaje y sus respiraderos de explosión impiden que un misil cargado detone por calor hasta que la unidad está casi destruida, y contienen la explosión.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_MediumVLS.description>
+  <!-- EN: surface vertical launcher -->
+  <DMSE_Building_MediumSurfaceVLS.label>lanzador vertical de superficie</DMSE_Building_MediumSurfaceVLS.label>
+  <!-- EN: A vertical launch unit that holds four medium missiles. Because it stands above ground, it takes up more room and is easier to damage. It needs less research and fewer advanced materials than a vertical launch silo.\n\nDetonates when badly damaged while loaded.\n\nCannot be built on a gravship. -->
+  <DMSE_Building_MediumSurfaceVLS.description>Una unidad de lanzamiento vertical que carga cuatro misiles medianos. Como está sobre el suelo, ocupa más espacio y es más fácil de dañar. Necesita menos investigación y menos materiales avanzados que un silo de lanzamiento vertical.\n\nDetona si sufre daños graves mientras está cargada.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_MediumSurfaceVLS.description>
   <!-- EN: advanced air-defence gun -->
   <DMSE_Turret_Millennium.label>cañón antiaéreo avanzado</DMSE_Turret_Millennium.label>
-  <!-- EN: A modern 35 mm anti-aircraft gun with programmable airburst ammunition, radar and electro-optical tracking and a fire-control system that engages several targets at once, its interception rate startling and so is its draw on power and ammunition, every engagement a crate of silver poured into the sky.\n\nFires airburst rounds made from steel; each terminal-defence burst burns through dozens of them. -->
-  <DMSE_Turret_Millennium.description>Un cañón antiaéreo moderno de 35 mm con munición programable de estallido aéreo, seguimiento por radar y electroóptico y un sistema de control de tiro que ataca varios objetivos a la vez. Su tasa de intercepción asombra, y también su consumo de energía y de munición: cada combate es un cajón de plata arrojado al cielo.\n\nDispara proyectiles de estallido aéreo hechos con acero; cada ráfaga de defensa terminal gasta decenas de ellos.</DMSE_Turret_Millennium.description>
+  <!-- EN: A modern 35 mm anti-aircraft gun with programmable airburst ammunition, radar and electro-optical tracking and a fire-control system that engages several targets at once. Its interception rate is startling, and so is its draw on power and ammunition. -->
+  <DMSE_Turret_Millennium.description>Un cañón antiaéreo moderno de 35 mm con munición programable de estallido aéreo, seguimiento por radar y electroóptico y un sistema de control de tiro que ataca varios objetivos a la vez. Su tasa de intercepción asombra, y también su consumo de energía y de munición.</DMSE_Turret_Millennium.description>
   <!-- EN: 35 mm airburst rounds -->
   <DMSE_Turret_Millennium.comps.CompRefuelable.fuelLabel>Proyectiles de estallido aéreo de 35 mm</DMSE_Turret_Millennium.comps.CompRefuelable.fuelLabel>
   <!-- EN: 35 mm rounds -->
@@ -322,48 +348,48 @@
   <DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>tubo de mortero pesado</DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>
   <!-- EN: departing mortar shell -->
   <DMSE_ArtilleryDeparture_HeavyMortar.label>obús de mortero saliendo</DMSE_ArtilleryDeparture_HeavyMortar.label>
-  <!-- EN: light missile (leaving) -->
-  <DMSE_SkyFaller_LightMissile.label>misil ligero (saliendo)</DMSE_SkyFaller_LightMissile.label>
   <!-- EN: light missile (incoming) -->
   <DMSE_Incoming_LightMissile.label>misil ligero (llegando)</DMSE_Incoming_LightMissile.label>
   <!-- EN: tilt-launch container -->
   <DMSE_Building_LightMissileLauncher.label>contenedor de lanzamiento inclinado</DMSE_Building_LightMissileLauncher.label>
-  <!-- EN: An angled launch box that holds four light missiles. It loads and fires on its own, giving a solid salvo from a small footprint.\n\nRequires power. Strike missiles are launched at targets beyond the map. Surface-to-air and dual-role missiles are also fired by the fire-control network as interceptors. -->
-  <DMSE_Building_LightMissileLauncher.description>Una caja de lanzamiento inclinada con cuatro misiles ligeros. Carga y dispara sola, y da una salva sólida en poco espacio.\n\nNecesita energía. Los misiles de ataque se lanzan contra objetivos más allá del mapa. Los misiles tierra-aire y los de doble función también los dispara la red de control de tiro como interceptores.</DMSE_Building_LightMissileLauncher.description>
+  <!-- EN: An angled launch box that holds four light missiles. It loads and fires on its own, giving a solid salvo from a small footprint.\n\nRequires power. Strike missiles are launched at targets beyond the map. Surface-to-air and dual-role missiles are also fired by the fire-control network as interceptors. Detonates when badly damaged while loaded. -->
+  <DMSE_Building_LightMissileLauncher.description>Una caja de lanzamiento inclinada con cuatro misiles ligeros. Carga y dispara sola, y da una salva sólida en poco espacio.\n\nNecesita energía. Los misiles de ataque se lanzan contra objetivos más allá del mapa. Los misiles tierra-aire y los de doble función también los dispara la red de control de tiro como interceptores. Detona si sufre daños graves mientras está cargada.</DMSE_Building_LightMissileLauncher.description>
   <!-- EN: light vertical launch cell -->
   <DMSE_Building_LightMissileVLS.label>celda de lanzamiento vertical ligera</DMSE_Building_LightMissileVLS.label>
-  <!-- EN: A ground-level vertical launcher with four cells for light missiles. It fits on a single tile, so it is easy to place along a perimeter, but each cell must be loaded separately.\n\nCannot be built on a gravship. -->
-  <DMSE_Building_LightMissileVLS.description>Un lanzador vertical a ras de suelo con cuatro celdas de lanzamiento para misiles ligeros. Ocupa una sola celda del mapa, así que es fácil de poner a lo largo de un perímetro, pero cada celda de lanzamiento se carga por separado.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_LightMissileVLS.description>
-  <!-- EN: loitering munition (leaving) -->
-  <DMSE_SkyFaller_Loiter.label>munición merodeadora (saliendo)</DMSE_SkyFaller_Loiter.label>
+  <!-- EN: A semi-buried vertical launch unit set flush with the ground, holding four light missiles.\n\nIts armor and blast venting keep a loaded missile from cooking off until it is nearly destroyed, and contain the blast.\n\nCannot be built on a gravship. -->
+  <DMSE_Building_LightMissileVLS.description>Una unidad de lanzamiento vertical semienterrada, a ras de suelo, con cuatro misiles ligeros.\n\nSu blindaje y sus respiraderos de explosión impiden que un misil cargado detone por calor hasta que la unidad está casi destruida, y contienen la explosión.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_LightMissileVLS.description>
+  <!-- EN: NLOS launch box -->
+  <DMSE_Building_NLOSLauncher.label>caja de lanzamiento NLOS</DMSE_Building_NLOSLauncher.label>
+  <!-- EN: A boxed vertical launcher packing fifteen light missiles into a small footprint, with one cell given over to its independent fire-control unit. Its own battery allows flexible use in special situations.\n\nDetonates when badly damaged while loaded.\n\nCannot be built on a gravship. -->
+  <DMSE_Building_NLOSLauncher.description>Un lanzador vertical en caja que reúne quince misiles ligeros en poco espacio, con una celda dedicada a su unidad de control de tiro independiente. Su propia batería permite usarlo con flexibilidad en situaciones especiales.\n\nDetona si sufre daños graves mientras está cargado.\n\nNo se puede instalar en la cubierta de una gravinave.</DMSE_Building_NLOSLauncher.description>
   <!-- EN: loitering munition (incoming) -->
   <DMSE_Incoming_Loiter.label>munición merodeadora (llegando)</DMSE_Incoming_Loiter.label>
   <!-- EN: launch rail -->
   <DMSE_Building_LoiteringLauncher.label>riel de lanzamiento</DMSE_Building_LoiteringLauncher.label>
-  <!-- EN: A simple tilted rail that holds one loitering munition. It needs no power and is cheap enough to line a perimeter with, but a single hit can destroy it.\n\nStrike munitions are launched at targets beyond the map. Interceptor munitions are fired automatically by the fire-control network. -->
-  <DMSE_Building_LoiteringLauncher.description>Un riel inclinado simple para una sola munición merodeadora. No necesita energía y es tan barato que se puede llenar un perímetro con ellos, pero un solo impacto lo destruye.\n\nLas municiones de ataque se lanzan contra objetivos más allá del mapa. Las municiones interceptoras las dispara sola la red de control de tiro.</DMSE_Building_LoiteringLauncher.description>
+  <!-- EN: A simple tilted launch rail. It needs no power, but is not sturdy either.\n\nStrike munitions can attack targets beyond this map, past the horizon. Interceptor munitions are fired automatically by the fire-control network. Detonates when badly damaged while loaded. -->
+  <DMSE_Building_LoiteringLauncher.description>Un riel de lanzamiento inclinado simple. No necesita energía, pero tampoco es resistente.\n\nLas municiones de ataque pueden atacar objetivos más allá de este mapa, pasado el horizonte. Las municiones interceptoras las dispara sola la red de control de tiro. Detona si sufre daños graves mientras está cargado.</DMSE_Building_LoiteringLauncher.description>
   <!-- EN: long-range cannon -->
   <DMSE_Turret_Empero.label>cañón de largo alcance</DMSE_Turret_Empero.label>
-  <!-- EN: The NK-30 &quot;Empero&quot; is a heavy long-range cannon with an extremely high muzzle velocity. It shells distant targets with precision, suppressing enemy fire and destroying installations. At close range it fires reduced charges at low velocity for plunging fire, still with very high accuracy. When shelling a target on the world map, it keeps firing until stopped, out of power, or out of shells. Each shot uses one high-explosive mortar shell.\n\nUnguided shells scatter widely at long range and only land near the middle of the target area. If a fire-control radar that supports artillery guidance has a free channel when the gun fires, the shell is radar-guided onto enemy turrets, powered buildings or people in the area, and lands much closer to them. Each guided shell holds one channel for a while.\n\nFire mode toggle: ranging shells scatter around the middle of the target area and log each impact; fire for effect shells scatter around the last logged impact on that map (every friendly gun shelling it shares that point) and tighten their scatter by a quarter of the base scatter per shot.\n\nCannot strike targets in high orbit across layers. -->
-  <DMSE_Turret_Empero.description>El NK-30 «Empero» es un cañón pesado de largo alcance con una velocidad de boca altísima. Bombardea con precisión objetivos lejanos, suprime el fuego enemigo y destruye instalaciones. A corta distancia dispara cargas reducidas a baja velocidad para hacer tiro curvo, también con una precisión muy alta. Cuando bombardea un objetivo en el mapa del mundo, sigue disparando hasta que lo detengan o se quede sin energía o sin obuses. Cada disparo gasta un obús explosivo.\n\nLos obuses sin guiado se dispersan mucho a gran distancia y solo caen cerca del centro de la zona objetivo. Si un radar de control de tiro compatible con el guiado de artillería tiene un canal libre cuando el cañón dispara, el obús se guía por radar hacia las torretas enemigas, los edificios con energía o las personas de la zona, y cae mucho más cerca de ellos. Cada obús guiado ocupa un canal durante un rato.\n\nCambio de modo de fuego: los obuses de reglaje se dispersan alrededor del centro de la zona objetivo y registran cada impacto; los de eficacia se dispersan alrededor del último impacto registrado en ese mapa (todos los cañones aliados que lo bombardean comparten ese punto) y reducen su dispersión en un cuarto de la dispersión base con cada disparo.\n\nNo puede atacar objetivos en órbita alta a través de capas.</DMSE_Turret_Empero.description>
-  <!-- EN: Shells -->
-  <DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>Obuses</DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>
-  <!-- EN: Shells -->
-  <DMSE_Turret_Empero.comps.CompRefuelable.fuelGizmoLabel>Obuses</DMSE_Turret_Empero.comps.CompRefuelable.fuelGizmoLabel>
-  <!-- EN: Cannot fire: no shells. -->
-  <DMSE_Turret_Empero.comps.CompRefuelable.outOfFuelMessage>No puede disparar: no hay obuses.</DMSE_Turret_Empero.comps.CompRefuelable.outOfFuelMessage>
+  <!-- EN: The NK-30 &quot;Empero&quot; is a heavy long-range cannon with an extremely high muzzle velocity. It shells distant targets with precision, heavily suppressing enemy fire and destroying installations. At close range it fires reduced charges at low velocity for plunging fire, still with very high accuracy. -->
+  <DMSE_Turret_Empero.description>El NK-30 «Empero» es un cañón pesado de largo alcance con una velocidad de boca altísima. Bombardea con precisión objetivos lejanos, suprime con fuerza el fuego enemigo y destruye instalaciones. A corta distancia dispara cargas reducidas a baja velocidad para hacer tiro curvo, también con una precisión muy alta.</DMSE_Turret_Empero.description>
+  <!-- EN: Shots until barrel change -->
+  <DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>Tiros hasta el cambio de cañón</DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>
+  <!-- EN: Barrel durability -->
+  <DMSE_Turret_Empero.comps.CompRefuelable.fuelGizmoLabel>Durabilidad del cañón</DMSE_Turret_Empero.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: Needs new reinforced barrel -->
+  <DMSE_Turret_Empero.comps.CompRefuelable.outOfFuelMessage>Necesita un nuevo cañón reforzado</DMSE_Turret_Empero.comps.CompRefuelable.outOfFuelMessage>
   <!-- EN: NK-30 cannon (reduced charge) -->
   <DMSE_Gun_Empero.label>cañón NK-30 (carga reducida)</DMSE_Gun_Empero.label>
   <!-- EN: The main gun of the NK-30 Empero, firing reduced charges at low muzzle velocity for plunging fire on targets close by. -->
   <DMSE_Gun_Empero.description>El cañón principal del NK-30 Empero, que dispara cargas reducidas a baja velocidad de boca para hacer tiro curvo contra objetivos cercanos.</DMSE_Gun_Empero.description>
   <!-- EN: NK-30 cannon (reduced charge) -->
   <DMSE_Gun_Empero.verbs.Verb_Shoot.label>cañón NK-30 (carga reducida)</DMSE_Gun_Empero.verbs.Verb_Shoot.label>
-  <!-- EN: reduced-charge shell -->
-  <DMSE_Bullet_Shell_EmperoReduced.label>obús de carga reducida</DMSE_Bullet_Shell_EmperoReduced.label>
+  <!-- EN: shell autoloader -->
+  <DMSE_ShellAutoloader.label>cargador automático de obuses</DMSE_ShellAutoloader.label>
+  <!-- EN: A powered autoloader that loads mortar shells automatically. Whenever a linked gun is empty, it loads one shell of a type that gun allows from its rack. It stops loading without power. -->
+  <DMSE_ShellAutoloader.description>Un cargador automático eléctrico que carga obuses de mortero solo. Cada vez que un cañón enlazado está vacío, le carga desde su soporte un obús de un tipo que ese cañón admite. Sin energía deja de cargar.</DMSE_ShellAutoloader.description>
   <!-- EN: departing long-range shell -->
   <DMSE_ArtilleryDeparture_Empero.label>obús de largo alcance (saliendo)</DMSE_ArtilleryDeparture_Empero.label>
-  <!-- EN: long-range shell -->
-  <DMSE_Bullet_Shell_Empero.label>obús de largo alcance</DMSE_Bullet_Shell_Empero.label>
   <!-- EN: phased-array radar -->
   <DMSE_PhaseArrayRadar.label>radar de matriz en fase</DMSE_PhaseArrayRadar.label>
   <!-- EN: A fixed phased-array radar that combines search and fire control. It can track and guide more than twenty missiles at once, in attack or defense, and serves as the core of an air-defense network.\n\nVery expensive, and draws a large share of a colony&apos;s power. -->
@@ -378,20 +404,20 @@
   <DMSE_SolarShield.description>Un enorme generador de campo magnético, muy usado por la flota colonial en las instalaciones orbitales automatizadas. Bloquea con eficacia la radiación solar entrante y protege la zona de las llamaradas solares.</DMSE_SolarShield.description>
   <!-- EN: missile assembly bench -->
   <DMSE_MissileAssemblyBench.label>banco de montaje de misiles</DMSE_MissileAssemblyBench.label>
-  <!-- EN: A two-by-four gantry where missiles are built from a bare airframe and the parts you choose. Finished missiles can wait on the bench for a launcher, or be sent to storage.\n\nTool cabinets and machine cabinets nearby speed up the work. Working outdoors or in uncomfortable temperatures slows it down. -->
-  <DMSE_MissileAssemblyBench.description>Un pórtico de dos por cuatro donde se arman misiles a partir de un fuselaje vacío y las partes que elijas. Los misiles terminados pueden esperar en el banco a un lanzador, o mandarse al almacén.\n\nLos gabinetes para herramientas y los gabinetes de máquinas cercanos aceleran el trabajo. Trabajar al aire libre o con temperaturas incómodas lo vuelve más lento.</DMSE_MissileAssemblyBench.description>
+  <!-- EN: A large assembly bench for designing and building small and medium missiles from scratch.\n\nLinked tool cabinets and machine cabinets speed up assembly. -->
+  <DMSE_MissileAssemblyBench.description>Un banco de montaje grande para diseñar y fabricar desde cero misiles pequeños y medianos.\n\nLos gabinetes para herramientas y los gabinetes de máquinas enlazados aceleran el montaje.</DMSE_MissileAssemblyBench.description>
   <!-- EN: loitering munition rack -->
   <DMSE_LoiteringRack.label>soporte de municiones merodeadoras</DMSE_LoiteringRack.label>
-  <!-- EN: A rack that holds loitering munitions. Stored munitions do not deteriorate. -->
-  <DMSE_LoiteringRack.description>Un soporte para municiones merodeadoras. La munición guardada no se deteriora.</DMSE_LoiteringRack.description>
+  <!-- EN: A rack that holds loitering munitions. Stored munitions do not deteriorate. Detonates when badly damaged while loaded. -->
+  <DMSE_LoiteringRack.description>Un soporte para municiones merodeadoras. La munición guardada no se deteriora. Detona si sufre daños graves mientras está cargado.</DMSE_LoiteringRack.description>
   <!-- EN: missile rack -->
   <DMSE_MissileRack.label>soporte de misiles</DMSE_MissileRack.label>
-  <!-- EN: A metal rack that holds up to four light missiles. Stored missiles are protected from the weather and do not deteriorate. -->
-  <DMSE_MissileRack.description>Un soporte metálico para hasta cuatro misiles ligeros. Los misiles guardados quedan protegidos de la intemperie y no se deterioran.</DMSE_MissileRack.description>
+  <!-- EN: A rack that holds up to four light missiles. Stored missiles do not deteriorate. Detonates when badly damaged while loaded. -->
+  <DMSE_MissileRack.description>Un soporte para hasta cuatro misiles ligeros. Los misiles guardados no se deterioran. Detona si sufre daños graves mientras está cargado.</DMSE_MissileRack.description>
   <!-- EN: cruise missile rack -->
   <DMSE_CruiseMissileRack.label>soporte de misiles de crucero</DMSE_CruiseMissileRack.label>
-  <!-- EN: An armored rack that holds up to two cruise missiles. Stored missiles are protected from the weather and do not deteriorate. -->
-  <DMSE_CruiseMissileRack.description>Un soporte blindado para hasta dos misiles de crucero. Los misiles guardados quedan protegidos de la intemperie y no se deterioran.</DMSE_CruiseMissileRack.description>
+  <!-- EN: A rack that holds up to two medium missiles. Stored missiles do not deteriorate. Detonates when badly damaged while loaded. -->
+  <DMSE_CruiseMissileRack.description>Un soporte para hasta dos misiles medianos. Los misiles guardados no se deterioran. Detona si sufre daños graves mientras está cargado.</DMSE_CruiseMissileRack.description>
   <!-- EN: graphene battery -->
   <DMSE_Battery.label>batería de grafeno</DMSE_Battery.label>
   <!-- EN: A battery that utilizes graphene materials, store electricity for later use. Compared to common batteries, it has higher capacity and charging efficiency; however, its high energy level comes at the cost of a higher self-discharge power than traditional batteries. Won&apos;t explode when exposed to rain or fire. -->
@@ -422,14 +448,12 @@
   <DMSE_TableArtifuscle.description>Un enorme equipo industrial que se usa para montar artimúsculo y neutroamina.</DMSE_TableArtifuscle.description>
   <!-- EN: SAM launcher -->
   <DMSE_Building_RotaryMissileLauncher.label>lanzador de misiles tierra-aire</DMSE_Building_RotaryMissileLauncher.label>
-  <!-- EN: A four-round surface-to-air launcher on a rotating base. It has no radar of its own and fires only at targets handed to it by a fire-control radar.\n\nRequires an operator. -->
-  <DMSE_Building_RotaryMissileLauncher.description>Un lanzador tierra-aire de cuatro misiles sobre una base giratoria. No tiene radar propio y solo dispara contra los objetivos que le asigna un radar de control de tiro.\n\nNecesita un operador.</DMSE_Building_RotaryMissileLauncher.description>
-  <!-- EN: Scorer MLS -->
-  <DMSE_Building_Scorer.label>Scorer MLS</DMSE_Building_Scorer.label>
-  <!-- EN: A cruise missile launch system used aboard the Colonial Fleet&apos;s cruisers and armed landing ships. It is a versatile launcher, most often used against ships. -->
-  <DMSE_Building_Scorer.description>Un sistema de lanzamiento de misiles de crucero que se usa a bordo de los cruceros y los buques de desembarco armados de la Flota Colonial. Es un lanzador versátil, que se usa sobre todo contra naves.</DMSE_Building_Scorer.description>
-  <!-- EN: interceptor missile -->
-  <DMSE_SkyFaller_Interceptor.label>misil interceptor</DMSE_SkyFaller_Interceptor.label>
+  <!-- EN: A four-round surface-to-air launcher on a rotating base. It has no radar of its own, so a fire-control radar on this map must provide its target data.\n\nRequires an operator. Detonates when badly damaged while loaded. -->
+  <DMSE_Building_RotaryMissileLauncher.description>Un lanzador tierra-aire de cuatro misiles sobre una base giratoria. No tiene radar propio, así que un radar de control de tiro de este mapa tiene que darle los datos del objetivo.\n\nNecesita un operador. Detona si sufre daños graves mientras está cargado.</DMSE_Building_RotaryMissileLauncher.description>
+  <!-- EN: cruise missile launcher -->
+  <DMSE_Building_Scorer.label>lanzador de misiles de crucero</DMSE_Building_Scorer.label>
+  <!-- EN: A cruise missile launch system used aboard the Colonial Fleet&apos;s cruisers and armed landing ships. It is a versatile launcher. Detonates when badly damaged while loaded. -->
+  <DMSE_Building_Scorer.description>Un sistema de lanzamiento de misiles de crucero que se usa a bordo de los cruceros y los buques de desembarco armados de la Flota Colonial. Es un lanzador versátil. Detona si sufre daños graves mientras está cargado.</DMSE_Building_Scorer.description>
   <!-- EN: Squall -->
   <DMSE_Turret_Squall.label>turbonada</DMSE_Turret_Squall.label>
   <!-- EN: A gravship-based caseless turret. -->
@@ -486,40 +510,44 @@
   <DMSE_Bullet_Dawnblade_Striker.label>proyectil perforante</DMSE_Bullet_Dawnblade_Striker.label>
   <!-- EN: strike command center -->
   <DMSE_StrikeCommandCenter.label>centro de mando de ataques</DMSE_StrikeCommandCenter.label>
-  <!-- EN: An automated fire-direction center for coordinated missile strikes. Pick a world target, assign the strike missiles loaded on this map&apos;s launchers to waves, and fire them wave by wave so cheap missiles can draw enemy interceptors away from the valuable ones. Each wave is limited by the free guidance channels of this map&apos;s fire-control radars; every launched missile holds a channel for a short guidance period. Confirming a plan reserves its missiles and starts a short automatic firing-solution computation. -->
-  <DMSE_StrikeCommandCenter.description>Un centro automatizado de dirección de tiro para ataques coordinados con misiles. Elige un objetivo en el mundo, reparte en oleadas los misiles de ataque cargados en los lanzadores de este mapa y dispáralos oleada por oleada, para que los misiles baratos alejen a los interceptores enemigos de los valiosos. Cada oleada está limitada por los canales de guiado libres de los radares de control de tiro de este mapa; cada misil lanzado ocupa un canal durante un breve periodo de guiado. Confirmar un plan reserva sus misiles e inicia un breve cálculo automático de las soluciones de tiro.</DMSE_StrikeCommandCenter.description>
+  <!-- EN: An automated fire-direction center for coordinated missile strikes. Once a world target is picked, it assigns the strike missiles on this map to waves and fires them wave by wave, up to the free guidance channels of this map&apos;s fire-control radars; every launched missile holds a channel for a short guidance period. Confirming a plan reserves its missiles and starts the automatic firing-solution computation. -->
+  <DMSE_StrikeCommandCenter.description>Un centro automatizado de dirección de tiro para ataques coordinados con misiles. Una vez elegido un objetivo en el mundo, reparte en oleadas los misiles de ataque de este mapa y los dispara oleada por oleada, hasta donde den los canales de guiado libres de los radares de control de tiro de este mapa; cada misil lanzado ocupa un canal durante un breve periodo de guiado. Confirmar un plan reserva sus misiles e inicia el cálculo automático de las soluciones de tiro.</DMSE_StrikeCommandCenter.description>
   <!-- EN: strike planning table -->
   <DMSE_StrikePlanningTable.label>mesa de planificación de ataques</DMSE_StrikePlanningTable.label>
-  <!-- EN: A plotting table with ballistic tables and slide rules for planning coordinated missile strikes by hand. It plans waves like the strike command center, but once a plan is confirmed a colonist must compute the firing solutions here as research work. Solutions are worked out missile by missile in wave order, so the first wave can be fired while later waves are still being computed. Needs no power, but each wave is still limited by the free guidance channels of this map&apos;s fire-control radars. -->
-  <DMSE_StrikePlanningTable.description>Una mesa de trazado con tablas balísticas y reglas de cálculo para planificar a mano ataques coordinados con misiles. Planifica las oleadas como el centro de mando de ataques, pero, una vez confirmado un plan, un colono tiene que calcular aquí las soluciones de tiro como trabajo de investigación. Las soluciones se calculan misil por misil en el orden de las oleadas, así que la primera oleada se puede disparar mientras las siguientes todavía se están calculando. No necesita energía, pero cada oleada sigue limitada por los canales de guiado libres de los radares de control de tiro de este mapa.</DMSE_StrikePlanningTable.description>
+  <!-- EN: A plotting table with ballistic tables and slide rules for planning coordinated missile strikes by hand. Once the waves are planned, a colonist must compute the firing solutions here as research work. Needs no power, but strike waves are still limited by the free guidance channels of this map&apos;s fire-control radars. -->
+  <DMSE_StrikePlanningTable.description>Una mesa de trazado con tablas balísticas y reglas de cálculo para planificar a mano ataques coordinados con misiles. Una vez planificadas las oleadas, un colono tiene que calcular aquí las soluciones de tiro como trabajo de investigación. No necesita energía, pero las oleadas de ataque siguen limitadas por los canales de guiado libres de los radares de control de tiro de este mapa.</DMSE_StrikePlanningTable.description>
   <!-- EN: vacuum sealing facility wall -->
   <DMSE_Sealed_Wall.label>muro de instalación sellada al vacío</DMSE_Sealed_Wall.label>
   <!-- EN: A structure with vacuum sealing layers made by plasticfiber, allows facility assort with vacuum pumps can effectively maintain a sufficiently large vacuum environment at atmospheric pressure, Ideal for storage extremely flammable products or simply for entity containment. -->
   <DMSE_Sealed_Wall.description>Una estructura con capas de sellado al vacío hechas de fibra plástica, que permite que una instalación equipada con bombas de vacío mantenga de forma eficaz un ambiente de vacío lo bastante grande a presión atmosférica. Ideal para almacenar productos sumamente inflamables o simplemente para contener entidades.</DMSE_Sealed_Wall.description>
   <!-- EN: platform hull -->
   <DMSE_PlatformHull.label>casco de plataforma</DMSE_PlatformHull.label>
-  <!-- EN: A strong airtight wall that prevents oxygen leaks in the vacuum of space. A variant of the gravship hull that anchors into orbital platform decking instead of substructure, so it can only be built on platforms. Hull sections that touch only at their corners are joined into a smooth diagonal wall. -->
-  <DMSE_PlatformHull.description>Un muro resistente y hermético que evita las fugas de oxígeno en el vacío del espacio. Es una variante del casco de gravinave que se ancla al suelo de las plataformas orbitales en lugar de a la subestructura, así que solo se puede construir sobre plataformas. Las secciones de casco que solo se tocan por las esquinas se unen en un muro diagonal liso.</DMSE_PlatformHull.description>
+  <!-- EN: A strong airtight wall of ribbed metal bulkhead sections, the kind used in orbital stations. It can be built anywhere; on orbital platform decking, sections that touch only at their corners are joined into a smooth diagonal wall, and the outer corners of the platform are bevelled. -->
+  <DMSE_PlatformHull.description>Un muro resistente y hermético de secciones de mamparo de metal acanalado, como los que se usan en las estaciones orbitales. Se puede construir en cualquier parte; sobre el suelo de las plataformas orbitales, las secciones que solo se tocan por las esquinas se unen en un muro diagonal liso, y las esquinas exteriores de la plataforma quedan biseladas.</DMSE_PlatformHull.description>
   <!-- EN: large structural pile -->
   <DMSE_StructuralPile.label>pilote estructural grande</DMSE_StructuralPile.label>
-  <!-- EN: A heavy load-bearing pile that marks out a section of ground. Piles joined by steel beams can be detached and moved together as one ship. Small structural piles can be built within its link range. It cannot be built on prebuilt orbital platform and its hull never includes it; use a structural anchor pile for that. -->
-  <DMSE_StructuralPile.description>Un pilote pesado de carga que delimita una sección del terreno. Los pilotes unidos por vigas de acero se pueden separar y mover juntos como una sola nave. Dentro de su alcance de enlace se pueden construir pilotes estructurales pequeños. No se puede construir sobre una plataforma orbital prefabricada y su casco nunca lo incluye; para eso, usa un pilote estructural de anclaje.</DMSE_StructuralPile.description>
+  <!-- EN: A large reinforced metal structure that keeps the platform structure within its range, together with its linked structural piles, moving as one ship when pushed by thrusters. Small structural piles can be built within its link range. -->
+  <DMSE_StructuralPile.description>Una gran estructura metálica reforzada que mantiene la estructura de la plataforma que está dentro de su alcance, junto con sus pilotes estructurales enlazados, moviéndose como una sola nave cuando la empujan los propulsores. Dentro de su alcance de enlace se pueden construir pilotes estructurales pequeños.</DMSE_StructuralPile.description>
   <!-- EN: small structural pile -->
   <DMSE_StructuralPileSmall.label>pilote estructural pequeño</DMSE_StructuralPileSmall.label>
-  <!-- EN: A load-bearing pile that marks out a smaller section of ground. It has no link range of its own: it must be built within the link range of a large structural pile or a structural anchor pile, and cannot be joined to other small structural piles. It cannot be built on prebuilt orbital platform and its hull never includes it. -->
-  <DMSE_StructuralPileSmall.description>Un pilote de carga que delimita una sección más pequeña del terreno. No tiene alcance de enlace propio: hay que construirlo dentro del alcance de enlace de un pilote estructural grande o de un pilote estructural de anclaje, y no se puede unir a otros pilotes estructurales pequeños. No se puede construir sobre una plataforma orbital prefabricada y su casco nunca lo incluye.</DMSE_StructuralPileSmall.description>
+  <!-- EN: A load-bearing pile that marks out a smaller section. It has no link range of its own: it must be built within the link range of a large structural pile or a structural anchor pile. -->
+  <DMSE_StructuralPileSmall.description>Un pilote de carga que delimita una sección más pequeña. No tiene alcance de enlace propio: hay que construirlo dentro del alcance de enlace de un pilote estructural grande o de un pilote estructural de anclaje.</DMSE_StructuralPileSmall.description>
   <!-- EN: structural anchor pile -->
   <DMSE_StructuralPileVacuum.label>pilote estructural de anclaje</DMSE_StructuralPileVacuum.label>
-  <!-- EN: A large reinforced metal structure that keeps celestial structures such as asteroids and orbital platforms from collapsing on a massive scale under shifting loads while they are being moved. Each anchor pile secures the floor structure within its radius, and can be joined to anchor piles in neighboring ranges by steel framework to form a structural network that large thrusters can move. This allows asteroids and orbital platforms to be redeployed to new positions effectively and safely, or even used as a mobile base in orbit.\n\nCan only be built in space. It secures all solid ground there, such as asteroid vacstone, terraformed soil and prebuilt orbital platforms, but not constructed orbital or light platforms; those must be secured by large or small structural piles. Small structural piles can also be built within its link range. -->
-  <DMSE_StructuralPileVacuum.description>Una gran estructura metálica reforzada que evita que estructuras celestes como los asteroides y las plataformas orbitales colapsen a gran escala bajo las cargas cambiantes mientras se mueven. Cada pilote de anclaje asegura la estructura del suelo dentro de su radio, y se puede unir a los pilotes de anclaje de las zonas vecinas con un armazón de acero para formar una red estructural que los propulsores grandes pueden mover. Así, los asteroides y las plataformas orbitales se pueden trasladar a nuevas posiciones de forma eficaz y segura, o incluso usarse como base móvil en órbita.\n\nSolo se puede construir en el espacio. Asegura todo el suelo sólido de ahí, como la vaciorita de los asteroides, el suelo terraformado y las plataformas orbitales prefabricadas, pero no las plataformas orbitales ni las ligeras que se construyen; esas tienen que asegurarse con pilotes estructurales grandes o pequeños. Dentro de su alcance de enlace también se pueden construir pilotes estructurales pequeños.</DMSE_StructuralPileVacuum.description>
+  <!-- EN: A large reinforced metal structure that keeps celestial structures such as asteroids and orbital platforms from collapsing on a massive scale under shifting loads while they are being moved. Each anchor pile secures the floor structure within its radius, and can be joined to anchor piles in neighboring ranges by steel framework to form a structural network that large thrusters can move. This allows asteroids and orbital platforms to be redeployed to new positions effectively and safely, or even used as a mobile base in orbit.\n\nCan only be built in space. -->
+  <DMSE_StructuralPileVacuum.description>Una gran estructura metálica reforzada que evita que estructuras celestes como los asteroides y las plataformas orbitales colapsen a gran escala bajo las cargas cambiantes mientras se mueven. Cada pilote de anclaje asegura la estructura del suelo dentro de su radio, y se puede unir a los pilotes de anclaje de las zonas vecinas con un armazón de acero para formar una red estructural que los propulsores grandes pueden mover. Así, los asteroides y las plataformas orbitales se pueden trasladar a nuevas posiciones de forma eficaz y segura, o incluso usarse como base móvil en órbita.\n\nSolo se puede construir en el espacio.</DMSE_StructuralPileVacuum.description>
   <!-- EN: aerospike engine -->
   <DMSE_ChemicalTransferEngine.label>motor aerospike</DMSE_ChemicalTransferEngine.label>
   <!-- EN: A chemfuel rocket engine for transfer flights. It only fires at departure and arrival. Keep the area behind the nozzle clear. -->
   <DMSE_ChemicalTransferEngine.description>Un motor cohete de quimbustible para vuelos de transferencia. Solo se enciende en la partida y en la llegada. Mantén despejada la zona detrás de la tobera.</DMSE_ChemicalTransferEngine.description>
   <!-- EN: transfer flight console -->
   <DMSE_TransferConsole.label>consola de vuelo de transferencia</DMSE_TransferConsole.label>
-  <!-- EN: Controls transfer flights for the ship it stands on. Plan a destination, check fuel and readiness, and begin the launch. -->
-  <DMSE_TransferConsole.description>Controla los vuelos de transferencia de la nave sobre la que está. Planifica un destino, revisa el combustible y la preparación, e inicia el lanzamiento.</DMSE_TransferConsole.description>
+  <!-- EN: A flight control terminal that controls transfer flights for the ship it stands on: plan a destination and check fuel and readiness. -->
+  <DMSE_TransferConsole.description>Una terminal de control de vuelo que controla los vuelos de transferencia de la nave sobre la que está: planifica un destino y revisa el combustible y la preparación.</DMSE_TransferConsole.description>
+  <!-- EN: docking clamp -->
+  <DMSE_DockingClamp.label>abrazadera de atraque</DMSE_DockingClamp.label>
+  <!-- EN: A powered clamp that locks a gravship onto a transfer ship. Build it fully inside the structural pile hull, on or next to the gravship&apos;s substructure. While engaged and powered, the whole gravship transfers with the ship and adds to its mass. Release the clamp to let the gravship fly on its own again. -->
+  <DMSE_DockingClamp.description>Una abrazadera eléctrica que fija una gravinave a una nave de transferencia. Constrúyela entera dentro del casco de pilotes estructurales, sobre la subestructura de la gravinave o junto a ella. Mientras está activada y con energía, toda la gravinave se transfiere con la nave y se suma a su masa. Suelta la abrazadera para que la gravinave vuelva a volar por su cuenta.</DMSE_DockingClamp.description>
   <!-- EN: Vacuum pump -->
   <DMSE_VacuumPump.label>bomba de vacío</DMSE_VacuumPump.label>
   <!-- EN: A gas pump that can slowly evacuates the air from a sealed chamber to artificially create a vacuum zone. It&apos;s widely used to meet the environmental requirements of specialized production processes.\n\nHowever, should be noted that when used within atmosphere, a specialized vacuum chamber is required to effectively create a vacuum zone. -->
@@ -542,12 +570,12 @@
   <DMSE_VacuumRoom_Filled.description>Una entrada rellena, lista para desarmarla y recuperar los recursos.</DMSE_VacuumRoom_Filled.description>
   <!-- EN: advanced general-purpose missile -->
   <DMSE_Missile_AdvancedLight.label>misil de propósito general avanzado</DMSE_Missile_AdvancedLight.label>
-  <!-- EN: A compact multi-role missile, accurate and able to carry more than older light missiles.\n\nComes with a tandem shaped-charge warhead and an automatic imaging seeker. The parts can be changed in the assembly tab. -->
-  <DMSE_Missile_AdvancedLight.description>Un misil multipropósito compacto, preciso y capaz de llevar más carga que los misiles ligeros anteriores.\n\nViene con una ojiva de carga hueca en tándem y un buscador automático de imagen. Las partes se pueden cambiar en la pestaña Montaje.</DMSE_Missile_AdvancedLight.description>
+  <!-- EN: A compact multi-role missile with excellent accuracy and payload.\n\nComes with a tandem shaped-charge warhead and an automatic imaging seeker. The parts can be changed in the assembly tab. -->
+  <DMSE_Missile_AdvancedLight.description>Un misil multipropósito compacto, de excelente precisión y carga útil.\n\nViene con una ojiva de carga hueca en tándem y un buscador automático de imagen. Las partes se pueden cambiar en la pestaña Montaje.</DMSE_Missile_AdvancedLight.description>
   <!-- EN: advanced cruise missile -->
   <DMSE_Missile_AdvancedCruise.label>misil de crucero avanzado</DMSE_Missile_AdvancedCruise.label>
-  <!-- EN: A stealthy cruise missile that hugs the terrain on the way in. It is far more accurate than the older Scorer missile.\n\nComes with a penetrating warhead, terrain-matching guidance and a turbofan engine. The parts can be changed in the assembly tab. -->
-  <DMSE_Missile_AdvancedCruise.description>Un misil de crucero furtivo que vuela pegado al terreno en la aproximación. Es mucho más preciso que el viejo misil Scorer.\n\nViene con una ojiva penetrante, guiado por correlación del terreno y un motor turbofán. Las partes se pueden cambiar en la pestaña Montaje.</DMSE_Missile_AdvancedCruise.description>
+  <!-- EN: A stealthy cruise missile that hugs the terrain at low altitude.\n\nComes with a penetrating warhead, terrain-matching guidance and a turbofan engine. The parts can be changed in the assembly tab. -->
+  <DMSE_Missile_AdvancedCruise.description>Un misil de crucero furtivo que vuela pegado al terreno a baja altitud.\n\nViene con una ojiva penetrante, guiado por correlación del terreno y un motor turbofán. Las partes se pueden cambiar en la pestaña Montaje.</DMSE_Missile_AdvancedCruise.description>
   <!-- EN: legacy loitering munition -->
   <DMSE_Missile_LegacyLoiter.label>munición merodeadora antigua</DMSE_Missile_LegacyLoiter.label>
   <!-- EN: An early pulsejet loitering munition flown along a preset heading by a clockwork autopilot. It is slow, loud and inaccurate, but simple enough to build from little more than steel and fuel.\n\nFired from a launch rail. Comes in a fixed configuration. -->
@@ -566,24 +594,24 @@
   <DMSE_Missile_Maverick.description>Un misil ligero de ataque a tierra con buscador de TV e infrarrojo. Sirve más para destruir un objetivo concreto que para arrasar una base entera.</DMSE_Missile_Maverick.description>
   <!-- EN: advanced surface-to-air missile -->
   <DMSE_Missile_Sparrow.label>misil tierra-aire avanzado</DMSE_Missile_Sparrow.label>
-  <!-- EN: A medium-range anti-air missile with semi-active radar homing. It is faster, longer-ranged and more accurate than light anti-air missiles, but a fire-control radar must keep the target illuminated until impact. -->
-  <DMSE_Missile_Sparrow.description>Un misil antiaéreo de alcance medio con guiado por radar semiactivo. Es más rápido, de mayor alcance y más preciso que los misiles antiaéreos ligeros, pero un radar de control de tiro tiene que mantener iluminado el objetivo hasta el impacto.</DMSE_Missile_Sparrow.description>
+  <!-- EN: A medium-range anti-air missile with semi-active radar homing. Its range is excellent, but a fire-control radar must keep the target illuminated until impact. -->
+  <DMSE_Missile_Sparrow.description>Un misil antiaéreo de alcance medio con guiado por radar semiactivo. Su alcance es excelente, pero un radar de control de tiro tiene que mantener iluminado el objetivo hasta el impacto.</DMSE_Missile_Sparrow.description>
   <!-- EN: advanced anti-ship cruise missile -->
   <DMSE_Missile_Oniks.label>misil antibuque de crucero avanzado</DMSE_Missile_Oniks.label>
-  <!-- EN: An advanced ramjet-powered anti-ship cruise missile. It is faster, harder to detect and longer-ranged than older supersonic designs, hits about twice as hard, and fires from inclined launchers and vertical launch silos alike. It is expensive, though far cheaper than a hypersonic missile. -->
-  <DMSE_Missile_Oniks.description>Un misil antibuque de crucero avanzado, impulsado por estatorreactor. Es más rápido, más difícil de detectar y de mayor alcance que los diseños supersónicos más antiguos, golpea con el doble de fuerza aproximadamente y se dispara tanto desde lanzadores inclinados como desde silos de lanzamiento vertical. Es caro, aunque mucho más barato que un misil hipersónico.</DMSE_Missile_Oniks.description>
+  <!-- EN: An advanced ramjet-powered anti-ship cruise missile. It is longer-ranged, faster and harder to detect, and fires from inclined launchers and vertical launch silos alike. It is expensive, though far cheaper than a hypersonic missile. -->
+  <DMSE_Missile_Oniks.description>Un misil antibuque de crucero avanzado, impulsado por estatorreactor. Tiene mayor alcance, es más rápido y más difícil de detectar, y se dispara tanto desde lanzadores inclinados como desde silos de lanzamiento vertical. Es caro, aunque mucho más barato que un misil hipersónico.</DMSE_Missile_Oniks.description>
   <!-- EN: hypersonic anti-ship missile -->
   <DMSE_Missile_Yj.label>misil antibuque hipersónico</DMSE_Missile_Yj.label>
   <!-- EN: A hypersonic anti-ship missile with a rocket booster and a ramjet cruise stage. Its very low, very fast final approach gives defenders little time to respond. It is extremely expensive. -->
   <DMSE_Missile_Yj.description>Un misil antibuque hipersónico con un acelerador cohete y una etapa de crucero por estatorreactor. Su aproximación final, muy baja y muy rápida, le deja al defensor poco tiempo para reaccionar. Es extremadamente caro.</DMSE_Missile_Yj.description>
   <!-- EN: tactical ballistic missile -->
   <DMSE_Missile_Tochka.label>misil balístico táctico</DMSE_Missile_Tochka.label>
-  <!-- EN: A solid-fuel tactical ballistic missile, fired from a tilted launcher or a vertical launch cell. It climbs high, then dives steeply onto targets far away, accurate enough to hit a depot or command post. -->
-  <DMSE_Missile_Tochka.description>Un misil balístico táctico de combustible sólido, que se dispara desde un lanzador inclinado o desde una celda de lanzamiento vertical. Sube muy alto y después cae en picada sobre objetivos lejanos, con precisión suficiente para dar en un depósito o en un puesto de mando.</DMSE_Missile_Tochka.description>
+  <!-- EN: A solid-fuel tactical ballistic missile, fired from a tilted launcher or a vertical launch unit. It climbs high, then dives steeply onto distant targets, with a yield large enough to destroy large bunkers and fortifications. -->
+  <DMSE_Missile_Tochka.description>Un misil balístico táctico de combustible sólido, que se dispara desde un lanzador inclinado o desde una unidad de lanzamiento vertical. Sube muy alto y después cae en picada sobre objetivos lejanos, con una potencia suficiente para destruir búnkeres y fortificaciones grandes.</DMSE_Missile_Tochka.description>
   <!-- EN: anti-ship loitering munition -->
   <DMSE_Missile_Termite.label>munición merodeadora antibuque</DMSE_Missile_Termite.label>
-  <!-- EN: A folding-wing anti-ship loitering munition powered by a small turbojet. It is slow and lightly armed, but cheap, fires from a ground rail and chases moving ships with its own seeker. -->
-  <DMSE_Missile_Termite.description>Una munición merodeadora antibuque de alas plegables, impulsada por un pequeño turborreactor. Es lenta y de armamento ligero, pero barata; se lanza desde un riel en tierra y persigue a las naves en movimiento con su propio buscador.</DMSE_Missile_Termite.description>
+  <!-- EN: A folding-wing anti-ship loitering munition powered by a small turbojet. It fires from a ground rail and carries a seeker that can chase moving ships. -->
+  <DMSE_Missile_Termite.description>Una munición merodeadora antibuque de alas plegables, impulsada por un pequeño turborreactor. Se lanza desde un riel en tierra y lleva un buscador que puede perseguir naves en movimiento.</DMSE_Missile_Termite.description>
   <!-- EN: Carbohydrate -->
   <DMSE_Carbohydrate.label>carbohidrato</DMSE_Carbohydrate.label>
   <!-- EN: A white, solid powder that remains highly stable at room temperature, this substance is artificially synthesized from starch, lactose, and other compounds using industrial equipment. Composed of basic elements such as carbon, hydrogen, and oxygen, it does not spoil even when stored in a dry, ambient environment, making it an extremely space-efficient nutritional source for interstellar travel. However, consuming it untreated may cause short-term symptoms such as abdominal pain. \n\nDue to its highly flammable chemical nature and rapid decomposition when exposed to open air, it is typically compressed into dense blocks and vacuum-sealed immediately after synthesis for long-term storage and distribution. -->
@@ -604,36 +632,36 @@
   <DMSE_Nitrogallium.description>Un material semiconductor con una excelente conductividad térmica. Este compuesto monocristalino de aspecto vítreo se usa ampliamente en la mayoría de los mundos espaciales para reemplazar a los semiconductores de silicio en diversas aplicaciones electrónicas, y también puede evitar que las prótesis biónicas rechacen el tejido biológico. Su producción requiere un ambiente de vacío para evitar la contaminación química del aire: la estructura cristalina «crece» sobre un sustrato mediante deposición de vapor. Por eso, los mundos que usan este material a gran escala suelen tener instalaciones especializadas de producción al vacío para fabricarlo y procesarlo en un ambiente sellado.</DMSE_Nitrogallium.description>
   <!-- EN: supersonic anti-ship missile -->
   <DMSE_Missile_Moskit.label>misil antibuque supersónico</DMSE_Missile_Moskit.label>
-  <!-- EN: A large ramjet-powered supersonic anti-ship missile. It skims the sea on its final approach, leaving close-in defenses only seconds to react. It is expensive, but one hit can take a warship out of the fight. -->
-  <DMSE_Missile_Moskit.description>Un gran misil antibuque supersónico impulsado por estatorreactor. En la aproximación final vuela a ras del mar, y a las defensas de corto alcance les deja solo segundos para reaccionar. Es caro, pero un solo impacto puede dejar fuera de combate a un buque de guerra.</DMSE_Missile_Moskit.description>
+  <!-- EN: A large ramjet-powered supersonic anti-ship missile. It skims the sea on its final approach to penetrate defenses at low altitude. It is expensive, but one hit can take a warship out of the fight. -->
+  <DMSE_Missile_Moskit.description>Un gran misil antibuque supersónico impulsado por estatorreactor. En la aproximación final vuela a ras del mar para atravesar las defensas a baja altitud. Es caro, pero un solo impacto puede dejar fuera de combate a un buque de guerra.</DMSE_Missile_Moskit.description>
   <!-- EN: interceptor missile -->
   <DMSE_InterceptorMissile.label>misil interceptor</DMSE_InterceptorMissile.label>
-  <!-- EN: A ready-to-fire surface-to-air interceptor round. Loaded into a SAM launcher&apos;s internal container, it is expended one per engagement to destroy incoming threats during the midcourse phase of beyond-visual-range combat. -->
-  <DMSE_InterceptorMissile.description>Un proyectil interceptor tierra-aire listo para disparar. Se carga en el contenedor interno de un lanzador de misiles tierra-aire y se gasta uno por enfrentamiento para destruir las amenazas entrantes durante la fase intermedia del combate más allá del alcance visual.</DMSE_InterceptorMissile.description>
+  <!-- EN: A surface-to-air interceptor missile. Loaded into a SAM launcher and expended in engagements, it destroys incoming threats during the midcourse phase of beyond-visual-range combat. -->
+  <DMSE_InterceptorMissile.description>Un misil interceptor tierra-aire. Se carga en un lanzador de misiles tierra-aire y se gasta en los enfrentamientos para destruir las amenazas entrantes durante la fase intermedia del combate más allá del alcance visual.</DMSE_InterceptorMissile.description>
   <!-- EN: field air-defence missile -->
   <DMSE_Missile_Grison.label>misil de defensa antiaérea de campaña</DMSE_Missile_Grison.label>
   <!-- EN: A short-range anti-air missile for field air-defense turrets, steered onto its target by radio command. -->
   <DMSE_Missile_Grison.description>Un misil antiaéreo de corto alcance para torretas de defensa antiaérea de campaña, dirigido a su objetivo por mando de radio.</DMSE_Missile_Grison.description>
   <!-- EN: man-portable SAM launcher -->
   <DMSE_Apparel_SamLauncher.label>lanzador de misiles tierra-aire portátil</DMSE_Apparel_SamLauncher.label>
-  <!-- EN: A shoulder-fired anti-air launcher with a simple friend-or-foe antenna and a helmet-linked sight. It is carried on the back, leaving the hands free for a main weapon. The user must stand still to lock on.\n\nLoad with light surface-to-air missiles. It fires at incoming threats already tracked by your radar network on this map, and needs no fire-control channel.\n\nIt can also be loaded by hand with Sabre light loitering munitions, which it fires only at ground targets, with a much longer reach. -->
-  <DMSE_Apparel_SamLauncher.description>Un lanzador antiaéreo que se dispara al hombro, con una antena sencilla de identificación amigo-enemigo y una mira conectada al casco. Se lleva a la espalda y deja las manos libres para un arma principal. Mientras fija el blanco, no se puede mover.\n\nSe carga con misiles tierra-aire ligeros. Dispara contra las amenazas entrantes que tu red de radares ya sigue en este mapa, y no necesita un canal de control de tiro.\n\nTambién se puede cargar a mano con municiones merodeadoras ligeras Sabre, que dispara solo contra objetivos terrestres y con un alcance mucho mayor.</DMSE_Apparel_SamLauncher.description>
+  <!-- EN: A shoulder-fired anti-air launcher with a simple friend-or-foe antenna and a helmet-linked sight.\n\nLoad with light surface-to-air missiles. It fires at incoming threats on this map: anything your radar network is tracking, and missiles in their final dive even without radar. It needs no fire-control channel.\n\nIt can also be loaded by hand with light loitering munitions. -->
+  <DMSE_Apparel_SamLauncher.description>Un lanzador antiaéreo que se dispara al hombro, con una antena sencilla de identificación amigo-enemigo y una mira conectada al casco.\n\nSe carga con misiles tierra-aire ligeros. Dispara contra las amenazas entrantes en este mapa: todo lo que siga tu red de radares, y los misiles en su picada final aunque no haya radar. No necesita un canal de control de tiro.\n\nTambién se puede cargar a mano con municiones merodeadoras ligeras.</DMSE_Apparel_SamLauncher.description>
   <!-- EN: missile -->
   <DMSE_Apparel_SamLauncher.comps.CompManPortableSAM.chargeNoun>misil</DMSE_Apparel_SamLauncher.comps.CompManPortableSAM.chargeNoun>
   <!-- EN: fire missile -->
-  <DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile-0.label>disparar misil</DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile-0.label>
+  <DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile.label>disparar misil</DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile.label>
   <!-- EN: launch loitering munition -->
-  <DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile-1.label>lanzar munición merodeadora</DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableMissile-1.label>
+  <DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableLoiter.label>lanzar munición merodeadora</DMSE_Apparel_SamLauncher.verbs.Verb_LaunchManPortableLoiter.label>
   <!-- EN: light surface-to-air missile -->
   <DMSE_Projectile_Stinger.label>misil tierra-aire ligero</DMSE_Projectile_Stinger.label>
   <!-- EN: Uniform Cap -->
   <DMS_Apparel_UniformCap.label>gorra de uniforme</DMS_Apparel_UniformCap.label>
   <!-- EN: A soft cap for servicemen for the times when a helmet is not required or available. -->
   <DMS_Apparel_UniformCap.description>Una gorra blanda para los soldados, para cuando el casco no hace falta o no está disponible.</DMS_Apparel_UniformCap.description>
-  <!-- EN: Uniform -->
-  <DMS_Apparel_Uniform.label>uniforme</DMS_Apparel_Uniform.label>
-  <!-- EN: A typical coat for an enlisted man, designed to keep one warm in chilly weather. -->
-  <DMS_Apparel_Uniform.description>Una chaqueta típica de soldado raso, pensada para abrigar cuando hace frío.</DMS_Apparel_Uniform.description>
+  <!-- EN: dress uniform -->
+  <DMS_Apparel_Uniform.label>uniforme de gala</DMS_Apparel_Uniform.label>
+  <!-- EN: A coat for formal occasions, designed to keep one warm in chilly weather. -->
+  <DMS_Apparel_Uniform.description>Una chaqueta para ocasiones formales, pensada para abrigar cuando hace frío.</DMS_Apparel_Uniform.description>
   <!-- EN: IVA suit -->
   <DMSE_Apparel_IVASuit.label>traje IVA</DMSE_Apparel_IVASuit.label>
   <!-- EN: A semi-pressurized suit for working inside a pressurized spacecraft, It is generally used as work clothes for space vehicle operators.\n\nIt doesn&apos;t have sufficient vacuum resistance to be used directly in EVA activities but is enough to buy more time in exposed environments. -->
@@ -648,14 +676,14 @@
   <DMSE_Apparel_HeavyPowerSkeleton.description>Un traje exoesquelético motorizado pesado que imita la forma humana y que puede llevar un operador sin entrenamiento. Aumenta mucho la fuerza de quien lo lleva.\n\nComparado con el exoesqueleto de BigSister, a este modelo le sacaron el sistema de salto y el de escudo para bajar los costos. Al usarlo, no supongas que tienes la protección de las unidades mecánicas pesadas.</DMSE_Apparel_HeavyPowerSkeleton.description>
   <!-- EN: laser designation -->
   <DMSE_LaserDesignatorMark.label>designación láser</DMSE_LaserDesignatorMark.label>
-  <!-- EN: A target point painted by a laser designator. Laser-guided missiles fired by the same faction home on the most recent designation on the target map. It cannot be damaged and fades on its own after a while. -->
-  <DMSE_LaserDesignatorMark.description>Un punto objetivo marcado por un designador láser. Los misiles guiados por láser que dispara la misma facción se dirigen a la designación más reciente del mapa objetivo. No se puede dañar y desaparece sola después de un rato.</DMSE_LaserDesignatorMark.description>
+  <!-- EN: A target point painted by a laser designator. Laser-guided missiles fired by the same faction home on the most recent designation on the target map. It fades on its own after a while. -->
+  <DMSE_LaserDesignatorMark.description>Un punto objetivo marcado por un designador láser. Los misiles guiados por láser que dispara la misma facción se dirigen a la designación más reciente del mapa objetivo. Desaparece sola después de un rato.</DMSE_LaserDesignatorMark.description>
   <!-- EN: designation beam -->
   <DMSE_Bullet_LaserDesignator.label>haz de designación</DMSE_Bullet_LaserDesignator.label>
   <!-- EN: laser target designator -->
   <DMSE_Gun_LaserDesignator.label>designador láser de objetivos</DMSE_Gun_LaserDesignator.label>
-  <!-- EN: A handheld laser designator. Painting a spot on the ground or a target leaves a laser designation there for a couple of hours; laser-guided missiles fired by your colony lock onto the most recent designation on the target map. It deals no damage. -->
-  <DMSE_Gun_LaserDesignator.description>Un designador láser de mano. Marcar un punto del suelo o un objetivo deja ahí una designación láser durante un par de horas; los misiles guiados por láser que dispara tu colonia se fijan en la designación más reciente del mapa objetivo. No hace daño.</DMSE_Gun_LaserDesignator.description>
+  <!-- EN: A handheld laser designator. Painting a spot on the ground or a target leaves a laser designation there for a couple of hours; missiles with laser guidance lock onto the most recent designation on the target map. -->
+  <DMSE_Gun_LaserDesignator.description>Un designador láser de mano. Marcar un punto del suelo o un objetivo deja ahí una designación láser durante un par de horas; los misiles con guiado láser se fijan en la designación más reciente del mapa objetivo.</DMSE_Gun_LaserDesignator.description>
   <!-- EN: designate -->
   <DMSE_Gun_LaserDesignator.verbs.Verb_Shoot.label>designar</DMSE_Gun_LaserDesignator.verbs.Verb_Shoot.label>
   <!-- EN: grip -->

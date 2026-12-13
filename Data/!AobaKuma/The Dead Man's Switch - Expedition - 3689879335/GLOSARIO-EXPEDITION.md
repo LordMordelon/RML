@@ -341,6 +341,27 @@ Los `ThingDef` de los misiles y los lanzadores tienen que repetir estos nombres.
 | Landfill / Reopen | **Rellenar** / **Reabrir** | propuesta | Como «entrada rellena» |
 | Cluster (munición de CE) / bomblet | **racimo** / **submunición** | propuesta | «obús de obusero 155mm (racimo)» |
 
+## Bases de lanzamiento, estaciones orbitales y armas nucleares (actualización del mod, 12-dic-2026)
+
+| Inglés | Español | Origen | Notas |
+|---|---|---|---|
+| ballistic launch site / sea launch platform / sea launch station | **base de lanzamiento balístico** / **plataforma de lanzamiento marítima** / **estación de lanzamiento marítima** | propuesta | Distintas de la «posición de lanzamiento de misiles» y de la «instalación de lanzamiento de misiles balísticos» (`SitePartDef`) |
+| sea platform / platform pillar | **plataforma marítima** / **pilar de plataforma** | propuesta | |
+| post-boost bus / decoy warheads / MIRV with decoys | **bus de postimpulso** / **ojivas señuelo** / **MIRV con señuelos** | propuesta | *light / heavy decoy*: «señuelo ligero» / «pesado» |
+| dual-purpose bomblet | **submunición de doble propósito** | propuesta | |
+| nuclear fallout / nuclear winter / nuclear EMP | **lluvia radiactiva** / **invierno nuclear** / **pulso electromagnético nuclear** | propuesta | Como la «lluvia tóxica» y el «invierno volcánico» oficiales |
+| astrofire / astrofuel | **astrofuego** / **astrobustible** | RML | «ojiva de astrofuego», «motor líquido de astrobustible» |
+| derelict station / orbital shipyard / orbital data terminal | **estación abandonada** / **astillero orbital** / **terminal de datos orbitales** | RML + propuesta | *terminal* en femenino, como «Hackéala» |
+| ice asteroid / asteroid ice / ice chunk | **asteroide de hielo** / **hielo de asteroide** / **trozo de hielo** | RML + propuesta | En los nombres de misión, el adjetivo va detrás y en masculino: «asteroide de hielo silencioso» |
+| Nombres de estación ([station] [stationAdj]) | **sustantivo y después el adjetivo** | propuesta | Los adjetivos, sin género («en ruinas», «en silencio», «a la deriva»), porque hay estaciones y puestos: como «Operación [second] [first]» |
+| docking clamp / shell autoloader / NLOS launch box | **abrazadera de atraque** / **cargador automático de obuses** / **caja de lanzamiento NLOS** | propuesta | |
+| terminal cruise / sealed file | **crucero terminal** / **archivo sellado** | propuesta | |
+| transfer ship (la que vuela o se estrella) | **nave de transferencia** | propuesta | Antes eran «gravinave en impacto» y «gravinave en transferencia» |
+| cruise missile launcher | **lanzador de misiles de crucero** | propuesta | El que antes se llamaba «Scorer MLS» |
+| dress uniform | **uniforme de gala** | propuesta | Antes era *Uniform*, «uniforme» |
+| Detonates when badly damaged while loaded. | **Detona si sufre daños graves mientras está cargado/a.** | propuesta | Concuerda con el edificio: «la torre… cargada» |
+| cook off (un misil cargado) | **detonar por calor** | familia | Como «(detonación por calor)» de la munición |
+
 ## Para revisar en contexto
 
 - **`(TODO) blablabla, anyway {0} need you dead.`** es un texto provisional del autor en `Keyed`. Se

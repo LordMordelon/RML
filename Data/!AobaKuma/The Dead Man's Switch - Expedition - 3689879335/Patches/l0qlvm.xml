@@ -32,6 +32,14 @@
             <label>boca del cañón</label>
           </value>
         </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DMSE_Gun_LaserDesignator"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: grip -->
+            <label>empuñadura</label>
+          </value>
+        </li>
       </operations>
     </match>
   </Operation>
@@ -47,7 +55,7 @@
           <success>Always</success>
           <xpath>/Defs/ThingDef[defName="DMSE_FuelSiloTank"]/label</xpath>
           <value>
-            <!-- EN: Astrofuel silo -->
+            <!-- EN: astrofuel silo -->
             <label>silo de astrobustible</label>
           </value>
         </li>
@@ -57,6 +65,22 @@
           <value>
             <!-- EN: small astrofuel silo -->
             <label>silo de astrobustible pequeño</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DMSE_ChemicalTransferEngine"]/description</xpath>
+          <value>
+            <!-- EN: A chemfuel rocket engine for transfer flights. It only fires at departure and arrival. Keep the area behind the nozzle clear.\n\nIt also works as a gravship thruster: linked to a grav engine, it increases the gravship&apos;s range. -->
+            <description>Un motor cohete de quimbustible para vuelos de transferencia. Solo se enciende en la partida y en la llegada. Mantén despejada la zona detrás de la tobera.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="DMSE_NuclearThruster"]/description</xpath>
+          <value>
+            <!-- EN: A heavy nuclear-thermal rocket thruster that generates thrust by heating liquid hydrogen through nuclear Fusion. Its specific impulse is more than twice that of conventional chemical rockets. These high-thrust engines are commonly used on interstellar tugs to perform major orbital transfers for massive platforms. Because launch operation produces substantial radioactive contamination, this engine is designed for non-atmospheric use only.\n\nBefore the Tanaka-Johnson drive was introduced, humanity used this class of thruster to accelerate the first sublight ship to the Alpha Centauri system to 20% of light speed, and received the first selfie from outside the Solar System ten years later.\n\nTransfer engine: very high thrust and low fuel use, but it needs support from a working fusion reactor on the same ship (one reactor supports two thrusters).\n\nIt also works as a gravship thruster: linked to a grav engine, it greatly increases the gravship&apos;s range but raises its fuel use by 50%. It does not need fusion reactor support on a gravship. -->
+            <description>Un pesado propulsor cohete térmico nuclear que genera empuje calentando hidrógeno líquido por fusión nuclear. Su impulso específico es más del doble que el de los cohetes químicos convencionales. Estos motores de gran empuje son comunes en los remolcadores interestelares que hacen las grandes transferencias orbitales de plataformas enormes. Como al funcionar en el lanzamiento produce mucha contaminación radiactiva, está diseñado para usarse solo fuera de la atmósfera.\n\nAntes de que llegara la conducción Tanaka-Johnson, la humanidad usó esta clase de propulsor para acelerar la primera nave sublumínica rumbo al sistema de Alfa Centauri hasta el 20 % de la velocidad de la luz, y diez años después recibió la primera selfi tomada fuera del sistema solar.\n\nMotor de transferencia: empuje muy alto y poco consumo de combustible, pero necesita el apoyo de un reactor de fusión en funcionamiento en la misma nave (un reactor sostiene dos propulsores).</description>
           </value>
         </li>
       </operations>

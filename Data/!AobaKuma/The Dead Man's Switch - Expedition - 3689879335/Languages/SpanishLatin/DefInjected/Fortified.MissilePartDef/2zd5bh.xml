@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: thermonuclear warhead -->
+  <DMSE_Ballistic_Warhead_Thermonuclear.label>ojiva termonuclear</DMSE_Ballistic_Warhead_Thermonuclear.label>
+  <!-- EN: A full-yield thermonuclear warhead. A huge fireball is followed by a blast wave that levels everything for a wide radius and an afterburn that sets the ruins alight, leaving a large crater. It is tuned for blast alone, with no radiation and no fallout. -->
+  <DMSE_Ballistic_Warhead_Thermonuclear.description>Una ojiva termonuclear de rendimiento completo. A una enorme bola de fuego le sigue una onda expansiva que arrasa con todo en un gran radio y una postcombustión que incendia las ruinas, y deja un gran cráter. Está ajustada solo para la explosión, sin radiación ni lluvia radiactiva.</DMSE_Ballistic_Warhead_Thermonuclear.description>
+  <!-- EN: airburst warhead -->
+  <DMSE_Ballistic_Warhead_Airburst.label>ojiva de estallido aéreo</DMSE_Ballistic_Warhead_Airburst.label>
+  <!-- EN: A warhead that detonates above the target to spread fragments over a wide area. Fitted to an interceptor, it can affect several targets at once. -->
+  <DMSE_Ballistic_Warhead_Airburst.description>Una ojiva que detona sobre el objetivo para esparcir fragmentos en una gran área. Montada en un interceptor, puede alcanzar a varios objetivos a la vez.</DMSE_Ballistic_Warhead_Airburst.description>
+  <!-- EN: cluster bomblet warhead -->
+  <DMSE_Ballistic_Warhead_ClusterBomblet.label>ojiva de submuniciones en racimo</DMSE_Ballistic_Warhead_ClusterBomblet.label>
+  <!-- EN: A warhead that scatters many small fragmentation bomblets. Each bomblet falls on its own, spreading the blasts across the whole area. -->
+  <DMSE_Ballistic_Warhead_ClusterBomblet.description>Una ojiva que esparce muchas submuniciones de fragmentación pequeñas. Cada una cae por su cuenta y reparte las explosiones por toda el área.</DMSE_Ballistic_Warhead_ClusterBomblet.description>
+  <!-- EN: tungsten penetrator -->
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.label>penetrador de tungsteno</DMSE_Ballistic_Warhead_TungstenPenetrator.label>
+  <!-- EN: A dense tungsten rod that punches through thick rock roofs before detonating, ideal against underground bunkers. -->
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.description>Una varilla densa de tungsteno que atraviesa techos gruesos de roca antes de detonar, ideal contra búnkeres subterráneos.</DMSE_Ballistic_Warhead_TungstenPenetrator.description>
+  <!-- EN: inertial guidance -->
+  <DMSE_Ballistic_Guidance_Inertial.label>guiado inercial</DMSE_Ballistic_Guidance_Inertial.label>
+  <!-- EN: Basic inertial guidance that does little more than make sure the missile lands somewhere in the area. Impacts scatter around the center of the target map. -->
+  <DMSE_Ballistic_Guidance_Inertial.description>Un guiado inercial básico que apenas se asegura de que el misil caiga en algún lugar de la zona. Los impactos se dispersan alrededor del centro del mapa objetivo.</DMSE_Ballistic_Guidance_Inertial.description>
+  <!-- EN: fire-control guidance -->
+  <DMSE_Ballistic_Guidance_FireControl.label>guiado por control de tiro</DMSE_Ballistic_Guidance_FireControl.label>
+  <!-- EN: Terminal guidance that corrects its position with help from fire-control radar. It greatly tightens impact dispersion. -->
+  <DMSE_Ballistic_Guidance_FireControl.description>Un guiado terminal que corrige su posición con ayuda del radar de control de tiro. Reduce mucho la dispersión de los impactos.</DMSE_Ballistic_Guidance_FireControl.description>
+  <!-- EN: no payload -->
+  <DMSE_Ballistic_Payload_None.label>sin carga útil</DMSE_Ballistic_Payload_None.label>
+  <!-- EN: No secondary charge. The warhead does all the work. -->
+  <DMSE_Ballistic_Payload_None.description>Sin carga secundaria. La ojiva hace todo el trabajo.</DMSE_Ballistic_Payload_None.description>
+  <!-- EN: cluster payload -->
+  <DMSE_Ballistic_Payload_Cluster.label>carga en racimo</DMSE_Ballistic_Payload_Cluster.label>
+  <!-- EN: A dispenser that opens high over the target and releases dozens of dual-purpose bomblets. Each one falls on its own and detonates where it lands, blanketing a wide area. Bomblets punch through thin roofs but are stopped by thick rock. -->
+  <DMSE_Ballistic_Payload_Cluster.description>Un dispensador que se abre muy por encima del objetivo y suelta decenas de submuniciones de doble propósito. Cada una cae por su cuenta y detona donde aterriza, cubriendo una gran área. Las submuniciones atraviesan los techos delgados, pero la roca gruesa las detiene.</DMSE_Ballistic_Payload_Cluster.description>
+  <!-- EN: bunker buster payload -->
+  <DMSE_Ballistic_Payload_BunkerBuster.label>carga rompebúnkeres</DMSE_Ballistic_Payload_BunkerBuster.label>
+  <!-- EN: A hardened penetrator charge with a delayed fuze. It bores through thick rock roofs and detonates inside, wrecking nearby structures.\n\nWithout this or a penetrator warhead, a missile that hits a mountain detonates on the rock surface, and its seeker ignores targets under thick roofs. -->
+  <DMSE_Ballistic_Payload_BunkerBuster.description>Una carga penetradora reforzada con espoleta de retardo. Perfora techos gruesos de roca y detona adentro, destrozando las estructuras cercanas.\n\nSin esta carga ni una ojiva penetrante, un misil que da en una montaña detona en la superficie de la roca, y su buscador ignora los objetivos que están bajo techos gruesos.</DMSE_Ballistic_Payload_BunkerBuster.description>
+  <!-- EN: antiparticle payload -->
+  <DMSE_Ballistic_Payload_Antigrain.label>carga de antipartículas</DMSE_Ballistic_Payload_Antigrain.label>
+  <!-- EN: A full antigrain warhead carried as a secondary charge. On impact it releases the same huge antimatter explosion as the original warhead and starts fires around the target.\n\nIt has to be built around a real antigrain warhead. -->
+  <DMSE_Ballistic_Payload_Antigrain.description>Una ojiva antigrano completa que va como carga secundaria. Al impactar libera la misma enorme explosión de antimateria que la ojiva original e inicia incendios alrededor del objetivo.\n\nSe tiene que armar alrededor de una ojiva antigrano de verdad.</DMSE_Ballistic_Payload_Antigrain.description>
+  <!-- EN: nuclear payload -->
+  <DMSE_Ballistic_Payload_Nuclear.label>carga útil nuclear</DMSE_Ballistic_Payload_Nuclear.label>
+  <!-- EN: A fission-fusion device. The detonation starts with a thermal flash that burns anyone in the open and in line of sight and sets the ground alight, and a burst of prompt radiation that poisons living tissue. Roofs halve the radiation; thick rock stops it. Then come the fireball, an electromagnetic pulse, the blast wave and the firestorm.\n\nThe target map is left under radioactive fallout and an electromagnetic blackout, and the soot may bring on a nuclear winter. -->
+  <DMSE_Ballistic_Payload_Nuclear.description>Un artefacto de fisión-fusión. La detonación empieza con un destello térmico que quema a cualquiera que esté al descubierto y en línea de visión e incendia el suelo, y con un pulso de radiación inmediata que envenena el tejido vivo. Los techos reducen la radiación a la mitad; la roca gruesa la detiene. Después vienen la bola de fuego, un pulso electromagnético, la onda expansiva y la tormenta de fuego.\n\nEl mapa objetivo queda bajo lluvia radiactiva y un apagón electromagnético, y el hollín puede traer un invierno nuclear.</DMSE_Ballistic_Payload_Nuclear.description>
+  <!-- EN: light HE warhead -->
+  <DMSE_Light_Warhead_HE.label>ojiva HE ligera</DMSE_Light_Warhead_HE.label>
+  <!-- EN: A compact high-explosive warhead sized for light missiles. -->
+  <DMSE_Light_Warhead_HE.description>Una ojiva explosiva compacta, del tamaño justo para los misiles ligeros.</DMSE_Light_Warhead_HE.description>
+  <!-- EN: incendiary warhead -->
+  <DMSE_Light_Warhead_Incendiary.label>ojiva incendiaria</DMSE_Light_Warhead_Incendiary.label>
+  <!-- EN: Scatters burning thermite on impact, setting fire to everything in its radius. -->
+  <DMSE_Light_Warhead_Incendiary.description>Al impactar esparce termita ardiente, que incendia todo lo que está en su radio.</DMSE_Light_Warhead_Incendiary.description>
+  <!-- EN: continuous rod warhead -->
+  <DMSE_Light_Warhead_ContinuousRod.label>ojiva de varilla continua</DMSE_Light_Warhead_ContinuousRod.label>
+  <!-- EN: A ring structure that flings out fragments when it detonates, using them to improve the hit chance of interceptors. -->
+  <DMSE_Light_Warhead_ContinuousRod.description>Una estructura de anillo que lanza fragmentos al detonar y los usa para mejorar la probabilidad de acierto de los interceptores.</DMSE_Light_Warhead_ContinuousRod.description>
+  <!-- EN: heat-signature seeker -->
+  <DMSE_Light_Guidance_IR.label>buscador de firma térmica</DMSE_Light_Guidance_IR.label>
+  <!-- EN: A passive infrared seeker that homes on heat. It targets the hottest indoor room if it is at least 15°C warmer than outside, and falls on inertial guidance if there is no valid target. -->
+  <DMSE_Light_Guidance_IR.description>Un buscador infrarrojo pasivo que se dirige al calor. Apunta a la sala interior más caliente si está al menos 15 °C por encima del exterior, y si no hay un objetivo válido, recurre al guiado inercial.</DMSE_Light_Guidance_IR.description>
+  <!-- EN: anti-radiation seeker -->
+  <DMSE_Light_Guidance_AntiRadiation.label>buscador antirradiación</DMSE_Light_Guidance_AntiRadiation.label>
+  <!-- EN: A seeker that homes on radar emissions. It targets the most powerful enemy radar that is switched on, and falls on inertial guidance if there is no valid target. -->
+  <DMSE_Light_Guidance_AntiRadiation.description>Un buscador que se dirige a las emisiones de radar. Apunta al radar enemigo encendido más potente, y si no hay un objetivo válido, recurre al guiado inercial.</DMSE_Light_Guidance_AntiRadiation.description>
+  <!-- EN: semi-active radar seeker -->
+  <DMSE_Light_Guidance_SemiActive.label>buscador de radar semiactivo</DMSE_Light_Guidance_SemiActive.label>
+  <!-- EN: A semi-active radar seeker that homes on the reflection of a fire-control radar illuminating the target. Built for interception; against ground targets it uses inertial guidance with tight dispersion. -->
+  <DMSE_Light_Guidance_SemiActive.description>Un buscador de radar semiactivo que se dirige al eco de un radar de control de tiro que ilumina el objetivo. Está hecho para interceptar; contra objetivos terrestres recurre al apuntado inercial con poca dispersión.</DMSE_Light_Guidance_SemiActive.description>
+  <!-- EN: HE payload -->
+  <DMSE_Light_Payload_HighExplosive.label>carga HE</DMSE_Light_Payload_HighExplosive.label>
+  <!-- EN: A second high-explosive charge that detonates after the warhead, widening the damage radius. -->
+  <DMSE_Light_Payload_HighExplosive.description>Una carga explosiva secundaria que detona después de la ojiva principal y amplía el radio de daño.</DMSE_Light_Payload_HighExplosive.description>
+  <!-- EN: decoy payload -->
+  <DMSE_Light_Payload_Decoy.label>carga señuelo</DMSE_Light_Payload_Decoy.label>
+  <!-- EN: Radar reflectors and a signal booster in place of a secondary charge. They make the missile look twice as large on enemy radar, so it is detected earlier and draws air-defense fire first. -->
+  <DMSE_Light_Payload_Decoy.description>Reflectores de radar y un amplificador de señal en lugar de una carga secundaria. Hacen que el misil se vea el doble de grande en los radares enemigos, así que lo detectan antes y atrae primero el fuego de la defensa antiaérea.</DMSE_Light_Payload_Decoy.description>
+  <!-- EN: toxic gas payload -->
+  <DMSE_Light_Payload_ToxicGas.label>carga de gas tóxico</DMSE_Light_Payload_ToxicGas.label>
+  <!-- EN: Releases a cloud of toxic gas after detonating on impact. -->
+  <DMSE_Light_Payload_ToxicGas.description>Suelta una nube de gas tóxico después de detonar al impactar.</DMSE_Light_Payload_ToxicGas.description>
+  <!-- EN: high-explosive warhead -->
+  <DMSE_Warhead_HE.label>ojiva explosiva</DMSE_Warhead_HE.label>
+  <!-- EN: A large high-explosive warhead with a wide blast radius. -->
+  <DMSE_Warhead_HE.description>Una gran ojiva explosiva con un radio de explosión amplio.</DMSE_Warhead_HE.description>
+  <!-- EN: armor-piercing warhead -->
+  <DMSE_Warhead_AP.label>ojiva perforante</DMSE_Warhead_AP.label>
+  <!-- EN: A focused penetrating warhead. Its blast radius is smaller, but it does far more damage. -->
+  <DMSE_Warhead_AP.description>Una ojiva penetrante concentrada. Su radio de explosión es menor, pero hace mucho más daño.</DMSE_Warhead_AP.description>
+  <!-- EN: EMP warhead -->
+  <DMSE_Warhead_EMP.label>ojiva PEM</DMSE_Warhead_EMP.label>
+  <!-- EN: An EMP warhead that disables mechanoids and electronics over a wide area without a lethal blast. -->
+  <DMSE_Warhead_EMP.description>Una ojiva PEM que inutiliza a los mecanoides y la electrónica en una zona amplia, sin una explosión letal.</DMSE_Warhead_EMP.description>
+  <!-- EN: inertial guidance -->
+  <DMSE_Guidance_Inertial.label>guiado inercial</DMSE_Guidance_Inertial.label>
+  <!-- EN: Inertial guidance with no target recognition and no terminal guidance. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures. -->
+  <DMSE_Guidance_Inertial.description>Guiado inercial sin reconocimiento de objetivos ni guiado terminal. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</DMSE_Guidance_Inertial.description>
+  <!-- EN: active radar seeker -->
+  <DMSE_Guidance_ActiveRadar.label>buscador de radar activo</DMSE_Guidance_ActiveRadar.label>
+  <!-- EN: A fire-and-forget active radar seeker. It targets the largest enemy building, or the largest enemy creature if there are no buildings, and falls back to inertial guidance if it finds nothing. Provides terminal guidance. -->
+  <DMSE_Guidance_ActiveRadar.description>Un buscador de radar activo de tipo dispara y olvida. Fija el edificio enemigo más grande, o la criatura enemiga más grande si no hay edificios, y si no encuentra nada, recurre al guiado inercial. Tiene guiado terminal.</DMSE_Guidance_ActiveRadar.description>
+  <!-- EN: TV guidance -->
+  <DMSE_Guidance_Precision.label>guiado por TV</DMSE_Guidance_Precision.label>
+  <!-- EN: An operator-guided TV seeker linked by datalink. When the missile reaches the target map, the game pauses so you can choose the impact point, and dispersion is greatly tightened. -->
+  <DMSE_Guidance_Precision.description>Un buscador por TV guiado por un operador y conectado por enlace de datos. Cuando el misil llega al mapa objetivo, el juego se pausa para que elijas el punto de impacto, y la dispersión se reduce mucho.</DMSE_Guidance_Precision.description>
+  <!-- EN: electromagnetic-signal seeker -->
+  <DMSE_Guidance_EMSignal.label>buscador de señal electromagnética</DMSE_Guidance_EMSignal.label>
+  <!-- EN: A passive seeker that homes on electrical activity. It targets the powered enemy building drawing the most electricity, and falls on inertial guidance if there is no valid target. -->
+  <DMSE_Guidance_EMSignal.description>Un buscador pasivo que se dirige a la actividad eléctrica. Apunta al edificio enemigo con energía que más electricidad consume, y si no hay un objetivo válido, recurre al guiado inercial.</DMSE_Guidance_EMSignal.description>
+  <!-- EN: anti-ship radar seeker -->
+  <DMSE_Guidance_AntiShip.label>buscador de radar antibuque</DMSE_Guidance_AntiShip.label>
+  <!-- EN: An active radar seeker built for moving targets, such as ships and other mobile bases on the world map. It updates its aim more often than a normal seeker, but the missile still misses if the target moves out of its remaining range. -->
+  <DMSE_Guidance_AntiShip.description>Un buscador de radar activo hecho para objetivos en movimiento: naves y cualquier otra base móvil del mapa del mundo. Sigue reapuntando mientras el objetivo se mueve, y lo hace más seguido que un buscador normal; aun así, el misil falla si el objetivo sale de su alcance restante.</DMSE_Guidance_AntiShip.description>
+  <!-- EN: laser seeker -->
+  <DMSE_Guidance_Laser.label>buscador láser</DMSE_Guidance_Laser.label>
+  <!-- EN: A semi-active laser seeker. It homes on the point marked on the target map by a laser designator, and falls on inertial guidance if there is no valid target. -->
+  <DMSE_Guidance_Laser.description>Un buscador láser semiactivo. Se dirige al punto que un designador láser marcó en el mapa objetivo, y si no hay un objetivo válido, recurre al guiado inercial.</DMSE_Guidance_Laser.description>
+  <!-- EN: standard motor -->
+  <DMSE_Propulsion_Standard.label>motor estándar</DMSE_Propulsion_Standard.label>
+  <!-- EN: A standard solid-fuel rocket motor. -->
+  <DMSE_Propulsion_Standard.description>Un motor cohete estándar de combustible sólido.</DMSE_Propulsion_Standard.description>
+  <!-- EN: boosted motor -->
+  <DMSE_Propulsion_Booster.label>motor potenciado</DMSE_Propulsion_Booster.label>
+  <!-- EN: A more powerful motor that reaches the target faster and flies farther. -->
+  <DMSE_Propulsion_Booster.description>Un motor más potente, que llega antes al objetivo y vuela más lejos.</DMSE_Propulsion_Booster.description>
+  <!-- EN: cluster submunitions -->
+  <DMSE_Payload_Cluster.label>submuniciones en racimo</DMSE_Payload_Cluster.label>
+  <!-- EN: Opens over the target and releases a cloud of dual-purpose bomblets that fall and detonate one by one around the impact point. Bomblets punch through thin roofs but are stopped by thick rock. -->
+  <DMSE_Payload_Cluster.description>Se abre sobre el objetivo y suelta una nube de submuniciones de doble propósito que caen y detonan una por una alrededor del punto de impacto. Las submuniciones atraviesan los techos delgados, pero la roca gruesa las detiene.</DMSE_Payload_Cluster.description>
+  <!-- EN: EMP submunitions -->
+  <DMSE_Payload_EMP.label>submuniciones PEM</DMSE_Payload_EMP.label>
+  <!-- EN: Releases a second electromagnetic pulse around the impact point that can disable electronics. -->
+  <DMSE_Payload_EMP.description>Libera un segundo pulso electromagnético alrededor del punto de impacto, que puede inutilizar los aparatos electrónicos.</DMSE_Payload_EMP.description>
+  <!-- EN: unitary penetrating warhead -->
+  <DMSE_AdvCruise_Warhead_Unitary.label>ojiva penetrante unitaria</DMSE_AdvCruise_Warhead_Unitary.label>
+  <!-- EN: A single large charge in a light, tough casing. It hits harder than the old Scorer warhead and can punch through a roof before it detonates. -->
+  <DMSE_AdvCruise_Warhead_Unitary.description>Una sola carga grande en una carcasa ligera y resistente. Golpea más fuerte que la vieja ojiva del Scorer y puede atravesar un techo antes de detonar.</DMSE_AdvCruise_Warhead_Unitary.description>
+  <!-- EN: hard-target penetrator -->
+  <DMSE_AdvCruise_Warhead_Penetrator.label>penetrador de blancos duros</DMSE_AdvCruise_Warhead_Penetrator.label>
+  <!-- EN: A dense tungsten penetrator that punches through thick roofs and overhead mountain before detonating inside. -->
+  <DMSE_AdvCruise_Warhead_Penetrator.description>Un penetrador denso de tungsteno que atraviesa techos gruesos, incluso de montaña, antes de detonar adentro.</DMSE_AdvCruise_Warhead_Penetrator.description>
+  <!-- EN: terrain-matching guidance -->
+  <DMSE_AdvCruise_Guidance_TerrainMatch.label>guiado por correlación del terreno</DMSE_AdvCruise_Guidance_TerrainMatch.label>
+  <!-- EN: Guidance that compares the ground below with a stored map, giving very tight dispersion. It cannot be retargeted in flight and has no terminal guidance, so a moving target is simply missed. Impacts scatter around the center of the target. -->
+  <DMSE_AdvCruise_Guidance_TerrainMatch.description>Un guiado que compara el terreno de abajo con un mapa guardado, con una dispersión muy pequeña. No se puede cambiar de objetivo en vuelo y no tiene guiado terminal, así que un objetivo que se mueve simplemente queda fuera. Los impactos se dispersan alrededor del centro del objetivo.</DMSE_AdvCruise_Guidance_TerrainMatch.description>
+  <!-- EN: two-way datalink -->
+  <DMSE_AdvCruise_Guidance_Datalink.label>enlace de datos bidireccional</DMSE_AdvCruise_Guidance_Datalink.label>
+  <!-- EN: A two-way satellite datalink. When the missile reaches the target map, you can choose its terminal impact point. Very accurate, but it takes up an extra fire-control channel. -->
+  <DMSE_AdvCruise_Guidance_Datalink.description>Un enlace de datos satelital bidireccional. Cuando el misil llega al mapa objetivo, puedes elegir su punto de impacto terminal. Es muy preciso, pero ocupa un canal de control de tiro más.</DMSE_AdvCruise_Guidance_Datalink.description>
+  <!-- EN: turbofan sustainer -->
+  <DMSE_AdvCruise_Propulsion_Turbofan.label>turbofán de crucero</DMSE_AdvCruise_Propulsion_Turbofan.label>
+  <!-- EN: A small fuel-efficient turbofan engine. It flies much farther than a rocket motor and is harder to spot on radar, but it is slow. -->
+  <DMSE_AdvCruise_Propulsion_Turbofan.description>Un turbofán pequeño y de bajo consumo. Vuela mucho más lejos que un motor cohete y es más difícil de ver en el radar, pero es lento.</DMSE_AdvCruise_Propulsion_Turbofan.description>
+  <!-- EN: extended-range turbofan -->
+  <DMSE_AdvCruise_Propulsion_TurbofanER.label>turbofán de alcance extendido</DMSE_AdvCruise_Propulsion_TurbofanER.label>
+  <!-- EN: A fuel-saving turbofan with a larger tank. It has the longest range of any cruise setup, but it is the slowest to arrive and the most expensive to build. -->
+  <DMSE_AdvCruise_Propulsion_TurbofanER.description>Un turbofán de bajo consumo con un tanque más grande. Tiene el mayor alcance de todas las configuraciones de crucero, pero es el que más tarda en llegar y el más caro de fabricar.</DMSE_AdvCruise_Propulsion_TurbofanER.description>
+  <!-- EN: solid rocket booster -->
+  <DMSE_AdvCruise_Propulsion_Booster.label>acelerador de combustible sólido</DMSE_AdvCruise_Propulsion_Booster.label>
+  <!-- EN: A solid rocket booster that pushes the missile to high speed, then burns out. It is very fast and very easy to spot, and its weight cuts the missile&apos;s range. -->
+  <DMSE_AdvCruise_Propulsion_Booster.description>Un acelerador de combustible sólido que lleva el misil a gran velocidad y después se agota. Es muy rápido y muy fácil de ver, y su peso le resta alcance al misil.</DMSE_AdvCruise_Propulsion_Booster.description>
+  <!-- EN: submunition dispenser -->
+  <DMSE_AdvCruise_Payload_Submunition.label>dispensador de submuniciones</DMSE_AdvCruise_Payload_Submunition.label>
+  <!-- EN: A dispenser that opens over the target and releases a stream of dual-purpose bomblets. Each one falls and detonates on its own, covering the whole area. Bomblets punch through thin roofs but are stopped by thick rock. -->
+  <DMSE_AdvCruise_Payload_Submunition.description>Un dispensador que se abre sobre el objetivo y suelta una lluvia de submuniciones de doble propósito. Cada una cae y detona por su cuenta, cubriendo toda el área. Las submuniciones atraviesan los techos delgados, pero la roca gruesa las detiene.</DMSE_AdvCruise_Payload_Submunition.description>
+  <!-- EN: graphite filament payload -->
+  <DMSE_AdvCruise_Payload_Graphite.label>carga de filamentos de grafito</DMSE_AdvCruise_Payload_Graphite.label>
+  <!-- EN: An airburst graphite filament payload that causes short circuits on contact, disabling powered buildings and mechanoids over a wide area. -->
+  <DMSE_AdvCruise_Payload_Graphite.description>Una carga de filamentos de grafito de estallido aéreo que provoca cortocircuitos al contacto e inutiliza edificios con energía y mecanoides en una gran área.</DMSE_AdvCruise_Payload_Graphite.description>
+  <!-- EN: tandem shaped-charge warhead -->
+  <DMSE_AdvLight_Warhead_HEAT.label>ojiva de carga hueca en tándem</DMSE_AdvLight_Warhead_HEAT.label>
+  <!-- EN: A tandem shaped-charge warhead. A small first charge defeats reactive armor so the main charge can do its damage inside the target. Small blast, concentrated damage. -->
+  <DMSE_AdvLight_Warhead_HEAT.description>Una ojiva de carga hueca en tándem. Una pequeña carga precursora vence el blindaje reactivo para que la carga principal haga su daño dentro del objetivo. Explosión pequeña, daño concentrado.</DMSE_AdvLight_Warhead_HEAT.description>
+  <!-- EN: blast-fragmentation warhead -->
+  <DMSE_AdvLight_Warhead_BlastFrag.label>ojiva de explosión y fragmentación</DMSE_AdvLight_Warhead_BlastFrag.label>
+  <!-- EN: A blast-fragmentation warhead with a heavy pre-fragmented casing. It gives up penetration for a more effective lethal radius against infantry. -->
+  <DMSE_AdvLight_Warhead_BlastFrag.description>Una ojiva de explosión y fragmentación con una carcasa pesada prefragmentada. Sacrifica penetración a cambio de un radio letal más eficaz contra la infantería.</DMSE_AdvLight_Warhead_BlastFrag.description>
+  <!-- EN: thermobaric warhead -->
+  <DMSE_AdvLight_Warhead_Thermobaric.label>ojiva termobárica</DMSE_AdvLight_Warhead_Thermobaric.label>
+  <!-- EN: A thermobaric warhead that burns instead of fragmenting. The blast is small, but it is highly effective against enemies indoors and in bunkers. -->
+  <DMSE_AdvLight_Warhead_Thermobaric.description>Una ojiva termobárica que quema en lugar de fragmentarse. La explosión es pequeña, pero es muy eficaz contra enemigos bajo techo y en búnkeres.</DMSE_AdvLight_Warhead_Thermobaric.description>
+  <!-- EN: kinetic blade warhead -->
+  <DMSE_AdvLight_Warhead_Kinetic.label>ojiva de hojas cinéticas</DMSE_AdvLight_Warhead_Kinetic.label>
+  <!-- EN: An inert warhead with pop-out blades and almost no explosive. It is excellent against personnel. -->
+  <DMSE_AdvLight_Warhead_Kinetic.description>Una ojiva inerte con hojas desplegables y casi sin explosivo. Es excelente contra el personal.</DMSE_AdvLight_Warhead_Kinetic.description>
+  <!-- EN: automatic imaging seeker -->
+  <DMSE_AdvLight_Guidance_Imaging.label>buscador automático de imagen</DMSE_AdvLight_Guidance_Imaging.label>
+  <!-- EN: An automatic imaging seeker that targets enemy creatures in the open, choosing the most dangerous first, then the largest. It ignores anyone under a roof, and falls back to inertial guidance if it finds no target. -->
+  <DMSE_AdvLight_Guidance_Imaging.description>Un buscador automático de imagen que fija a las criaturas enemigas a cielo abierto: primero a la más peligrosa y después a la más grande. Ignora a quien esté bajo techo, y recurre al guiado inercial si no encuentra ningún objetivo.</DMSE_AdvLight_Guidance_Imaging.description>
+  <!-- EN: imaging infra-red seeker -->
+  <DMSE_AdvLight_Guidance_IIR.label>buscador infrarrojo de imagen</DMSE_AdvLight_Guidance_IIR.label>
+  <!-- EN: An imaging infrared seeker. It targets the hottest enclosed room if it is at least 15°C warmer than outside, otherwise the largest creature on the target map. Fire-and-forget: no operator, line of sight or laser needed. -->
+  <DMSE_AdvLight_Guidance_IIR.description>Un buscador infrarrojo de imagen que fija la habitación cerrada más caliente si está al menos 15 °C por encima del exterior, y si no, la criatura más grande del mapa objetivo. Dispara y olvida: no necesita operador, línea de visión ni láser.</DMSE_AdvLight_Guidance_IIR.description>
+  <!-- EN: millimetre-wave radar seeker -->
+  <DMSE_AdvLight_Guidance_MMW.label>buscador de radar de onda milimétrica</DMSE_AdvLight_Guidance_MMW.label>
+  <!-- EN: A fire-and-forget millimeter-wave radar seeker. It targets the largest enemy building, or the largest enemy creature if there are no buildings. It needs no designator, no operator and no clear weather. -->
+  <DMSE_AdvLight_Guidance_MMW.description>Un buscador de radar de onda milimétrica de tipo dispara y olvida. Fija el edificio enemigo más grande, o la criatura enemiga más grande si no hay edificios. No necesita designador, ni operador, ni buen tiempo.</DMSE_AdvLight_Guidance_MMW.description>
+  <!-- EN: secondary high-explosive charge -->
+  <DMSE_AdvLight_Payload_HE.label>carga explosiva secundaria</DMSE_AdvLight_Payload_HE.label>
+  <!-- EN: A small second charge that detonates after the warhead, widening the damage radius a little. -->
+  <DMSE_AdvLight_Payload_HE.description>Una pequeña carga secundaria que detona después de la ojiva y amplía un poco el radio de daño.</DMSE_AdvLight_Payload_HE.description>
+  <!-- EN: fragmentation sleeve -->
+  <DMSE_AdvLight_Payload_FragSleeve.label>camisa de fragmentación</DMSE_AdvLight_Payload_FragSleeve.label>
+  <!-- EN: A pre-fragmented sleeve wrapped around the warhead. It sprays dense fragments over the impact area, badly wounding exposed infantry, but its weight costs a quarter of the missile&apos;s range. -->
+  <DMSE_AdvLight_Payload_FragSleeve.description>Una camisa prefragmentada externa que envuelve la ojiva. Rocía fragmentos densos sobre la zona del impacto e hiere de gravedad a la infantería expuesta, pero la masa adicional le cuesta al misil un cuarto de su alcance.</DMSE_AdvLight_Payload_FragSleeve.description>
+  <!-- EN: chaff dispenser -->
+  <DMSE_AdvLight_Payload_Chaff.label>dispensador de chaff</DMSE_AdvLight_Payload_Chaff.label>
+  <!-- EN: A dispenser of chaff and radar-absorbing streamers. Each bundle can break one enemy fire-control lock, but the supply is limited. -->
+  <DMSE_AdvLight_Payload_Chaff.description>Un dispensador de chaff y tiras absorbentes de radar. Cada paquete puede romper un fijado por control de tiro enemigo, pero la reserva es limitada.</DMSE_AdvLight_Payload_Chaff.description>
+  <!-- EN: low-yield warhead -->
+  <DMSE_AdvBallistic_Warhead_LowYield.label>ojiva de bajo rendimiento</DMSE_AdvBallistic_Warhead_LowYield.label>
+  <!-- EN: A strategic-class warhead scaled down for tactical use. A compact fireball is followed by a blast wave that flattens the surrounding area and a short afterburn that sets it alight. It is a purely explosive charge, with no radiation and no fallout. -->
+  <DMSE_AdvBallistic_Warhead_LowYield.description>Una ojiva de clase estratégica reducida para uso táctico. A una bola de fuego compacta le sigue una onda expansiva que arrasa los alrededores y una postcombustión corta que los incendia. Es una carga puramente explosiva, sin radiación ni lluvia radiactiva.</DMSE_AdvBallistic_Warhead_LowYield.description>
+  <!-- EN: stellar-inertial guidance -->
+  <DMSE_AdvBallistic_Guidance_Stellar.label>guiado astroinercial</DMSE_AdvBallistic_Guidance_Stellar.label>
+  <!-- EN: Inertial guidance corrected by star sightings during flight, cutting dispersion to almost nothing. It has no terminal seeker, so a moving target is still missed. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures. -->
+  <DMSE_AdvBallistic_Guidance_Stellar.description>Guiado inercial corregido con observaciones de las estrellas durante el vuelo, que reduce la dispersión casi a nada. No tiene buscador terminal, así que un objetivo en movimiento se falla igual. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</DMSE_AdvBallistic_Guidance_Stellar.description>
+  <!-- EN: penetration aids -->
+  <DMSE_AdvBallistic_Payload_Penaids.label>ayudas de penetración</DMSE_AdvBallistic_Payload_Penaids.label>
+  <!-- EN: Chaff, radar decoys and a stealth shroud released with the warhead. The missile looks much smaller on the way in, so enemy radars spot it later and have less time to respond. -->
+  <DMSE_AdvBallistic_Payload_Penaids.description>Chaff, señuelos de radar y una cubierta furtiva que se liberan junto con la ojiva. En la aproximación, el misil parece mucho más pequeño, así que los radares enemigos lo detectan más tarde y tienen menos tiempo para reaccionar.</DMSE_AdvBallistic_Payload_Penaids.description>
+  <!-- EN: multiple re-entry vehicles -->
+  <DMSE_AdvBallistic_Payload_MIRV.label>vehículos de reentrada múltiples</DMSE_AdvBallistic_Payload_MIRV.label>
+  <!-- EN: A post-boost bus that releases three separate re-entry vehicles in mid-flight. Each one carries the missile&apos;s warhead and guidance, flies its own track and must be shot down on its own, so the enemy needs a fire control channel and an interceptor for every warhead. All three strike the same target.\n\nShooting the bus down before it releases destroys every warhead at once. -->
+  <DMSE_AdvBallistic_Payload_MIRV.description>Un bus de postimpulso que libera tres vehículos de reentrada separados en pleno vuelo. Cada uno lleva la ojiva y el guiado del misil, sigue su propia trayectoria y hay que derribarlo por separado, así que el enemigo necesita un canal de control de tiro y un interceptor por cada ojiva. Los tres impactan en el mismo objetivo.\n\nDerribar el bus antes de que los libere destruye todas las ojivas a la vez.</DMSE_AdvBallistic_Payload_MIRV.description>
+  <!-- EN: MIRV with decoys -->
+  <DMSE_AdvBallistic_Payload_MIRVDecoy.label>MIRV con señuelos</DMSE_AdvBallistic_Payload_MIRVDecoy.label>
+  <!-- EN: A post-boost bus that releases two re-entry vehicles mixed in with three heavy decoys, in random order. The decoys look exactly like the warheads on radar and fall all the way to the target. Both warheads carry the missile&apos;s warhead and guidance and strike the same target.\n\nShooting the missile down before release stops it from deploying its terminal payloads. -->
+  <DMSE_AdvBallistic_Payload_MIRVDecoy.description>Un bus de postimpulso que libera dos vehículos de reentrada mezclados con tres señuelos pesados, en orden aleatorio. En el radar, los señuelos se ven exactamente como las ojivas y caen hasta el objetivo. Los dos vehículos llevan la ojiva y el guiado del misil e impactan en el mismo objetivo.\n\nDerribar el misil antes de que los libere impide que despliegue sus cargas terminales.</DMSE_AdvBallistic_Payload_MIRVDecoy.description>
+  <!-- EN: decoy warheads -->
+  <DMSE_AdvBallistic_Payload_Decoys.label>ojivas señuelo</DMSE_AdvBallistic_Payload_Decoys.label>
+  <!-- EN: Releases four reflector decoys and one dummy warhead in mid-flight, each with a radar shape and infrared signature close to the missile&apos;s. The light decoys burn up on re-entry, while the heavy one joins the terminal penetration but does no actual damage. -->
+  <DMSE_AdvBallistic_Payload_Decoys.description>Libera en pleno vuelo cuatro señuelos reflectores y una ojiva falsa, cada uno con una forma de radar y una firma infrarroja parecidas a las del misil. Los señuelos ligeros se queman en la reentrada, y el pesado se suma a la penetración terminal, pero no hace daño real.</DMSE_AdvBallistic_Payload_Decoys.description>
+  <!-- EN: Amatol warhead -->
+  <DMSE_LegacyBallistic_Warhead_Amatol.label>ojiva de amatol</DMSE_LegacyBallistic_Warhead_Amatol.label>
+  <!-- EN: A large, simple warhead of amatol explosive, stable and cheap enough to make from industrial materials. It leaves a big hole and nothing more. -->
+  <DMSE_LegacyBallistic_Warhead_Amatol.description>Una ojiva grande y simple de amatol, un explosivo estable y lo bastante barato para fabricarlo con materiales industriales. Deja un gran agujero y nada más.</DMSE_LegacyBallistic_Warhead_Amatol.description>
+  <!-- EN: Trialen warhead -->
+  <DMSE_LegacyBallistic_Warhead_Trialen.label>ojiva de trialeno</DMSE_LegacyBallistic_Warhead_Trialen.label>
+  <!-- EN: A warhead of trialen explosive with an incendiary component, so the impact starts fires around the crater. Slightly more expensive than amatol. -->
+  <DMSE_LegacyBallistic_Warhead_Trialen.description>Una ojiva de trialeno, un explosivo con un componente incendiario, así que el impacto provoca incendios alrededor del cráter. Algo más cara que la de amatol.</DMSE_LegacyBallistic_Warhead_Trialen.description>
+  <!-- EN: image-recognition seeker -->
+  <DMSE_Sabre_Guidance_Imaging.label>buscador de reconocimiento de imagen</DMSE_Sabre_Guidance_Imaging.label>
+  <!-- EN: A compact camera seeker with onboard target recognition. It picks the most dangerous enemy creature in the open, then the largest, and ignores anyone under a roof. Once locked, it follows the target as it moves. If it finds no target it reports none, leaving a loiter flight control to hold and keep looking. -->
+  <DMSE_Sabre_Guidance_Imaging.description>Un buscador compacto con cámara y reconocimiento de objetivos a bordo. Elige la criatura enemiga más peligrosa que esté al descubierto, después la más grande, e ignora a quien esté bajo techo. Una vez que la fija, la sigue mientras se mueve. Si no encuentra objetivo, lo informa, y deja que un control de vuelo de merodeo lo mantenga en espera y siga buscando.</DMSE_Sabre_Guidance_Imaging.description>
+  <!-- EN: inertial guidance -->
+  <DMSE_Shahed_Guidance_Inertial.label>guiado inercial</DMSE_Shahed_Guidance_Inertial.label>
+  <!-- EN: Standard inertial guidance with no target recognition or terminal guidance. Uses one fire-control channel. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures. -->
+  <DMSE_Shahed_Guidance_Inertial.description>Guiado inercial estándar, sin reconocimiento de objetivos ni guiado terminal. Usa un canal de control de tiro. Los impactos se dispersan alrededor del centro del mapa objetivo. No fija edificios ni criaturas.</DMSE_Shahed_Guidance_Inertial.description>
+  <!-- EN: TV guidance -->
+  <DMSE_Shahed_Guidance_TV.label>guiado por TV</DMSE_Shahed_Guidance_TV.label>
+  <!-- EN: An optional TV guidance module. When the drone reaches the target map, you choose the impact point. Uses two fire-control channels instead of one. Enemy drones with this module use inertial guidance instead. -->
+  <DMSE_Shahed_Guidance_TV.description>Un módulo opcional de guiado por TV. Cuando el dron llega al mapa objetivo, eliges el punto de impacto. Usa dos canales de control de tiro en vez de uno. Los drones enemigos con este módulo recurren al guiado inercial.</DMSE_Shahed_Guidance_TV.description>
+  <!-- EN: radar-homing seeker -->
+  <DMSE_Shahed_Guidance_RadarHoming.label>buscador de emisiones de radar</DMSE_Shahed_Guidance_RadarHoming.label>
+  <!-- EN: A passive seeker that homes on radar emissions only. It locks onto the most powerful enemy radar that is switched on; if there is no radar to lock, it reports no target instead of falling back to a power grid. Combine it with a loiter flight control to keep the drone waiting overhead until a radar comes on. Passive acoustic mirrors are invisible to it. -->
+  <DMSE_Shahed_Guidance_RadarHoming.description>Un buscador pasivo que se guía solo por las emisiones de radar. Se fija en el radar enemigo encendido más potente; si no hay ningún radar en el que fijarse, informa que no hay objetivo en vez de recurrir a una red eléctrica. Combínalo con un control de vuelo de merodeo para que el dron espere sobre la zona hasta que se encienda un radar. Los espejos acústicos pasivos le son invisibles.</DMSE_Shahed_Guidance_RadarHoming.description>
+  <!-- EN: loiter flight control -->
+  <DMSE_Payload_Loiter.label>control de vuelo de merodeo</DMSE_Payload_Loiter.label>
+  <!-- EN: Flight-control software and an extra fuel reserve for loitering munitions. When the seeker finds nothing on arrival, the drone does not fall back to inertial guidance: it holds over the target area for about an in-game hour, re-running its seeker every few seconds, and only dives on an inertial impact point once that time runs out.\n\nA loitering drone still sits in the interception wave: terminal defences can shoot it down the whole time it waits. Requires a loitering munition airframe. -->
+  <DMSE_Payload_Loiter.description>Software de control de vuelo y una reserva extra de combustible para municiones merodeadoras. Cuando el buscador no encuentra nada al llegar, el dron no recurre al guiado inercial: se mantiene sobre la zona objetivo durante cerca de una hora de juego, vuelve a correr su buscador cada pocos segundos y solo se lanza en picada sobre un punto de impacto inercial cuando se acaba ese tiempo.\n\nUn dron que merodea sigue en la oleada de intercepción: las defensas terminales pueden derribarlo durante toda la espera. Requiere un fuselaje de munición merodeadora.</DMSE_Payload_Loiter.description>
+  <!-- EN: astrofire warhead -->
+  <DMSE_Warhead_Astrofuel.label>ojiva de astrofuego</DMSE_Warhead_Astrofuel.label>
+  <!-- EN: A fuel-air warhead filled with astrofuel. It bursts into a wide cloud of pink astrofire that keeps burning even in vacuum. It is deadly to people and anything flammable, but it does little to steel and stone structures. -->
+  <DMSE_Warhead_Astrofuel.description>Una ojiva de combustible-aire llena de astrobustible. Estalla en una gran nube de astrofuego rosa que sigue ardiendo incluso en el vacío. Es mortal para las personas y para todo lo inflamable, pero le hace poco a las estructuras de acero y piedra.</DMSE_Warhead_Astrofuel.description>
+  <!-- EN: astrofuel liquid motor -->
+  <DMSE_Propulsion_Astrofuel.label>motor líquido de astrobustible</DMSE_Propulsion_Astrofuel.label>
+  <!-- EN: A liquid-fuel rocket motor that burns refined astrofuel. It is faster and flies farther than a boosted solid motor. -->
+  <DMSE_Propulsion_Astrofuel.description>Un motor cohete de combustible líquido que quema astrobustible refinado. Es más rápido y llega más lejos que un motor sólido potenciado.</DMSE_Propulsion_Astrofuel.description>
+  <!-- EN: astrofuel rocket sustainer -->
+  <DMSE_AdvCruise_Propulsion_Astrofuel.label>cohete de crucero de astrobustible</DMSE_AdvCruise_Propulsion_Astrofuel.label>
+  <!-- EN: A throttleable liquid rocket that burns refined astrofuel for the whole flight. It is much faster than a turbofan and loses little range, but its hot plume is easy to spot. -->
+  <DMSE_AdvCruise_Propulsion_Astrofuel.description>Un cohete líquido de empuje regulable que quema astrobustible refinado durante todo el vuelo. Es mucho más rápido que un turbofán y pierde poco alcance, pero su penacho caliente es fácil de detectar.</DMSE_AdvCruise_Propulsion_Astrofuel.description>
+</LanguageData>
