@@ -320,6 +320,25 @@ Se agregan acá a medida que aparezcan, con su origen.
 | stances: defensive / normal / aggressive | Defensiva / Normal / Agresiva | propuesta | En femenino, por «postura» |
 | born traits | Robusto, Tirador nato, Luchador, Piel gruesa, Veloz, Estoico, Afortunado, Austero, Frágil, Manos temblorosas, Torpe, Blando, Cobarde, Enfermizo, Gafe, Codicioso | propuesta | «Luchador» y «Codicioso» como los rasgos oficiales |
 | stagger / tend quality / mental break | escalonamiento / calidad del tratamiento médico / colapso mental | oficial | |
+| national policy / political power / field / default policy | política nacional / poder político / área / política por defecto | propuesta | Parte A (13-dic-2026) |
+| enact (policy) / edict / issue (edict) | decretar / edicto / promulgar | propuesta | Parte A |
+| policy compatibility / estrangement | compatibilidad de políticas / distanciamiento | propuesta | Parte A |
+| intel / Use intel | información / Usar información | propuesta | Parte A |
+| Court Infiltration / Court Aide / plot | «Infiltración en la corte» / asistente en la corte / intriga | propuesta | «Intriga de políticas», «Intriga de doctrina» |
+| counterintelligence roll | tirada de contrainteligencia | propuesta | Parte A |
+| suzerain / suzerain policies / levy (tribute) policy | soberano / políticas del soberano / política de tributo | propuesta | Parte A |
+| directive / posting / slot | directriz / destino / espacio | propuesta | Gobernadores y espías |
+| independence groundwork / breakaway movement | preparativos para la independencia / movimiento separatista | propuesta | Parte A |
+| Allegiance colors / Faint | Colores por bando / Tenue | propuesta | Botón de territorio del mapa del mundo |
+| war backing | apoyo en guerras | propuesta | Como «Apoyar a {0}», ya traducido |
+| endless war / succession dispute | guerra sin fin / disputa por la sucesión | propuesta | |
+| Power Void / Power Struggle | vacío de poder / lucha de poder | propuesta | En minúscula dentro de la frase |
+| instant recall | regreso inmediato | propuesta | Llamar de vuelta a un colono que está fuera |
+| entity raid | asalto de entidades | propuesta | |
+| token of trust (Yuran) | ficha de confianza | propuesta | |
+| moonshine (TTancon) | licor clandestino | propuesta | |
+| seal merit | mérito de sello | propuesta | |
+| trade route income bonus stacking | combinación de bonificaciones de ingresos | propuesta | Ajuste del mod |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no

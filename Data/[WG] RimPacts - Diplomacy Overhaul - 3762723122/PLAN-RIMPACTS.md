@@ -181,7 +181,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
 
 - 13-dic-2026: plan armado. Mod de Steam con `timeupdated` `1797089047` (12-dic-2026), igual que la extracción.
   Quedan 15.832 `TODO` en `Keyed` y 218 en `DefInjected`. Sigue la parte A.
+- 13-dic-2026 (en la nube, rama `rimpacts-parte-a`): parte A hecha, salvo el paso 0. `traducir.py tabla` tiene
+  `--filtro` con su prueba. Traducidos 977 textos: política nacional (`Rpt_NP_`, 354), tributarios (`Rpt_TR_`,
+  350), lo nuevo del archivo principal y los sueltos (210, elegidos por prefijo porque en la nube no está el inglés
+  de origen: `Rpt_RC_`, `Rpt_SL_`, `Rpt_TX_`, `Rpt_AC_`, `Rpt_RQ_`, `Rpt_SF_`, `Rpt_Set_` que no son de razas, cartas
+  sueltas, etc.; algunos son de razas, como `Rpt_RS_` y `Rpt_AC_YR_`) y todos los `DefInjected` salvo la ficha de
+  cada raza (63). Términos nuevos en el glosario. El paso 0 (mirar `timeupdated` en Steam) queda para el PC.
+  Quedan 14.932 `TODO` en `Keyed` y 141 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-Parte A: el control del inglés (paso 0), el filtro `--filtro` con su prueba y lo general 1.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte B: lo general 2.
