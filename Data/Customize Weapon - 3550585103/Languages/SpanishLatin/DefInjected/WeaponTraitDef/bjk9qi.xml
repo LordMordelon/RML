@@ -136,28 +136,16 @@
   <CWF_Trait_LaserSight.label>mira láser</CWF_Trait_LaserSight.label>
   <!-- EN: A laser sight that projects a visible dot onto the target. It speeds up aiming and improves accuracy at close to medium range. -->
   <CWF_Trait_LaserSight.description>Este módulo proyecta un punto láser visible directamente sobre el objetivo. Esto permite apuntar de forma rápida e intuitiva, lo que acelera significativamente la adquisición de objetivos y aumenta la precisión en enfrentamientos a corta y media distancia.</CWF_Trait_LaserSight.description>
-  <!-- EN: grenade launcher -->
-  <CWF_Trait_GrenadeLauncher.label>lanzagranadas</CWF_Trait_GrenadeLauncher.label>
-  <!-- EN: This launcher fires a single high-explosive grenade for strong area damage. It must be reloaded after each shot. -->
-  <CWF_Trait_GrenadeLauncher.description>Este accesorio bajo cañón permite al arma disparar una única granada de fragmentación de alto explosivo, proporcionando una potente opción de área de efecto. Debe recargarse después de cada uso.</CWF_Trait_GrenadeLauncher.description>
+  <!-- EN: underbarrel launcher -->
+  <CWF_Trait_UnderbarrelLauncher.label>lanzador bajo el cañón</CWF_Trait_UnderbarrelLauncher.label>
+  <!-- EN: A modular underbarrel launcher capable of firing frag grenades, EMP shells, smoke shells, or incendiary shells. -->
+  <CWF_Trait_UnderbarrelLauncher.description>Un lanzador modular bajo el cañón que puede disparar granadas de fragmentación, proyectiles PEM, proyectiles de humo o proyectiles incendiarios.</CWF_Trait_UnderbarrelLauncher.description>
   <!-- EN: grenade -->
-  <CWF_Trait_GrenadeLauncher.abilityProps.chargeNoun>granada</CWF_Trait_GrenadeLauncher.abilityProps.chargeNoun>
-  <!-- EN: EMP cannon -->
-  <CWF_Trait_EMPLauncher.label>cañón PEM</CWF_Trait_EMPLauncher.label>
-  <!-- EN: This launcher fires EMP shells that stun mechanoids and disable electronics. It can fire twice before reloading. -->
-  <CWF_Trait_EMPLauncher.description>Este lanzador bajo cañón dispara proyectiles PEM especializados. Al impactar, liberan un potente pulso electromagnético capaz de aturdir a los mecanoides y desactivar los aparatos electrónicos. Se puede disparar dos veces antes de tener que recargarlo.</CWF_Trait_EMPLauncher.description>
+  <CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.0.chargeNoun>granada</CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.0.chargeNoun>
   <!-- EN: shell -->
-  <CWF_Trait_EMPLauncher.abilityProps.chargeNoun>proyectil</CWF_Trait_EMPLauncher.abilityProps.chargeNoun>
-  <!-- EN: smoke launcher -->
-  <CWF_Trait_SmokeLauncher.label>lanzador de humo</CWF_Trait_SmokeLauncher.label>
-  <!-- EN: This launcher fires smoke shells that create a dense cloud on impact. It can fire twice before reloading. -->
-  <CWF_Trait_SmokeLauncher.description>Este lanzador bajo cañón dispara proyectiles que liberan una densa nube de humo al impactar. Es perfecto para ocultar las líneas de visión y crear cobertura. Contiene dos proyectiles y debe recargarse después de su uso.</CWF_Trait_SmokeLauncher.description>
+  <CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.1.chargeNoun>proyectil</CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.1.chargeNoun>
   <!-- EN: shell -->
-  <CWF_Trait_SmokeLauncher.abilityProps.chargeNoun>proyectil</CWF_Trait_SmokeLauncher.abilityProps.chargeNoun>
-  <!-- EN: incendiary launcher -->
-  <CWF_Trait_IncendiaryLauncher.label>lanzador incendiario</CWF_Trait_IncendiaryLauncher.label>
-  <!-- EN: This launcher fires a single incendiary shell that spreads fire on impact. It must be reloaded after each shot. -->
-  <CWF_Trait_IncendiaryLauncher.description>Este accesorio bajo cañón dispara un único proyectil incendiario. Al impactar, estalla y salpica una amplia zona con quimbustible ardiente, creando un campo de fuego. Debe recargarse después de cada disparo.</CWF_Trait_IncendiaryLauncher.description>
+  <CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.2.chargeNoun>proyectil</CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.2.chargeNoun>
   <!-- EN: shell -->
-  <CWF_Trait_IncendiaryLauncher.abilityProps.chargeNoun>proyectil</CWF_Trait_IncendiaryLauncher.abilityProps.chargeNoun>
+  <CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.3.chargeNoun>proyectil</CWF_Trait_UnderbarrelLauncher.modExtensions.0.ammoOptions.3.chargeNoun>
 </LanguageData>
