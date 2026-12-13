@@ -51,34 +51,66 @@ Si una sesión rinde más, se adelanta la parte siguiente. Las partes B y C pued
 
 ## Decisiones para Angel
 
-1. **Nombres de los vehículos de VVE** (los modelos, como «Bunsen», «Roadkill», «Scytheman»): propuesta, **dejarlos
-   en inglés**, como los nombres propios de armas en Expedition («Hellfire», «Sabre»), y traducir lo demás («camioneta
-   Bunsen»). Si prefieres traducirlos, como se hizo con «turbonada», se decide en la parte B, antes de traducir VVE.
+1. **Nombres de los vehículos: aprobado por Angel el 13-dic** (parte B), tal como está abajo. Pidió una propuesta «estilo vanilla». Regla, la
+   misma de las armas: el apodo se traduce, en minúscula y sin comillas, como «turbonada»; lo que es nombre propio
+   (de persona, de pueblo o en otro idioma) queda igual, con mayúscula, como «Kord». La descripción dice qué es:
+   «El mechero es un tanque ligero básico…». El plano de construcción lleva el mismo nombre.
+
+   | Inglés | Qué es | Propuesta |
+   |---|---|---|
+   | Bang Bus | bus de pasajeros (nivel 1) | autobús |
+   | Bunsen | tanque ligero lanzallamas | mechero |
+   | Dinghy | lancha a motor básica | bote |
+   | Dirtbike | moto todoterreno | moto de cross |
+   | Frog | cápsula de transporte reutilizable | rana |
+   | Highwayman | vehículo de combate de infantería | salteador |
+   | Mule | transporte de carga | mula |
+   | Prowler | todoterreno de exploración | merodeador |
+   | Roadkill | tanque mediano | arrollador |
+   | Scytheman | lanzacohetes hecho con un vehículo agrícola | segador |
+   | Toad | cápsula de asalto con mortero | sapo |
+   | Traveller | auto de carretera | viajero |
+   | Bulldog | tanque de batalla (nivel 2) | buldog |
+   | Charley | motocicleta | Charley |
+   | Mosquito | helicóptero | mosquito |
+   | Roadrunner | camión de carga | correcaminos |
+   | Smuggler | avión de transporte | contrabandista |
+   | Snatcher | furgoneta de pasajeros | secuestrador |
+   | Tango | transporte blindado de personal | Tango |
+   | Trawler | barco | pesquero |
+   | Wagon | auto todo uso | camioneta |
+   | Warbird | avión de caza | ave de guerra |
+   | Wisent | camión militar | bisonte |
+
+   Tier 3 (parte D), con la misma regla: Badger «tejón», Big Rig «tráiler», Burya «Burya», Cherokee «Cherokee»,
+   Goliath «Goliat», Hermano «Hermano», Lightning «relámpago», Louie «Louie», Marshal «mariscal», Nomad «nómada»,
+   Paladin «paladín», Springbok «springbok», Udar «Udar».
 
 ## Estado
 
 - [x] A. Vehicle Framework (13-dic): 716 textos, plan y glosario. Los 8 `Keyed` cuyo inglés es su propia clave
       (`Transport`, `Hybrid`…) se aplicaron con `--claves`; `Hybrid` va «híbrido», igual que la oficial, que usa esa clave
-- [ ] B. VVE, primera mitad
-- [ ] C. VVE, segunda mitad
+- [x] B y C. VVE entero (13-dic), en una sesión: 923 textos. Nombres de vehículos como en la decisión 1; términos
+      nuevos en el glosario
 - [ ] D. VVE - Tier 3
 - [ ] E. Índice, subida y prueba en el juego
 
-## Próxima sesión (13-dic-2026, después de la parte A)
+## Próxima sesión (13-dic-2026, después de las partes B y C)
 
-**Objetivo:** parte B (y C si alcanza): Vanilla Vehicles Expanded (3014906877), 923 `TODO`, 9.957 palabras.
+**Objetivo:** parte D: Vanilla Vehicles Expanded - Tier 3 (3047892432), 504 `TODO`, 5.195 palabras.
 
-**Antes de traducir:** preguntarle a Angel la decisión 1 (nombres de los vehículos). Leer los nombres con
-`traducir.py tabla 3014906877` y mostrarle la lista.
+**Antes de traducir:** nada que preguntar; los nombres de Tier 3 ya están aprobados (decisión 1 y glosario).
 
-**Estado:** Vehicle Framework commiteado (9bd1830d), sin push. VVE y Tier 3 extraídos y sin commitear en
-`Data/!Oskar Potocki/`. La subida se pregunta en la parte E (o antes, si Angel lo pide).
+**Estado:** Vehicle Framework (9bd1830d) y VVE commiteados, sin push. Tier 3 extraído y sin commitear en
+`Data/!Oskar Potocki/`. La subida se pregunta en la parte E.
 
-**Cómo, lo que sirvió en la parte A:** la tabla con `--palabras 99999`; juntar los textos de igual inglés; escribirlos
-a mano en `.py` de la carpeta temporal (un diccionario `clave → texto` por tanda); llenar la tabla **por el inglés**,
-no por la clave, porque hay claves repetidas con distinto inglés en archivos distintos (`MoveSpeed.label`: «move speed» y
-«Move speed»): esas van aparte. El `tabla` tarda unos minutos, porque busca cada texto en todo RML.
+**Cómo, lo que sirvió en la parte B:** la tabla con `--palabras 99999` (tarda segundos); agruparla por inglés (497
+distintos de 923 en VVE) y escribir cada inglés una vez en un `.txt` `número<TAB>texto`, con el `\n` tal cual y el XML
+escapado (`&lt;color…&gt;`); las reglas de gramática sin su prefijo, que el script le pone. Llenar la tabla por el
+inglés y después corregir a mano por clave lo que cambia de género (`ImpactDamage_High` «alto» contra
+`Acceleration_High` «alta»). Las descripciones de los vehículos terminan con la tripulación y el combustible, en el
+formato del glosario.
 
-**Trampas vistas:** `aplicar` deja en `TODO` los textos cuyo inglés es una clave de `Keyed` (`Combat`, `Hybrid`): si
-son texto de verdad, se aplican con `--claves`, y si la clave es también del juego, con el valor de la oficial. Los
-textos de más de 180 caracteres se leen enteros antes de traducir (la vista recortada engaña).
+**Trampas vistas:** `aplicar` avisa los marcadores que faltan en las reglas de memes (`[deity0_possessive]`,
+`[founder_pronoun]`): es el español, que no los necesita. Los avisos de términos de «land» (tierra), «off-road»
+(todoterreno) y «launch» (lanzar) no son de vehículos aéreos: están bien.

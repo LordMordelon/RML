@@ -67,3 +67,50 @@ en otro mod) o *propuesta*.
 | hitbox | **zona de impacto** | propuesta | Solo en las herramientas de desarrollo |
 | pathing / pathfinder | **rutas** / **buscador de rutas** | propuesta | Herramientas de desarrollo |
 | Animator, keyframe, dopesheet, blend tree, state machine | **animador**, **fotograma clave**, **hoja de tiempos**, **árbol de mezcla**, **máquina de estados** | propuesta | El editor de animaciones de `ST_*`, solo para quien hace mods |
+
+## Vanilla Vehicles Expanded
+
+Nombres de los vehículos (decisión de Angel del 13-dic, en el plan): el apodo se traduce, en minúscula y sin comillas;
+lo que es nombre propio queda igual. El plano de construcción lleva el mismo nombre.
+
+| Inglés | Español | Inglés | Español |
+|---|---|---|---|
+| Bang Bus | **autobús** | Bulldog | **buldog** |
+| Bunsen | **mechero** | Charley | **Charley** |
+| Dinghy | **bote** | Mosquito | **mosquito** |
+| Dirtbike | **moto de cross** | Roadrunner | **correcaminos** |
+| Frog | **rana** | Smuggler | **contrabandista** |
+| Highwayman | **salteador** | Snatcher | **secuestrador** |
+| Mule | **mula** | Tango | **Tango** |
+| Prowler | **merodeador** | Trawler | **pesquero** |
+| Roadkill | **arrollador** | Wagon | **camioneta** |
+| Scytheman | **segador** | Warbird | **ave de guerra** (el ave) |
+| Toad | **sapo** | Wisent | **bisonte** |
+| Traveller | **viajero** | | |
+
+Tier 3 (parte D): Badger **tejón**, Big Rig **tráiler**, Burya **Burya**, Cherokee **Cherokee**, Goliath **Goliat**,
+Hermano **Hermano**, Lightning **relámpago**, Louie **Louie**, Marshal **mariscal**, Nomad **nómada**, Paladin
+**paladín**, Springbok **springbok**, Udar **Udar**.
+
+| Inglés | Español | Origen | Notas |
+|---|---|---|---|
+| tier 1 / tier 2 vehicles | **vehículos de nivel 1** / **de nivel 2** | propuesta | «Nivel» solo en el botón |
+| chemfuel / chemtank | **quimbustible** / **tanque de quimbustible** | oficial / propuesta | «Tipo de combustible: Quimbustible» |
+| Crew: Driver x1, Gunner x1, Passenger x5 | **Tripulación: Conductor x1, Artillero x1, Pasajero x5** | propuesta | *Pilot* «Piloto», *Operator* «Operador»; *rider* (moto) «motociclista» |
+| gas guzzler | **gasta mucho combustible** | propuesta | |
+| wreck / restore | **restos** / **restaurar** | propuesta | «Restaurar restos» |
+| garage door / auto garage door | **puerta de garaje** / **puerta de garaje automática** | propuesta | |
+| garage bench / garage cabinet | **banco de taller** / **gabinete de taller** | propuesta | Como el «gabinete para herramientas» oficial |
+| refueling pump | **surtidor de combustible** | propuesta | |
+| car alternator, car wheel… | **alternador de vehículo**, **rueda de vehículo**… | propuesta | Con «de vehículo»: «batería» sola es la oficial del juego |
+| engine block | **bloque de motor** | propuesta | |
+| Engine, Gearbox, Dashboard, Upholstery | **Motor**, **Caja de cambios**, **Tablero**, **Tapicería** | propuesta | Las piezas van con mayúscula, como en inglés |
+| bumper / hood / roof / side panel | **parachoques** / **capó** / **techo** / **panel lateral** | propuesta | |
+| track / drive sprocket / armor plating | **oruga** / **rueda motriz** / **blindaje** | RML + propuesta | «Blindaje frontal», «Blindaje trasero» |
+| thruster / landing skid / rotor mast | **propulsor** / **patín de aterrizaje** / **mástil del rotor** | propuesta | |
+| high-explosive shell | **obús explosivo** | oficial | |
+| Fire for effect | **Fuego de eficacia** | propuesta | |
+| roadrage / aerophilia / sirens' call | **furia al volante** / **aerofilia** / **canto de sirenas** | propuesta | Los pensamientos de los preceptos |
+| skyseekers / nauticals / travelers / roadragers | **buscacielos** / **náuticos** / **viajeros** / **furiosos del asfalto** | propuesta | Los memes |
+| sunday driver | **conductor dominguero** | propuesta | Precepto de aceleración |
+| Gameplay effect | **Efecto de juego** | RML | |
