@@ -1,55 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <Operation Class="PatchOperationFindMod">
-    <mods>
-      <li>Combat Extended</li>
-    </mods>
-    <match Class="PatchOperationSequence">
-      <success>Always</success>
-      <operations>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/LifeStagePenetrationDef[defName="AnimalBabyTiny"]/label</xpath>
-          <value>
-            <!-- EN: animal baby tiny AP factors -->
-            <label>factores de PA de cría animal diminuta</label>
-          </value>
-        </li>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/LifeStagePenetrationDef[defName="AnimalBaby"]/label</xpath>
-          <value>
-            <!-- EN: animal baby AP factors -->
-            <label>factores de PA de cría animal</label>
-          </value>
-        </li>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/LifeStagePenetrationDef[defName="AnimalJuvenile"]/label</xpath>
-          <value>
-            <!-- EN: animal juvenile AP factors -->
-            <label>factores de PA de animal juvenil</label>
-          </value>
-        </li>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/LifeStagePenetrationDef[defName="EusocialInsectLarva"]/label</xpath>
-          <value>
-            <!-- EN: eusocial insect larva AP factors -->
-            <label>factores de PA de larva de insecto eusocial</label>
-          </value>
-        </li>
-        <li Class="PatchOperationReplace">
-          <success>Always</success>
-          <xpath>/Defs/LifeStagePenetrationDef[defName="EusocialInsectJuvenile"]/label</xpath>
-          <value>
-            <!-- EN: eusocial insect juvenile AP factors -->
-            <label>factores de PA de insecto eusocial juvenil</label>
-          </value>
-        </li>
-      </operations>
-    </match>
-  </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>/Defs/ThingDef[defName="Bear_Polar"]/tools/li[1]/label</xpath>
@@ -878,29 +828,13 @@
     <success>Always</success>
     <xpath>/Defs/ThingDef[defName="Iguana"]/tools/li[2]/label</xpath>
     <value>
-      <!-- EN: left claw -->
-      <label>garra izquierda</label>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <success>Always</success>
-    <xpath>/Defs/ThingDef[defName="Iguana"]/tools/li[3]/label</xpath>
-    <value>
-      <!-- EN: right claw -->
-      <label>garra derecha</label>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <success>Always</success>
-    <xpath>/Defs/ThingDef[defName="Iguana"]/tools/li[4]/label</xpath>
-    <value>
       <!-- EN: tail -->
       <label>cola</label>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>/Defs/ThingDef[defName="Iguana"]/tools/li[5]/label</xpath>
+    <xpath>/Defs/ThingDef[defName="Iguana"]/tools/li[3]/label</xpath>
     <value>
       <!-- EN: teeth -->
       <label>dientes</label>

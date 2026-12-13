@@ -1,0 +1,1636 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_BlackBear"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_BlackBear"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_BlackBear"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_BlackBear"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_WildGoose"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_WildGoose"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: rear left claw -->
+            <label>garra trasera izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_WildGoose"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: rear  right claw -->
+            <label>garra trasera derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_WildGoose"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: beak -->
+            <label>pico</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Camel"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Camel"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Camel"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Camel"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Beagle"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Beagle"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Chihuahua"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Chihuahua"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Corgi"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Corgi"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_FrenchBulldog"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_FrenchBulldog"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_GermanShepherd"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_GermanShepherd"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_GreatDane"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_GreatDane"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Poodle"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Poodle"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Pug"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Pug"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Rottweiler"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Rottweiler"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Shih-Tzu"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Shih-Tzu"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_WelshTerrier"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_WelshTerrier"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatAbyssinian"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatAbyssinian"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatAbyssinian"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatAbyssinian"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBengal"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBengal"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBengal"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBengal"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBritishShorthair"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBritishShorthair"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBritishShorthair"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatBritishShorthair"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMaineCoon"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMaineCoon"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMaineCoon"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMaineCoon"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMunchkin"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMunchkin"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMunchkin"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatMunchkin"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatNorwegianForest"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatNorwegianForest"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatNorwegianForest"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatNorwegianForest"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatPersian"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatPersian"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatPersian"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatPersian"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSiamese"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSiamese"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSiamese"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSiamese"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSomali"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSomali"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSomali"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSomali"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSphynx"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSphynx"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSphynx"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_CatSphynx"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Zebra"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Zebra"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Zebra"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Zebra"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Tapir"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Tapir"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Tapir"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Tapir"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Megascorpion"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Megascorpion"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left pincer -->
+            <label>pinza izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Megascorpion"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right pincer -->
+            <label>pinza derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Megascorpion"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: stinger -->
+            <label>aguijón</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Megascorpion"]/tools/li[5]/label</xpath>
+          <value>
+            <!-- EN: chelicerae -->
+            <label>quelíceros</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_IndianElephant"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_IndianElephant"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left foot -->
+            <label>pie izquierdo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_IndianElephant"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right foot -->
+            <label>pie derecho</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_IndianElephant"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: tusk -->
+            <label>colmillo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Boombat"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Boombat"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Boombat"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Boombat"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Kangaroo"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Kangaroo"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: rear left claw -->
+            <label>garra trasera izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Kangaroo"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: rear right claw -->
+            <label>garra trasera derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Kangaroo"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Kangaroo"]/tools/li[5]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Koala"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Koala"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Koala"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Koala"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Platypus"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Platypus"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left spur -->
+            <label>espolón izquierdo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Platypus"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right spur -->
+            <label>espolón derecho</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Platypus"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: beak -->
+            <label>pico</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Hedgehog"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Hedgehog"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_RedPanda"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_RedPanda"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_RedPanda"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_RedPanda"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_MegaWolverine"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_MegaWolverine"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_MegaWolverine"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_MegaWolverine"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lemur"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lemur"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left fist -->
+            <label>puño izquierdo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lemur"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right fist -->
+            <label>puño derecho</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lemur"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Mandrill"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Mandrill"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left fist -->
+            <label>puño izquierdo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Mandrill"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right fist -->
+            <label>puño derecho</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Mandrill"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Crocodile"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Crocodile"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_DesertTortoise"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_DesertTortoise"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: beak -->
+            <label>pico</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_GilaMonster"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_GilaMonster"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Rattlesnake"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Rattlesnake"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: fangs -->
+            <label>colmillos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Anaconda"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Anaconda"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: fangs -->
+            <label>colmillos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Beaver"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Beaver"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: Incisors -->
+            <label>Incisivos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Giraffe"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Giraffe"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Giraffe"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Wildebeest"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Wildebeest"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Wildebeest"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Wildebeest"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: horn -->
+            <label>cuerno</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Coyote"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Coyote"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_ArcticCoyote"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_ArcticCoyote"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Hyena"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Hyena"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Cheetah"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Cheetah"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Cheetah"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Cheetah"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lion"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lion"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lion"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Lion"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Jaguar"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Jaguar"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Jaguar"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="AEXP_Jaguar"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Animals Expanded</li>
+    </mods>
+    <match Class="PatchOperationFindMod">
+      <mods>
+        <li>Odyssey</li>
+      </mods>
+      <nomatch Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: left claw -->
+              <label>garra izquierda</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: right claw -->
+              <label>garra derecha</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Tiger"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: canines -->
+              <label>caninos</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Alligator"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Alligator"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: teeth -->
+              <label>dientes</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: left hoof -->
+              <label>pezuña izquierda</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: right hoof -->
+              <label>pezuña derecha</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Moose"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: antler -->
+              <label>asta</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: left hoof -->
+              <label>pezuña izquierda</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: right hoof -->
+              <label>pezuña derecha</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Muskox"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: horn -->
+              <label>cuerno</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: left claw -->
+              <label>garra izquierda</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: right claw -->
+              <label>garra derecha</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Badger"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: canines -->
+              <label>caninos</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: left fist -->
+              <label>puño izquierdo</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: right fist -->
+              <label>puño derecho</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Gorilla"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: canines -->
+              <label>caninos</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: rear left claw -->
+              <label>garra trasera izquierda</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: rear  right claw -->
+              <label>garra trasera derecha</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Penguin"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: beak -->
+              <label>pico</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Hippopotamus"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Hippopotamus"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: teeth -->
+              <label>dientes</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: left claw -->
+              <label>garra izquierda</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[3]/label</xpath>
+            <value>
+              <!-- EN: right claw -->
+              <label>garra derecha</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Otter"]/tools/li[4]/label</xpath>
+            <value>
+              <!-- EN: canines -->
+              <label>caninos</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Seal"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Seal"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: canines -->
+              <label>caninos</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Walrus"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Walrus"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: tusk -->
+              <label>colmillo</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Porcupine"]/tools/li[1]/label</xpath>
+            <value>
+              <!-- EN: head -->
+              <label>cabeza</label>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName="AEXP_Porcupine"]/tools/li[2]/label</xpath>
+            <value>
+              <!-- EN: Incisors -->
+              <label>Incisivos</label>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

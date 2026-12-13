@@ -2,33 +2,316 @@
 <Patch>
   <Operation Class="PatchOperationFindMod">
     <mods>
-      <li>Biotech</li>
+      <li>Vanilla Animals Expanded — Waste Animals</li>
     </mods>
-    <match Class="PatchOperationFindMod">
-      <mods>
-        <li>Vanilla Animals Expanded — Waste Animals</li>
-      </mods>
-      <nomatch Class="PatchOperationSequence">
-        <success>Always</success>
-        <operations>
-          <li Class="PatchOperationReplace">
-            <success>Always</success>
-            <xpath>/Defs/ThingDef[defName="VAEWaste_ToxicLeather"]/label</xpath>
-            <value>
-              <!-- EN: wasteleather -->
-              <label>toxicuero</label>
-            </value>
-          </li>
-          <li Class="PatchOperationReplace">
-            <success>Always</success>
-            <xpath>/Defs/ThingDef[defName="VAEWaste_ToxicLeather"]/description</xpath>
-            <value>
-              <!-- EN: A poor, dark-greenish brown coloured leather that flakes quite easily. Very flammable. -->
-              <description>Un cuero de mala calidad, de color marrón verdoso oscuro que se descascara con bastante facilidad. Muy inflamable.</description>
-            </value>
-          </li>
-        </operations>
-      </nomatch>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/DamageDef[defName="VAEWaste_FluBite"]/label</xpath>
+          <value>
+            <!-- EN: toxflu bite -->
+            <label>mordedura de toxigripe</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/DamageDef[defName="VAEWaste_FluClaws"]/label</xpath>
+          <value>
+            <!-- EN: toxflu claws -->
+            <label>garras de toxigripe</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/DamageDef[defName="VAEWaste_Sting"]/label</xpath>
+          <value>
+            <!-- EN: toxic sting -->
+            <label>aguijón tóxico</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Hydra"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Hydra"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: fangs -->
+            <label>colmillos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Megatardi"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Megatardi"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: mandibles -->
+            <label>mandíbulas</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Pestigator"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Pestigator"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxafox"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxafox"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxbear"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxbear"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxbear"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxbear"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxiguana"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxiguana"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: tail -->
+            <label>cola</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxiguana"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxlion"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxlion"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left claw -->
+            <label>garra izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxlion"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right claw -->
+            <label>garra derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxlion"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: canines -->
+            <label>caninos</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxscorpion"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxscorpion"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left pincer -->
+            <label>pinza izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxscorpion"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right pincer -->
+            <label>pinza derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxscorpion"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: stinger -->
+            <label>aguijón</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Toxscorpion"]/tools/li[5]/label</xpath>
+          <value>
+            <!-- EN: chelicerae -->
+            <label>quelíceros</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteboar"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteboar"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: tusk -->
+            <label>colmillo</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteboar"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: teeth -->
+            <label>dientes</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wastedeer"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wastedeer"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wastedeer"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wastedeer"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: antler -->
+            <label>asta</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteffalo"]/tools/li[1]/label</xpath>
+          <value>
+            <!-- EN: head -->
+            <label>cabeza</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteffalo"]/tools/li[2]/label</xpath>
+          <value>
+            <!-- EN: left hoof -->
+            <label>pezuña izquierda</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteffalo"]/tools/li[3]/label</xpath>
+          <value>
+            <!-- EN: right hoof -->
+            <label>pezuña derecha</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <success>Always</success>
+          <xpath>/Defs/ThingDef[defName="VAEWaste_Wasteffalo"]/tools/li[4]/label</xpath>
+          <value>
+            <!-- EN: horn -->
+            <label>cuerno</label>
+          </value>
+        </li>
+      </operations>
     </match>
   </Operation>
 </Patch>

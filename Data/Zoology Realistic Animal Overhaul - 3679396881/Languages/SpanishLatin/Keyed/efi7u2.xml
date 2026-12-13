@@ -1,5 +1,51 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!-- EN: Following {0}: {1} -->
+  <Zoology_BabyFollowsArea>Sigue a {0}: {1}</Zoology_BabyFollowsArea>
+  <!-- EN: unrestricted -->
+  <Zoology_UnrestrictedArea>sin restricciones</Zoology_UnrestrictedArea>
+  <!-- EN: This young animal follows its mother&apos;s allowed area until it grows up or is separated from her. -->
+  <Zoology_BabyAreaTip>Este animal joven sigue la zona permitida de su madre hasta que crece o se separa de ella.</Zoology_BabyAreaTip>
+  <!-- EN: {ANIMAL_labelShort} is lactating. Slaughtering her may leave dependent young without milk. -->
+  <Zoology_SlaughterLactatingWarning>{ANIMAL_labelShort} está lactando. Si se la sacrifica, sus crías podrían quedarse sin leche.</Zoology_SlaughterLactatingWarning>
+  <!-- EN: Out of melee reach: sheltered in a tree -->
+  <Zoology_TreeOutOfMeleeReach>Fuera del alcance cuerpo a cuerpo: refugiado en un árbol</Zoology_TreeOutOfMeleeReach>
+  <!-- EN: Body size: {0} / {1} -->
+  <Zoology_BurrowCapacity>Tamaño corporal: {0} / {1}</Zoology_BurrowCapacity>
+  <!-- EN: {0} revenge -->
+  <Zoology_ProvokedManhunter_Label>Venganza de {0}</Zoology_ProvokedManhunter_Label>
+  <!-- EN: {0} has become a manhunter after being disturbed in its shelter by {1}. -->
+  <Zoology_ProvokedManhunter_Text>{0} se volvió cazahombres porque {1} perturbó su refugio.</Zoology_ProvokedManhunter_Text>
+  <!-- EN: Eggs in clutch: {0} -->
+  <Zoology_AquaticOva>Huevos en la puesta: {0}</Zoology_AquaticOva>
+  <!-- EN: Viable eggs: {0} -->
+  <Zoology_AquaticViableOva>Huevos viables: {0}</Zoology_AquaticViableOva>
+  <!-- EN: Incubation: {0} -->
+  <Zoology_AquaticIncubation>Incubación: {0}</Zoology_AquaticIncubation>
+  <!-- EN: Unfertilized -->
+  <Zoology_AquaticUnfertilized>Sin fertilizar</Zoology_AquaticUnfertilized>
+  <!-- EN: Nymph development: {0} -->
+  <Zoology_AquaticNymphDevelopment>Desarrollo de las ninfas: {0}</Zoology_AquaticNymphDevelopment>
+  <!-- EN: Tadpole development: {0} -->
+  <Zoology_AquaticTadpoleDevelopment>Desarrollo de los renacuajos: {0}</Zoology_AquaticTadpoleDevelopment>
+  <!-- EN: Eggs in source clutch: {0} -->
+  <Zoology_AquaticSourceOva>Huevos en la puesta de origen: {0}</Zoology_AquaticSourceOva>
+  <!-- EN: Living nymphs: {0} -->
+  <Zoology_AquaticLivingNymphs>Ninfas vivas: {0}</Zoology_AquaticLivingNymphs>
+  <!-- EN: Living tadpoles: {0} -->
+  <Zoology_AquaticLivingTadpoles>Renacuajos vivos: {0}</Zoology_AquaticLivingTadpoles>
+  <!-- EN: Adults emerged: {0} -->
+  <Zoology_AquaticEmerged>Adultos salidos: {0}</Zoology_AquaticEmerged>
+  <!-- EN: Metamorphosed: {0} -->
+  <Zoology_AquaticMetamorphosed>Metamorfoseados: {0}</Zoology_AquaticMetamorphosed>
+  <!-- EN: DEV: Complete emergence -->
+  <Zoology_DevCompleteEmergence>DEV: completar la salida</Zoology_DevCompleteEmergence>
+  <!-- EN: Age: x{0} -->
+  <Zoology_StatAgeFactor>Edad: x{0}</Zoology_StatAgeFactor>
+  <!-- EN: Age and sex: x{0} -->
+  <Zoology_StatAgeAndSexFactor>Edad y sexo: x{0}</Zoology_StatAgeAndSexFactor>
+  <!-- EN: Age and sex: ×{0} -->
+  <Zoology_HungerRateGrowthFactor>Edad y sexo: ×{0}</Zoology_HungerRateGrowthFactor>
   <!-- EN: Life stage factor -->
   <Zoology_AdjustedOtherFactors>Factor de etapa vital</Zoology_AdjustedOtherFactors>
   <!-- EN: You&apos;ve marked {0} for slaughter—it may react with aggression! -->
@@ -68,12 +114,12 @@
   <Zoology_FleeDistancePredator_Label>Distancia de huida del depredador: {0} (mín {1}, máx {2})</Zoology_FleeDistancePredator_Label>
   <!-- EN: Enable pack hunting -->
   <Zoology_EnablePackHunt_Label>Activar caza en manada</Zoology_EnablePackHunt_Label>
-  <!-- EN: Predators may hunt in packs when appropriate. -->
-  <Zoology_EnablePackHunt_Desc>Los depredadores podrán cazar en manada cuando corresponda.</Zoology_EnablePackHunt_Desc>
-  <!-- EN: Enable advanced predation logic -->
-  <Zoology_EnableAdvancedPredation_Label>Activar lógica de depredación avanzada</Zoology_EnableAdvancedPredation_Label>
-  <!-- EN: Use more advanced logic for predator behavior. -->
-  <Zoology_EnableAdvancedPredation_Desc>Usa una lógica más avanzada para el comportamiento de los depredadores.</Zoology_EnableAdvancedPredation_Desc>
+  <!-- EN: Pack-hunting predators can coordinate their attacks on prey. -->
+  <Zoology_EnablePackHunt_Desc>Los depredadores que cazan en manada pueden coordinar sus ataques contra la presa.</Zoology_EnablePackHunt_Desc>
+  <!-- EN: Advanced hunting behavior -->
+  <Zoology_EnableAdvancedPredation_Label>Comportamiento de caza avanzado</Zoology_EnableAdvancedPredation_Label>
+  <!-- EN: Predators stalk prey and select targets according to their vulnerability and accessibility. -->
+  <Zoology_EnableAdvancedPredation_Desc>Los depredadores acechan a la presa y eligen sus objetivos según lo vulnerables y accesibles que son.</Zoology_EnableAdvancedPredation_Desc>
   <!-- EN: Enable scavenging -->
   <Zoology_EnableScavengering_Label>Activar carroñeo</Zoology_EnableScavengering_Label>
   <!-- EN: Animals with scavenging behavior may feed on corpses. -->
@@ -96,12 +142,12 @@
   <Zoology_MinCombatPowerDefend_Label>Poder de combate mínimo para defender la presa: {0} (mín {1}, máx {2})</Zoology_MinCombatPowerDefend_Label>
   <!-- EN: Enable mammal lactation -->
   <Zoology_EnableMammalLactation_Label>Activar lactancia de mamíferos</Zoology_EnableMammalLactation_Label>
-  <!-- EN: Enable lactation-related features for mammals. -->
-  <Zoology_EnableMammalLactation_Desc>Activa las funciones relacionadas con la lactancia para los mamíferos.</Zoology_EnableMammalLactation_Desc>
+  <!-- EN: Mammal mothers produce milk and nurse their young. -->
+  <Zoology_EnableMammalLactation_Desc>Las madres mamíferas producen leche y amamantan a sus crías.</Zoology_EnableMammalLactation_Desc>
   <!-- EN: Allow handlers to feed baby mammals -->
   <Zoology_EnableHandlerBabyFeeding_Label>Permitir que los cuidadores alimenten a crías de mamíferos</Zoology_EnableHandlerBabyFeeding_Label>
-  <!-- EN: Handlers bring suitable baby food to hungry colony mammals that cannot eat adult food, without requiring medical rest. Lower priority than other animal handling work. Feeding can also be ordered manually. Requires mammal lactation. -->
-  <Zoology_EnableHandlerBabyFeeding_Desc>Los cuidadores llevan alimento adecuado para crías a los mamíferos hambrientos de la colonia que no pueden comer alimento de adulto, sin que necesiten reposo médico. Tiene menor prioridad que el resto del trabajo con animales. La alimentación también se puede ordenar manualmente. Requiere la lactancia de mamíferos.</Zoology_EnableHandlerBabyFeeding_Desc>
+  <!-- EN: Handlers feed hungry mammal infants that cannot yet eat adult food. Requires mammal lactation. -->
+  <Zoology_EnableHandlerBabyFeeding_Desc>Los cuidadores alimentan a las crías de mamífero hambrientas que todavía no pueden comer comida de adulto. Necesita la lactancia de mamíferos.</Zoology_EnableHandlerBabyFeeding_Desc>
   <!-- EN: Lactation auto-slaughter -->
   <Zoology_LactationAutoSlaughter_Label>Sacrificio automático durante la lactancia</Zoology_LactationAutoSlaughter_Label>
   <!-- EN: Allow slaughtering lactating animals -->
@@ -112,8 +158,8 @@
   <Zoology_LactationDisabled_Note>La lactancia está desactivada, por lo que esta opción no está disponible.</Zoology_LactationDisabled_Note>
   <!-- EN: Enable animal childcare -->
   <Zoology_EnableAnimalChildcare_Label>Activar cuidado de crías por los animales</Zoology_EnableAnimalChildcare_Label>
-  <!-- EN: Enable animals protecting and caring for their young. -->
-  <Zoology_EnableAnimalChildcare_Desc>Permite que los animales protejan y cuiden a sus crías.</Zoology_EnableAnimalChildcare_Desc>
+  <!-- EN: Adults of suitable species care for and protect their young. -->
+  <Zoology_EnableAnimalChildcare_Desc>Los adultos de las especies adecuadas cuidan y protegen a sus crías.</Zoology_EnableAnimalChildcare_Desc>
   <!-- EN: Configure childcare species -->
   <Zoology_ConfigureChildcare_Button>Configurar especies con cuidado de crías</Zoology_ConfigureChildcare_Button>
   <!-- EN: Young/clutch protection range: {0} (min {1}, max {2}) -->
@@ -130,44 +176,48 @@
   <Zoology_PreventFleeFromHumansWhileProtectingEggClutches_Desc>Los animales lo bastante fuertes para defender su nidada de humanos y mecanoides no huirán mientras tengan una nidada que proteger.</Zoology_PreventFleeFromHumansWhileProtectingEggClutches_Desc>
   <!-- EN: Enable egg protection -->
   <Zoology_EnableAnimalEggProtection_Label>Activar protección de huevos</Zoology_EnableAnimalEggProtection_Label>
-  <!-- EN: Enable animals defending their eggs and clutch. -->
-  <Zoology_EnableAnimalEggProtection_Desc>Permite que los animales defiendan sus huevos y su nidada.</Zoology_EnableAnimalEggProtection_Desc>
+  <!-- EN: Adults of suitable species defend their nests and eggs. -->
+  <Zoology_EnableAnimalEggProtection_Desc>Los adultos de las especies adecuadas defienden sus nidos y sus huevos.</Zoology_EnableAnimalEggProtection_Desc>
   <!-- EN: {ANIMAL} calms down. -->
   <Zoology_AnimalCalmsDown_Message>{ANIMAL} se calma.</Zoology_AnimalCalmsDown_Message>
   <!-- EN: Force hatch now -->
   <Zoology_DevHatchNow_Label>Forzar eclosión ahora</Zoology_DevHatchNow_Label>
-  <!-- EN: Instantly completes the hatch timer for this egg. -->
-  <Zoology_DevHatchNow_Desc>Completa al instante el temporizador de eclosión de este huevo.</Zoology_DevHatchNow_Desc>
+  <!-- EN: Hatch this egg immediately. -->
+  <Zoology_DevHatchNow_Desc>Hace eclosionar este huevo de inmediato.</Zoology_DevHatchNow_Desc>
   <!-- EN: Enable wound licking -->
   <Zoology_EnableAnimalWoundLicking_Label>Activar lamido de heridas</Zoology_EnableAnimalWoundLicking_Label>
-  <!-- EN: Enable animals licking wounds to help with recovery. -->
-  <Zoology_EnableAnimalWoundLicking_Desc>Permite que los animales laman las heridas para favorecer la recuperación.</Zoology_EnableAnimalWoundLicking_Desc>
-  <!-- EN: Enable ectothermic patch -->
-  <Zoology_EnableEctothermic_Label>Activar parche para ectotermos</Zoology_EnableEctothermic_Label>
-  <!-- EN: Apply special behavior adjustments for ectothermic animals. -->
-  <Zoology_EnableEctothermic_Desc>Aplica ajustes de comportamiento especiales para los animales ectotermos.</Zoology_EnableEctothermic_Desc>
+  <!-- EN: Animals lick bleeding surface wounds to aid recovery. Colony animals do so when their medical care is set to No medical care. -->
+  <Zoology_EnableAnimalWoundLicking_Desc>Los animales lamen sus heridas superficiales que sangran para ayudar a sanar. Los animales de la colonia lo hacen cuando su atención médica está en «Sin atención médica».</Zoology_EnableAnimalWoundLicking_Desc>
+  <!-- EN: Ectotherm thermoregulation -->
+  <Zoology_EnableEctothermic_Label>Termorregulación de ectotermos</Zoology_EnableEctothermic_Label>
+  <!-- EN: Ectothermic animals seek suitable places to regulate their body temperature. -->
+  <Zoology_EnableEctothermic_Desc>Los animales ectotermos buscan lugares adecuados para regular su temperatura corporal.</Zoology_EnableEctothermic_Desc>
   <!-- EN: Configure ectothermic species -->
   <Zoology_ConfigureEctothermic_Button>Configurar especies ectotermas</Zoology_ConfigureEctothermic_Button>
-  <!-- EN: Override Combat Extended penetration -->
-  <Zoology_OverrideCEPenetration_Label>Anular la penetración de Combat Extended</Zoology_OverrideCEPenetration_Label>
-  <!-- EN: Override Combat Extended penetration settings for this mod. -->
-  <Zoology_OverrideCEPenetration_Desc>Anula los ajustes de penetración de Combat Extended para este mod.</Zoology_OverrideCEPenetration_Desc>
+  <!-- EN: Linear meat yield -->
+  <Zoology_LinearMeatAmount_Label>Carne proporcional al tamaño</Zoology_LinearMeatAmount_Label>
+  <!-- EN: Meat yield scales directly with body size. Zoology is balanced for this model; disabling it restores the original meat curve, which overvalues small animals and young offspring. -->
+  <Zoology_LinearMeatAmount_Desc>La carne que se obtiene crece en proporción directa al tamaño corporal. Zoology está equilibrado para este modelo; desactivarlo vuelve a la curva original de carne, que sobrevalora a los animales chicos y a las crías.</Zoology_LinearMeatAmount_Desc>
+  <!-- EN: Dynamic animal growth -->
+  <Zoology_DynamicAnimalGrowth_Label>Crecimiento dinámico de animales</Zoology_DynamicAnimalGrowth_Label>
+  <!-- EN: Young animals gradually change in size and abilities as they mature. -->
+  <Zoology_DynamicAnimalGrowth_Desc>Los animales jóvenes cambian de a poco de tamaño y de capacidades a medida que maduran.</Zoology_DynamicAnimalGrowth_Desc>
   <!-- EN: Combat Extended was not detected. -->
   <Zoology_CENotDetected>No se detectó Combat Extended.</Zoology_CENotDetected>
-  <!-- EN: Combat Extended features are not available in this setup. -->
-  <Zoology_CENotAvailable>Las funciones de Combat Extended no están disponibles en esta configuración.</Zoology_CENotAvailable>
+  <!-- EN: Zoology&apos;s animal damage reduction is disabled while Combat Extended is active. -->
+  <Zoology_CENotAvailable>La reducción de daño a animales de Zoology está desactivada mientras Combat Extended esté activo.</Zoology_CENotAvailable>
   <!-- EN: Enable animal draft control -->
   <Zoology_EnableAnimalDraftControl_Label>Activar control de reclutamiento de animales</Zoology_EnableAnimalDraftControl_Label>
   <!-- EN: Allow animals to be drafted manually. -->
   <Zoology_EnableAnimalDraftControl_Desc>Permite reclutar animales manualmente.</Zoology_EnableAnimalDraftControl_Desc>
   <!-- EN: Enable animal damage reduction -->
   <Zoology_EnableAnimalDamageReduction_Label>Activar reducción de daño en animales</Zoology_EnableAnimalDamageReduction_Label>
-  <!-- EN: Reduce damage taken by animals. -->
-  <Zoology_EnableAnimalDamageReduction_Desc>Reduce el daño que reciben los animales.</Zoology_EnableAnimalDamageReduction_Desc>
-  <!-- EN: Enable custom flee danger -->
-  <Zoology_EnableCustomFleeDanger_Label>Activar umbral de huida personalizado</Zoology_EnableCustomFleeDanger_Label>
-  <!-- EN: Use custom thresholds for fleeing behavior. -->
-  <Zoology_EnableCustomFleeDanger_Desc>Usa umbrales personalizados para el comportamiento de huida.</Zoology_EnableCustomFleeDanger_Desc>
+  <!-- EN: Adjust damage from natural attacks according to the animals&apos; relative body sizes. -->
+  <Zoology_EnableAnimalDamageReduction_Desc>Ajusta el daño de los ataques naturales según el tamaño corporal relativo de los animales.</Zoology_EnableAnimalDamageReduction_Desc>
+  <!-- EN: Threat assessment by body size -->
+  <Zoology_EnableCustomFleeDanger_Label>Evaluación de amenazas por tamaño corporal</Zoology_EnableCustomFleeDanger_Label>
+  <!-- EN: Animals take body-size thresholds into account when deciding whether to flee. -->
+  <Zoology_EnableCustomFleeDanger_Desc>Los animales tienen en cuenta umbrales de tamaño corporal para decidir si huyen.</Zoology_EnableCustomFleeDanger_Desc>
   <!-- EN: Safe body size thresholds -->
   <Zoology_SafeBodySizeThresholds_Label>Umbrales de tamaño corporal seguro</Zoology_SafeBodySizeThresholds_Label>
   <!-- EN: Safe predator body size threshold: {0} -->
@@ -176,8 +226,8 @@
   <Zoology_SafeNonPredatorBodySize_Label>Umbral de tamaño corporal seguro para no depredadores: {0}</Zoology_SafeNonPredatorBodySize_Label>
   <!-- EN: Ignore small pets by raiders -->
   <Zoology_EnableIgnoreSmallPets_Label>Los asaltantes ignoran a las mascotas pequeñas</Zoology_EnableIgnoreSmallPets_Label>
-  <!-- EN: Raider AI may ignore very small animals. -->
-  <Zoology_EnableIgnoreSmallPets_Desc>La IA de los asaltantes podrá ignorar a los animales muy pequeños.</Zoology_EnableIgnoreSmallPets_Desc>
+  <!-- EN: Raiders may ignore the smallest domestic animals. -->
+  <Zoology_EnableIgnoreSmallPets_Desc>Los asaltantes pueden ignorar a los animales domésticos más pequeños.</Zoology_EnableIgnoreSmallPets_Desc>
   <!-- EN: Small pet body size threshold -->
   <Zoology_SmallPetBodySize_Label>Umbral de tamaño corporal de mascota pequeña</Zoology_SmallPetBodySize_Label>
   <!-- EN: Small pet threshold: {0} -->
@@ -188,8 +238,8 @@
   <Zoology_EnableSmallPetNoMelee_Desc>Las mascotas muy pequeñas no responderán con ataques cuerpo a cuerpo.</Zoology_EnableSmallPetNoMelee_Desc>
   <!-- EN: Animals flee from humans -->
   <Zoology_AnimalsFreeFromHumans_Label>Los animales huyen de los humanos</Zoology_AnimalsFreeFromHumans_Label>
-  <!-- EN: Animals may flee from humans based on their settings. -->
-  <Zoology_AnimalsFreeFromHumans_Desc>Los animales podrán huir de los humanos según su configuración.</Zoology_AnimalsFreeFromHumans_Desc>
+  <!-- EN: Selected animal species flee from nearby humans. -->
+  <Zoology_AnimalsFreeFromHumans_Desc>Las especies de animales elegidas huyen de los humanos cercanos.</Zoology_AnimalsFreeFromHumans_Desc>
   <!-- EN: Human search radius: {0} (min {1}, max {2}) -->
   <Zoology_HumanSearchRadius_Label>Radio de búsqueda de humanos: {0} (mín {1}, máx {2})</Zoology_HumanSearchRadius_Label>
   <!-- EN: Flee distance from human: {0} (min {1}, max {2}) -->
@@ -198,18 +248,24 @@
   <Zoology_ConfigureAnimalsFleeHumans_Button>Configurar animales que huyen de humanos</Zoology_ConfigureAnimalsFleeHumans_Button>
   <!-- EN: Enable wild animal reproduction -->
   <Zoology_EnableWildAnimalReproduction_Label>Activar reproducción de animales salvajes</Zoology_EnableWildAnimalReproduction_Label>
-  <!-- EN: Wild animals may reproduce according to this mod&apos;s rules. -->
-  <Zoology_EnableWildAnimalReproduction_Desc>Los animales salvajes podrán reproducirse según las reglas de este mod.</Zoology_EnableWildAnimalReproduction_Desc>
+  <!-- EN: Wild animals breed naturally, increasing their populations. -->
+  <Zoology_EnableWildAnimalReproduction_Desc>Los animales salvajes se reproducen de forma natural y aumentan su población.</Zoology_EnableWildAnimalReproduction_Desc>
   <!-- EN: Pause wild-to-wild mating when the ecosystem is overloaded -->
   <Zoology_LimitWildAnimalReproductionByEcosystem_Label>Pausar el apareamiento entre salvajes cuando el ecosistema esté sobrecargado</Zoology_LimitWildAnimalReproductionByEcosystem_Label>
-  <!-- EN: Wild animals will not mate with other wild animals when the map&apos;s current ecosystem weight reaches the configured share of the biome limit. Mating with player or faction animals is not blocked. -->
-  <Zoology_LimitWildAnimalReproductionByEcosystem_Desc>Los animales salvajes no se aparearán con otros animales salvajes cuando el peso ecosistémico actual del mapa alcance la proporción configurada del límite del bioma. No se bloquea el apareamiento con animales del jugador o de facciones.</Zoology_LimitWildAnimalReproductionByEcosystem_Desc>
-  <!-- EN: Force random wild animals to leave an overloaded ecosystem -->
-  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>Forzar a animales salvajes al azar a abandonar un ecosistema sobrecargado</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>
-  <!-- EN: When wild reproduction leaves the map above the configured ecosystem weight limit, a random wild animal will occasionally be ordered to leave the map. Childcare families leave together; egg-laying mothers currently guarding clutches are excluded. -->
-  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>Cuando la reproducción salvaje deja el mapa por encima del límite de peso ecosistémico configurado, de vez en cuando se ordenará a un animal salvaje al azar que abandone el mapa. Las familias con crías se van juntas; se excluye a las madres ponedoras que estén cuidando una nidada.</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>
-  <!-- EN: Ecosystem weight limit: {0:0.##}x vanilla limit (range {1:0.#}-{2:0.#}) -->
-  <Zoology_WildAnimalReproductionEcosystemLimit_Label>Límite de peso ecosistémico: {0:0.##}x del límite vanilla (rango {1:0.#}-{2:0.#})</Zoology_WildAnimalReproductionEcosystemLimit_Label>
+  <!-- EN: Limits mating between wild animals when the biome reaches its configured wildlife capacity. Mating with faction animals is not affected. -->
+  <Zoology_LimitWildAnimalReproductionByEcosystem_Desc>Limita el apareamiento entre animales salvajes cuando el bioma llega a la capacidad de fauna configurada. No afecta el apareamiento con animales de facciones.</Zoology_LimitWildAnimalReproductionByEcosystem_Desc>
+  <!-- EN: Force wild animals to leave an overloaded ecosystem -->
+  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>Forzar a los animales salvajes a dejar un ecosistema sobrecargado</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Label>
+  <!-- EN: When the local wildlife population exceeds its limit, animals of the most numerous species begin to leave the map. -->
+  <Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>Cuando la población de fauna del lugar pasa su límite, los animales de las especies más numerosas empiezan a dejar el mapa.</Zoology_ForceWildAnimalsToLeaveOnEcosystemOverload_Desc>
+  <!-- EN: Limit wild animals of the same species on each map -->
+  <Zoology_LimitWildAnimalsPerSpecies_Label>Limitar los animales salvajes de la misma especie en cada mapa</Zoology_LimitWildAnimalsPerSpecies_Label>
+  <!-- EN: Limits the number of wild animals of each species on a map. Excess animals leave with their dependent young. -->
+  <Zoology_LimitWildAnimalsPerSpecies_Desc>Limita la cantidad de animales salvajes de cada especie en un mapa. Los que sobran se van con sus crías dependientes.</Zoology_LimitWildAnimalsPerSpecies_Desc>
+  <!-- EN: Wild animals per species: {0} (range {1}-{2}) -->
+  <Zoology_WildAnimalSpeciesLimit_Label>Animales salvajes por especie: {0} (rango {1}-{2})</Zoology_WildAnimalSpeciesLimit_Label>
+  <!-- EN: Ecological capacity: {0:0.##}× normal biome limit (range {1:0.#}–{2:0.#}) -->
+  <Zoology_WildAnimalReproductionEcosystemLimit_Label>Capacidad ecológica: {0:0.##}× el límite normal del bioma (rango {1:0.#}–{2:0.#})</Zoology_WildAnimalReproductionEcosystemLimit_Label>
   <!-- EN: Configure animal roamers -->
   <Zoology_ConfigureAnimalRoamers_Button>Configurar animales errantes</Zoology_ConfigureAnimalRoamers_Button>
   <!-- EN: Enable human bionics on animals -->
@@ -224,28 +280,28 @@
   <Zoology_ConfigureAgroAtSlaughter_Button>Configurar especies con agresividad al sacrificar</Zoology_ConfigureAgroAtSlaughter_Button>
   <!-- EN: Configure mammal species -->
   <Zoology_ConfigureMammal_Button>Configurar especies de mamíferos</Zoology_ConfigureMammal_Button>
-  <!-- EN: Enable cannot-be-mutated protection -->
-  <Zoology_EnableCannotBeMutated_Label>Activar protección contra mutación</Zoology_EnableCannotBeMutated_Label>
-  <!-- EN: Protect applicable animals from mutation effects. -->
-  <Zoology_EnableCannotBeMutated_Desc>Protege a los animales correspondientes de los efectos de mutación.</Zoology_EnableCannotBeMutated_Desc>
+  <!-- EN: Protection from biomutation -->
+  <Zoology_EnableCannotBeMutated_Label>Protección contra la biomutación</Zoology_EnableCannotBeMutated_Label>
+  <!-- EN: Protect selected animal species from biomutation effects. -->
+  <Zoology_EnableCannotBeMutated_Desc>Protege a las especies de animales elegidas de los efectos de la biomutación.</Zoology_EnableCannotBeMutated_Desc>
   <!-- EN: Configure mutation protection species -->
   <Zoology_ConfigureCannotBeMutated_Button>Configurar especies con protección contra mutación</Zoology_ConfigureCannotBeMutated_Button>
-  <!-- EN: Enable cannot-be-augmented protection -->
-  <Zoology_EnableCannotBeAugmented_Label>Activar protección contra aumentos</Zoology_EnableCannotBeAugmented_Label>
-  <!-- EN: Protect applicable animals from augmentation effects. -->
-  <Zoology_EnableCannotBeAugmented_Desc>Protege a los animales correspondientes de los efectos de aumentos.</Zoology_EnableCannotBeAugmented_Desc>
+  <!-- EN: Prevent animal augmentation -->
+  <Zoology_EnableCannotBeAugmented_Label>Impedir los aumentos de animales</Zoology_EnableCannotBeAugmented_Label>
+  <!-- EN: Prevent augmentation of selected animal species. -->
+  <Zoology_EnableCannotBeAugmented_Desc>Impide los aumentos en las especies de animales elegidas.</Zoology_EnableCannotBeAugmented_Desc>
   <!-- EN: Configure augmentation protection species -->
   <Zoology_ConfigureCannotBeAugmented_Button>Configurar especies con protección contra aumentos</Zoology_ConfigureCannotBeAugmented_Button>
-  <!-- EN: Enable no-flee extension -->
-  <Zoology_EnableNoFlee_Label>Activar extensión de no huir</Zoology_EnableNoFlee_Label>
-  <!-- EN: Apply the no-flee extension to applicable animals. -->
-  <Zoology_EnableNoFlee_Desc>Aplica la extensión de no huir a los animales correspondientes.</Zoology_EnableNoFlee_Desc>
+  <!-- EN: Animals resistant to fleeing -->
+  <Zoology_EnableNoFlee_Label>Animales que se resisten a huir</Zoology_EnableNoFlee_Label>
+  <!-- EN: Selected species do not flee danger or enter panic states. -->
+  <Zoology_EnableNoFlee_Desc>Las especies elegidas no huyen del peligro ni entran en pánico.</Zoology_EnableNoFlee_Desc>
   <!-- EN: Configure no-flee species -->
   <Zoology_ConfigureNoFlee_Button>Configurar especies que no huyen</Zoology_ConfigureNoFlee_Button>
-  <!-- EN: Enable fleeing from carrier -->
-  <Zoology_EnableFleeFromCarrier_Label>Activar huida del portador</Zoology_EnableFleeFromCarrier_Label>
-  <!-- EN: Animals may flee from the carrier of a threat. -->
-  <Zoology_EnableFleeFromCarrier_Desc>Los animales podrán huir de quien porta una amenaza.</Zoology_EnableFleeFromCarrier_Desc>
+  <!-- EN: Flee from threatening carriers -->
+  <Zoology_EnableFleeFromCarrier_Label>Huir de los portadores peligrosos</Zoology_EnableFleeFromCarrier_Label>
+  <!-- EN: Selected animals avoid nearby carriers marked as threats. -->
+  <Zoology_EnableFleeFromCarrier_Desc>Los animales elegidos evitan a los portadores cercanos marcados como amenaza.</Zoology_EnableFleeFromCarrier_Desc>
   <!-- EN: Configure flee-from-carrier species -->
   <Zoology_ConfigureFleeFromCarrier_Button>Configurar especies que huyen del portador</Zoology_ConfigureFleeFromCarrier_Button>
   <!-- EN: Enable flying flee start -->
@@ -256,38 +312,38 @@
   <Zoology_EnableGenderRestrictedAttacks_Label>Activar ataques restringidos por sexo</Zoology_EnableGenderRestrictedAttacks_Label>
   <!-- EN: Some attacks may be limited by gender. -->
   <Zoology_EnableGenderRestrictedAttacks_Desc>Algunos ataques podrán estar limitados por el sexo.</Zoology_EnableGenderRestrictedAttacks_Desc>
-  <!-- EN: Enable cannot-chew extension -->
-  <Zoology_EnableCannotChew_Label>Activar extensión de no masticar</Zoology_EnableCannotChew_Label>
-  <!-- EN: Apply the cannot-chew extension where supported. -->
-  <Zoology_EnableCannotChew_Desc>Aplica la extensión de no masticar cuando sea compatible.</Zoology_EnableCannotChew_Desc>
+  <!-- EN: Restrictions on swallowing prey -->
+  <Zoology_EnableCannotChew_Label>Límites para tragar presas</Zoology_EnableCannotChew_Label>
+  <!-- EN: Restrict suitable animals from eating whole corpses or prey beyond their swallowing capacity. -->
+  <Zoology_EnableCannotChew_Desc>Impide que los animales correspondientes coman cadáveres enteros o presas más grandes de lo que pueden tragar.</Zoology_EnableCannotChew_Desc>
   <!-- EN: Configure cannot-chew species -->
   <Zoology_ConfigureCannotChew_Button>Configurar especies que no mastican</Zoology_ConfigureCannotChew_Button>
-  <!-- EN: Enable ageless patch -->
-  <Zoology_EnableAgeless_Label>Activar parche sin envejecimiento</Zoology_EnableAgeless_Label>
-  <!-- EN: Apply the ageless component to applicable animals. -->
-  <Zoology_EnableAgeless_Desc>Aplica el componente sin envejecimiento a los animales correspondientes.</Zoology_EnableAgeless_Desc>
+  <!-- EN: Resistance to disease and aging -->
+  <Zoology_EnableAgeless_Label>Resistencia a las enfermedades y al envejecimiento</Zoology_EnableAgeless_Label>
+  <!-- EN: Protect selected animals from disease and age-related ailments. -->
+  <Zoology_EnableAgeless_Desc>Protege a los animales elegidos de las enfermedades y de los males de la edad.</Zoology_EnableAgeless_Desc>
   <!-- EN: Configure ageless species -->
   <Zoology_ConfigureAgeless_Button>Configurar especies sin envejecimiento</Zoology_ConfigureAgeless_Button>
-  <!-- EN: Enable drugs-immune patch -->
-  <Zoology_EnableDrugsImmune_Label>Activar parche de inmunidad a drogas</Zoology_EnableDrugsImmune_Label>
-  <!-- EN: Apply the drugs-immune component to applicable animals. -->
-  <Zoology_EnableDrugsImmune_Desc>Aplica el componente de inmunidad a drogas a los animales correspondientes.</Zoology_EnableDrugsImmune_Desc>
+  <!-- EN: Drug immunity -->
+  <Zoology_EnableDrugsImmune_Label>Inmunidad a las drogas</Zoology_EnableDrugsImmune_Label>
+  <!-- EN: Protect selected animals from drug effects and addiction. -->
+  <Zoology_EnableDrugsImmune_Desc>Protege a los animales elegidos de los efectos de las drogas y de la adicción.</Zoology_EnableDrugsImmune_Desc>
   <!-- EN: Configure drugs-immune species -->
   <Zoology_ConfigureDrugsImmune_Button>Configurar especies inmunes a drogas</Zoology_ConfigureDrugsImmune_Button>
-  <!-- EN: Enable animal regeneration -->
-  <Zoology_EnableAnimalRegeneration_Label>Activar regeneración de animales</Zoology_EnableAnimalRegeneration_Label>
-  <!-- EN: Enable regeneration behavior for animals. -->
-  <Zoology_EnableAnimalRegeneration_Desc>Activa el comportamiento de regeneración para los animales.</Zoology_EnableAnimalRegeneration_Desc>
-  <!-- EN: Enable animal clotting -->
-  <Zoology_EnableAnimalClotting_Label>Activar coagulación en animales</Zoology_EnableAnimalClotting_Label>
-  <!-- EN: Enable clotting behavior for animals. -->
-  <Zoology_EnableAnimalClotting_Desc>Activa el comportamiento de coagulación para los animales.</Zoology_EnableAnimalClotting_Desc>
+  <!-- EN: Tissue regeneration -->
+  <Zoology_EnableAnimalRegeneration_Label>Regeneración de tejidos</Zoology_EnableAnimalRegeneration_Label>
+  <!-- EN: Suitable animals regenerate damaged tissues. -->
+  <Zoology_EnableAnimalRegeneration_Desc>Los animales adecuados regeneran sus tejidos dañados.</Zoology_EnableAnimalRegeneration_Desc>
+  <!-- EN: Natural wound treatment -->
+  <Zoology_EnableAnimalClotting_Label>Tratamiento natural de heridas</Zoology_EnableAnimalClotting_Label>
+  <!-- EN: Suitable animals can stop bleeding from their wounds without a handler. -->
+  <Zoology_EnableAnimalClotting_Desc>Los animales adecuados pueden detener el sangrado de sus heridas sin un cuidador.</Zoology_EnableAnimalClotting_Desc>
   <!-- EN: Configure clotting species -->
   <Zoology_ConfigureAnimalClotting_Button>Configurar especies con coagulación</Zoology_ConfigureAnimalClotting_Button>
-  <!-- EN: Enable no-porcupine-quill patch -->
-  <Zoology_EnableNoPorcupineQuill_Label>Activar parche sin púas de puercoespín</Zoology_EnableNoPorcupineQuill_Label>
-  <!-- EN: Prevent porcupine quills from being applied where supported. -->
-  <Zoology_EnableNoPorcupineQuill_Desc>Evita que se apliquen púas de puercoespín cuando sea compatible.</Zoology_EnableNoPorcupineQuill_Desc>
+  <!-- EN: Protection from porcupine quills -->
+  <Zoology_EnableNoPorcupineQuill_Label>Protección contra las púas de puercoespín</Zoology_EnableNoPorcupineQuill_Label>
+  <!-- EN: Prevent porcupine-quill injuries in selected animals. -->
+  <Zoology_EnableNoPorcupineQuill_Desc>Evita las heridas por púas de puercoespín en los animales elegidos.</Zoology_EnableNoPorcupineQuill_Desc>
   <!-- EN: Configure no-porcupine-quill species -->
   <Zoology_ConfigureNoPorcupineQuill_Button>Configurar especies sin púas de puercoespín</Zoology_ConfigureNoPorcupineQuill_Button>
   <!-- EN: Developer options. Use with care. -->
@@ -304,10 +360,10 @@
   <Zoology_PatchesEnabled>Los parches están activados.</Zoology_PatchesEnabled>
   <!-- EN: Some changes may require reloading the game. -->
   <Zoology_ReloadWarning>Algunos cambios pueden requerir reiniciar el juego.</Zoology_ReloadWarning>
-  <!-- EN: Insect cocoon compatibility safeguard -->
-  <Zoology_EnableInsectCocoonSpawnFix_Label>Salvaguarda de compatibilidad de crisálidas de insectos</Zoology_EnableInsectCocoonSpawnFix_Label>
-  <!-- EN: Protect custom and subsequently modified insect cocoons when their configured PawnKindDef combat power exceeds the stored point budget. Vanilla cocoons are synchronized by XML patches. This safeguard runs only when a cocoon opens, not every tick. Disabling all runtime patches also disables it. -->
-  <Zoology_EnableInsectCocoonSpawnFix_Desc>Protege las crisálidas de insectos personalizadas y modificadas posteriormente cuando el poder de combate del PawnKindDef configurado supera el presupuesto de puntos almacenado. Las crisálidas vanilla se sincronizan mediante parches XML. Esta salvaguarda solo se ejecuta cuando se abre una crisálida, no en cada tick. Desactivar todos los parches en tiempo de ejecución también la desactiva.</Zoology_EnableInsectCocoonSpawnFix_Desc>
+  <!-- EN: Insect cocoon compatibility -->
+  <Zoology_EnableInsectCocoonSpawnFix_Label>Compatibilidad de las crisálidas de insectos</Zoology_EnableInsectCocoonSpawnFix_Label>
+  <!-- EN: Fixes the emergence of insects from cocoons altered by other mods. -->
+  <Zoology_EnableInsectCocoonSpawnFix_Desc>Arregla la salida de insectos de las crisálidas que otros mods modificaron.</Zoology_EnableInsectCocoonSpawnFix_Desc>
   <!-- EN: Reset defaults -->
   <Zoology_Dialog_ResetDefaults>Restablecer valores predeterminados</Zoology_Dialog_ResetDefaults>
   <!-- EN: Click an animal to move it to the opposite list. -->
@@ -318,16 +374,16 @@
   <Zoology_Dialog_Unknown>Desconocido</Zoology_Dialog_Unknown>
   <!-- EN: {0} ({1}) -->
   <Zoology_Dialog_ColumnWithCount>{0} ({1})</Zoology_Dialog_ColumnWithCount>
-  <!-- EN: {0} species -->
+  <!-- EN: Species: {0} -->
   <Zoology_Dialog_RuntimeFeature_Title>Especies: {0}</Zoology_Dialog_RuntimeFeature_Title>
   <!-- EN: Animals: enabled {0}, disabled {1} -->
   <Zoology_Dialog_RuntimeFeature_Footer>Animales: activados {0}, desactivados {1}</Zoology_Dialog_RuntimeFeature_Footer>
-  <!-- EN: Configure {0} species -->
+  <!-- EN: Configure species: {0} -->
   <Zoology_Dialog_RuntimeFeature_Configure>Configurar especies: {0}</Zoology_Dialog_RuntimeFeature_Configure>
   <!-- EN: Animals fleeing from humans -->
   <Zoology_Dialog_FleeHumans_Title>Animales que huyen de los humanos</Zoology_Dialog_FleeHumans_Title>
-  <!-- EN: Click an animal to move it to the opposite list. By default, insectoids, photonozoa, thrumbo-like, no-flee, and carrier-flee animals stay on the right. -->
-  <Zoology_Dialog_FleeHumans_Instruction>Haz clic en un animal para moverlo a la lista opuesta. Por defecto, los insectoides, los photonozoa, los similares al thrumbo y los animales que no huyen o que huyen del portador permanecen a la derecha.</Zoology_Dialog_FleeHumans_Instruction>
+  <!-- EN: Click an animal to move it between species that flee from humans and those that do not. -->
+  <Zoology_Dialog_FleeHumans_Instruction>Haz clic en un animal para pasarlo entre las especies que huyen de los humanos y las que no.</Zoology_Dialog_FleeHumans_Instruction>
   <!-- EN: Will flee -->
   <Zoology_Dialog_FleeHumans_WillFlee>Huirán</Zoology_Dialog_FleeHumans_WillFlee>
   <!-- EN: Will not flee -->
@@ -336,8 +392,8 @@
   <Zoology_Dialog_FleeHumans_Footer>Animales: huyen {0}, no huyen {1}</Zoology_Dialog_FleeHumans_Footer>
   <!-- EN: Animal roamers and trainability -->
   <Zoology_Dialog_Roamers_Title>Animales errantes y adiestramiento</Zoology_Dialog_Roamers_Title>
-  <!-- EN: Click an animal to move it to the opposite list. Roamers use RoamMtbDays and force Trainability=None. -->
-  <Zoology_Dialog_Roamers_Instruction>Haz clic en un animal para moverlo a la lista opuesta. Los errantes usan RoamMtbDays y fuerzan Trainability=None.</Zoology_Dialog_Roamers_Instruction>
+  <!-- EN: Click an animal to change whether it roams. Roaming animals eventually leave the map and cannot be trained. -->
+  <Zoology_Dialog_Roamers_Instruction>Haz clic en un animal para cambiar si es errante. Los animales errantes terminan dejando el mapa y no se pueden adiestrar.</Zoology_Dialog_Roamers_Instruction>
   <!-- EN: Non-roamers -->
   <Zoology_Dialog_Roamers_NonRoamers>No errantes</Zoology_Dialog_Roamers_NonRoamers>
   <!-- EN: Roamers -->
@@ -346,8 +402,8 @@
   <Zoology_Dialog_Roamers_Footer>Animales: no errantes {0}, errantes {1}</Zoology_Dialog_Roamers_Footer>
   <!-- EN: Trainability: {0} -->
   <Zoology_Dialog_Roamers_Trainability>Adiestramiento: {0}</Zoology_Dialog_Roamers_Trainability>
-  <!-- EN: RoamMtbDays: {0} -->
-  <Zoology_Dialog_Roamers_RoamMtbDays>RoamMtbDays: {0}</Zoology_Dialog_Roamers_RoamMtbDays>
+  <!-- EN: Mean time before departure: {0} days -->
+  <Zoology_Dialog_Roamers_RoamMtbDays>Tiempo medio antes de irse: {0} días</Zoology_Dialog_Roamers_RoamMtbDays>
   <!-- EN: Allow very rotten -->
   <Zoology_RuntimeFeature_AllowVeryRotten>Permitir muy podrido</Zoology_RuntimeFeature_AllowVeryRotten>
   <!-- EN: Radius -->
@@ -360,118 +416,358 @@
   <Zoology_RuntimeFeature_CleanupInterval>Intervalo de limpieza</Zoology_RuntimeFeature_CleanupInterval>
   <!-- EN: Check interval -->
   <Zoology_RuntimeFeature_CheckInterval>Intervalo de comprobación</Zoology_RuntimeFeature_CheckInterval>
-  <!-- EN: Tend min -->
-  <Zoology_RuntimeFeature_TendMin>Tratamiento mín</Zoology_RuntimeFeature_TendMin>
-  <!-- EN: Tend max -->
-  <Zoology_RuntimeFeature_TendMax>Tratamiento máx</Zoology_RuntimeFeature_TendMax>
-  <!-- EN: Childcare extension -->
-  <Zoology_RuntimeFeature_Childcare_Label>Extensión de cuidado de crías</Zoology_RuntimeFeature_Childcare_Label>
-  <!-- EN: With childcare extension -->
-  <Zoology_RuntimeFeature_Childcare_Enabled>Con extensión de cuidado de crías</Zoology_RuntimeFeature_Childcare_Enabled>
-  <!-- EN: Without childcare extension -->
-  <Zoology_RuntimeFeature_Childcare_Disabled>Sin extensión de cuidado de crías</Zoology_RuntimeFeature_Childcare_Disabled>
-  <!-- EN: Ectothermic extension -->
-  <Zoology_RuntimeFeature_Ectothermic_Label>Extensión de ectotermia</Zoology_RuntimeFeature_Ectothermic_Label>
-  <!-- EN: With ectothermic extension -->
-  <Zoology_RuntimeFeature_Ectothermic_Enabled>Con extensión de ectotermia</Zoology_RuntimeFeature_Ectothermic_Enabled>
-  <!-- EN: Without ectothermic extension -->
-  <Zoology_RuntimeFeature_Ectothermic_Disabled>Sin extensión de ectotermia</Zoology_RuntimeFeature_Ectothermic_Disabled>
-  <!-- EN: Mammal extension -->
-  <Zoology_RuntimeFeature_Mammal_Label>Extensión de mamífero</Zoology_RuntimeFeature_Mammal_Label>
-  <!-- EN: With mammal extension -->
-  <Zoology_RuntimeFeature_Mammal_Enabled>Con extensión de mamífero</Zoology_RuntimeFeature_Mammal_Enabled>
-  <!-- EN: Without mammal extension -->
-  <Zoology_RuntimeFeature_Mammal_Disabled>Sin extensión de mamífero</Zoology_RuntimeFeature_Mammal_Disabled>
-  <!-- EN: Scavenger extension -->
-  <Zoology_RuntimeFeature_Scavenger_Label>Extensión de carroñero</Zoology_RuntimeFeature_Scavenger_Label>
-  <!-- EN: With scavenger extension -->
-  <Zoology_RuntimeFeature_Scavenger_Enabled>Con extensión de carroñero</Zoology_RuntimeFeature_Scavenger_Enabled>
-  <!-- EN: Without scavenger extension -->
-  <Zoology_RuntimeFeature_Scavenger_Disabled>Sin extensión de carroñero</Zoology_RuntimeFeature_Scavenger_Disabled>
-  <!-- EN: Agro-at-slaughter extension -->
-  <Zoology_RuntimeFeature_AgroAtSlaughter_Label>Extensión de agresividad al sacrificar</Zoology_RuntimeFeature_AgroAtSlaughter_Label>
-  <!-- EN: With agro-at-slaughter extension -->
-  <Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>Con extensión de agresividad al sacrificar</Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>
-  <!-- EN: Without agro-at-slaughter extension -->
-  <Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>Sin extensión de agresividad al sacrificar</Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>
-  <!-- EN: Cannot-be-mutated extension -->
-  <Zoology_RuntimeFeature_CannotBeMutated_Label>Extensión de no mutable</Zoology_RuntimeFeature_CannotBeMutated_Label>
-  <!-- EN: With cannot-be-mutated extension -->
-  <Zoology_RuntimeFeature_CannotBeMutated_Enabled>Con extensión de no mutable</Zoology_RuntimeFeature_CannotBeMutated_Enabled>
-  <!-- EN: Without cannot-be-mutated extension -->
-  <Zoology_RuntimeFeature_CannotBeMutated_Disabled>Sin extensión de no mutable</Zoology_RuntimeFeature_CannotBeMutated_Disabled>
-  <!-- EN: Cannot-be-augmented extension -->
-  <Zoology_RuntimeFeature_CannotBeAugmented_Label>Extensión de no aumentable</Zoology_RuntimeFeature_CannotBeAugmented_Label>
-  <!-- EN: With cannot-be-augmented extension -->
-  <Zoology_RuntimeFeature_CannotBeAugmented_Enabled>Con extensión de no aumentable</Zoology_RuntimeFeature_CannotBeAugmented_Enabled>
-  <!-- EN: Without cannot-be-augmented extension -->
-  <Zoology_RuntimeFeature_CannotBeAugmented_Disabled>Sin extensión de no aumentable</Zoology_RuntimeFeature_CannotBeAugmented_Disabled>
-  <!-- EN: No-flee extension -->
-  <Zoology_RuntimeFeature_NoFlee_Label>Extensión de no huir</Zoology_RuntimeFeature_NoFlee_Label>
-  <!-- EN: With no-flee extension -->
-  <Zoology_RuntimeFeature_NoFlee_Enabled>Con extensión de no huir</Zoology_RuntimeFeature_NoFlee_Enabled>
-  <!-- EN: Without no-flee extension -->
-  <Zoology_RuntimeFeature_NoFlee_Disabled>Sin extensión de no huir</Zoology_RuntimeFeature_NoFlee_Disabled>
-  <!-- EN: Flee-from-carrier extension -->
-  <Zoology_RuntimeFeature_FleeFromCarrier_Label>Extensión de huir del portador</Zoology_RuntimeFeature_FleeFromCarrier_Label>
-  <!-- EN: With flee-from-carrier extension -->
-  <Zoology_RuntimeFeature_FleeFromCarrier_Enabled>Con extensión de huir del portador</Zoology_RuntimeFeature_FleeFromCarrier_Enabled>
-  <!-- EN: Without flee-from-carrier extension -->
-  <Zoology_RuntimeFeature_FleeFromCarrier_Disabled>Sin extensión de huir del portador</Zoology_RuntimeFeature_FleeFromCarrier_Disabled>
-  <!-- EN: No-porcupine-quill extension -->
-  <Zoology_RuntimeFeature_NoPorcupineQuill_Label>Extensión sin púas de puercoespín</Zoology_RuntimeFeature_NoPorcupineQuill_Label>
-  <!-- EN: With no-porcupine-quill extension -->
-  <Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>Con extensión sin púas de puercoespín</Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>
-  <!-- EN: Without no-porcupine-quill extension -->
-  <Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>Sin extensión sin púas de puercoespín</Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>
-  <!-- EN: Cannot-chew extension -->
-  <Zoology_RuntimeFeature_CannotChew_Label>Extensión de no masticar</Zoology_RuntimeFeature_CannotChew_Label>
-  <!-- EN: With cannot-chew extension -->
-  <Zoology_RuntimeFeature_CannotChew_Enabled>Con extensión de no masticar</Zoology_RuntimeFeature_CannotChew_Enabled>
-  <!-- EN: Without cannot-chew extension -->
-  <Zoology_RuntimeFeature_CannotChew_Disabled>Sin extensión de no masticar</Zoology_RuntimeFeature_CannotChew_Disabled>
-  <!-- EN: Ageless comp -->
-  <Zoology_RuntimeFeature_Ageless_Label>Componente sin envejecimiento</Zoology_RuntimeFeature_Ageless_Label>
-  <!-- EN: With ageless comp -->
-  <Zoology_RuntimeFeature_Ageless_Enabled>Con componente sin envejecimiento</Zoology_RuntimeFeature_Ageless_Enabled>
-  <!-- EN: Without ageless comp -->
-  <Zoology_RuntimeFeature_Ageless_Disabled>Sin componente sin envejecimiento</Zoology_RuntimeFeature_Ageless_Disabled>
-  <!-- EN: Drugs-immune comp -->
-  <Zoology_RuntimeFeature_DrugsImmune_Label>Componente de inmunidad a drogas</Zoology_RuntimeFeature_DrugsImmune_Label>
-  <!-- EN: With drugs-immune comp -->
-  <Zoology_RuntimeFeature_DrugsImmune_Enabled>Con componente de inmunidad a drogas</Zoology_RuntimeFeature_DrugsImmune_Enabled>
-  <!-- EN: Without drugs-immune comp -->
-  <Zoology_RuntimeFeature_DrugsImmune_Disabled>Sin componente de inmunidad a drogas</Zoology_RuntimeFeature_DrugsImmune_Disabled>
-  <!-- EN: Animal clotting comp -->
-  <Zoology_RuntimeFeature_AnimalClotting_Label>Componente de coagulación animal</Zoology_RuntimeFeature_AnimalClotting_Label>
-  <!-- EN: With animal clotting comp -->
-  <Zoology_RuntimeFeature_AnimalClotting_Enabled>Con componente de coagulación animal</Zoology_RuntimeFeature_AnimalClotting_Enabled>
-  <!-- EN: Without animal clotting comp -->
-  <Zoology_RuntimeFeature_AnimalClotting_Disabled>Sin componente de coagulación animal</Zoology_RuntimeFeature_AnimalClotting_Disabled>
+  <!-- EN: Minimum treatment quality -->
+  <Zoology_RuntimeFeature_TendMin>Calidad mínima del tratamiento</Zoology_RuntimeFeature_TendMin>
+  <!-- EN: Maximum treatment quality -->
+  <Zoology_RuntimeFeature_TendMax>Calidad máxima del tratamiento</Zoology_RuntimeFeature_TendMax>
+  <!-- EN: Care for offspring -->
+  <Zoology_RuntimeFeature_Childcare_Label>Cuidado de las crías</Zoology_RuntimeFeature_Childcare_Label>
+  <!-- EN: With care for offspring -->
+  <Zoology_RuntimeFeature_Childcare_Enabled>Con cuidado de las crías</Zoology_RuntimeFeature_Childcare_Enabled>
+  <!-- EN: Without care for offspring -->
+  <Zoology_RuntimeFeature_Childcare_Disabled>Sin cuidado de las crías</Zoology_RuntimeFeature_Childcare_Disabled>
+  <!-- EN: Ectothermy -->
+  <Zoology_RuntimeFeature_Ectothermic_Label>Ectotermia</Zoology_RuntimeFeature_Ectothermic_Label>
+  <!-- EN: Ectothermic -->
+  <Zoology_RuntimeFeature_Ectothermic_Enabled>Ectotermo</Zoology_RuntimeFeature_Ectothermic_Enabled>
+  <!-- EN: Not ectothermic -->
+  <Zoology_RuntimeFeature_Ectothermic_Disabled>No ectotermo</Zoology_RuntimeFeature_Ectothermic_Disabled>
+  <!-- EN: Mammals -->
+  <Zoology_RuntimeFeature_Mammal_Label>Mamíferos</Zoology_RuntimeFeature_Mammal_Label>
+  <!-- EN: Mammals -->
+  <Zoology_RuntimeFeature_Mammal_Enabled>Mamíferos</Zoology_RuntimeFeature_Mammal_Enabled>
+  <!-- EN: Other animals -->
+  <Zoology_RuntimeFeature_Mammal_Disabled>Otros animales</Zoology_RuntimeFeature_Mammal_Disabled>
+  <!-- EN: Scavenging -->
+  <Zoology_RuntimeFeature_Scavenger_Label>Carroñeo</Zoology_RuntimeFeature_Scavenger_Label>
+  <!-- EN: Scavengers -->
+  <Zoology_RuntimeFeature_Scavenger_Enabled>Carroñeros</Zoology_RuntimeFeature_Scavenger_Enabled>
+  <!-- EN: Not scavengers -->
+  <Zoology_RuntimeFeature_Scavenger_Disabled>No carroñeros</Zoology_RuntimeFeature_Scavenger_Disabled>
+  <!-- EN: Aggression at slaughter -->
+  <Zoology_RuntimeFeature_AgroAtSlaughter_Label>Agresividad al sacrificarlos</Zoology_RuntimeFeature_AgroAtSlaughter_Label>
+  <!-- EN: Aggressive at slaughter -->
+  <Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>Agresivos al sacrificarlos</Zoology_RuntimeFeature_AgroAtSlaughter_Enabled>
+  <!-- EN: Not aggressive at slaughter -->
+  <Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>No agresivos al sacrificarlos</Zoology_RuntimeFeature_AgroAtSlaughter_Disabled>
+  <!-- EN: Biomutation resistance -->
+  <Zoology_RuntimeFeature_CannotBeMutated_Label>Resistencia a la biomutación</Zoology_RuntimeFeature_CannotBeMutated_Label>
+  <!-- EN: Resistant to biomutation -->
+  <Zoology_RuntimeFeature_CannotBeMutated_Enabled>Resistentes a la biomutación</Zoology_RuntimeFeature_CannotBeMutated_Enabled>
+  <!-- EN: Not resistant to biomutation -->
+  <Zoology_RuntimeFeature_CannotBeMutated_Disabled>No resistentes a la biomutación</Zoology_RuntimeFeature_CannotBeMutated_Disabled>
+  <!-- EN: Augmentation resistance -->
+  <Zoology_RuntimeFeature_CannotBeAugmented_Label>Resistencia a los aumentos</Zoology_RuntimeFeature_CannotBeAugmented_Label>
+  <!-- EN: Resistant to augmentation -->
+  <Zoology_RuntimeFeature_CannotBeAugmented_Enabled>Resistentes a los aumentos</Zoology_RuntimeFeature_CannotBeAugmented_Enabled>
+  <!-- EN: Not resistant to augmentation -->
+  <Zoology_RuntimeFeature_CannotBeAugmented_Disabled>No resistentes a los aumentos</Zoology_RuntimeFeature_CannotBeAugmented_Disabled>
+  <!-- EN: Refusal to flee -->
+  <Zoology_RuntimeFeature_NoFlee_Label>Negarse a huir</Zoology_RuntimeFeature_NoFlee_Label>
+  <!-- EN: Do not flee -->
+  <Zoology_RuntimeFeature_NoFlee_Enabled>No huyen</Zoology_RuntimeFeature_NoFlee_Enabled>
+  <!-- EN: May flee -->
+  <Zoology_RuntimeFeature_NoFlee_Disabled>Pueden huir</Zoology_RuntimeFeature_NoFlee_Disabled>
+  <!-- EN: Flight from threatening carriers -->
+  <Zoology_RuntimeFeature_FleeFromCarrier_Label>Huida de portadores peligrosos</Zoology_RuntimeFeature_FleeFromCarrier_Label>
+  <!-- EN: Flee threatening carriers -->
+  <Zoology_RuntimeFeature_FleeFromCarrier_Enabled>Huyen de portadores peligrosos</Zoology_RuntimeFeature_FleeFromCarrier_Enabled>
+  <!-- EN: Do not flee threatening carriers -->
+  <Zoology_RuntimeFeature_FleeFromCarrier_Disabled>No huyen de portadores peligrosos</Zoology_RuntimeFeature_FleeFromCarrier_Disabled>
+  <!-- EN: Protection from porcupine quills -->
+  <Zoology_RuntimeFeature_NoPorcupineQuill_Label>Protección contra las púas de puercoespín</Zoology_RuntimeFeature_NoPorcupineQuill_Label>
+  <!-- EN: Protected from quills -->
+  <Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>Protegidos de las púas</Zoology_RuntimeFeature_NoPorcupineQuill_Enabled>
+  <!-- EN: Not protected from quills -->
+  <Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>No protegidos de las púas</Zoology_RuntimeFeature_NoPorcupineQuill_Disabled>
+  <!-- EN: Swallowing restrictions -->
+  <Zoology_RuntimeFeature_CannotChew_Label>Límites para tragar</Zoology_RuntimeFeature_CannotChew_Label>
+  <!-- EN: With swallowing restrictions -->
+  <Zoology_RuntimeFeature_CannotChew_Enabled>Con límites para tragar</Zoology_RuntimeFeature_CannotChew_Enabled>
+  <!-- EN: Without swallowing restrictions -->
+  <Zoology_RuntimeFeature_CannotChew_Disabled>Sin límites para tragar</Zoology_RuntimeFeature_CannotChew_Disabled>
+  <!-- EN: Disease and aging resistance -->
+  <Zoology_RuntimeFeature_Ageless_Label>Resistencia a las enfermedades y al envejecimiento</Zoology_RuntimeFeature_Ageless_Label>
+  <!-- EN: Resistant to disease and aging -->
+  <Zoology_RuntimeFeature_Ageless_Enabled>Resistentes a las enfermedades y al envejecimiento</Zoology_RuntimeFeature_Ageless_Enabled>
+  <!-- EN: Not resistant to disease and aging -->
+  <Zoology_RuntimeFeature_Ageless_Disabled>No resistentes a las enfermedades y al envejecimiento</Zoology_RuntimeFeature_Ageless_Disabled>
+  <!-- EN: Drug immunity -->
+  <Zoology_RuntimeFeature_DrugsImmune_Label>Inmunidad a las drogas</Zoology_RuntimeFeature_DrugsImmune_Label>
+  <!-- EN: Immune to drugs -->
+  <Zoology_RuntimeFeature_DrugsImmune_Enabled>Inmunes a las drogas</Zoology_RuntimeFeature_DrugsImmune_Enabled>
+  <!-- EN: Not immune to drugs -->
+  <Zoology_RuntimeFeature_DrugsImmune_Disabled>No inmunes a las drogas</Zoology_RuntimeFeature_DrugsImmune_Disabled>
+  <!-- EN: Natural wound treatment -->
+  <Zoology_RuntimeFeature_AnimalClotting_Label>Tratamiento natural de heridas</Zoology_RuntimeFeature_AnimalClotting_Label>
+  <!-- EN: Treat their own wounds -->
+  <Zoology_RuntimeFeature_AnimalClotting_Enabled>Tratan sus propias heridas</Zoology_RuntimeFeature_AnimalClotting_Enabled>
+  <!-- EN: Do not treat their own wounds -->
+  <Zoology_RuntimeFeature_AnimalClotting_Disabled>No tratan sus propias heridas</Zoology_RuntimeFeature_AnimalClotting_Disabled>
   <!-- EN: Pet recreation -->
   <Zoology_EnablePetPlay_Label>Ocio con mascotas</Zoology_EnablePetPlay_Label>
-  <!-- EN: Colonists can walk and play fetch with eligible dogs. Other eligible pets play locally with a moving toy, including indoors. Disabling all runtime patches also disables these activities. -->
-  <Zoology_EnablePetPlay_Desc>Los colonos pueden pasear y jugar a buscar con los perros aptos. Otras mascotas aptas juegan en el sitio con un juguete en movimiento, incluso en interiores. Desactivar todos los parches en tiempo de ejecución también desactiva estas actividades.</Zoology_EnablePetPlay_Desc>
+  <!-- EN: Colonists walk dogs and play with suitable pets, throwing toys for them to chase. -->
+  <Zoology_EnablePetPlay_Desc>Los colonos pasean a los perros y juegan con las mascotas adecuadas, tirándoles juguetes para que los persigan.</Zoology_EnablePetPlay_Desc>
   <!-- EN: Vanilla animal bonding -->
   <Zoology_ExpandedBondingNone_Label>Vínculo animal vanilla</Zoology_ExpandedBondingNone_Label>
-  <!-- EN: Do not change vanilla trainability requirements or add a bonding chance to nuzzling. -->
-  <Zoology_ExpandedBondingNone_Desc>No cambia los requisitos de adiestramiento vanilla ni añade una probabilidad de vínculo al hociquear.</Zoology_ExpandedBondingNone_Desc>
+  <!-- EN: Keep the game&apos;s normal animal bonding rules. -->
+  <Zoology_ExpandedBondingNone_Desc>Mantiene las reglas normales del juego para los vínculos con animales.</Zoology_ExpandedBondingNone_Desc>
   <!-- EN: Expanded pet bonding -->
   <Zoology_EnablePetBonding_Label>Vínculo con mascotas ampliado</Zoology_EnablePetBonding_Label>
-  <!-- EN: Eligible pets can form bonds with colonists regardless of trainability through vanilla bonding events and Zoology pet play. Nuzzling has a 0.2% base bond chance. All other vanilla restrictions and chance modifiers remain unchanged. Disabling all runtime patches also disables this feature. -->
-  <Zoology_EnablePetBonding_Desc>Las mascotas aptas pueden formar vínculos con los colonos sin importar su adiestramiento, mediante los eventos de vínculo vanilla y el ocio con mascotas de Zoology. El hociqueo tiene un 0,2 % de probabilidad base de vínculo. El resto de las restricciones y modificadores de probabilidad vanilla se mantienen sin cambios. Desactivar todos los parches en tiempo de ejecución también desactiva esta función.</Zoology_EnablePetBonding_Desc>
+  <!-- EN: Pets can form bonds with colonists regardless of trainability, including through play and nuzzling. -->
+  <Zoology_EnablePetBonding_Desc>Las mascotas pueden formar vínculos con los colonos sin importar su adiestramiento, también al jugar y al hociquear.</Zoology_EnablePetBonding_Desc>
   <!-- EN: Expanded animal bonding -->
   <Zoology_EnableAnimalBonding_Label>Vínculo animal ampliado</Zoology_EnableAnimalBonding_Label>
-  <!-- EN: All animals can form bonds with colonists regardless of trainability through vanilla bonding events and Zoology pet play. Nuzzling has a 0.2% base bond chance for every animal. All other vanilla restrictions and chance modifiers remain unchanged. Disabling all runtime patches also disables this feature. -->
-  <Zoology_EnableAnimalBonding_Desc>Todos los animales pueden formar vínculos con los colonos sin importar su adiestramiento, mediante los eventos de vínculo vanilla y el ocio con mascotas de Zoology. El hociqueo tiene un 0,2 % de probabilidad base de vínculo para todos los animales. El resto de las restricciones y modificadores de probabilidad vanilla se mantienen sin cambios. Desactivar todos los parches en tiempo de ejecución también desactiva esta función.</Zoology_EnableAnimalBonding_Desc>
+  <!-- EN: Animals can form bonds with colonists regardless of trainability, including through play and nuzzling. -->
+  <Zoology_EnableAnimalBonding_Desc>Los animales pueden formar vínculos con los colonos sin importar su adiestramiento, también al jugar y al hociquear.</Zoology_EnableAnimalBonding_Desc>
   <!-- EN: Maximum pet wildness: {0}% -->
   <Zoology_PetPlayMaxWildness_Label>Salvajismo máximo de mascota: {0} %</Zoology_PetPlayMaxWildness_Label>
   <!-- EN: Animals in NPC groups -->
   <Zoology_EnableRaidAnimals_Label>Animales en grupos de PNJ</Zoology_EnableRaidAnimals_Label>
-  <!-- EN: Enable animal options added to human PawnGroupMakers by Zoology. Vanilla and third-party options are not removed. Applies immediately; the generic owner-safety system remains active for existing options. -->
-  <Zoology_EnableRaidAnimals_Desc>Activa las opciones de animales que Zoology añade a los PawnGroupMakers humanos. No se eliminan las opciones vanilla ni de terceros. Se aplica de inmediato; el sistema genérico de seguridad del dueño sigue activo para las opciones existentes.</Zoology_EnableRaidAnimals_Desc>
+  <!-- EN: More animal species may accompany groups of people from other factions. -->
+  <Zoology_EnableRaidAnimals_Desc>Más especies de animales pueden acompañar a los grupos de personas de otras facciones.</Zoology_EnableRaidAnimals_Desc>
   <!-- EN: Orphaned NPC animals become wild -->
   <Zoology_OrphanedRaidAnimalsBecomeWild_Label>Los animales de PNJ huérfanos se vuelven salvajes</Zoology_OrphanedRaidAnimalsBecomeWild_Label>
-  <!-- EN: When no eligible group member can replace a lost master, make the animal factionless and tamable instead of making it panic-flee from the map. -->
-  <Zoology_OrphanedRaidAnimalsBecomeWild_Desc>Cuando ningún miembro apto del grupo puede reemplazar al amo perdido, el animal se vuelve sin facción y domesticable en lugar de huir del mapa presa del pánico.</Zoology_OrphanedRaidAnimalsBecomeWild_Desc>
+  <!-- EN: Animals that lose their handler and cannot be reassigned may become wild instead of fleeing the map. -->
+  <Zoology_OrphanedRaidAnimalsBecomeWild_Desc>Los animales que pierden a su cuidador y no pueden pasar a otro pueden volverse salvajes en lugar de huir del mapa.</Zoology_OrphanedRaidAnimalsBecomeWild_Desc>
+  <!-- EN: Enable animal barns -->
+  <Zoology_EnableAnimalBarn_Label>Activar los establos de animales</Zoology_EnableAnimalBarn_Label>
+  <!-- EN: Build livestock barns to house animals and store feed. Disabling barns unloads their animals and food. -->
+  <Zoology_EnableAnimalBarn_Desc>Construye establos para alojar al ganado y guardar alimento. Desactivar los establos saca a sus animales y su comida.</Zoology_EnableAnimalBarn_Desc>
+  <!-- EN: Maximum total animal body size: {0} (10–100) -->
+  <Zoology_AnimalBarnMaximumBodySize_Label>Tamaño corporal total máximo de animales: {0} (10–100)</Zoology_AnimalBarnMaximumBodySize_Label>
+  <!-- EN: Animals: {0} -->
+  <Zoology_BarnPopulation>Animales: {0}</Zoology_BarnPopulation>
+  <!-- EN: Total body size: {0} / {1} -->
+  <Zoology_BarnBodySize>Tamaño corporal total: {0} / {1}</Zoology_BarnBodySize>
+  <!-- EN: Food stacks: {0} / {1} -->
+  <Zoology_BarnFoodStacks>Montones de comida: {0} / {1}</Zoology_BarnFoodStacks>
+  <!-- EN: No suitable tame roaming animals on this map -->
+  <Zoology_BarnNoEligible>No hay animales domesticados sueltos adecuados en este mapa</Zoology_BarnNoEligible>
+  <!-- EN: Animals -->
+  <Zoology_BarnAnimalTab>Animales</Zoology_BarnAnimalTab>
+  <!-- EN: Barn animals need nursing -->
+  <Zoology_BarnYoungWithoutMilk>Animales del establo necesitan amamantar</Zoology_BarnYoungWithoutMilk>
+  <!-- EN: These newborn mammals are in barns without a compatible, lactating female able to nurse them:
+
+{0}
+
+Add a compatible lactating female to their barn or move the young to another barn. Without sufficient milk or suitable food they may starve. -->
+  <Zoology_BarnYoungWithoutMilkDesc>Estos mamíferos recién nacidos están en establos sin una hembra compatible y lactante que pueda amamantarlos:\n\n{0}\n\nAgrega una hembra lactante compatible a su establo o lleva a las crías a otro establo. Sin leche suficiente o comida adecuada, podrían morir de hambre.</Zoology_BarnYoungWithoutMilkDesc>
+  <!-- EN: Assign animal loading -->
+  <Zoology_BarnManualLoad>Ordenar meter un animal</Zoology_BarnManualLoad>
+  <!-- EN: Order a handler to lead an animal into this barn. Requires free space and overrides the barn&apos;s animal filter and pen preference. -->
+  <Zoology_BarnManualLoadDesc>Ordena a un cuidador que lleve un animal a este establo. Necesita espacio libre y pasa por encima del filtro de animales del establo y de su preferencia de corral.</Zoology_BarnManualLoadDesc>
+  <!-- EN: Cancel animal loading -->
+  <Zoology_BarnCancelManualLoad>Cancelar meter animales</Zoology_BarnCancelManualLoad>
+  <!-- EN: Cancel pending orders to lead animals into this barn. -->
+  <Zoology_BarnCancelManualLoadDesc>Cancela las órdenes pendientes de llevar animales a este establo.</Zoology_BarnCancelManualLoadDesc>
+  <!-- EN: Hide barn animals in Animals tab -->
+  <Zoology_HideBarnAnimalsFromAnimalTab_Label>Ocultar los animales del establo en la pestaña Animales</Zoology_HideBarnAnimalsFromAnimalTab_Label>
+  <!-- EN: Hide animals inside barns from the Animals management tab. -->
+  <Zoology_HideBarnAnimalsFromAnimalTab_Desc>Oculta de la pestaña de gestión de Animales a los animales que están dentro de los establos.</Zoology_HideBarnAnimalsFromAnimalTab_Desc>
+  <!-- EN: Automatic Juvenile Sprite Scaling -->
+  <Zoology_AutomaticJuvenileSpriteScaling_Label>Escalado automático del sprite de los jóvenes</Zoology_AutomaticJuvenileSpriteScaling_Label>
+  <!-- EN: Set baby and juvenile sprite sizes according to their body mass. -->
+  <Zoology_AutomaticJuvenileSpriteScaling_Desc>Ajusta el tamaño del sprite de las crías y los jóvenes según su masa corporal.</Zoology_AutomaticJuvenileSpriteScaling_Desc>
+  <!-- EN: Sexual Dimorphism -->
+  <Zoology_SexualDimorphism_Label>Dimorfismo sexual</Zoology_SexualDimorphism_Label>
+  <!-- EN: Males and females of some species differ in body size and characteristics. -->
+  <Zoology_SexualDimorphism_Desc>En algunas especies, los machos y las hembras difieren en tamaño y características.</Zoology_SexualDimorphism_Desc>
+  <!-- EN: Open -->
+  <Zoology_OpenBurrow_Label>Abrir</Zoology_OpenBurrow_Label>
+  <!-- EN: Assign a colonist to open this shelter. Underground shelters are removed once all contents are released. Animals may defend their young. -->
+  <Zoology_OpenBurrow_Desc>Asigna a un colono para abrir este refugio. Los refugios subterráneos se quitan cuando sale todo lo que tienen. Los animales pueden defender a sus crías.</Zoology_OpenBurrow_Desc>
+  <!-- EN: Advanced reproductive behavior -->
+  <Zoology_EnableAdvancedReproduction_Label>Reproducción avanzada</Zoology_EnableAdvancedReproduction_Label>
+  <!-- EN: Birds build nests, marsupials carry young in pouches, and amphibians develop from roe through a tadpole stage. -->
+  <Zoology_EnableAdvancedReproduction_Desc>Las aves construyen nidos, los marsupiales llevan a sus crías en la bolsa y los anfibios se desarrollan desde las huevas, pasando por una etapa de renacuajo.</Zoology_EnableAdvancedReproduction_Desc>
+  <!-- EN: Advanced threat avoidance -->
+  <Zoology_EnableAdvancedThreatAvoidance_Label>Evasión de amenazas avanzada</Zoology_EnableAdvancedThreatAvoidance_Label>
+  <!-- EN: Animals escape danger by taking refuge in trees, burrows or water where appropriate. -->
+  <Zoology_EnableAdvancedThreatAvoidance_Desc>Los animales escapan del peligro refugiándose en árboles, madrigueras o en el agua, según corresponda.</Zoology_EnableAdvancedThreatAvoidance_Desc>
+  <!-- EN: Tree climbing -->
+  <Zoology_EnableTreeClimbing_Label>Trepar árboles</Zoology_EnableTreeClimbing_Label>
+  <!-- EN: Animals can climb trees to escape danger or sleep. Requires advanced threat avoidance. -->
+  <Zoology_EnableTreeClimbing_Desc>Los animales pueden trepar árboles para escapar del peligro o dormir. Necesita la evasión de amenazas avanzada.</Zoology_EnableTreeClimbing_Desc>
+  <!-- EN: Animal burrows and dens -->
+  <Zoology_EnableAnimalBurrows_Label>Madrigueras y guaridas de animales</Zoology_EnableAnimalBurrows_Label>
+  <!-- EN: Animals can dig and use burrows, family dens and winter shelters. Turning this off releases the occupants and removes these shelters. -->
+  <Zoology_EnableAnimalBurrows_Desc>Los animales pueden cavar y usar madrigueras, guaridas familiares y refugios de invierno. Desactivarlo libera a los ocupantes y quita estos refugios.</Zoology_EnableAnimalBurrows_Desc>
+  <!-- EN: Natural bird nests -->
+  <Zoology_EnableAnimalNests_Label>Nidos naturales de aves</Zoology_EnableAnimalNests_Label>
+  <!-- EN: Birds build and use natural nests. Turning this off releases chicks, drops eggs nearby and removes the nests. Egg guarding and incubation have their own setting. -->
+  <Zoology_EnableAnimalNests_Desc>Las aves construyen y usan nidos naturales. Desactivarlo libera a los polluelos, deja los huevos cerca y quita los nidos. Cuidar e incubar los huevos tiene su propio ajuste.</Zoology_EnableAnimalNests_Desc>
+  <!-- EN: Show tree-climbing indicator -->
+  <Zoology_ShowTreeClimbingIndicator_Label>Mostrar el indicador de trepar árboles</Zoology_ShowTreeClimbingIndicator_Label>
+  <!-- EN: Display the yellow arrow above animals in trees. -->
+  <Zoology_ShowTreeClimbingIndicator_Desc>Muestra la flecha amarilla sobre los animales que están en los árboles.</Zoology_ShowTreeClimbingIndicator_Desc>
+  <!-- EN: Water habitat behavior -->
+  <Zoology_EnableWaterHabitatBehavior_Label>Comportamiento en hábitats acuáticos</Zoology_EnableWaterHabitatBehavior_Label>
+  <!-- EN: Water-loving animals seek suitable water, while terrestrial animals return to dry ground. -->
+  <Zoology_EnableWaterHabitatBehavior_Desc>Los animales a los que les gusta el agua buscan agua adecuada, y los terrestres vuelven a tierra firme.</Zoology_EnableWaterHabitatBehavior_Desc>
+  <!-- EN: Winter dormancy -->
+  <Zoology_EnableWinterDormancy_Label>Letargo invernal</Zoology_EnableWinterDormancy_Label>
+  <!-- EN: Wild animals of suitable species spend the winter in dormancy, often in burrows. -->
+  <Zoology_EnableWinterDormancy_Desc>Los animales salvajes de las especies adecuadas pasan el invierno aletargados, a menudo en madrigueras.</Zoology_EnableWinterDormancy_Desc>
+  <!-- EN: Allow tamed animals to hibernate -->
+  <Zoology_TamedAnimalWinterDormancy_Label>Permitir que los animales domesticados hibernen</Zoology_TamedAnimalWinterDormancy_Label>
+  <!-- EN: Player-owned animals of suitable species may enter seasonal dormancy in winter shelters. -->
+  <Zoology_TamedAnimalWinterDormancy_Desc>Los animales del jugador de las especies adecuadas pueden aletargarse durante el invierno en refugios de invierno.</Zoology_TamedAnimalWinterDormancy_Desc>
+  <!-- EN: Allow tamed birds to use and build nests -->
+  <Zoology_TamedAnimalNests_Label>Permitir que las aves domesticadas usen y construyan nidos</Zoology_TamedAnimalNests_Label>
+  <!-- EN: Player-owned birds may construct natural nests and lay eggs in them. Existing clutches and hatchlings continue receiving parental care; egg boxes remain available. -->
+  <Zoology_TamedAnimalNests_Desc>Las aves del jugador pueden construir nidos naturales y poner huevos en ellos. Las puestas y los polluelos que ya existen siguen recibiendo el cuidado de sus padres; las cajas de huevos siguen disponibles.</Zoology_TamedAnimalNests_Desc>
+  <!-- EN: Allow tamed animals to use and dig burrows -->
+  <Zoology_TamedAnimalBurrows_Label>Permitir que los animales domesticados usen y caven madrigueras</Zoology_TamedAnimalBurrows_Label>
+  <!-- EN: Player-owned burrowing animals may construct and occupy ordinary underground refuges. -->
+  <Zoology_TamedAnimalBurrows_Desc>Los animales excavadores del jugador pueden construir y ocupar refugios subterráneos comunes.</Zoology_TamedAnimalBurrows_Desc>
+  <!-- EN: Allow tamed animals to use family dens -->
+  <Zoology_TamedAnimalFamilyDens_Label>Permitir que los animales domesticados usen guaridas familiares</Zoology_TamedAnimalFamilyDens_Label>
+  <!-- EN: Player-owned mothers may construct family dens and shelter their dependent young. Requires advanced reproduction and threat avoidance. -->
+  <Zoology_TamedAnimalFamilyDens_Desc>Las madres del jugador pueden construir guaridas familiares y resguardar en ellas a sus crías dependientes. Necesita la reproducción avanzada y la evasión de amenazas.</Zoology_TamedAnimalFamilyDens_Desc>
+  <!-- EN: Advanced animal food selection -->
+  <Zoology_EnableAnimalFoodChoice_Label>Elección avanzada de comida de los animales</Zoology_EnableAnimalFoodChoice_Label>
+  <!-- EN: Animals choose food according to its accessibility and nutritional value, weighing hunting, fishing, plant harvesting and available food. -->
+  <Zoology_EnableAnimalFoodChoice_Desc>Los animales eligen la comida según lo accesible y nutritiva que es, comparando cazar, pescar, cosechar plantas y la comida disponible.</Zoology_EnableAnimalFoodChoice_Desc>
+  <!-- EN: Wild animal foraging (Odyssey) -->
+  <Zoology_EnableWildAnimalForage_Label>Forrajeo de animales salvajes (Odyssey)</Zoology_EnableWildAnimalForage_Label>
+  <!-- EN: Suitable hungry wild animals gather small portions of local food. Requires Odyssey and advanced food selection. -->
+  <Zoology_EnableWildAnimalForage_Desc>Los animales salvajes adecuados que tienen hambre juntan porciones pequeñas de comida del lugar. Necesita Odyssey y la elección avanzada de comida.</Zoology_EnableWildAnimalForage_Desc>
+  <!-- EN: Pouch -->
+  <Zoology_PouchTab>Bolsa</Zoology_PouchTab>
+  <!-- EN: Young in pouch: {0} -->
+  <Zoology_PouchYoungCount>Crías en la bolsa: {0}</Zoology_PouchYoungCount>
+  <!-- EN: Young: {0} -->
+  <Zoology_NestYoungCount>Crías: {0}</Zoology_NestYoungCount>
+  <!-- EN: remove implant: {0} -->
+  <Zoology_RemoveAnimalImplant_Label>extraer implante: {0}</Zoology_RemoveAnimalImplant_Label>
+  <!-- EN: Remove the implanted part: {0}. -->
+  <Zoology_RemoveAnimalImplant_Desc>Extrae la parte implantada: {0}.</Zoology_RemoveAnimalImplant_Desc>
+  <!-- EN: {0} (animal) -->
+  <Zoology_AnimalImplantRecipe_Label>{0} (animal)</Zoology_AnimalImplantRecipe_Label>
+  <!-- EN: No suitable food available on this map -->
+  <Zoology_BarnNoEdibleItems>No hay comida adecuada en este mapa</Zoology_BarnNoEdibleItems>
+  <!-- EN: DEV: Add animal to barn -->
+  <Zoology_DevBarnIntake>DEV: agregar animal al establo</Zoology_DevBarnIntake>
+  <!-- EN: DEV: Add food to barn -->
+  <Zoology_DevBarnFood>DEV: agregar comida al establo</Zoology_DevBarnFood>
+  <!-- EN: Removing implant: {0}. -->
+  <Zoology_RemoveAnimalImplant_Job>Extrayendo implante: {0}.</Zoology_RemoveAnimalImplant_Job>
+  <!-- EN: DEV: Hatch aquatic roe -->
+  <Zoology_DevHatchRoe>DEV: eclosionar huevas acuáticas</Zoology_DevHatchRoe>
+  <!-- EN: DEV: Complete metamorphosis -->
+  <Zoology_DevCompleteMetamorphosis>DEV: completar la metamorfosis</Zoology_DevCompleteMetamorphosis>
+  <!-- EN: Realistic reproductive durations in captivity -->
+  <Zoology_RealisticCaptiveGestation_Label>Duración realista de la reproducción en cautiverio</Zoology_RealisticCaptiveGestation_Label>
+  <!-- EN: Use calendar-scaled pregnancy, embryonic diapause and incubation durations, and biological daily laying rates for captive birds. -->
+  <Zoology_RealisticCaptiveGestation_Desc>Usa duraciones de preñez, diapausa embrionaria e incubación ajustadas al calendario, y ritmos diarios biológicos de puesta para las aves en cautiverio.</Zoology_RealisticCaptiveGestation_Desc>
+  <!-- EN: Realistic offspring counts -->
+  <Zoology_RealisticOffspringCounts_Label>Cantidad realista de crías</Zoology_RealisticOffspringCounts_Label>
+  <!-- EN: Use biological litter and clutch sizes for wild and captive animals. Applies to new pregnancies and clutches. -->
+  <Zoology_RealisticOffspringCounts_Desc>Usa tamaños biológicos de camada y de puesta para los animales salvajes y en cautiverio. Se aplica a las preñeces y puestas nuevas.</Zoology_RealisticOffspringCounts_Desc>
+  <!-- EN: head -->
+  <Zoology_NaturalAttack_head>cabeza</Zoology_NaturalAttack_head>
+  <!-- EN: canines -->
+  <Zoology_NaturalAttack_canines>caninos</Zoology_NaturalAttack_canines>
+  <!-- EN: left claw -->
+  <Zoology_NaturalAttack_left_claw>garra izquierda</Zoology_NaturalAttack_left_claw>
+  <!-- EN: right claw -->
+  <Zoology_NaturalAttack_right_claw>garra derecha</Zoology_NaturalAttack_right_claw>
+  <!-- EN: teeth -->
+  <Zoology_NaturalAttack_teeth>dientes</Zoology_NaturalAttack_teeth>
+  <!-- EN: beak -->
+  <Zoology_NaturalAttack_beak>pico</Zoology_NaturalAttack_beak>
+  <!-- EN: left hoof -->
+  <Zoology_NaturalAttack_left_hoof>pezuña izquierda</Zoology_NaturalAttack_left_hoof>
+  <!-- EN: right hoof -->
+  <Zoology_NaturalAttack_right_hoof>pezuña derecha</Zoology_NaturalAttack_right_hoof>
+  <!-- EN: rear left claw -->
+  <Zoology_NaturalAttack_rear_left_claw>garra trasera izquierda</Zoology_NaturalAttack_rear_left_claw>
+  <!-- EN: rear right claw -->
+  <Zoology_NaturalAttack_rear_right_claw>garra trasera derecha</Zoology_NaturalAttack_rear_right_claw>
+  <!-- EN: mandibles -->
+  <Zoology_NaturalAttack_mandibles>mandíbulas</Zoology_NaturalAttack_mandibles>
+  <!-- EN: horn -->
+  <Zoology_NaturalAttack_horn>cuerno</Zoology_NaturalAttack_horn>
+  <!-- EN: incisors -->
+  <Zoology_NaturalAttack_incisors>incisivos</Zoology_NaturalAttack_incisors>
+  <!-- EN: chelicerae -->
+  <Zoology_NaturalAttack_chelicerae>quelíceros</Zoology_NaturalAttack_chelicerae>
+  <!-- EN: left foot -->
+  <Zoology_NaturalAttack_left_foot>pie izquierdo</Zoology_NaturalAttack_left_foot>
+  <!-- EN: right foot -->
+  <Zoology_NaturalAttack_right_foot>pie derecho</Zoology_NaturalAttack_right_foot>
+  <!-- EN: tusk -->
+  <Zoology_NaturalAttack_tusk>colmillo</Zoology_NaturalAttack_tusk>
+  <!-- EN: left fist -->
+  <Zoology_NaturalAttack_left_fist>puño izquierdo</Zoology_NaturalAttack_left_fist>
+  <!-- EN: right fist -->
+  <Zoology_NaturalAttack_right_fist>puño derecho</Zoology_NaturalAttack_right_fist>
+  <!-- EN: tentacles -->
+  <Zoology_NaturalAttack_tentacles>tentáculos</Zoology_NaturalAttack_tentacles>
+  <!-- EN: left pincer -->
+  <Zoology_NaturalAttack_left_pincer>pinza izquierda</Zoology_NaturalAttack_left_pincer>
+  <!-- EN: right pincer -->
+  <Zoology_NaturalAttack_right_pincer>pinza derecha</Zoology_NaturalAttack_right_pincer>
+  <!-- EN: tail -->
+  <Zoology_NaturalAttack_tail>cola</Zoology_NaturalAttack_tail>
+  <!-- EN: stinger -->
+  <Zoology_NaturalAttack_stinger>aguijón</Zoology_NaturalAttack_stinger>
+  <!-- EN: head claw -->
+  <Zoology_NaturalAttack_head_claw>garra craneal</Zoology_NaturalAttack_head_claw>
+  <!-- EN: fangs -->
+  <Zoology_NaturalAttack_fangs>colmillos</Zoology_NaturalAttack_fangs>
+  <!-- EN: antler -->
+  <Zoology_NaturalAttack_antler>asta</Zoology_NaturalAttack_antler>
+  <!-- EN: arms -->
+  <Zoology_NaturalAttack_arms>brazos</Zoology_NaturalAttack_arms>
+  <!-- EN: left leg -->
+  <Zoology_NaturalAttack_left_leg>pierna izquierda</Zoology_NaturalAttack_left_leg>
+  <!-- EN: right leg -->
+  <Zoology_NaturalAttack_right_leg>pierna derecha</Zoology_NaturalAttack_right_leg>
+  <!-- EN: radula -->
+  <Zoology_NaturalAttack_radula>rádula</Zoology_NaturalAttack_radula>
+  <!-- EN: head razor barbs -->
+  <Zoology_NaturalAttack_head_razor_barbs>púas craneales afiladas</Zoology_NaturalAttack_head_razor_barbs>
+  <!-- EN: mouth -->
+  <Zoology_NaturalAttack_mouth>boca</Zoology_NaturalAttack_mouth>
+  <!-- EN: left dragonclaw -->
+  <Zoology_NaturalAttack_left_dragonclaw>garra de dragón izquierda</Zoology_NaturalAttack_left_dragonclaw>
+  <!-- EN: right dragonclaw -->
+  <Zoology_NaturalAttack_right_dragonclaw>garra de dragón derecha</Zoology_NaturalAttack_right_dragonclaw>
+  <!-- EN: left blade -->
+  <Zoology_NaturalAttack_left_blade>cuchilla izquierda</Zoology_NaturalAttack_left_blade>
+  <!-- EN: right blade -->
+  <Zoology_NaturalAttack_right_blade>cuchilla derecha</Zoology_NaturalAttack_right_blade>
+  <!-- EN: eye -->
+  <Zoology_NaturalAttack_eye>ojo</Zoology_NaturalAttack_eye>
+  <!-- EN: tusks -->
+  <Zoology_NaturalAttack_tusks>colmillos</Zoology_NaturalAttack_tusks>
+  <!-- EN: tail club -->
+  <Zoology_NaturalAttack_tail_club>mazo de la cola</Zoology_NaturalAttack_tail_club>
+  <!-- EN: horns -->
+  <Zoology_NaturalAttack_horns>cuernos</Zoology_NaturalAttack_horns>
+  <!-- EN: ninetails -->
+  <Zoology_NaturalAttack_ninetails>nueve colas</Zoology_NaturalAttack_ninetails>
+  <!-- EN: shoulder claw -->
+  <Zoology_NaturalAttack_shoulder_claw>garra del hombro</Zoology_NaturalAttack_shoulder_claw>
+  <!-- EN: left spur -->
+  <Zoology_NaturalAttack_left_spur>espolón izquierdo</Zoology_NaturalAttack_left_spur>
+  <!-- EN: right spur -->
+  <Zoology_NaturalAttack_right_spur>espolón derecho</Zoology_NaturalAttack_right_spur>
+  <!-- EN: left thumb spike -->
+  <Zoology_NaturalAttack_left_thumb_spike>púa del pulgar izquierdo</Zoology_NaturalAttack_left_thumb_spike>
+  <!-- EN: right thumb spike -->
+  <Zoology_NaturalAttack_right_thumb_spike>púa del pulgar derecho</Zoology_NaturalAttack_right_thumb_spike>
+  <!-- EN: tongue -->
+  <Zoology_NaturalAttack_tongue>lengua</Zoology_NaturalAttack_tongue>
+  <!-- EN: thagomizer -->
+  <Zoology_NaturalAttack_thagomizer>tagomizador</Zoology_NaturalAttack_thagomizer>
+  <!-- EN: Extra food requirement: +{0}% (+{1} nutrition/day) -->
+  <Zoology_ReproductionExtraNutrition>Comida extra necesaria: +{0}% (+{1} de nutrición/día)</Zoology_ReproductionExtraNutrition>
+  <!-- EN: Embryonic diapause: {0} days remaining. Extra food requirement: +0%. -->
+  <Zoology_EmbryonicDiapause>Diapausa embrionaria: quedan {0} días. Comida extra necesaria: +0%.</Zoology_EmbryonicDiapause>
+  <!-- EN: paused: outside breeding season -->
+  <Zoology_EggSeasonPaused>en pausa: fuera de la época de cría</Zoology_EggSeasonPaused>
 </LanguageData>
