@@ -16,14 +16,22 @@
   <VEF_PermanentBurn.comps.HediffComp_GetsPermanent.permanentLabel>quemadura permanente</VEF_PermanentBurn.comps.HediffComp_GetsPermanent.permanentLabel>
   <!-- EN: acid burn -->
   <VEF_AcidBuildup.label>quemadura de ácido</VEF_AcidBuildup.label>
-  <!-- EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. -->
-  <VEF_AcidBuildup.description>Una salpicadura de ácido que continúa causando heridas por quemaduras durante bastante tiempo después del ataque inicial.</VEF_AcidBuildup.description>
+  <!-- EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. Can be treated to remove the acid and stop the burning. -->
+  <VEF_AcidBuildup.description>Una salpicadura de ácido que continúa causando heridas por quemaduras durante bastante tiempo después del ataque inicial. Se puede tratar para quitar el ácido y detener la quemadura.</VEF_AcidBuildup.description>
+  <!-- EN: bandaged -->
+  <VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWell>vendada</VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: tended -->
+  <VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWellInner>atendida</VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: tended -->
+  <VEF_AcidBuildup.comps.HediffComp_TendDuration.labelSolidTendedWell>atendida</VEF_AcidBuildup.comps.HediffComp_TendDuration.labelSolidTendedWell>
   <!-- EN: minor, receiving burns -->
   <VEF_AcidBuildup.stages.0.label>leve, recibiendo quemaduras</VEF_AcidBuildup.stages.0.label>
   <!-- EN: moderate, receiving burns -->
   <VEF_AcidBuildup.stages.1.label>moderada, recibiendo quemaduras</VEF_AcidBuildup.stages.1.label>
-  <!-- EN: serious, receiving burns -->
+  <!-- EN: major, receiving burns -->
   <VEF_AcidBuildup.stages.2.label>seria, recibiendo quemaduras</VEF_AcidBuildup.stages.2.label>
+  <!-- EN: serious, receiving burns -->
+  <VEF_AcidBuildup.stages.3.label>grave, recibiendo quemaduras</VEF_AcidBuildup.stages.3.label>
   <!-- EN: {0} in the {1} -->
   <VEF_AcidBurn.labelNounPretty>{0} en el/la {1}</VEF_AcidBurn.labelNounPretty>
   <!-- EN: acid burn -->

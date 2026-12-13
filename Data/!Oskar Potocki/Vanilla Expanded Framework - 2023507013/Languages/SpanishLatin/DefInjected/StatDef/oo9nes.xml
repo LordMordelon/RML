@@ -128,8 +128,12 @@
   <VEF_AnimalProductIntervalFactor.description>Un multiplicador sobre el intervalo de tiempo que necesita este animal para producir productos animales especiales.</VEF_AnimalProductIntervalFactor.description>
   <!-- EN: base health multiplier -->
   <VRE_HealthFromGenesScale.label>multiplicador de salud base</VRE_HealthFromGenesScale.label>
-  <!-- EN: Base health multiplier of this animal due to its genes. -->
-  <VRE_HealthFromGenesScale.description>Multiplicador de salud base de este animal debido a sus genes.</VRE_HealthFromGenesScale.description>
+  <!-- EN: Base health multiplier of this animal due to its genes and attributes. -->
+  <VRE_HealthFromGenesScale.description>Multiplicador de salud base de este animal debido a sus genes y atributos.</VRE_HealthFromGenesScale.description>
+  <!-- EN: nuzzle interval factor -->
+  <VEF_NuzzleIntervalFactor.label>factor de intervalo de caricias</VEF_NuzzleIntervalFactor.label>
+  <!-- EN: A multiplier on the interval of time between this animal&apos;s nuzzling attempts. -->
+  <VEF_NuzzleIntervalFactor.description>Un multiplicador del tiempo que pasa entre los intentos de este animal de dar caricias.</VEF_NuzzleIntervalFactor.description>
   <!-- EN: ranged cooldown factor -->
   <VEF_RangedCooldownFactor.label>factor de enfriamiento a distancia</VEF_RangedCooldownFactor.label>
   <!-- EN: The cooldown on ranged weapons of the wearer is multiplied by this value. -->

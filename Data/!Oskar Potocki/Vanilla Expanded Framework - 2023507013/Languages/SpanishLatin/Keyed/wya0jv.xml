@@ -576,6 +576,48 @@
   <VFEM.CaravanMachineRanOutPower>{MACHINE_nameDef} se quedó sin energía y fue dejado atrás.</VFEM.CaravanMachineRanOutPower>
   <!-- EN: The drone&apos;s name is now {0}. -->
   <VFEM.DroneGainsName>El nombre del dron es ahora {0}.</VFEM.DroneGainsName>
+  <!-- EN: Relevant monster attributes -->
+  <VQEMH_StatsReport_Attributes>Atributos de monstruo relevantes</VQEMH_StatsReport_Attributes>
+  <!-- EN: Attribute category -->
+  <VQEMH_AttributeCategory>Categoría del atributo</VQEMH_AttributeCategory>
+  <!-- EN: The category of attributes this particular attribute belongs to -->
+  <VQEMH_AttributeCategoryDesc>La categoría de atributos a la que pertenece este atributo</VQEMH_AttributeCategoryDesc>
+  <!-- EN: Power level -->
+  <VQEMH_PowerLevel>Nivel de poder</VQEMH_PowerLevel>
+  <!-- EN: The relative power level of this monster attribute -->
+  <VQEMH_PowerLevelDesc>El nivel de poder relativo de este atributo de monstruo</VQEMH_PowerLevelDesc>
+  <!-- EN: Power level indicates the total difficulty that the monster will pose. It’s derived from all the attributes present on the monster. -->
+  <VQEMH_PowerLevelDesc_Complete>El nivel de poder indica la dificultad total que presentará el monstruo. Sale de todos los atributos que tiene.</VQEMH_PowerLevelDesc_Complete>
+  <!-- EN: Monster -->
+  <VQEMH_TabMonster>Monstruo</VQEMH_TabMonster>
+  <!-- EN: Monster attributes -->
+  <VQEMH_MonsterAttributes>Atributos del monstruo</VQEMH_MonsterAttributes>
+  <!-- EN: A list of the attributes that modify the characteristics of this monster -->
+  <VQEMH_MonsterAttributes_Desc>Una lista de los atributos que modifican las características de este monstruo</VQEMH_MonsterAttributes_Desc>
+  <!-- EN: Leather type -->
+  <VQEMH_LeatherType>Tipo de cuero</VQEMH_LeatherType>
+  <!-- EN: Meat type -->
+  <VQEMH_MeatType>Tipo de carne</VQEMH_MeatType>
+  <!-- EN: The meat type that will be produced when the animal is butchered -->
+  <VQEMH_MeatType_Desc>El tipo de carne que se obtendrá al descuartizar al animal</VQEMH_MeatType_Desc>
+  <!-- EN: Additional butchery products -->
+  <VQEMH_AdditionalButcherProducts>Productos adicionales al descuartizar</VQEMH_AdditionalButcherProducts>
+  <!-- EN: Additional butchery products (besides leather and meat) that will be produced when the animal is butchered -->
+  <VQEMH_AdditionalButcherProducts_Desc>Productos adicionales (además del cuero y la carne) que se obtendrán al descuartizar al animal</VQEMH_AdditionalButcherProducts_Desc>
+  <!-- EN: The monster refuses to be tamed! -->
+  <VQEMH_MonsterNotTameable>¡El monstruo se niega a ser domesticado!</VQEMH_MonsterNotTameable>
+  <!-- EN: Ability added -->
+  <VQEMH_AbilityAdded>Habilidad añadida</VQEMH_AbilityAdded>
+  <!-- EN: This attribute will add this ability when present -->
+  <VQEMH_AbilityAdded_Desc>Este atributo añade esta habilidad cuando está presente</VQEMH_AbilityAdded_Desc>
+  <!-- EN: Weapon added -->
+  <VQEMH_WeaponAdded>Arma añadida</VQEMH_WeaponAdded>
+  <!-- EN: This attribute will add this weapon when present -->
+  <VQEMH_WeaponAdded_Desc>Este atributo añade esta arma cuando está presente</VQEMH_WeaponAdded_Desc>
+  <!-- EN: Crossbreeds with -->
+  <VQEMH_CrossbreedsWith>Se cruza con</VQEMH_CrossbreedsWith>
+  <!-- EN: Can freely interbreed with these animals -->
+  <VQEMH_CrossbreedsWith_Desc>Puede cruzarse libremente con estos animales</VQEMH_CrossbreedsWith_Desc>
   <!-- EN: Toggle {0} -->
   <MVCF.Toggle>Alternar {0}</MVCF.Toggle>
   <!-- EN: Toggle using {0} automatically -->
@@ -896,6 +938,8 @@
   <PipeSystem_WorkSpeed>velocidad de trabajo</PipeSystem_WorkSpeed>
   <!-- EN: Can’t breed fish due to gill rot -->
   <PipeSystem_InterruptedByGillRot>No se pueden criar peces debido a la podredumbre de las agallas</PipeSystem_InterruptedByGillRot>
+  <!-- EN: no {RESOURCENAME} -->
+  <PipeSystem_TurretResourceOff>sin {RESOURCENAME}</PipeSystem_TurretResourceOff>
   <!-- EN: Unload {GEAR_labelShort} -->
   <Reloading.Unload>Descargar {GEAR_labelShort}</Reloading.Unload>
   <!-- EN: No Ammo -->
@@ -1171,6 +1215,12 @@ If hired {0} die on duty, you will incur an additional 5% increase to contract p
   <VGE_StatsReport_InSpace>en el espacio</VGE_StatsReport_InSpace>
   <!-- EN: in the planet -->
   <VGE_StatsReport_InPlanet>en el planeta</VGE_StatsReport_InPlanet>
+  <!-- EN: during day (hour between 11 and 17) -->
+  <VGE_StatsReport_Day>durante el día (entre las 11 y las 17 horas)</VGE_StatsReport_Day>
+  <!-- EN: during night (hour between 23 and 5) -->
+  <VGE_StatsReport_Night>durante la noche (entre las 23 y las 5 horas)</VGE_StatsReport_Night>
+  <!-- EN: below 50% health -->
+  <VGE_StatsReport_Below50Health>con menos del 50% de salud</VGE_StatsReport_Below50Health>
   <!-- EN: {0}&apos;s eggs have been fertilized! The egglaying process will continue until a fertile egg is laid. -->
   <VGE_EggPregnancy>¡Los huevos de {0} han sido fertilizados! El proceso de puesta continuará hasta que se ponga un huevo fértil.</VGE_EggPregnancy>
   <!-- EN: {0} fertilized! -->
