@@ -125,3 +125,36 @@ no dicen nada en inglés quedan como están (gallatross, radyak, genix).
 | extra carry weight (awful … legendary) | peso de carga extra (horrible … legendario) | of. (calidades) |
 | "{0} has been … to death." | "{0} ha muerto por …" (mordeduras, cortes, corrosión) | RML; sin participio, para no marcar género |
 | Black Hive (la facción) | colmena negra (etiqueta) / Colmena Negra (nombre) | nuevo |
+
+## Segunda mitad (12-dic-2026)
+
+| Inglés | Español | Origen |
+|---|---|---|
+| the Forsaken | los Desolados | Alpha Biomes |
+| Marble World / RimWorld (un planeta) | mundo de mármol / mundo del Borde | nuevo |
+| glitterworld / Paradise Glitterworld | mundobrillante / mundobrillante paraíso | of. |
+| hyperweave / synthread / devilstrand | hipertejido / tela sintética / hilodiablo | of. |
+| muffalo / boomalope / thrumbo | múfalo / bumalope / trumbo | of. |
+| mechanites | mecanitos | of. |
+| psycast / skip (psíquico) | psicoemisión / teletransportar | of. |
+| EMP | PEM | of. |
+| guard / attack (entrenamiento) | obediencia / ataque | of. |
+| drafted | reclutado | of. |
+| Gameplay effect: | Efecto de juego: | RML |
+| Art by X (check her Instagram at …) | Arte de X (mira su Instagram en …) | nuevo |
+| Note that asexual creatures can't be sterilized. | Las criaturas asexuales no se pueden esterilizar. | nuevo |
+| X clutch mother | madre de nidada de X | nuevo |
+| cindersilk / moth silk | sedaceniza / seda de polilla | nuevo |
+| black hive entrance / black larvae / black cocoon | entrada de la colmena negra / larvas negras / capullo negro | nuevo |
+| black queen / black empress | reina negra / emperatriz negra | nuevo |
+| deephive | colmena profunda | RML (VFE Insectoids 2) |
+| thumper | golpeador | RML |
+| foam belcher / black defiler / black creeper | escupeespuma / profanador negro / trepadora negra | RML |
+| slurrymaster | lodimaestro | nuevo (como «lodípodo») |
+| herald of the black hive / oculist / xeno-seer / ravager (caminos de VPE) | heraldo de la colmena negra / oculista / xenovidente / devastador | nuevo |
+| shock troop / DOT | tropa de choque / daño continuo | nuevo |
+| packbeast / strongbacked / lightbacked / weakbacked | bestia de carga / lomo fuerte / lomo ligero / lomo débil | nuevo (genes de Vanilla Ranching) |
+| bulk carry (legendary … awful) | carga extra (legendaria … horrible) | nuevo |
+| corpsemouth | bocacadáver | nuevo |
+| razortooth | dientes navaja | nuevo |
+| Whip Cactus | cactus látigo | nuevo |

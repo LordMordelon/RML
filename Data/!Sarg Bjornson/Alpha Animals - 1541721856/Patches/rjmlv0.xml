@@ -12,7 +12,7 @@
           <xpath>/Defs/ThingDef[defName="VFE_Mech_Slurrymaster"]/label</xpath>
           <value>
             <!-- EN: slurrymaster -->
-            <label>TODO</label>
+            <label>lodimaestro</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -20,7 +20,7 @@
           <xpath>/Defs/ThingDef[defName="VFE_Mech_Slurrymaster"]/description</xpath>
           <value>
             <!-- EN: The Slurrymaster is an advanced version of the Slurrypede. This extremely rare bio-mechanical creature is the result of a batch of mechanoids receiving a hardware upgrade. The Slurrymaster is a modified bio-mechanoid capable of devouring almost anything and processing it into a homogeneous organic slurry. This slurry is virtually indistinguishable from nutrient paste produced in a nutrient paste dispenser.\n\nSlurrymasters are docile, almost never hostile, and in case a mechanoid landed ship is destroyed and one of them manages to survive, they tend to roam the wilderness aimlessly, consuming any organic material in their path and turning it into nutrient paste. -->
-            <description>TODO</description>
+            <description>El lodimaestro es una versión avanzada del lodípodo. Esta rarísima criatura biomecánica es fruto de un lote de mecanoides que recibió una mejora de hardware. El lodimaestro es un biomecanoide modificado capaz de devorar casi cualquier cosa y procesarla en un lodo orgánico homogéneo. Este lodo es prácticamente indistinguible de la pasta nutritiva que produce un dispensador de pasta nutritiva.\n\nLos lodimaestros son dóciles, casi nunca hostiles, y si se destruye una nave mecanoide aterrizada y uno de ellos sobrevive, suele vagar sin rumbo por la naturaleza, consumiendo cualquier materia orgánica a su paso y convirtiéndola en pasta nutritiva.</description>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -28,7 +28,7 @@
           <xpath>/Defs/ThingDef[defName="VFE_Mech_Slurrymaster"]/tools/li[1]/label</xpath>
           <value>
             <!-- EN: head -->
-            <label>TODO</label>
+            <label>cabeza</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -36,7 +36,7 @@
           <xpath>/Defs/PawnKindDef[defName="VFE_Mech_Slurrymaster"]/label</xpath>
           <value>
             <!-- EN: slurrymaster -->
-            <label>TODO</label>
+            <label>lodimaestro</label>
           </value>
         </li>
       </operations>
@@ -54,7 +54,7 @@
           <xpath>/Defs/ThingDef[defName="RB_SpunSynthreadSilk"]/label</xpath>
           <value>
             <!-- EN: Synthread Silk -->
-            <label>TODO</label>
+            <label>seda de tela sintética</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -62,7 +62,7 @@
           <xpath>/Defs/ThingDef[defName="RB_SpunSynthreadSilk"]/description</xpath>
           <value>
             <!-- EN: Silk Thread created by a Feralisk, Junglelisk or Dunealisk. Can be turned into synthread in a loom. -->
-            <description>TODO</description>
+            <description>Hilo de seda creado por un feralisco, un selvalisco o un dunalisco. Se puede convertir en tela sintética en un telar.</description>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -70,7 +70,7 @@
           <xpath>/Defs/RecipeDef[defName="RB_MakeSynthreadCloth"]/label</xpath>
           <value>
             <!-- EN: weave eleven synthread cloth from silk -->
-            <label>TODO</label>
+            <label>tejer once telas sintéticas con seda</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -78,7 +78,7 @@
           <xpath>/Defs/RecipeDef[defName="RB_MakeSynthreadCloth"]/description</xpath>
           <value>
             <!-- EN: weave synthread cloth from Synthread Silk and plasteel thread. \n\nMakes 11 cloth. -->
-            <description>TODO</description>
+            <description>Teje tela sintética con seda de tela sintética e hilo de plastiacero. \n\nProduce 11 unidades de tela.</description>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -86,7 +86,7 @@
           <xpath>/Defs/RecipeDef[defName="RB_MakeSynthreadCloth"]/jobString</xpath>
           <value>
             <!-- EN: weaving synthread cloth. -->
-            <jobString>TODO</jobString>
+            <jobString>tejiendo tela sintética.</jobString>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -94,7 +94,7 @@
           <xpath>/Defs/ThingDef[defName="RB_SpunHyperweaveSilk"]/label</xpath>
           <value>
             <!-- EN: Hyperweave Silk -->
-            <label>TODO</label>
+            <label>seda de hipertejido</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -102,7 +102,7 @@
           <xpath>/Defs/ThingDef[defName="RB_SpunHyperweaveSilk"]/description</xpath>
           <value>
             <!-- EN: Silk Thread created by a Blizzarisk. Can be turned into hyperweave in a loom. -->
-            <description>TODO</description>
+            <description>Hilo de seda creado por un ventisco. Se puede convertir en hipertejido en un telar.</description>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -110,7 +110,7 @@
           <xpath>/Defs/RecipeDef[defName="RB_MakeHyperweaveCloth"]/label</xpath>
           <value>
             <!-- EN: weave fifteen hyperweave cloth from silk -->
-            <label>TODO</label>
+            <label>tejer quince hipertejidos con seda</label>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -118,7 +118,7 @@
           <xpath>/Defs/RecipeDef[defName="RB_MakeHyperweaveCloth"]/description</xpath>
           <value>
             <!-- EN: weave hyperweave cloth from hyperweave Silk and plasteel thread. \n\nMakes 15 cloth. -->
-            <description>TODO</description>
+            <description>Teje hipertejido con seda de hipertejido e hilo de plastiacero. \n\nProduce 15 unidades de tela.</description>
           </value>
         </li>
         <li Class="PatchOperationReplace">
@@ -126,7 +126,7 @@
           <xpath>/Defs/RecipeDef[defName="RB_MakeHyperweaveCloth"]/jobString</xpath>
           <value>
             <!-- EN: weaving hyperweave cloth. -->
-            <jobString>TODO</jobString>
+            <jobString>tejiendo hipertejido.</jobString>
           </value>
         </li>
       </operations>
@@ -148,7 +148,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_GreaterVileSpit"]/label</xpath>
             <value>
               <!-- EN: greater vile spit -->
-              <label>TODO</label>
+              <label>escupitajo vil mayor</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -156,7 +156,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_GreaterVileSpit"]/description</xpath>
             <value>
               <!-- EN: Carriers of this gene can spit a corrosive liquid that poisons humans, causing immediate toxin buildup. This liquid spit transforms into a potent acid when in contact with mechanoids, rapidly corroding metal and causing significant integrity loss. -->
-              <description>TODO</description>
+              <description>Los portadores de este gen pueden escupir un líquido corrosivo que envenena a los humanos y les causa una acumulación tóxica inmediata. Al entrar en contacto con mecanoides, este escupitajo líquido se convierte en un ácido potente que corroe rápido el metal y les hace perder mucha integridad.</description>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -164,7 +164,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_MechanoidRendingClaws"]/label</xpath>
             <value>
               <!-- EN: mechanoid rending claws -->
-              <label>TODO</label>
+              <label>garras desgarradoras de mecanoides</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -172,7 +172,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_MechanoidRendingClaws"]/description</xpath>
             <value>
               <!-- EN: Carriers of this gene develop razor-sharp claws specially designed to tear through metal and electronics, inflicting extra EMP damage to mechanoids, temporarily disrupting their systems and causing additional electrical damage. -->
-              <description>TODO</description>
+              <description>Los portadores de este gen desarrollan garras afiladas como navajas, diseñadas especialmente para atravesar metal y componentes electrónicos, que les hacen daño PEM extra a los mecanoides: les alteran temporalmente los sistemas y les causan daño eléctrico adicional.</description>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -180,7 +180,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_EcholocativeFeedbackLoop"]/label</xpath>
             <value>
               <!-- EN: echolocative feedback loop -->
-              <label>TODO</label>
+              <label>bucle de retroalimentación ecolocativa</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -188,7 +188,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_EcholocativeFeedbackLoop"]/description</xpath>
             <value>
               <!-- EN: Carriers of this gene rely on echolocation instead of regular sight but environmental factors such as loud explosions can cause a debilitating feedback loop, causing sensory overload and confusion and driving them into a catatonic state. -->
-              <description>TODO</description>
+              <description>Los portadores de este gen dependen de la ecolocalización en vez de la vista normal, pero factores del entorno, como las explosiones fuertes, pueden causarles un bucle de retroalimentación debilitante que les sobrecarga los sentidos, los confunde y los deja en estado catatónico.</description>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -196,7 +196,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_EcholocativeFeedbackLoop"]/customEffectDescriptions/li[1]</xpath>
             <value>
               <!-- EN: Any damage of type Bomb caused to the carrier will trigger a catatonic breakdown. -->
-              <li>TODO</li>
+              <li>Cualquier daño de tipo bomba que reciba el portador desencadena una crisis catatónica.</li>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -204,7 +204,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_PhotosensitiveExoskeleton"]/label</xpath>
             <value>
               <!-- EN: photosensitive exoskeleton -->
-              <label>TODO</label>
+              <label>exoesqueleto fotosensible</label>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -212,7 +212,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_PhotosensitiveExoskeleton"]/description</xpath>
             <value>
               <!-- EN: Carriers of this gene were primarily designed to operate underground or in low-light environments to ambush Mechanoids. Exposure to bright light causes a sensory overload, disorienting them and reducing their combat effectiveness. -->
-              <description>TODO</description>
+              <description>Los portadores de este gen se diseñaron sobre todo para operar bajo tierra o en entornos con poca luz, para emboscar a los mecanoides. La exposición a la luz intensa les sobrecarga los sentidos, los desorienta y reduce su eficacia en combate.</description>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -220,7 +220,7 @@
             <xpath>/Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="AA_Gene_PhotosensitiveExoskeleton"]/customEffectDescriptions/li[1]</xpath>
             <value>
               <!-- EN: Will periodically be dissoriented under direct sunlight -->
-              <li>TODO</li>
+              <li>Cada cierto tiempo se desorienta bajo la luz directa del sol</li>
             </value>
           </li>
           <li Class="PatchOperationReplace">
@@ -228,7 +228,7 @@
             <xpath>/Defs/MentalBreakDef[defName="AA_PhotosensitiveExoskeleton"]/label</xpath>
             <value>
               <!-- EN: sunlight disorientation -->
-              <label>TODO</label>
+              <label>desorientación por la luz del sol</label>
             </value>
           </li>
         </operations>
@@ -246,7 +246,7 @@
             <xpath>/Defs/ThingDef[defName="AA_Gigantelope"]/description</xpath>
             <value>
               <!-- EN: Gigantelopes were once designed as bigger, more powerful variants of the muffalo. An ideal pack beast that carries more weight than their body mass would usually allow. While they are mammals, Gigantelopes have pneumatized bones, meaning they have hollow spaces within them: pneumatized bones are strong, dense and sturdy without being heavy.\n\n&lt;color=#33d733&gt;With Vanilla Ranching Expanded:&lt;/color&gt; the Gigantelope will use the animal genes system, and Gigantelopes will no longer spawn with carrying capacity at random, you&apos;ll have to breed them until you improve their genetics! -->
-              <description>TODO</description>
+              <description>Los gigantílopes se diseñaron alguna vez como variantes más grandes y fuertes del múfalo. Una bestia de carga ideal, que carga más peso del que su masa corporal normalmente permitiría. Aunque son mamíferos, los gigantílopes tienen huesos neumatizados, es decir, con espacios huecos por dentro: los huesos neumatizados son fuertes, densos y robustos sin ser pesados.\n\n&lt;color=#33d733&gt;Con Vanilla Ranching Expanded:&lt;/color&gt; el gigantílope usa el sistema de genes animales, y los gigantílopes ya no aparecen con una capacidad de carga al azar: ¡tendrás que criarlos hasta mejorar su genética!</description>
             </value>
           </li>
         </operations>
