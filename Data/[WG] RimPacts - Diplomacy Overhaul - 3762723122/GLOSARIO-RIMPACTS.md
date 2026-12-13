@@ -112,19 +112,21 @@ Revisado contra la traducción oficial y los mods de RML a pedido de Angel (24-o
 | hostage | rehén | propuesta | |
 | sabotage | sabotaje | propuesta | |
 
-## Estado cliente
+## Estado títere
 
-En el código del mod se llama «Puppet», pero lo que ve el jugador dice siempre «client». Se traduce
-lo que ve el jugador.
+Hasta la versión del 17-nov el jugador veía «client state». Desde la del 12-dic el mod dice «puppet state» en
+todo lo que ve el jugador, y Angel decidió seguirlo (13-dic-2026): «estado cliente» pasó a «estado títere» en los
+171 textos que cambiaron. Los nombres de cada etapa («client tribe», «client realm»…) siguen diciendo «client» en
+inglés y quedan como están.
 
 | Inglés | Español | Origen | Notas |
 |---|---|---|---|
-| client state ✔ | estado cliente | Angel | 122 veces. Se descartó «estado títere»: el mod evita esa palabra en lo que ve el jugador |
+| puppet state ✔ | estado títere / estados títere | Angel | 13-dic-2026. Antes «client state» → «estado cliente». «títere» no cambia en plural |
 | client tribe / realm / union / dominion / hegemony | tribu cliente / reino cliente / unión cliente / dominio cliente / hegemonía cliente | propuesta | Con «II», «III», «IV» igual que el inglés |
 | lord protector / protector-general | lord protector / protector general | propuesta | Títulos del líder |
-| client statecraft | gobierno de estados clientes | propuesta | Investigación |
+| puppet statecraft | gobierno de estados títere | propuesta | Investigación (antes «client statecraft») |
 | call to arms | llamado a las armas | propuesta | |
-| labor office / client barracks / fortress works | oficina de trabajo / cuartel cliente / obras de fortificación | propuesta | Edificios del estado cliente |
+| labor office / client barracks / fortress works | oficina de trabajo / cuartel cliente / obras de fortificación | propuesta | Edificios del estado títere |
 | immigration bureau / arsenal / general staff / transport ministry | oficina de inmigración / arsenal / estado mayor / ministerio de transporte | propuesta | |
 
 ## Mercenarios
@@ -296,7 +298,7 @@ Se agregan acá a medida que aparezcan, con su origen.
 | doctrine node / discipline | nodo / disciplina | propuesta | |
 | Declare neutrality / Grant trade charter / Show of force / Guarantee peace / Warn | «Declarar neutralidad» / «Otorgar carta comercial» / «Demostración de fuerza» / «Garantizar la paz» / «Mandar una advertencia» | propuesta | Acciones de las doctrinas. «Warn» es el botón de la tanda 2 |
 | auto-renew | renovación automática | propuesta | |
-| settler / founding rights / stage / outpost | colonizador / derechos de fundación / etapa / puesto de avanzada | propuesta | Del estado cliente |
+| settler / founding rights / stage / outpost | colonizador / derechos de fundación / etapa / puesto de avanzada | propuesta | Del estado títere |
 | court events: blunder, show of force, smuggled arms, rigged scales | torpeza diplomática, demostración de fuerza, contrabando de armas, balanzas trucadas | propuesta | Los doce sucesos de la corte |
 | aftermath (de la guerra mundial) / great powers | secuelas / grandes potencias | propuesta | «Todavía se sienten las secuelas de la guerra mundial» |
 | neutral power | potencia neutral | propuesta | «volverse una potencia neutral» |
@@ -345,3 +347,24 @@ lo descriptivo de cada facción se traduce.
 | auto-resolve | resolver automáticamente / resolución automática |
 | puppet state | estado títere |
 | race rules for this game | reglas de raza de esta partida |
+
+Agregados el 13-dic-2026, con la versión del 12-dic (propuestas):
+
+| Inglés | Español |
+|---|---|
+| race events | sucesos de raza |
+| Frost Wife | la Esposa de Escarcha |
+| Helios Fortress | Helios Fortress (nombre, como en la versión anterior) |
+| Mithra&apos;s Crusade | la Cruzada de Mithra |
+| Custodios / security contract | los Custodios / contrato de seguridad |
+| Ant Front | Frente de las Hormigas |
+| Younghyundae, Gannushi, miko, BlackSnake, Bandotown, Wisera | sin traducir (nombres) |
+| Sky Elves / Skyfeathered Church / Milira Imperium | sin traducir: son facciones de otro mod que RML no traduce |
+| branch shrine / branch village | santuario filial / aldea filial |
+| marriage ties | lazos de matrimonio |
+| punitive expedition | expedición de castigo |
+| fief / contribution ledger | feudo / registro de aportes |
+| "View X" (ventanas) / "Mariponica overview" | "Ver X" / "Panorama Mariponica" |
+| pigskins | cerdos |
+| herd: wandering / settled | manada errante / manada asentada |
+| their settlements deal in… | sus asentamientos comercian… |
