@@ -145,7 +145,7 @@ De más grande a más chico, con su glosario (números después del paso 0):
       8d18da50, WVC Work Modes ✅ 5f14adb3; los que solo trajo la extracción: VRE Genie ✅ 96b22ff7, VRE Sanguophage ✅
       a94d1582, VRE Saurid ✅ 3ab744b2, Asteroid Grounds ✅ 3fce859e, Hussar ✅ 942b9332, solo comillas ✅ c813bcfe
 
-Todo lo marcado está subido (13-dic), menos CWE y Zoology, que esperan el push. Queda solo FFF.
+Todo lo marcado está subido (13-dic). Queda solo FFF.
 Ascension (15), AncientCorps (22), Buffs 'n Nerfs (364) y Combat Extended (5.086) ya tenían esos `TODO` antes de esta
 extracción y no son parte de este plan.
 
@@ -173,7 +173,7 @@ extracción y no son parte de este plan.
 **Objetivo:** terminar el paso 2 con Fortified Features Framework (3498575851): 512 `TODO`, 3.797 palabras, 0 del
 paso 1. Después, el paso 3.
 
-**Estado:** CWE (8dcd59ee) y Zoology (22a8caf2) hechos y commiteados en `master`; el push quedó esperando el permiso de Angel (13-dic). En la carpeta queda sin commitear solo FFF.
+**Estado:** CWE (8dcd59ee) y Zoology (22a8caf2) hechos y subidos (13-dic). En la carpeta queda sin commitear solo FFF.
 
 **Cómo:** `traducir.py tabla 3498575851 --palabras 99999` → juntar los textos con el mismo inglés (en CWE, 440
 claves eran 232 textos distintos) y escribir cada uno a mano en un `.py` de la carpeta temporal → llenar la tabla
