@@ -39,6 +39,11 @@ control** (paso 0 abajo):
    esa raza ya pasó, en la parte en curso.
 5. Anotar el `timeupdated` nuevo en «Avance».
 
+**En la nube** (una sesión sin el PC, como el agente de Duet) no están Steam ni el extractor: el paso 0 no se
+puede hacer ahí. La sesión de la nube traduce su parte igual (el inglés está en los comentarios `EN:` del XML),
+corre `traducir.py comprobar` y anota en «Avance» que el paso 0 quedó pendiente; la próxima sesión en el PC lo
+hace antes de seguir. En la nube no se commitea a `master`: se trabaja en una rama y se abre un PR.
+
 Si un término del inglés cambia en todo el mod (como «puppet state»), se cambia también en el glosario, en el
 mismo commit, y se le pregunta a Angel antes si el cambio es de nombre.
 
