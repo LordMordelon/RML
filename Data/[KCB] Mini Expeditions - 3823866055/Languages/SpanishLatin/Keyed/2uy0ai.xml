@@ -268,6 +268,10 @@
   <EX_Settings_NotifyReady>Carta cuando el grupo esté listo</EX_Settings_NotifyReady>
   <!-- EN: Sends an &apos;Expedition party ready&apos; letter once the rest period ends and a new expedition can set out. -->
   <EX_Settings_NotifyReady_Tip>Envía una carta "Grupo de expedición listo" cuando termina el período de descanso y puede partir una nueva expedición.</EX_Settings_NotifyReady_Tip>
+  <!-- EN: Close on click outside -->
+  <EX_Settings_CloseOnClickOutside>Cerrar al hacer clic fuera</EX_Settings_CloseOnClickOutside>
+  <!-- EN: On the expedition window&apos;s setup and result screens, clicking outside the window closes it. It never closes this way during playback, while watching, or while placing furniture. -->
+  <EX_Settings_CloseOnClickOutside_Tip>En las pantallas de preparación y de resultado de la ventana de expedición, un clic fuera de la ventana la cierra. Nunca se cierra así durante la reproducción, mientras miras o mientras colocas muebles.</EX_Settings_CloseOnClickOutside_Tip>
   <!-- EN: The expedition party has rested and is ready to set out again. -->
   <EX_ReadyAgain>El grupo de expedición ya descansó y está listo para partir otra vez.</EX_ReadyAgain>
   <!-- EN: Expedition party ready -->
@@ -2085,6 +2089,20 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_ModItems_ClearMod>Quitar todos los de este mod</EX_ModItems_ClearMod>
   <!-- EN: Add all items from this mod -->
   <EX_ModItems_AddMod>Agregar todos los objetos de este mod</EX_ModItems_AddMod>
+  <!-- EN: Value tiers… -->
+  <EX_ValueTier_Open>Niveles por valor…</EX_ValueTier_Open>
+  <!-- EN: The amounts that set an added item&apos;s tier from its market value. Now: rare from {0}, transcendent from {1}. -->
+  <EX_ValueTier_OpenTip>Los montos que fijan el nivel de un objeto agregado según su valor de mercado. Ahora: raro desde {0}, trascendente desde {1}.</EX_ValueTier_OpenTip>
+  <!-- EN: Value tiers -->
+  <EX_ValueTier_Title>Niveles por valor</EX_ValueTier_Title>
+  <!-- EN: Items you add (one at a time, a whole mod, or the bulk add) come in rare or transcendent when their market value reaches the amounts below. With both off they all come in ordinary. Each row&apos;s buttons can still change a tier. -->
+  <EX_ValueTier_Desc>Los objetos que agregas (de a uno, un mod entero o con el agregado en masa) entran como raros o trascendentes cuando su valor de mercado llega a los montos de abajo. Con los dos desactivados, todos entran como comunes. Los botones de cada fila todavía pueden cambiar un nivel.</EX_ValueTier_Desc>
+  <!-- EN: Re-sort items already added by these amounts ({0} change) -->
+  <EX_ModItems_Reapply>Reordenar los objetos ya agregados con estos montos ({0} cambian)</EX_ModItems_Reapply>
+  <!-- EN: Sorts every item already added by the current amounts again. Tiers you picked by hand change too. -->
+  <EX_ModItems_ReapplyTip>Vuelve a ordenar todos los objetos ya agregados con los montos actuales. También cambian los niveles que elegiste a mano.</EX_ModItems_ReapplyTip>
+  <!-- EN: {0} added items will get their tier from their market value, overwriting tiers picked by hand. Continue? -->
+  <EX_ModItems_ReapplyConfirm>{0} objetos agregados recibirán su nivel según su valor de mercado, y se reemplazarán los niveles elegidos a mano. ¿Continuar?</EX_ModItems_ReapplyConfirm>
   <!-- EN: {0} / {1} items of this mod added -->
   <EX_ModItems_ModCount>{0} / {1} objetos de este mod agregados</EX_ModItems_ModCount>
   <!-- EN: Press the filter button above to pick a mod -->
@@ -2447,6 +2465,10 @@ It isn&apos;t tied to tiles and can go anywhere. -->
   <EX_Notice2_Title>Actualización del 17-11-2026</EX_Notice2_Title>
   <!-- EN: • Press M to open/close the expedition window (rebind in Options &gt; Keyboard config &gt; main tabs) -->
   <EX_Notice2_Body>• Pulsa M para abrir o cerrar la ventana de expedición (se cambia en Opciones &gt; Configuración del teclado &gt; pestañas principales)</EX_Notice2_Body>
+  <!-- EN: 2026.11.20 update -->
+  <EX_Notice3_Title>Actualización del 20-11-2026</EX_Notice3_Title>
+  <!-- EN: • Fixed mechs walking back to their area and out again when a mechanitor and their mechs walk out (the mechanitor now leaves with their mechs)\n• The expedition window closes on a click outside it on the setup and result screens (not during playback, watching or furniture placing; can be turned off in mod settings)\n• Mod items get their tier from their market value when added (default: rare from 1,000, transcendent from 5,000)\n• New &apos;Value tiers…&apos; on the mod items tab: change the amounts and re-sort items already added in one go -->
+  <EX_Notice3_Body>• Se arregló que los mecanoides volvieran a su zona y salieran de nuevo cuando un mecanizador sale con sus mecanoides (ahora el mecanizador se va con ellos)\n• La ventana de expedición se cierra con un clic fuera de ella en las pantallas de preparación y de resultado (no durante la reproducción, mientras miras ni mientras colocas muebles; se puede desactivar en Ajustes del mod)\n• Los objetos de mods reciben su nivel según su valor de mercado al agregarlos (por defecto: raro desde 1.000, trascendente desde 5.000)\n• Nuevo "Niveles por valor…" en la pestaña "Agregar objetos de mods": cambia los montos y reordena de una vez los objetos ya agregados</EX_Notice3_Body>
   <!-- EN: Please send bug reports and suggestions in the Workshop comments. -->
   <EX_NoticeFooter>Manda los informes de errores y las sugerencias en los comentarios del Workshop.</EX_NoticeFooter>
   <!-- EN: Theme -->
