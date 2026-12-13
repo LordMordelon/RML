@@ -101,7 +101,7 @@ una errata o una mayúscula, queda; si cambió el sentido o un marcador (`{0}` �
 
 | Mod | Casos |
 |---|---|
-| RimPacts | 171 |
+| RimPacts | 171 ✅ 46858772 («estado cliente» pasó a «estado títere», Angel 13-dic) |
 | Zoology | 138 |
 | DMS Expedition | 67 |
 | SimpleBabyCarry | 50 |
@@ -123,27 +123,36 @@ De más grande a más chico, con su glosario (números después del paso 0):
 - [ ] Custom Weapons Expanded — 440 (4.418 palabras; `GLOSARIO-CWE.md`)
 - [ ] DMS Expedition — 207 (3.130 palabras; `GLOSARIO-EXPEDITION.md`)
 - [ ] Vanilla Expanded Framework — 177 (1.295 palabras)
-- [ ] Atmosphere Overhaul — ~80 (`GLOSARIO-ATMOSPHERE.md`)
-- [ ] SimpleBabyCarry — 47
+- [x] Atmosphere Overhaul — 80 y 3 del paso 1 ✅ 7c6430de (glosario al día)
+- [x] SimpleBabyCarry — 47 y 46 del paso 1 ✅ 7aaa7f04 (falta la decisión 5)
 - [x] Pharmacist Represcribed ✅ a023f4dc
-- [ ] DMS Taktikmagier — ~35 (`GLOSARIO-TAKTIKMAGIER.md`)
-- [ ] RimIris — 30 (`GLOSARIO-RIMIRIS.md`)
-- [ ] Insectoids Lore Realized — ~24
-- [ ] [KCB] Mini Expeditions — 11 (`GLOSARIO-MINI-EXPEDITIONS.md`)
-- [ ] Hull Style NANAME Walls — 10
-- [ ] Progression Ammunition — ~9
-- [ ] VFE Empire — 7
-- [ ] Customize Weapon — 6 (`GLOSARIO-CW.md`), Better Architect Menu — 6
-- [ ] IsoRim Waylith — 4, VGE Chapter 2 — 4, DMS MobileDragoon — 3
-- [ ] Los de 1 o 2: Persona Weapons Unbound, Noble and Psycaster Furniture, Exosuit Framework, Achtung!, FSF Tweaks,
-      VRE Android, VPE, VFE Security, DMS II, Apex Mechanoids
-- [ ] Los que cambiaron sin `TODO` nuevo ni caso del paso 1: revisar el diff y commitear, o devolver si solo cambiaron
-      finales de línea.
+- [x] DMS Taktikmagier — 35 y 1 del paso 1 ✅ 800ad693
+- [x] RimIris — 30 ✅ f0336fa0
+- [x] Insectoids Lore Realized — 24 ✅ 771774a7 (glosario al día)
+- [x] [KCB] Mini Expeditions — 11 ✅ aeee1de6
+- [x] Hull Style NANAME Walls — 10 ✅ a29dc274
+- [x] Progression Ammunition — 9 ✅ e635500f
+- [x] VFE Empire — 7 y 1 del paso 1 ✅ 7d208d27
+- [x] Customize Weapon — 6 y 8 del paso 1 ✅ 5808ceab; Better Architect Menu — 6 ✅ cf612915
+- [x] IsoRim Waylith — 9 ✅ a5c17f90 (5 son nombres de shaders: van iguales al inglés); VGE Chapter 2 — 4 ✅ 5c7becfb
+      (los nodos `discoveryMethod` van iguales al inglés); DMS MobileDragoon — 3: la tabla repuso lo mismo que ya
+      estaba subido, sin commit
+- [x] Los de 1 o 2: Persona Weapons Unbound ✅ 7abc64b1, Noble and Psycaster Furniture ✅ 9bf3abdb, Exosuit Framework
+      ✅ 07b612dc, Achtung! ✅ 278d4b36, FSF Tweaks ✅ 55efdc52, VRE Android ✅ 60c9f739, VPE ✅ 1ce99cf4, VFE Security
+      ✅ 333aaa95, DMS II ✅ 8a830460 (con el hombre rana de CE), Apex Mechanoids ✅ 73e9ebe6, Cinders (solo el paso 1;
+      sus 8 `TODO` son descripciones que en inglés dicen literalmente «TODO») ✅ 0eaea77c
+- [x] Los del paso 1 sin `TODO` nuevo: ReGrowth Boiling ✅ 527fa685, VGE Chapter 1 ✅ 722c57bf, Common Sense ✅
+      8d18da50, WVC Work Modes ✅ 5f14adb3; los que solo trajo la extracción: VRE Genie ✅ 96b22ff7, VRE Sanguophage ✅
+      a94d1582, VRE Saurid ✅ 3ab744b2, Asteroid Grounds ✅ 3fce859e, Hussar ✅ 942b9332, solo comillas ✅ c813bcfe
+
+Todo lo marcado está subido (13-dic). Quedan, de más chico a más grande: VEF, Expedition, CWE, Zoology y FFF.
+Ascension (15), AncientCorps (22), Buffs 'n Nerfs (364) y Combat Extended (5.086) ya tenían esos `TODO` antes de esta
+extracción y no son parte de este plan.
 
 ## Paso 3: cerrar
 
 1. Regenerar el índice (`LoadFoldersBuilder -build`) y commitear `LoadFolders.xml`, `ModList.tsv` y `docs/`.
-2. Preguntar a Angel antes del push.
+2. Subir (Angel, 13-dic: «sube lo que ya está listo»).
 3. Angel prueba en el juego lo más grande: Zoology, Expedition con Fortified Features Framework, y RimPacts con su
    nombre nuevo.
 4. Borrar este plan.
@@ -156,3 +165,48 @@ De más grande a más chico, con su glosario (números después del paso 0):
 4. **RimPacts (131.213 palabras nuevas):** ¿se traduce entero, como un trabajo aparte de muchas sesiones (con su
    propio plan, por raza), se traduce solo una parte (lo general primero y las razas que usa Angel), o se deja para
    más adelante? Mientras tanto, esos textos se ven en inglés en el juego; lo ya traducido sigue funcionando.
+5. **SimpleBabyCarry, «cloth baby sling» pasó a «baby sling».** Tu regla es que todo es «portabebés» y que lo distingue
+   el material. Pero el de tela y el «baby carrier» se hacen los dos de tela o cuero, así que con «portabebés» a secas
+   saldrían con el mismo nombre en el juego («portabebés de algodón»). ¿Se deja «portabebés de tela» o se cambia?
+   Por ahora quedó como estaba.
+
+## Próxima sesión (13-dic-2026)
+
+**Objetivo:** terminar el paso 2 con los cinco mods grandes que faltan, cada uno con sus textos nuevos **y** los del
+paso 1 (inglés cambiado bajo español viejo) en el mismo commit.
+
+**Estado:** `master` de RML al día con GitHub (último commit de traducción: 7c6430de, Atmosphere). Lo hecho está
+marcado arriba con su hash. En la carpeta quedan sin commitear solo los cinco mods de abajo (con lo recuperado en el
+paso 0) y este plan.
+
+**Al empezar (Claude), de más chico a más grande, contados el 13-dic:**
+
+| Mod | `TODO` | Palabras | Paso 1 |
+|---|---|---|---|
+| Vanilla Expanded Framework (2023507013) | 177 | 1.295 | 3 |
+| DMS Expedition (3689879335) | 207 | 3.130 | 68 |
+| Custom Weapons Expanded (3560528949) | 440 | 4.418 | 2 (RedDot: «Mejora la precisión, sobre todo a corta distancia.») |
+| Zoology (3679396881) | 445 | 1.939 | 138 |
+| Fortified Features Framework (3498575851) | 512 | 3.797 | 0 (ojo: «readiness» en FFF.UI.TransferReady, aviso del glosario) |
+
+Caben unos dos o tres por sesión: VEF y Expedition en la primera; CWE y Zoology en otra; FFF en otra.
+
+Cómo, por mod: `traducir.py tabla <id>` → llenar con el glosario del mod y `Herramientas/oficial/buscar.py` →
+`aplicar`. Los del paso 1 salen de `traducir.py comprobar` (sección 4): cada uno se reescribe contra el inglés nuevo y
+se aplica con `traducir.py corregir`, poniendo como texto viejo el valor **entero tal como está en el archivo** (así no
+falla por `&quot;` contra comillas rectas). Un commit por mod, `git pull` y push (Angel autorizó subir lo terminado).
+
+Trampas vistas en esta tanda:
+- Nombres internos que el extractor ofrece como texto (`sceneGrab.name` de shaders, nodos `discoveryMethod` de
+  misiones): van **iguales al inglés**; en `TODO` el juego usaría «TODO» como nombre.
+- En las tablas, las reglas de gramática van con `-&gt;`, no `->`.
+- `comprobar` (5) avisa como «desaparecidos» textos de varias líneas que no cambiaron: mirar el diff antes de creerle.
+
+**Decisiones de Angel:** la 4 (RimPacts, 131.213 palabras) y la 5 (portabebés de tela), en «Decisiones para Angel».
+Recomendación para la 4: un plan propio por partes, primero lo general (diplomacia y cartas) y después las razas que
+juegas. Para la 5: dejar «portabebés de tela» para que no se confunda con el otro.
+
+**Después:** paso 3 (índice, prueba en el juego, borrar este plan).
+
+**Guías:** `traspaso` al cerrar. **Dónde leer:** este plan; `RML/AGENTS.md` («Antes de commitear: mirar el diff»); los
+glosarios de cada mod.
