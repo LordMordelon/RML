@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Flight Speed -->
+  <FlightSpeed.label>Velocidad de vuelo</FlightSpeed.label>
+  <!-- EN: Speed of movement on the world map while flying. -->
+  <FlightSpeed.description>Velocidad de movimiento en el mapa del mundo mientras vuela.</FlightSpeed.description>
+  <!-- EN: {0} t/s -->
+  <FlightSpeed.formatString>{0} c/s</FlightSpeed.formatString>
+  <!-- EN: Flight Control -->
+  <FlightControl.label>Control de vuelo</FlightControl.label>
+  <!-- EN: Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land. -->
+  <FlightControl.description>La capacidad de vuelo del vehículo. Si llega a 0, el vehículo se ve obligado a hacer un aterrizaje forzoso.</FlightControl.description>
+  <!-- EN: Move speed -->
+  <MoveSpeed.label>Velocidad de movimiento</MoveSpeed.label>
+  <!-- EN: Speed of movement in cells per second. -->
+  <MoveSpeed.description>Velocidad de movimiento en celdas por segundo.</MoveSpeed.description>
+  <!-- EN: {0} c/s -->
+  <MoveSpeed.formatString>{0} c/s</MoveSpeed.formatString>
+  <!-- EN: {0} / {1} -->
+  <MoveSpeed.parts.0.formatString>{0} / {1}</MoveSpeed.parts.0.formatString>
+  <!-- EN: Acceleration rate -->
+  <AccelerationRate.label>Aceleración</AccelerationRate.label>
+  <!-- EN: The rate at which the car accelerates in cells per second. -->
+  <AccelerationRate.description>Lo que acelera el vehículo, en celdas por segundo.</AccelerationRate.description>
+  <!-- EN: {0} c/s² -->
+  <AccelerationRate.formatString>{0} c/s²</AccelerationRate.formatString>
+  <!-- EN: Cargo -->
+  <CargoCapacity.label>Carga</CargoCapacity.label>
+  <!-- EN: Amount of weight this vehicle can carry as cargo. -->
+  <CargoCapacity.description>El peso que este vehículo puede llevar como carga.</CargoCapacity.description>
+  <!-- EN: {0} kg -->
+  <CargoCapacity.formatString>{0} kg</CargoCapacity.formatString>
+  <!-- EN: Repair rate -->
+  <RepairRate.label>Velocidad de reparación</RepairRate.label>
+  <!-- EN: The amount of health that is repaired per second. -->
+  <RepairRate.description>La cantidad de salud que se repara por segundo.</RepairRate.description>
+  <!-- EN: {0} hp/s -->
+  <RepairRate.formatString>{0} ps/s</RepairRate.formatString>
+  <!-- EN: Mass -->
+  <Mass.label>Masa</Mass.label>
+  <!-- EN: The physical mass of this vehicle. -->
+  <Mass.description>La masa física de este vehículo.</Mass.description>
+  <!-- EN: {0} kg -->
+  <Mass.formatString>{0} kg</Mass.formatString>
+  <!-- EN: Body integrity -->
+  <BodyIntegrity.label>Integridad de la carrocería</BodyIntegrity.label>
+  <!-- EN: The average of all vehicle parts&apos; health. If the integrity of the vehicle reaches 0, it will disintegrate into a fraction of its build cost. -->
+  <BodyIntegrity.description>El promedio de la salud de todas las partes del vehículo. Si la integridad del vehículo llega a 0, se desintegra y deja una fracción de su costo de construcción.</BodyIntegrity.description>
+  <!-- EN: Work to sabotage -->
+  <WorkToSabotage.label>Trabajo para sabotear</WorkToSabotage.label>
+  <!-- EN: The base amount of work it takes to sabotage a vehicle. -->
+  <WorkToSabotage.description>El trabajo base que cuesta sabotear un vehículo.</WorkToSabotage.description>
+</LanguageData>
