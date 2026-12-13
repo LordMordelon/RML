@@ -40,7 +40,8 @@ psicofoco».
 | skull throne | **trono de cráneos** | |
 | junk throne | **trono de chatarra** | La oficial traduce *junk* por «chatarra» |
 | ceremonial hearth | **fogón ceremonial** | Su descripción es la del brasero oficial |
-| bloodlight / blacklight | **luz de sangre** / **luz negra** | Como «luz oscura» (*darklight*) |
+| bloodlight → scarletlight / blacklight | **luz escarlata** (el brasero; antes «luz de sangre») / **luz negra** | El mod cambió *bloodlight* por *scarletlight* en el brasero (13-dic-2026); los textos de meditación siguen diciendo *bloodlight* y quedan «luz de sangre», fieles al inglés |
+| projector brazier | **brasero proyector** | Eléctrico, sin fuego (13-dic-2026) |
 | plasma ball lamp | **lámpara de bola de plasma** | |
 | backlit / modern / ritual / gilded / tribal drape | cortinas **retroiluminadas** / **modernas** / **rituales** / **doradas** / **tribales** | |
 | void light / unnatural light | **luz del vacío** / **luz antinatural** | Pensamiento al mirar el fuego de Anomaly |
