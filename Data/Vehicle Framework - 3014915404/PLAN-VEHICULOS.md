@@ -63,3 +63,22 @@ Si una sesión rinde más, se adelanta la parte siguiente. Las partes B y C pued
 - [ ] C. VVE, segunda mitad
 - [ ] D. VVE - Tier 3
 - [ ] E. Índice, subida y prueba en el juego
+
+## Próxima sesión (13-dic-2026, después de la parte A)
+
+**Objetivo:** parte B (y C si alcanza): Vanilla Vehicles Expanded (3014906877), 923 `TODO`, 9.957 palabras.
+
+**Antes de traducir:** preguntarle a Angel la decisión 1 (nombres de los vehículos). Leer los nombres con
+`traducir.py tabla 3014906877` y mostrarle la lista.
+
+**Estado:** Vehicle Framework commiteado (9bd1830d), sin push. VVE y Tier 3 extraídos y sin commitear en
+`Data/!Oskar Potocki/`. La subida se pregunta en la parte E (o antes, si Angel lo pide).
+
+**Cómo, lo que sirvió en la parte A:** la tabla con `--palabras 99999`; juntar los textos de igual inglés; escribirlos
+a mano en `.py` de la carpeta temporal (un diccionario `clave → texto` por tanda); llenar la tabla **por el inglés**,
+no por la clave, porque hay claves repetidas con distinto inglés en archivos distintos (`MoveSpeed.label`: «move speed» y
+«Move speed»): esas van aparte. El `tabla` tarda unos minutos, porque busca cada texto en todo RML.
+
+**Trampas vistas:** `aplicar` deja en `TODO` los textos cuyo inglés es una clave de `Keyed` (`Combat`, `Hybrid`): si
+son texto de verdad, se aplican con `--claves`, y si la clave es también del juego, con el valor de la oficial. Los
+textos de más de 180 caracteres se leen enteros antes de traducir (la vista recortada engaña).
