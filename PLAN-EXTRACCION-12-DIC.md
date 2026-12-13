@@ -119,8 +119,8 @@ Se hace junto con la traducción de cada mod (mismo commit).
 De más grande a más chico, con su glosario (números después del paso 0):
 
 - [ ] Fortified Features Framework — 512 (3.797 palabras; `GLOSARIO-FFF.md`)
-- [ ] Zoology Realistic Animal Overhaul — 445 (1.939 palabras)
-- [ ] Custom Weapons Expanded — 440 (4.418 palabras; `GLOSARIO-CWE.md`)
+- [x] Zoology Realistic Animal Overhaul — 445 y 138 del paso 1 ✅ 22a8caf2 (glosario nuevo, `GLOSARIO-ZOOLOGY.md`)
+- [x] Custom Weapons Expanded — 440 y 2 del paso 1 ✅ 8dcd59ee (glosario al día)
 - [x] DMS Expedition — 207 y 68 del paso 1 ✅ 10d1aa30 (glosario al día)
 - [x] Vanilla Expanded Framework — 177 y 3 del paso 1 ✅ 66bf84a2
 - [x] Atmosphere Overhaul — 80 y 3 del paso 1 ✅ 7c6430de (glosario al día)
@@ -145,7 +145,7 @@ De más grande a más chico, con su glosario (números después del paso 0):
       8d18da50, WVC Work Modes ✅ 5f14adb3; los que solo trajo la extracción: VRE Genie ✅ 96b22ff7, VRE Sanguophage ✅
       a94d1582, VRE Saurid ✅ 3ab744b2, Asteroid Grounds ✅ 3fce859e, Hussar ✅ 942b9332, solo comillas ✅ c813bcfe
 
-Todo lo marcado está subido (13-dic). Quedan, de más chico a más grande: CWE, Zoology y FFF.
+Todo lo marcado está subido (13-dic), menos CWE y Zoology, que esperan el push. Queda solo FFF.
 Ascension (15), AncientCorps (22), Buffs 'n Nerfs (364) y Combat Extended (5.086) ya tenían esos `TODO` antes de esta
 extracción y no son parte de este plan.
 
@@ -168,44 +168,35 @@ extracción y no son parte de este plan.
 5. ~~SimpleBabyCarry: ¿«portabebés de tela» o «portabebés»?~~ Angel, 13-dic: **se deja «portabebés de tela»**, para
    que no salga con el mismo nombre que el *baby carrier*. No hay nada que cambiar.
 
-## Próxima sesión (13-dic-2026, después de VEF y Expedition)
+## Próxima sesión (13-dic-2026, después de CWE y Zoology)
 
-**Objetivo:** terminar el paso 2 con los tres mods grandes que faltan, cada uno con sus textos nuevos **y** los del
-paso 1 (inglés cambiado bajo español viejo) en el mismo commit.
+**Objetivo:** terminar el paso 2 con Fortified Features Framework (3498575851): 512 `TODO`, 3.797 palabras, 0 del
+paso 1. Después, el paso 3.
 
-**Estado:** `master` de RML al día con GitHub. VEF (66bf84a2) y Expedition (10d1aa30) hechos y subidos. En la carpeta
-quedan sin commitear solo CWE, Zoology y FFF.
+**Estado:** CWE (8dcd59ee) y Zoology (22a8caf2) hechos y commiteados en `master`; el push quedó esperando el permiso de Angel (13-dic). En la carpeta queda sin commitear solo FFF.
 
-**Al empezar (Claude):**
-
-| Mod | `TODO` | Palabras | Paso 1 |
-|---|---|---|---|
-| Custom Weapons Expanded (3560528949) | 440 | 4.418 | 2 (RedDot: «Mejora la precisión, sobre todo a corta distancia.») |
-| Zoology (3679396881) | 445 | 1.939 | 138 |
-| Fortified Features Framework (3498575851) | 512 | 3.797 | 0 (ojo: «readiness» en FFF.UI.TransferReady, aviso del glosario) |
-
-Uno o dos por sesión: CWE sola o con Zoology; FFF en otra. FFF recibió de Expedition la parte de misiles: usar los
-términos de `GLOSARIO-EXPEDITION.md` además del suyo.
-
-Cómo, por mod: `traducir.py tabla <id>` → escribir las traducciones a mano en un `.py` de la carpeta temporal
-(diccionario clave → texto) y copiarlas a la tabla → `aplicar`. Una clave que está en dos archivos (`label` de un
-`SitePartDef` y de un `MapGeneratorDef`) se llena en la primera pasada en uno solo: volver a `aplicar` con esas.
-Los del paso 1 salen de `traducir.py comprobar` (sección 4): se reescribe el texto entero contra el inglés nuevo y se
-aplica con `traducir.py corregir`, con el valor **entero tal como está en el archivo** como texto viejo. Un commit por
-mod, `git pull` y push (Angel autorizó subir lo terminado).
+**Cómo:** `traducir.py tabla 3498575851 --palabras 99999` → juntar los textos con el mismo inglés (en CWE, 440
+claves eran 232 textos distintos) y escribir cada uno a mano en un `.py` de la carpeta temporal → llenar la tabla
+por el inglés → `aplicar` → `revisar` y `terminos` → un commit, `git pull` y push (Angel autorizó subir lo
+terminado). FFF recibió de Expedition la parte de misiles: usar `GLOSARIO-EXPEDITION.md` además de
+`GLOSARIO-FFF.md`. Ojo con «readiness» en `FFF.UI.TransferReady` (aviso del glosario).
 
 Trampas vistas en esta tanda:
+- La oficial escribe los porcentajes pegados al número («70%»), y *butcher* es «despiezar».
 - Nombres internos que el extractor ofrece como texto (`sceneGrab.name` de shaders, nodos `discoveryMethod` de
   misiones): van **iguales al inglés**; en `TODO` el juego usaría «TODO» como nombre.
 - En las tablas, las reglas de gramática van con `-&gt;`, no `->`.
-- `comprobar` (5) avisa como «desaparecidos» textos de varias líneas que no cambiaron, y también los valores viejos
-  que uno reescribió con `corregir`: mirar el diff antes de creerle.
+- `comprobar` (5) avisa como «desaparecidos» los valores viejos que uno reescribió con `corregir`, y (1) los muestra
+  como cambiados: es lo esperado; mirar el diff antes de creerle.
 - `traducir.py revisar` marca «GRAVE cambió el número de renglones» cuando la extracción sumó textos: es esperado.
+- Los del paso 1 salen de `traducir.py comprobar` (sección 4): se reescribe el texto entero contra el inglés nuevo y
+  se aplica con `traducir.py corregir`, con el valor **entero tal como está en el archivo** como texto viejo.
 
-**Decisiones de Angel:** tomadas el 13-dic (ver «Decisiones para Angel»): RimPacts entero, por partes y con plan propio
-después de cerrar este; «portabebés de tela» se queda.
+**Para después (fuera de este plan):** Alpha Armoury (`!Sarg Bjornson`) usa «rondas» por *rounds*, «patatas» y
+«biocombustible» por *chemfuel*; los módulos de CWE que lo repiten ya van con «proyectiles», «papas» y
+«quimbustible» (ver `GLOSARIO-CWE.md`). Conviene corregir Alpha Armoury en una sesión aparte, para que digan lo mismo.
 
-**Después:** paso 3 (índice, prueba en el juego, borrar este plan).
+**Después:** paso 3 (índice, prueba en el juego, borrar este plan). Y RimPacts, con su propio plan.
 
 **Guías:** `traspaso` al cerrar. **Dónde leer:** este plan; `RML/AGENTS.md` («Antes de commitear: mirar el diff»); los
 glosarios de cada mod.
