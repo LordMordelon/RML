@@ -100,7 +100,7 @@ por su número del Workshop, como en `RimworldExtractorLotes`.
 | Orden | Qué hace | Reemplaza a |
 |---|---|---|
 | `estado [mod]` | Cuántos `TODO` hay, por mod o por archivo, y cuántas palabras de inglés | conteos a mano |
-| `tabla <mod> [archivo] [--palabras N]` | Escribe la tabla para llenar: encabezado por archivo, el inglés arriba de cada renglón y la clave con la traducción vacía. Corta en tandas de unas N palabras | `pendientes.py` y los programas de cada sesión |
+| `tabla <mod> [archivo] [--palabras N] [--filtro REGEX]` | Escribe la tabla para llenar: encabezado por archivo, el inglés arriba de cada renglón y la clave con la traducción vacía. Corta en tandas de unas N palabras. `--filtro` deja solo las claves que cumplen la regex (una lista va entera si su nombre la cumple), para un `Keyed` que junta todo el mod | `pendientes.py` y los programas de cada sesión |
 | `aplicar <mod> <tabla>` | Guarda una copia de cada archivo, copia la tabla solo sobre `TODO` y corre `revisar`, `terminos` y `comprobar` con un solo informe | `aplicar.py` + la copia a mano + las revisiones sueltas |
 | `revisar <mod> [--contra copia\|HEAD]` | Que fuera de los `TODO` no cambió ni un byte, y que cada traducción conserve lo del inglés (qué frena y qué avisa: «Avance»). Sirve también después de editar a mano | `revisar.py` |
 | `terminos <mod> [--glosario ruta]...` | Lee los `GLOSARIO*.md` del mod (y los de la familia que se le pasen) y avisa cuando el inglés usa un término y el español no usa el acordado. Resume por término | `terminos.py` y sus copias |

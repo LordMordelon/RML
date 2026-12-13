@@ -352,19 +352,21 @@ def _palabras(t):
     return len(re.findall(r"[A-Za-z]+", t or ""))
 
 
-def plantilla(archivos, claves_keyed, sugerencias=None, palabras=None, claves=False):
+def plantilla(archivos, claves_keyed, sugerencias=None, palabras=None, claves=False, filtro=None):
     """La tabla para llenar: un encabezado por archivo, el ingles arriba de cada clave y la traduccion vacia.
     Con «palabras», corta antes de pasarse (una lista va siempre entera): la tanda siguiente sale de
-    volver a pedirla despues de aplicar esta."""
+    volver a pedirla despues de aplicar esta. Con «filtro» (regex), solo las claves que la cumplen; una
+    lista se filtra por su nombre y va entera (sirve para un Keyed que junta todo el mod, PLAN-RIMPACTS)."""
+    filtro = re.compile(filtro) if isinstance(filtro, str) else filtro
     out = ["# Tabla para llenar a mano: clave<TAB>traduccion. Solo se aplica sobre TODO; un renglon vacio se salta.",
            "# Los saltos de linea se escriben \\n. Los comentarios (#) no se aplican.", ""]
     total, lleno = 0, False
     for rel in sorted(archivos):
         ent, sueltas = leer_entradas(_lineas(archivos[rel]), es_patch(rel))
-        bloque = [f"# LISTA SIN EMPAREJAR (a mano): {s}" for s in sueltas]
+        bloque = [f"# LISTA SIN EMPAREJAR (a mano): {s}" for s in sueltas if not filtro or filtro.search(s)]
         grupos = collections.OrderedDict()
         for e in ent:
-            if e.valor == "TODO":
+            if e.valor == "TODO" and (not filtro or filtro.search(e.lista or e.clave)):
                 grupos.setdefault(e.lista or e.clave, []).append(e)
         for grupo in grupos.values():
             n = sum(_palabras(e.en) for e in grupo)
@@ -772,7 +774,11 @@ def cmd_tabla(a):
         if not archivos:
             raise Error(f"ningun archivo del mod contiene «{a.archivo}»")
     sug = None if a.sin_sugerencias else indice_rml(carpeta)
-    texto = plantilla(archivos, claves_de_keyed(leer_mod(carpeta)), sug, a.palabras, a.claves)
+    try:
+        filtro = re.compile(a.filtro) if a.filtro else None
+    except re.error as ex:
+        raise Error(f"--filtro no es una regex valida: {ex}")
+    texto = plantilla(archivos, claves_de_keyed(leer_mod(carpeta)), sug, a.palabras, a.claves, filtro)
     if a.salida:
         open(ruta(a.salida), "w", encoding="utf-8", newline="\n").write(texto)
         print(f"tabla escrita en {a.salida}: {texto.count(chr(9) + chr(10))} entradas; {texto.splitlines()[-1][2:]}")
@@ -926,7 +932,7 @@ def main(args=None):
     s = p.add_subparsers(dest="orden", required=True)
     o = s.add_parser("estado"); o.add_argument("mod", nargs="?"); o.set_defaults(f=cmd_estado)
     o = s.add_parser("tabla"); o.add_argument("mod"); o.add_argument("--archivo"); o.add_argument("--palabras", type=int)
-    o.add_argument("--claves", action="store_true"); o.add_argument("--salida")
+    o.add_argument("--claves", action="store_true"); o.add_argument("--salida"); o.add_argument("--filtro")
     o.add_argument("--sin-sugerencias", action="store_true"); o.set_defaults(f=cmd_tabla)
     o = s.add_parser("aplicar"); o.add_argument("mod"); o.add_argument("tabla"); o.add_argument("--forzar", action="store_true")
     o.add_argument("--claves", action="store_true"); o.add_argument("--glosario", action="append"); o.set_defaults(f=cmd_aplicar)
