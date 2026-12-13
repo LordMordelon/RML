@@ -92,7 +92,7 @@ todo en el orden del paso 2.
 ## RimPacts: 131.213 palabras
 
 Es más de ocho veces todo el resto junto (~15.000 palabras) y no cabe en una tarea normal: a ~1.500 palabras por
-tanda son unas 90 tandas. Queda fuera del paso 2 hasta que Angel decida cómo seguir (ver «Decisiones para Angel»).
+tanda son unas 90 tandas. Queda fuera del paso 2: Angel decidió (13-dic) traducirlo entero, por partes y con su propio plan (decisión 4).
 
 ## Paso 1: inglés que cambió bajo una traducción vieja (comprobación 4)
 
@@ -162,13 +162,11 @@ extracción y no son parte de este plan.
 1. ~~¿Se arregla RimPacts como en el paso 0.1?~~ Sí (13-dic), hecho.
 2. ~~¿Se recupera lo de Expedition copiando la traducción vieja solo donde el inglés es idéntico?~~ Sí (13-dic), hecho.
 3. ~~¿Se traduce todo, en el orden del paso 2?~~ Sí (13-dic).
-4. **RimPacts (131.213 palabras nuevas):** ¿se traduce entero, como un trabajo aparte de muchas sesiones (con su
-   propio plan, por raza), se traduce solo una parte (lo general primero y las razas que usa Angel), o se deja para
-   más adelante? Mientras tanto, esos textos se ven en inglés en el juego; lo ya traducido sigue funcionando.
-5. **SimpleBabyCarry, «cloth baby sling» pasó a «baby sling».** Tu regla es que todo es «portabebés» y que lo distingue
-   el material. Pero el de tela y el «baby carrier» se hacen los dos de tela o cuero, así que con «portabebés» a secas
-   saldrían con el mismo nombre en el juego («portabebés de algodón»). ¿Se deja «portabebés de tela» o se cambia?
-   Por ahora quedó como estaba.
+4. ~~RimPacts (131.213 palabras nuevas): ¿entero, solo una parte o más adelante?~~ Angel, 13-dic: **entero, por partes**,
+   como un trabajo aparte con su propio plan: primero lo general (diplomacia y cartas) y después las razas que juega.
+   Ese plan (`PLAN-RIMPACTS.md` en la carpeta del mod) se arma en una sesión propia, después de cerrar este.
+5. ~~SimpleBabyCarry: ¿«portabebés de tela» o «portabebés»?~~ Angel, 13-dic: **se deja «portabebés de tela»**, para
+   que no salga con el mismo nombre que el *baby carrier*. No hay nada que cambiar.
 
 ## Próxima sesión (13-dic-2026, después de VEF y Expedition)
 
@@ -204,9 +202,8 @@ Trampas vistas en esta tanda:
   que uno reescribió con `corregir`: mirar el diff antes de creerle.
 - `traducir.py revisar` marca «GRAVE cambió el número de renglones» cuando la extracción sumó textos: es esperado.
 
-**Decisiones de Angel:** la 4 (RimPacts, 131.213 palabras) y la 5 (portabebés de tela), en «Decisiones para Angel».
-Recomendación para la 4: un plan propio por partes, primero lo general (diplomacia y cartas) y después las razas que
-juegas. Para la 5: dejar «portabebés de tela» para que no se confunda con el otro.
+**Decisiones de Angel:** tomadas el 13-dic (ver «Decisiones para Angel»): RimPacts entero, por partes y con plan propio
+después de cerrar este; «portabebés de tela» se queda.
 
 **Después:** paso 3 (índice, prueba en el juego, borrar este plan).
 
