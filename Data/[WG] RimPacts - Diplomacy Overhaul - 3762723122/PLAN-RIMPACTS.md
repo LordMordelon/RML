@@ -1,194 +1,182 @@
-# Plan: RimPacts - Diplomacy Overhaul
+# Plan: RimPacts - Diplomacy Overhaul (la diplomacia por raza)
 
-Traducir RimPacts (Workshop 3762723122, packageId `wowgag.RimPacts`, autor wowgag). Lo pidió Angel el
-24-oct-2026. La carpeta ya está extraída y sin commitear, con la versión del mod de ese mismo día: es
-nueva, así que no hay nada traducido que cuidar ni `UNUSED.xml`. Los términos van en
+RimPacts (Workshop 3762723122, packageId `wowgag.RimPacts`, autor wowgag) ya se tradujo entero en octubre
+(cinco sesiones, el 24-oct-2026; ese plan se lee con `git show 83eba6b3^:"Data/RimPacts - Diplomacy
+Overhaul - 3762723122/PLAN-RIMPACTS.md"`, con la carpeta del nombre anterior). Desde entonces el mod creció mucho:
+la extracción del 12-dic-2026 dejó **15.832 textos en `TODO`, unas 139.000 palabras**, casi todo diálogos y
+ventanas de diplomacia de cada raza. Este plan es para traducirlo entero por partes, como pidió Angel el 13-dic:
+primero lo general (diplomacia y cartas) y después las razas. Los términos van en
 [GLOSARIO-RIMPACTS.md](GLOSARIO-RIMPACTS.md).
 
-## Contexto
+## Lo que ya está hecho
 
-- **Casi todo es la ventana del mod, y sí se puede traducir.** A diferencia de Hegemony, RimPacts trae
-  sus textos en `Languages/English/Keyed` (cinco archivos): la pestaña Diplomacia, los tratados, las
-  cartas, los avisos y los ajustes. El extractor los juntó en `Keyed/4n7njq.xml`.
-- **Es un mod de diplomacia con muchos sistemas:** confianza, tratados, pedidos de bienes, edificios de
-  la colonia, cortes y matrimonios, espionaje, tributos y guerra de independencia, guerras con puntaje,
-  guerra santa, unión personal, alianzas, estado cliente, guerra mundial con bloques, compañías de
-  mercenarios, rutas comerciales, ligas y diplomacia con razas de otros mods. La guía del autor
-  (`Docs/RimPacts_Features_and_Numbers.md` en la carpeta del mod) explica cada uno y sirve para entender
-  el contexto de una frase.
-- **Una carpeta de versión para 1.6 y 1.7.** Los `Patches` del mod (Combat Extended, Empire, Medieval
-  Overhaul) no dejaron nada que traducir.
-- **Las razas opcionales entraron todas juntas.** El mod carga la diplomacia de seis razas solo si su
-  mod está activo (`LoadFolders/RaceDip/`), pero el extractor puso las seis en un solo archivo:
-  `RimPacts.RptRaceDiplomacyDef/yy5us3.xml` (17 entradas). Se traducen igual. Sin el mod de la raza,
-  el juego no encuentra ese def; eso debería quedar solo en el informe de traducción y no como error
-  en el log, pero hay que confirmarlo al probar. Cinco de las razas son de mods que no están en RML;
-  la sexta es la pielcerdil de Biotech.
-- **No hay colores ni marcadores raros:** ningún `<color>`. Sí hay muchos `{0}` y `\n`, que van igual
-  que en el inglés.
+- Las 5.520 traducciones de octubre se conservaron al reextraer (83eba6b3, con la carpeta renombrada al nombre
+  nuevo de Steam, «[WG] RimPacts - Diplomacy Overhaul»).
+- **Los 171 textos cuyo inglés cambió ya están corregidos** (dd4ceced, 13-dic): 118 por «client state» →
+  «puppet state» («estado cliente» pasó a «estado títere», decisión de Angel) y 53 reescritos contra el inglés
+  nuevo. 3 textos que el mod sacó están en el `UNUSED.xml`.
+- Lo que el mod tenía en octubre (tratados, guerras, estado títere, guerra mundial, mercenarios, corte,
+  espionaje, comercio) está traducido. Lo nuevo es la capa por raza y unos sistemas generales nuevos.
 
-## Cifras (contadas el 24-oct-2026)
+## Cuidar también lo que ya está en español (Angel, 13-dic-2026)
 
-| Parte | Pendientes | Palabras en inglés |
-|---|---|---|
-| `Keyed` (la ventana, cartas, avisos y ajustes) | 4.162 | 37.428 |
-| `FactionDef` (estados clientes y compañías de mercenarios) | 95 | 641 |
-| `HediffDef` (efectos de edificios, guerra y mercenarios) | 67 | 465 |
-| `TreatyDef` (los diez tratados) | 20 | 455 |
-| `ThoughtDef` | 48 | 303 |
-| Edificios (`RptBuildingDef`, `RptMercBuildingDef`, `RptPuppetBuildingDef`) | 64 | 564 |
-| `RptRaceDiplomacyDef` (razas) | 17 | 181 |
-| `AbilityDef`, `ResearchProjectDef`, `MainButtonDef`, `IncidentDef`, `ThingDef` | 25 | 188 |
-| **Total** | **4.498** | **unas 40.200** |
+No basta con traducir los `TODO`: el autor actualiza el mod seguido y **reescribe textos que ya están traducidos**.
+El extractor pone el inglés nuevo en el comentario `<!-- EN: -->` pero deja el español viejo, sin marcarlo. Este
+trabajo va a durar semanas, así que el mod va a cambiar mientras tanto. Por eso **cada parte empieza con este
+control** (paso 0 abajo):
 
-Es un poco más que Hegemony (36.000), y el doble de entradas, porque los textos de la ventana son
-cortos.
+1. **¿Se actualizó el mod?** Mirar `timeupdated` de `3762723122` en
+   `D:\SteamLibrary\steamapps\workshop\appworkshop_294100.acf` y compararlo con el de la última extracción,
+   anotado en «Avance» (hoy: `1797089047`, 12-dic-2026).
+2. **Si cambió:** reextraer solo este mod, desde `RimworldExtractor/`:
+   `dotnet run --project RimworldExtractorLotes -c Release -- "[WG] RimPacts"`.
+3. **Buscar el español viejo bajo inglés nuevo:** `python -I Herramientas/traducir.py ingles --desde <último
+   commit de RimPacts>` y `python -I Herramientas/traducir.py comprobar` (las cinco comprobaciones; la 4 es esta
+   y la 5 avisa si algún texto traducido pasó al `UNUSED.xml`). Cada caso se mira contra el inglés nuevo: si solo
+   arregló una errata, el español queda; si cambia el sentido, se corrige.
+4. **Commit aparte, antes de seguir:** «RimPacts: corregir N textos cuyo inglés cambió (actualización del
+   <fecha>)». Los `TODO` nuevos que traiga la actualización se traducen en la parte de su raza; si la parte de
+   esa raza ya pasó, en la parte en curso.
+5. Anotar el `timeupdated` nuevo en «Avance».
 
-## Decisiones de Angel (24-oct-2026)
+Si un término del inglés cambia en todo el mod (como «puppet state»), se cambia también en el glosario, en el
+mismo commit, y se le pregunta a Angel antes si el cambio es de nombre.
 
-1. **Tabla y script, como en Hegemony: aprobado, con una condición** («sí, solo si se traducen
-   naturalmente, y revisa el resultado»). A mano serían más de 4.000 ediciones sueltas. Cada traducción
-   se escribe a mano, una por una, en una tabla clave → traducción; el script
-   (hoy `Herramientas/traducir.py aplicar`) solo la copia sobre los `TODO`. La
-   condición quiere decir dos cosas:
-   - **Que suene a español, no a inglés traducido.** Reordenar la frase cuando haga falta, nada de
-     calcos («Ahora mismo no hay compañías de mercenarios disponibles», no «No hay compañías de
-     mercenarios disponibles ahora mismo»), y la misma voz del juego: tuteo, frases cortas en los
-     botones.
-   - **Revisar el resultado en el archivo, no solo la tabla.** Después de cada tanda, además de
-     `revisar.py` y `terminos.py`, leer el XML ya traducido en orden, como lo leería el jugador, y
-     corregir lo que suene raro junto a sus vecinos (un aviso y su descripción, un botón y su ayuda).
-2. **«Client state» es «estado cliente»**, no «estado títere».
-3. **Los términos marcados con ✔ en el glosario quedan aprobados** (confianza, corte, tributario,
-   puntaje de guerra, guerra mundial, compañía de mercenarios, liga, exposición), después de ver frases
-   reales del mod traducidas con ellos.
-4. **«Quarter» es «cuadrun».** Angel pidió revisarlo en la traducción oficial y en los otros mods de
-   RML: la oficial dice siempre «cuadrun» para el período de 15 días y usa «trimestre» solo en el
-   embarazo, y Days Matter también usa «Cuadrun». Los demás nombres de tiempo están en la tabla
-   «Tiempo» del glosario. **Regla general que dejó Angel:** ante cualquier término dudoso, buscar
-   primero en la traducción oficial y en los mods de RML, y recién después proponer uno.
+## Cifras (contadas el 13-dic-2026)
 
-## Etapas
+Todo está en `Keyed/6r7cqv.xml` (41.970 renglones), salvo 141 `TODO` de
+`DefInjected/RimPacts.RptRaceDiplomacyDef` (la ficha de cada raza), 70 de `ThoughtDef` y 7 sueltos. El extractor
+junta todos los `Keyed` del mod en un archivo, así que la raza de cada clave sale de su prefijo y del archivo
+inglés de origen (en `Languages/English/Keyed/` del mod instalado: `RimPacts_RaceMilira.xml`, etc.).
 
-### 1. Glosario y plan (hecho, 24-oct-2026)
-Este archivo y [GLOSARIO-RIMPACTS.md](GLOSARIO-RIMPACTS.md). Antes de cada término nuevo, buscar en
-`GLOSARIO.md` y en la traducción oficial (los `.tar` del juego), y anotarlo en la última tabla del
-glosario.
+**Lo general** (unas 15.000 palabras):
 
-### 2. Lo corto y los archivos chicos (sesión 2)
-- Todos los `DefInjected`: 336 entradas, unas 2.800 palabras. Así los nombres de tratados, edificios,
-  facciones y efectos quedan fijos antes de que aparezcan en la ventana.
-- `Keyed`, líneas 4 a 1699: los cuatro archivos chicos del mod, 840 claves y unas 8.700 palabras.
-  Mercenarios contratados (`Rpt_HM_`), unión santa y rivales (`Rpt_Union_`), espionaje (`Rpt_SD_`) y
-  comercio (`Rpt_TX_` y lo que sigue hasta `Rpt_RD_ActFactionGone`).
-
-### 3. El archivo grande, en tres tandas (sesiones 3 a 5)
-`Keyed/4n7njq.xml` desde la línea 1701 (`Rpt_CantSign_NotTarget`), de arriba hacia abajo:
-
-| Tanda | Líneas | Claves | Palabras |
+| Qué | Archivo inglés | Textos | Palabras |
 |---|---|---|---|
-| 2 | 1701 a 4016 | unas 1.140 | unas 11.300 |
-| 3 | 4017 a 6361 | unas 1.150 | unas 10.000 |
-| 4 | 6362 al final | unas 1.020 | unas 7.900 |
+| Política nacional (`Rpt_NP_`) | `RimPacts_NatPol.xml` | 338 | 3.395 |
+| Tributarios, gobernadores y políticas del soberano (`Rpt_TR_`) | `RimPacts_Tributary2.xml` | 383 | 2.962 |
+| Sucesos diplomáticos y promesas (`Rpt_IM_`) | `RimPacts_Impv.xml` | 182 | 2.102 |
+| Lo nuevo del archivo principal (ajustes, guerra mundial, doctrinas) | `RimPacts.xml` | 76 | 1.256 |
+| Las facciones del juego base: cerdiles, Imperio, tribus, forasteros, gremio (`Rpt_VN_`) | `RimPacts_RaceVanilla.xml` | 150 | 1.346 |
+| Lo compartido de los archivos de razas (botones, viajes, ajustes) | `RaceNext`, `RaceLore2`, `ConfirmBg_Misc` | unos 310 | unas 2.400 |
+| Sueltos: comercio, regreso de colonos, compatibilidad, confirmaciones, cartas | `TradeEx`, `Recall`, `SlCompat`, `ActConfirm_D2`, … | unos 110 | unas 1.200 |
+| Pensamientos y otros defs | `DefInjected/ThoughtDef` y tres sueltos | 77 | unas 600 |
 
-Por tanda, con los scripts sueltos de entonces. Desde el 26-oct-2026 son órdenes de
-`Herramientas/traducir.py`: `pendientes.py` es `tabla`, `aplicar.py` y `revisar.py` son `aplicar` y
-`revisar`, `terminos-rimpacts.py` es `terminos` (lee `GLOSARIO-RIMPACTS.md`), `fin-de-linea.py` es
-`lineas` y `corregir.py` es `corregir`.
+**Las razas** (unas 124.000 palabras). Cada una tiene sus ajustes (`Rpt_Set_RDG_<Raza>`), su ventana («Ver
+<raza>»), sus sucesos, sus cartas, sus confirmaciones (`ConfirmBg_*`) y su ficha en `RptRaceDiplomacyDef`. El
+código es lo que identifica sus claves (`Rpt_ML_`, `Rpt_NS_Ml…`, `Rpt_RL_EvNxMl…`, `Rpt_NX_OptMl…`):
 
-1. Al empezar la sesión, copiar `Languages/` a la carpeta temporal de la sesión. Es el original para
-   `revisar.py`: como la carpeta no está commiteada, no hay `HEAD` contra el cual comparar, y la
-   carpeta temporal cambia en cada sesión.
-2. `pendientes.py <xml> <desde> <hasta>` lista renglón, clave e inglés de los `TODO`, con los saltos
-   reales del comentario ya escritos como `\n`. Leerlos de a unos 200.
-3. Escribir la tabla (clave, TAB, traducción) con la herramienta Write, no con un heredoc de Bash:
-   las comillas angulares y los apóstrofos rompen el heredoc. `aplicar.py` y después `revisar.py`.
-   `revisar.py` marca `Rpt_TX_SmuggleTag` («[Smuggling]» → «[Contrabando]») porque toma los
-   corchetes por un marcador: es texto visible y está bien traducido.
-4. `terminos-rimpacts.py` sobre todo lo traducido.
-5. Releer el resultado en orden (decisión 1) y corregir a mano con Edit. **Edit pasa a CRLF los
-   renglones interiores de los comentarios de varias líneas**, que en este archivo son LF: después de
-   editar, `fin-de-linea.py <original> <editado>` los devuelve, y `revisar.py` tiene que volver a dar
-   un solo aviso (el de arriba).
+| Raza | Código | Palabras | | Raza | Código | Palabras |
+|---|---|---|---|---|---|---|
+| Cane | CN, CN2 | 7.451 | | Orostonia | Os | 3.470 |
+| Epona | N6_Ep | 6.901 | | Moyo | MY | 3.328 |
+| Milira | ML | 6.517 | | Bori | BO | 3.157 |
+| TTancon | N6_Tt | 5.975 | | Yuran | YR | 2.779 |
+| Haeyang | N6_Hy | 5.959 | | Rabbie | RB | 2.556 |
+| Admarian | N6_Ad | 5.838 | | Monolyn | MN | 2.480 |
+| Ratkin | RK | 5.831 | | AOC | AO | 2.472 |
+| Goblin | N6_Gb, GB | 5.686 | | Maru | MR | 2.453 |
+| Roren | N6_Ro | 4.969 | | Vivi | VV2 | 2.451 |
+| MoeLotl | N6_Mo, AX | 4.792 | | Mariponica | MP | 2.439 |
+| Anty | AN, AB | 4.474 | | Far Easterner | FE | 2.297 |
+| Legion | N6_Lg | 4.414 | | Atar | AT | 2.142 |
+| Wolfein | WF | 4.374 | | Kijin | KJ | 2.030 |
+| Miho | MH | 4.143 | | Mincho | MI, Mc | 1.968 |
+| Passer | PS | 3.857 | | Moonjelly | MJ | 1.936 |
+| | | | | Kiiro | KI | 1.911 |
+| | | | | Lapin | LP | 1.805 |
+| | | | | Carnarodian | KN | 1.369 |
 
-Los nombres que ya quedaron fijos en la etapa 2 se copian de ahí, no se traducen de nuevo. Los
-números de renglón no cambian al traducir (cada valor ocupa un renglón), así que las tandas de abajo
-siguen valiendo.
+Las cifras por raza son aproximadas (unas 400 claves cruzan dos razas o no dicen la suya); la última parte barre
+los `TODO` que queden, así que nada se pierde por eso.
 
-### 4. Verificar y probar (dentro de la última sesión)
-- Las tres comprobaciones del diff de `AGENTS.md` (la 1 y la 2 no deberían mostrar nada, porque la
-  carpeta es nueva).
-- Que no quede ningún `TODO` y que los saltos de línea de los comentarios sigan igual que en la
-  extracción.
-- Regenerar el índice con `LoadFoldersBuilder -build`.
-- Angel abre el juego con el mod: la pestaña Diplomacia, firmar un tratado, los ajustes del mod y el
-  informe de traducción (para ver lo de las razas opcionales). Si algo sigue en inglés con todo
-  traducido, está escrito dentro de la DLL y no se arregla desde RML.
-- Commit «RimPacts: traducción completa». **Sin push hasta que Angel diga.**
+Un dato para elegir el orden: **ninguna de estas razas está instalada en el PC hoy**, salvo una versión de Ratkin
+(NewRatkinPlus). La diplomacia de una raza solo aparece en el juego si su mod está activo.
 
-## Sesiones (estimación)
+## Decisiones de Angel
 
-Cuatro más después de esta: la etapa 2 en una, y una por cada tanda del archivo grande. Cada sesión
-deja anotado acá hasta dónde llegó.
+1. **Tabla y script, con la condición de octubre** («sí, solo si se traducen naturalmente, y revisa el
+   resultado»): cada traducción se escribe a mano en la tabla; `traducir.py aplicar` solo la copia sobre los
+   `TODO`. Que suene a español (reordenar la frase, nada de calcos, tuteo, botones cortos) y releer el XML ya
+   traducido en orden, como lo lee el jugador, corrigiendo lo que suene raro junto a sus vecinos.
+2. **«Puppet state» es «estado títere»** (13-dic-2026; antes «estado cliente»).
+3. **Los términos con ✔ del glosario están aprobados**; «quarter» es «cuadrun».
+4. **Ante un término dudoso**, buscar primero en la traducción oficial (`Herramientas/oficial/`) y en los mods de
+   RML, y recién después proponer uno. Los nombres de raza de otros mods se buscan en la traducción de RML de
+   ese mod, si existe.
+5. **Entero, por partes, primero lo general y después las razas** (13-dic-2026).
+6. **Cuidar lo ya traducido cuando el inglés cambia** (13-dic-2026): el control de arriba, al empezar cada parte.
+
+**Por decidir (Angel):** en qué orden van las razas. Sin respuesta, se sigue el de la tabla de partes, de la
+más grande a la más chica.
+
+## Partes
+
+Una parte por sesión, de unas 7.000 a 10.000 palabras (en octubre una sesión tradujo y releyó unas 11.000). Una
+raza grande va con una chica para emparejar el tamaño.
+
+| Parte | Qué | Palabras |
+|---|---|---|
+| A | Filtro por raza en `traducir.py` (abajo) y lo general 1: política nacional, tributarios, el archivo principal, los sueltos y los defs | unas 9.500 |
+| B | Lo general 2: sucesos diplomáticos, las facciones del juego base y lo compartido de los archivos de razas | unas 5.900 |
+| C | Cane y Carnarodian | 8.820 |
+| D | Epona y Lapin | 8.706 |
+| E | Milira y Moonjelly | 8.453 |
+| F | TTancon y Kiiro | 7.886 |
+| G | Haeyang y Mincho | 7.927 |
+| H | Admarian y Kijin | 7.868 |
+| I | Ratkin y Atar | 7.973 |
+| J | Goblin y Far Easterner | 7.983 |
+| K | Roren y Mariponica | 7.408 |
+| L | MoeLotl y Vivi | 7.243 |
+| M | Anty y Bori (se cruzan en el frente de las hormigas) | 7.631 |
+| N | Legion y AOC | 6.886 |
+| O | Wolfein y Monolyn | 6.854 |
+| P | Miho, Rabbie y Maru | 9.152 |
+| Q | Passer y Yuran | 6.636 |
+| R | Orostonia y Moyo, los `TODO` que queden, y el cierre (etapa final) | 6.798 + lo que quede |
+
+Son **18 sesiones**. Si Angel elige otro orden, se reparten de nuevo con la tabla de razas.
+
+### En cada parte
+
+0. **El control del inglés** (arriba). Si el mod cambió, eso va primero y en su commit.
+1. Leer la parte del glosario que toca (y la tabla «Diplomacia por raza») y, si la raza tiene mod traducido en
+   RML, sus nombres ahí.
+2. `traducir.py tabla "[WG] RimPacts" --filtro "<regex de la raza>" --palabras 1500 --salida <tabla.tsv>` (en la
+   carpeta temporal), de a una tanda. La regex sale del código de la tabla de razas, por ejemplo para Milira:
+   `^Rpt_(ML_|[A-Za-z0-9]+_(Ev|Bg|Opt|Scen|BtnTip|Btn)?(Nx|Lx)?Ml(?=[A-Z0-9_]|$))|Milira`. Para los defs de
+   raza, `--archivo RptRaceDiplomacyDef` y quedarse con las de la raza.
+3. Escribir la tabla a mano con la herramienta Write, y `traducir.py aplicar`. Repetir hasta terminar la raza.
+4. `traducir.py terminos` y releer el XML traducido en orden; corregir con `traducir.py corregir`, que no toca
+   los fines de línea.
+5. Los términos nuevos al glosario, en la tabla «Diplomacia por raza», con un subtítulo por raza.
+6. `traducir.py comprobar` limpio y **un commit por parte**: «RimPacts: <razas> (N textos)», con el cuerpo que
+   dice qué se tradujo. Sin push: se le pregunta a Angel.
+7. Anotar en «Avance» lo hecho, el `timeupdated` revisado y los `TODO` que quedan (`traducir.py estado
+   "[WG] RimPacts"`).
+
+### Parte A: el filtro por raza
+
+`traducir.py tabla` filtra por archivo (`--archivo`), pero todos los `Keyed` del mod están en uno solo. La parte A
+empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con su prueba en
+`Herramientas/pruebas/test_traducir.py`: la prueba falla primero y después se escribe el código. Es un cambio a
+`Herramientas/`, en su propio commit.
+
+### Cierre (parte R)
+
+- `traducir.py estado "[WG] RimPacts"` en 0, y las cinco comprobaciones limpias.
+- Regenerar el índice con `LoadFoldersBuilder -build` (con el juego cerrado) y su commit.
+- La prueba en el juego, que hace Angel con algunas razas activas: la ventana «Ver <raza>», los ajustes de razas
+  (`Rpt_Set_RDG_`), una carta de suceso y el informe de traducción. Lo que salga se corrige con
+  `traducir.py corregir`.
+- Borrar este plan cuando todo esté subido; queda en git.
 
 ## Avance
 
-- 24-oct-2026, sesión 1: plan, glosario y las cuatro decisiones de Angel. Sin traducir todavía: la
-  sesión llegó al tope de tamaño al cerrar el glosario. Nada commiteado: la carpeta sigue sin
-  versionar, con los 4.498 `TODO` de la extracción.
-- 24-oct-2026, sesión 2: etapa 2 completa. Los 13 `DefInjected` (336 entradas) y `Keyed` líneas 4 a
-  1699 (840 claves: mercenarios contratados, guerra santa, rivales, unión personal, espionaje,
-  compañía comercial y diplomacia por raza). `revisar.py` sin problemas (salvo el aviso conocido),
-  `terminos-rimpacts.py` sin avisos reales, XML válido y fines de línea iguales a la extracción.
-  Quedan 3.322 `TODO`, todos en `Keyed/4n7njq.xml` desde la línea 1701. Sin commitear.
-  - Cambios al glosario: «staunch order» pasó a «orden de vendar» y «staunched» a «herida vendada»
-    (la habilidad venda una herida; «resistir» y «firme» no correspondían). Unos 40 términos nuevos
-    en la última tabla, y una regla sobre el género de los nombres de facción.
-  - Tres nombres de ajustes del mod que ya aparecen en el texto quedaron propuestos y hay que
-    respetarlos cuando lleguen los ajustes: «Conquista, auge y caída», «Modo estrategia» y «Exigir
-    casus belli». También el botón «Tomar el control».
-  - Para Angel, cuando vea el juego: «Compañía Élite de {facción}» es como queda el nombre de una
-    compañía contratada (el mod arma «{facción}'s {perfil} company»).
-
-- 24-oct-2026, sesión 3: tanda 2 completa, `Keyed/4n7njq.xml` líneas 1701 a 4016 (1.143 claves:
-  ajustes generales, tratados, tributo, pedidos de bienes, comercio y caminos, acciones diplomáticas,
-  guerras y alianzas, conquista y mapa de guerra, corte y matrimonios, cumbres, rehenes, edificios,
-  guerra de independencia y defensas). Releído entero en orden y corregidas 19 frases. `revisar.py`
-  da dos avisos más, los dos correctos: `Rpt_Chat_AutoBreakConfirm` («[Romper]», el nombre del botón)
-  y `Rpt_UI_HegemonBadge` («[Hegemón]»); los dos son texto visible entre corchetes. XML válido y
-  fines de línea iguales a la extracción. Quedan 2.179 `TODO`, todos desde la línea 4017. Sin commitear.
-  - Unos 15 términos nuevos en la última tabla del glosario. Los nombres de los ajustes que ya estaban
-    propuestos («Conquista, auge y caída», «Modo estrategia») se usaron tal cual.
-  - Los nombres de las tres cumbres quedaron todos en femenino («Cumbre de no agresión mutua» en vez
-    de «acuerdo»), porque el mod los pone detrás de «la»: «{2} partió a preparar la {0}».
-
-- 24-oct-2026, sesión 4: tanda 3 completa, `Keyed/4n7njq.xml` líneas 4017 a 6361 (1.154 claves:
-  el resto de los ajustes, la corte propia, la oficina de inteligencia y los agentes dobles, guerras
-  civiles, asilo, visitas de Estado, los doce sucesos de la corte, crisis de sucesión, gobiernos en el
-  exilio, economía mundial, exposiciones, sucesos mundiales, la crónica, renovación automática,
-  gobernadores y sucesos de tributarios, las cuatro doctrinas y el estado cliente). Releído entero en
-  orden y corregidas 16 frases. `revisar.py` sin avisos, `terminos-rimpacts.py` solo con los dos
-  avisos viejos y correctos de la sesión 2, XML válido y fines de línea iguales a la extracción.
-  Quedan 1.025 `TODO`, todos desde la línea 6362. Sin commitear.
-  - Unos 20 términos nuevos en la última tabla del glosario, entre ellos los nombres oficiales de las
-    habilidades y la regla de los decimales (coma, como en la sesión 2).
-  - Los nombres de tratados dentro de una frase van como «el tratado «{2}»», igual que en la tanda 2:
-    el mod los pone sin artículo y mezclan género («alianza», «pacto», «volverse tributario»).
-
-- 24-oct-2026, sesión 5: tanda 4 completa, `Keyed/4n7njq.xml` líneas 6362 a 8462 (1.025 claves: el
-  resto del estado cliente, la guerra mundial entera —bloques, conferencia de paz, cargos, decisiones,
-  doctrina de combate y misiones del frente—, edificios del estado cliente y la compañía de mercenarios
-  propia). Releído entero en orden y corregidas 10 frases. Ya no queda ningún `TODO` en el mod.
-  `revisar.py` sin avisos, `terminos-rimpacts.py` sin avisos reales, XML válido y fines de línea
-  iguales a la extracción. Etapa 4: las comprobaciones 2 y 3 del diff salen vacías (la 1 no aplica,
-  la carpeta es nueva) y el índice quedó regenerado con `-build`. Unos 20 términos nuevos en el glosario.
-  - Los nombres de los bloques van sin artículo, porque el mod los pone detrás de «a» o «de».
-  - El juego estaba abierto al regenerar: `RmlVentana.dll` quedó con la versión anterior en `output/`.
-    Cerrar el juego y correr `-copia` antes de probar.
+- 13-dic-2026: plan armado. Mod de Steam con `timeupdated` `1797089047` (12-dic-2026), igual que la extracción.
+  Quedan 15.832 `TODO` en `Keyed` y 218 en `DefInjected`. Sigue la parte A.
 
 ## Próxima sesión
 
-Solo falta la prueba en el juego (etapa 4), que hace Angel: la pestaña Diplomacia, firmar un tratado,
-los ajustes del mod, la ventana de la guerra mundial, la de la compañía de mercenarios y el informe de
-traducción (para ver lo de las razas opcionales). Lo que salga se corrige con `traducir.py corregir`, un commit
-por arreglo. Push solo cuando Angel lo diga.
+Parte A: el control del inglés (paso 0), el filtro `--filtro` con su prueba y lo general 1.
