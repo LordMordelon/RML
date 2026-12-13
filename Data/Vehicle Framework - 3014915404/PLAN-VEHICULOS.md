@@ -92,17 +92,16 @@ Si una sesión rinde más, se adelanta la parte siguiente. Las partes B y C pued
       (`Transport`, `Hybrid`…) se aplicaron con `--claves`; `Hybrid` va «híbrido», igual que la oficial, que usa esa clave
 - [x] B y C. VVE entero (13-dic), en una sesión: 923 textos. Nombres de vehículos como en la decisión 1; términos
       nuevos en el glosario
-- [ ] D. VVE - Tier 3
+- [x] D. VVE - Tier 3 (13-dic): 504 textos (262 ingleses distintos). Los restos, como los ya traducidos en VFE - Props
+      and Decor; términos nuevos en el glosario, sección «Tier 3»
 - [ ] E. Índice, subida y prueba en el juego
 
-## Próxima sesión (13-dic-2026, después de las partes B y C)
+## Próxima sesión (13-dic-2026, después de la parte D)
 
-**Objetivo:** parte D: Vanilla Vehicles Expanded - Tier 3 (3047892432), 504 `TODO`, 5.195 palabras.
+**Objetivo:** parte E: regenerar el índice (`LoadFoldersBuilder -build`), preguntarle a Angel si se sube, y después que
+lo pruebe en el juego (lista en «Partes»). Con los tres subidos, este plan se borra.
 
-**Antes de traducir:** nada que preguntar; los nombres de Tier 3 ya están aprobados (decisión 1 y glosario).
-
-**Estado:** Vehicle Framework (9bd1830d) y VVE commiteados, sin push. Tier 3 extraído y sin commitear en
-`Data/!Oskar Potocki/`. La subida se pregunta en la parte E.
+**Estado:** Vehicle Framework (9bd1830d), VVE (09906b55) y Tier 3 commiteados en RML master, sin push.
 
 **Cómo, lo que sirvió en la parte B:** la tabla con `--palabras 99999` (tarda segundos); agruparla por inglés (497
 distintos de 923 en VVE) y escribir cada inglés una vez en un `.txt` `número<TAB>texto`, con el `\n` tal cual y el XML

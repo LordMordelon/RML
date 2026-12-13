@@ -1,0 +1,693 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Badger -->
+  <VVE_Badger.label>tejón</VVE_Badger.label>
+  <!-- EN: A tracked, armoured fighting vehicle, the Badger is designed to transport scouts and infantry while providing covering fire to suppress enemy troops. Reinforced side armour plating, ability to deploy blindsmoke and a powerful anti-infantry automated gun make it a powerful vehicle in small combat engagement. It’s relatively vulnerable to attacks from behind, and the short range of the turret means it is outclassed by most designated tanks.\n\nCompared to previous generations, this IFV is designed to quickly drop infantry off at a desired location and provide light covering fire. Lack of armor piercing on fired projectiles make it weak against enemy tanks.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Passenger x4\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Badger.description>El tejón, un vehículo de combate blindado con orugas, está diseñado para transportar exploradores e infantería mientras da fuego de cobertura que inmoviliza a las tropas enemigas. El blindaje lateral reforzado, la capacidad de lanzar humo cegador y un potente cañón automático antiinfantería lo hacen muy fuerte en enfrentamientos pequeños. Es bastante vulnerable a los ataques por detrás, y el corto alcance de su torreta lo deja por debajo de casi cualquier tanque propiamente dicho.\n\nA diferencia de las generaciones anteriores, este vehículo de combate de infantería está diseñado para dejar rápido a la infantería en el lugar elegido y darle fuego de cobertura ligero. Sus proyectiles no perforan blindaje, así que es débil contra los tanques enemigos.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Artillero x1, Pasajero x4\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Badger.description>
+  <!-- EN: smokepop -->
+  <VVE_Badger.comps.CompReloadableWithVerbs.chargeNoun>bomba de humo</VVE_Badger.comps.CompReloadableWithVerbs.chargeNoun>
+  <!-- EN: Engine -->
+  <VVE_Badger.components.0.label>Motor</VVE_Badger.components.0.label>
+  <!-- EN: Left track -->
+  <VVE_Badger.components.1.label>Oruga izquierda</VVE_Badger.components.1.label>
+  <!-- EN: Right track -->
+  <VVE_Badger.components.2.label>Oruga derecha</VVE_Badger.components.2.label>
+  <!-- EN: Front left drive sprocket -->
+  <VVE_Badger.components.3.label>Rueda motriz delantera izquierda</VVE_Badger.components.3.label>
+  <!-- EN: Front right drive sprocket -->
+  <VVE_Badger.components.4.label>Rueda motriz delantera derecha</VVE_Badger.components.4.label>
+  <!-- EN: Back left drive sprocket -->
+  <VVE_Badger.components.5.label>Rueda motriz trasera izquierda</VVE_Badger.components.5.label>
+  <!-- EN: Back right drive sprocket -->
+  <VVE_Badger.components.6.label>Rueda motriz trasera derecha</VVE_Badger.components.6.label>
+  <!-- EN: Gearbox -->
+  <VVE_Badger.components.7.label>Caja de cambios</VVE_Badger.components.7.label>
+  <!-- EN: Left armor plating -->
+  <VVE_Badger.components.8.label>Blindaje izquierdo</VVE_Badger.components.8.label>
+  <!-- EN: Right armor plating -->
+  <VVE_Badger.components.9.label>Blindaje derecho</VVE_Badger.components.9.label>
+  <!-- EN: Front armor plating -->
+  <VVE_Badger.components.10.label>Blindaje frontal</VVE_Badger.components.10.label>
+  <!-- EN: Rear armor plating -->
+  <VVE_Badger.components.11.label>Blindaje trasero</VVE_Badger.components.11.label>
+  <!-- EN: Chemtank -->
+  <VVE_Badger.components.12.label>Tanque de quimbustible</VVE_Badger.components.12.label>
+  <!-- EN: Dashboard -->
+  <VVE_Badger.components.13.label>Tablero</VVE_Badger.components.13.label>
+  <!-- EN: Steering apparatus -->
+  <VVE_Badger.components.14.label>Mecanismo de dirección</VVE_Badger.components.14.label>
+  <!-- EN: Alternator -->
+  <VVE_Badger.components.15.label>Alternador</VVE_Badger.components.15.label>
+  <!-- EN: Roof -->
+  <VVE_Badger.components.16.label>Techo</VVE_Badger.components.16.label>
+  <!-- EN: driver -->
+  <VVE_Badger.properties.roles.0.label>conductor</VVE_Badger.properties.roles.0.label>
+  <!-- EN: gunner -->
+  <VVE_Badger.properties.roles.1.label>artillero</VVE_Badger.properties.roles.1.label>
+  <!-- EN: passenger -->
+  <VVE_Badger.properties.roles.2.label>pasajero</VVE_Badger.properties.roles.2.label>
+  <!-- EN: A defensive smokescreen. When activated, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. Has three charges and will require a chemfuel reload after they are spent. Right click to reload. -->
+  <VVE_Badger.comps.CompReloadableWithVerbs.commandDescriptions.0>Una cortina de humo defensiva. Al activarla, suelta una nube de humo que tapa los disparos entrantes e impide que las torretas fijen el blanco. Tiene tres cargas y, cuando se gastan, hay que recargarla con quimbustible. Clic derecho para recargar.</VVE_Badger.comps.CompReloadableWithVerbs.commandDescriptions.0>
+  <!-- EN: Main turret -->
+  <VVE_Badger.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Torreta principal</VVE_Badger.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: pop smoke -->
+  <VVE_Badger.comps.CompReloadableWithVerbs.verbs.Verb_Smokepop.label>lanzar bomba de humo</VVE_Badger.comps.CompReloadableWithVerbs.verbs.Verb_Smokepop.label>
+  <!-- EN: Big Rig -->
+  <VVE_BigRig.label>tráiler</VVE_BigRig.label>
+  <!-- EN: A dedicated cargo transporter, the Big Rig is the epitome of bulk material transportation. While best suited on flat roads, it still has a powerful enough engine to effectively charge through difficult terrain.\n\nA surprisingly quick, gas-guzzling cargo transporter that has terrible acceleration, but very little can slow it down once it gets up to speed.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passenger x1\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_BigRig.description>El tráiler, un transporte de carga especializado, es la máxima expresión del transporte de materiales a granel. Aunque rinde mejor en caminos llanos, tiene un motor lo bastante potente para abrirse paso por terrenos difíciles.\n\nEs un transporte de carga sorprendentemente rápido y que gasta mucho combustible; acelera muy mal, pero una vez que toma velocidad, muy poco lo puede frenar.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Pasajero x1\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_BigRig.description>
+  <!-- EN: Engine -->
+  <VVE_BigRig.components.0.label>Motor</VVE_BigRig.components.0.label>
+  <!-- EN: Front left wheel -->
+  <VVE_BigRig.components.1.label>Rueda delantera izquierda</VVE_BigRig.components.1.label>
+  <!-- EN: Front right wheel -->
+  <VVE_BigRig.components.2.label>Rueda delantera derecha</VVE_BigRig.components.2.label>
+  <!-- EN: Left middle wheel -->
+  <VVE_BigRig.components.3.label>Rueda central izquierda</VVE_BigRig.components.3.label>
+  <!-- EN: Right middle wheel -->
+  <VVE_BigRig.components.4.label>Rueda central derecha</VVE_BigRig.components.4.label>
+  <!-- EN: Back left wheel -->
+  <VVE_BigRig.components.5.label>Rueda trasera izquierda</VVE_BigRig.components.5.label>
+  <!-- EN: Back right wheel -->
+  <VVE_BigRig.components.6.label>Rueda trasera derecha</VVE_BigRig.components.6.label>
+  <!-- EN: Front left suspension -->
+  <VVE_BigRig.components.7.label>Suspensión delantera izquierda</VVE_BigRig.components.7.label>
+  <!-- EN: Front right suspension -->
+  <VVE_BigRig.components.8.label>Suspensión delantera derecha</VVE_BigRig.components.8.label>
+  <!-- EN: Left middle suspension -->
+  <VVE_BigRig.components.9.label>Suspensión central izquierda</VVE_BigRig.components.9.label>
+  <!-- EN: Right middle suspension -->
+  <VVE_BigRig.components.10.label>Suspensión central derecha</VVE_BigRig.components.10.label>
+  <!-- EN: Back left suspension -->
+  <VVE_BigRig.components.11.label>Suspensión trasera izquierda</VVE_BigRig.components.11.label>
+  <!-- EN: Back right suspension -->
+  <VVE_BigRig.components.12.label>Suspensión trasera derecha</VVE_BigRig.components.12.label>
+  <!-- EN: Gearbox -->
+  <VVE_BigRig.components.13.label>Caja de cambios</VVE_BigRig.components.13.label>
+  <!-- EN: Left side panel -->
+  <VVE_BigRig.components.14.label>Panel lateral izquierdo</VVE_BigRig.components.14.label>
+  <!-- EN: Right side panel -->
+  <VVE_BigRig.components.15.label>Panel lateral derecho</VVE_BigRig.components.15.label>
+  <!-- EN: Left chemtank -->
+  <VVE_BigRig.components.16.label>Tanque de quimbustible izquierdo</VVE_BigRig.components.16.label>
+  <!-- EN: Right chemtank -->
+  <VVE_BigRig.components.17.label>Tanque de quimbustible derecho</VVE_BigRig.components.17.label>
+  <!-- EN: Front bumper -->
+  <VVE_BigRig.components.18.label>Parachoques delantero</VVE_BigRig.components.18.label>
+  <!-- EN: Rear bumper -->
+  <VVE_BigRig.components.19.label>Parachoques trasero</VVE_BigRig.components.19.label>
+  <!-- EN: Upholstery -->
+  <VVE_BigRig.components.20.label>Tapicería</VVE_BigRig.components.20.label>
+  <!-- EN: Dashboard -->
+  <VVE_BigRig.components.21.label>Tablero</VVE_BigRig.components.21.label>
+  <!-- EN: Steering wheel -->
+  <VVE_BigRig.components.22.label>Volante</VVE_BigRig.components.22.label>
+  <!-- EN: Alternator -->
+  <VVE_BigRig.components.23.label>Alternador</VVE_BigRig.components.23.label>
+  <!-- EN: Hood -->
+  <VVE_BigRig.components.24.label>Capó</VVE_BigRig.components.24.label>
+  <!-- EN: Roof -->
+  <VVE_BigRig.components.25.label>Techo</VVE_BigRig.components.25.label>
+  <!-- EN: driver -->
+  <VVE_BigRig.properties.roles.0.label>conductor</VVE_BigRig.properties.roles.0.label>
+  <!-- EN: passenger -->
+  <VVE_BigRig.properties.roles.1.label>pasajero</VVE_BigRig.properties.roles.1.label>
+  <!-- EN: Burya -->
+  <VVE_Burya.label>Burya</VVE_Burya.label>
+  <!-- EN: A dedicated multiple launch rocket system platform, the Burya is a long-range siege and area denial weapon that can be operated by a two-man crew for faster loading speeds. Capable of firing continuous volleys of long range missiles, Burya can blanket whole areas in anti-infantry rocket explosions.\n\nSlow-moving and vulnerable to enemy fire, Burya needs to deploy before it can open fire, which may leave it stranded in enemy territory.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x2\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Burya.description>El Burya, una plataforma lanzacohetes múltiple especializada, es un arma de asedio y de negación de área de largo alcance que puede manejar una tripulación de dos personas para cargar más rápido. Capaz de disparar andanadas continuas de misiles de largo alcance, el Burya puede cubrir zonas enteras de explosiones de cohetes antiinfantería.\n\nLento y vulnerable al fuego enemigo, el Burya tiene que desplegarse antes de abrir fuego, lo que puede dejarlo atrapado en territorio enemigo.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Artillero x2\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Burya.description>
+  <!-- EN: Engine -->
+  <VVE_Burya.components.0.label>Motor</VVE_Burya.components.0.label>
+  <!-- EN: Front left wheel -->
+  <VVE_Burya.components.1.label>Rueda delantera izquierda</VVE_Burya.components.1.label>
+  <!-- EN: Front right wheel -->
+  <VVE_Burya.components.2.label>Rueda delantera derecha</VVE_Burya.components.2.label>
+  <!-- EN: Middle left wheel -->
+  <VVE_Burya.components.3.label>Rueda central izquierda</VVE_Burya.components.3.label>
+  <!-- EN: Middle right wheel -->
+  <VVE_Burya.components.4.label>Rueda central derecha</VVE_Burya.components.4.label>
+  <!-- EN: Back left wheel -->
+  <VVE_Burya.components.5.label>Rueda trasera izquierda</VVE_Burya.components.5.label>
+  <!-- EN: Back right wheel -->
+  <VVE_Burya.components.6.label>Rueda trasera derecha</VVE_Burya.components.6.label>
+  <!-- EN: Front left suspension -->
+  <VVE_Burya.components.7.label>Suspensión delantera izquierda</VVE_Burya.components.7.label>
+  <!-- EN: Front right suspension -->
+  <VVE_Burya.components.8.label>Suspensión delantera derecha</VVE_Burya.components.8.label>
+  <!-- EN: Middle left suspension -->
+  <VVE_Burya.components.9.label>Suspensión central izquierda</VVE_Burya.components.9.label>
+  <!-- EN: Middle right suspension -->
+  <VVE_Burya.components.10.label>Suspensión central derecha</VVE_Burya.components.10.label>
+  <!-- EN: Back left suspension -->
+  <VVE_Burya.components.11.label>Suspensión trasera izquierda</VVE_Burya.components.11.label>
+  <!-- EN: Back right suspension -->
+  <VVE_Burya.components.12.label>Suspensión trasera derecha</VVE_Burya.components.12.label>
+  <!-- EN: Gearbox -->
+  <VVE_Burya.components.13.label>Caja de cambios</VVE_Burya.components.13.label>
+  <!-- EN: Left armor plating -->
+  <VVE_Burya.components.14.label>Blindaje izquierdo</VVE_Burya.components.14.label>
+  <!-- EN: Right armor plating -->
+  <VVE_Burya.components.15.label>Blindaje derecho</VVE_Burya.components.15.label>
+  <!-- EN: Front armor plating -->
+  <VVE_Burya.components.16.label>Blindaje frontal</VVE_Burya.components.16.label>
+  <!-- EN: Left chemtank -->
+  <VVE_Burya.components.17.label>Tanque de quimbustible izquierdo</VVE_Burya.components.17.label>
+  <!-- EN: Right chemtank -->
+  <VVE_Burya.components.18.label>Tanque de quimbustible derecho</VVE_Burya.components.18.label>
+  <!-- EN: Dashboard -->
+  <VVE_Burya.components.19.label>Tablero</VVE_Burya.components.19.label>
+  <!-- EN: Steering wheel -->
+  <VVE_Burya.components.20.label>Volante</VVE_Burya.components.20.label>
+  <!-- EN: Alternator -->
+  <VVE_Burya.components.21.label>Alternador</VVE_Burya.components.21.label>
+  <!-- EN: Roof -->
+  <VVE_Burya.components.22.label>Techo</VVE_Burya.components.22.label>
+  <!-- EN: driver -->
+  <VVE_Burya.properties.roles.0.label>conductor</VVE_Burya.properties.roles.0.label>
+  <!-- EN: gunner -->
+  <VVE_Burya.properties.roles.1.label>artillero</VVE_Burya.properties.roles.1.label>
+  <!-- EN: Rocket salvo -->
+  <VVE_Burya.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Salva de cohetes</VVE_Burya.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Cherokee -->
+  <VVE_Cherokee.label>Cherokee</VVE_Cherokee.label>
+  <!-- EN: A heavy duty transport aircraft, the Cherokee is a hulking monstrosity of aeronautical engineering. Very slow due to all the bulk, equally thirsty, and sports massive cargo capacity. Plan accordingly.\n\nA dedicated transport helicopter with a modified cargo bay, it requires two pilots to operate and frequent refueling. However, nothing comes even close to bulk transportation at its tech level.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Pilot x2\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Cherokee.description>El Cherokee, una aeronave de transporte pesado, es una mole monstruosa de la ingeniería aeronáutica. Es muy lento por todo su volumen, igual de sediento y tiene una capacidad de carga enorme. Planifica en consecuencia.\n\nEs un helicóptero de transporte especializado con una bodega de carga modificada; necesita dos pilotos para funcionar y reabastecerse a menudo. Aun así, nada se le acerca en transporte a granel a su nivel tecnológico.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Piloto x2\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Cherokee.description>
+  <!-- EN: Front engine -->
+  <VVE_Cherokee.components.0.label>Motor delantero</VVE_Cherokee.components.0.label>
+  <!-- EN: Rear engine -->
+  <VVE_Cherokee.components.1.label>Motor trasero</VVE_Cherokee.components.1.label>
+  <!-- EN: Front left landing wheel -->
+  <VVE_Cherokee.components.2.label>Rueda de aterrizaje delantera izquierda</VVE_Cherokee.components.2.label>
+  <!-- EN: Front right landing wheel -->
+  <VVE_Cherokee.components.3.label>Rueda de aterrizaje delantera derecha</VVE_Cherokee.components.3.label>
+  <!-- EN: Rear left landing wheel -->
+  <VVE_Cherokee.components.4.label>Rueda de aterrizaje trasera izquierda</VVE_Cherokee.components.4.label>
+  <!-- EN: Rear right landing wheel -->
+  <VVE_Cherokee.components.5.label>Rueda de aterrizaje trasera derecha</VVE_Cherokee.components.5.label>
+  <!-- EN: Front left suspension -->
+  <VVE_Cherokee.components.6.label>Suspensión delantera izquierda</VVE_Cherokee.components.6.label>
+  <!-- EN: Front engine cover -->
+  <VVE_Cherokee.components.7.label>Cubierta del motor delantero</VVE_Cherokee.components.7.label>
+  <!-- EN: Rear engine cover -->
+  <VVE_Cherokee.components.8.label>Cubierta del motor trasero</VVE_Cherokee.components.8.label>
+  <!-- EN: Left fuel intake -->
+  <VVE_Cherokee.components.9.label>Toma de combustible izquierda</VVE_Cherokee.components.9.label>
+  <!-- EN: Right fuel intake -->
+  <VVE_Cherokee.components.10.label>Toma de combustible derecha</VVE_Cherokee.components.10.label>
+  <!-- EN: Front transmission -->
+  <VVE_Cherokee.components.11.label>Transmisión delantera</VVE_Cherokee.components.11.label>
+  <!-- EN: Rear transmission -->
+  <VVE_Cherokee.components.12.label>Transmisión trasera</VVE_Cherokee.components.12.label>
+  <!-- EN: Left turbo shaft -->
+  <VVE_Cherokee.components.13.label>Turboeje izquierdo</VVE_Cherokee.components.13.label>
+  <!-- EN: Right turbo shaft -->
+  <VVE_Cherokee.components.14.label>Turboeje derecho</VVE_Cherokee.components.14.label>
+  <!-- EN: Left frontal panel -->
+  <VVE_Cherokee.components.15.label>Panel frontal izquierdo</VVE_Cherokee.components.15.label>
+  <!-- EN: Right frontal panel -->
+  <VVE_Cherokee.components.16.label>Panel frontal derecho</VVE_Cherokee.components.16.label>
+  <!-- EN: Left rear panel -->
+  <VVE_Cherokee.components.17.label>Panel trasero izquierdo</VVE_Cherokee.components.17.label>
+  <!-- EN: Right rear panel -->
+  <VVE_Cherokee.components.18.label>Panel trasero derecho</VVE_Cherokee.components.18.label>
+  <!-- EN: Chemtank -->
+  <VVE_Cherokee.components.19.label>Tanque de quimbustible</VVE_Cherokee.components.19.label>
+  <!-- EN: Front rotor mast -->
+  <VVE_Cherokee.components.20.label>Mástil del rotor delantero</VVE_Cherokee.components.20.label>
+  <!-- EN: Rear rotor mast -->
+  <VVE_Cherokee.components.21.label>Mástil del rotor trasero</VVE_Cherokee.components.21.label>
+  <!-- EN: Upholstery -->
+  <VVE_Cherokee.components.22.label>Tapicería</VVE_Cherokee.components.22.label>
+  <!-- EN: Dashboard -->
+  <VVE_Cherokee.components.23.label>Tablero</VVE_Cherokee.components.23.label>
+  <!-- EN: Gearbox -->
+  <VVE_Cherokee.components.24.label>Caja de cambios</VVE_Cherokee.components.24.label>
+  <!-- EN: Front servos -->
+  <VVE_Cherokee.components.25.label>Servos delanteros</VVE_Cherokee.components.25.label>
+  <!-- EN: Rear servos -->
+  <VVE_Cherokee.components.26.label>Servos traseros</VVE_Cherokee.components.26.label>
+  <!-- EN: pilot -->
+  <VVE_Cherokee.properties.roles.0.label>piloto</VVE_Cherokee.properties.roles.0.label>
+  <!-- EN: Goliath -->
+  <VVE_Goliath.label>Goliat</VVE_Goliath.label>
+  <!-- EN: More of a movable mini-base than a deployment pod, Goliath is an expensive but powerful solution to any immovable enemy object. Equipped with four military turret stations and a long range rocket swarm turret at the top, this siege pod is capable of raining fire in 360 degree radius. Nearly impenetrable, it can serve as a portable base of operations, keeping all troops inside safe.\n\nIt’s incredibly heavy and lift off requires single-use boosters that separate once the trajectory and velocity is reached. In order to lift off again, the boosters need to be rebuilt.\n\nBeing a flying vehicle, it is extremely obvious when on the move. -->
+  <VVE_Goliath.description>Más una minibase móvil que una cápsula de despliegue, el Goliat es una solución cara pero poderosa contra cualquier objetivo enemigo inamovible. Tiene cuatro puestos de torreta militar y, arriba, una torreta de enjambre de cohetes de largo alcance, así que puede hacer llover fuego en un radio de 360 grados. Casi impenetrable, puede servir de base de operaciones portátil y mantener a salvo a todas las tropas que lleva adentro.\n\nEs increíblemente pesado, y para despegar necesita cohetes impulsores de un solo uso que se separan al alcanzar la trayectoria y la velocidad. Para volver a despegar, hay que reconstruir los cohetes impulsores.\n\nComo es un vehículo volador, se nota muchísimo cuando está en movimiento.</VVE_Goliath.description>
+  <!-- EN: Engine -->
+  <VVE_Goliath.components.0.label>Motor</VVE_Goliath.components.0.label>
+  <!-- EN: First thruster -->
+  <VVE_Goliath.components.1.label>Primer propulsor</VVE_Goliath.components.1.label>
+  <!-- EN: Second thruster -->
+  <VVE_Goliath.components.2.label>Segundo propulsor</VVE_Goliath.components.2.label>
+  <!-- EN: Third thruster -->
+  <VVE_Goliath.components.3.label>Tercer propulsor</VVE_Goliath.components.3.label>
+  <!-- EN: Fourth thruster -->
+  <VVE_Goliath.components.4.label>Cuarto propulsor</VVE_Goliath.components.4.label>
+  <!-- EN: First booster -->
+  <VVE_Goliath.components.5.label>Primer cohete impulsor</VVE_Goliath.components.5.label>
+  <!-- EN: Second booster -->
+  <VVE_Goliath.components.6.label>Segundo cohete impulsor</VVE_Goliath.components.6.label>
+  <!-- EN: Third booster -->
+  <VVE_Goliath.components.7.label>Tercer cohete impulsor</VVE_Goliath.components.7.label>
+  <!-- EN: Fourth booster -->
+  <VVE_Goliath.components.8.label>Cuarto cohete impulsor</VVE_Goliath.components.8.label>
+  <!-- EN: Chemtank -->
+  <VVE_Goliath.components.9.label>Tanque de quimbustible</VVE_Goliath.components.9.label>
+  <!-- EN: Hull -->
+  <VVE_Goliath.components.10.label>Casco</VVE_Goliath.components.10.label>
+  <!-- EN: Blast shield -->
+  <VVE_Goliath.components.11.label>Escudo antiexplosiones</VVE_Goliath.components.11.label>
+  <!-- EN: operator -->
+  <VVE_Goliath.properties.roles.0.label>operador</VVE_Goliath.properties.roles.0.label>
+  <!-- EN: swarm gunner -->
+  <VVE_Goliath.properties.roles.1.label>artillero de enjambre</VVE_Goliath.properties.roles.1.label>
+  <!-- EN: gunner 1 -->
+  <VVE_Goliath.properties.roles.2.label>artillero 1</VVE_Goliath.properties.roles.2.label>
+  <!-- EN: gunner 2 -->
+  <VVE_Goliath.properties.roles.3.label>artillero 2</VVE_Goliath.properties.roles.3.label>
+  <!-- EN: gunner 3 -->
+  <VVE_Goliath.properties.roles.4.label>artillero 3</VVE_Goliath.properties.roles.4.label>
+  <!-- EN: gunner 4 -->
+  <VVE_Goliath.properties.roles.5.label>artillero 4</VVE_Goliath.properties.roles.5.label>
+  <!-- EN: passenger -->
+  <VVE_Goliath.properties.roles.6.label>pasajero</VVE_Goliath.properties.roles.6.label>
+  <!-- EN: Swarm turret -->
+  <VVE_Goliath.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Torreta de enjambre</VVE_Goliath.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Military turret -->
+  <VVE_Goliath.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Torreta militar</VVE_Goliath.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+  <!-- EN: Military turret -->
+  <VVE_Goliath.comps.CompVehicleTurrets.turrets.2.gizmoLabel>Torreta militar</VVE_Goliath.comps.CompVehicleTurrets.turrets.2.gizmoLabel>
+  <!-- EN: Military turret -->
+  <VVE_Goliath.comps.CompVehicleTurrets.turrets.3.gizmoLabel>Torreta militar</VVE_Goliath.comps.CompVehicleTurrets.turrets.3.gizmoLabel>
+  <!-- EN: Military turret -->
+  <VVE_Goliath.comps.CompVehicleTurrets.turrets.4.gizmoLabel>Torreta militar</VVE_Goliath.comps.CompVehicleTurrets.turrets.4.gizmoLabel>
+  <!-- EN: Hermano -->
+  <VVE_Hermano.label>Hermano</VVE_Hermano.label>
+  <!-- EN: A dedicated refrigeration vehicle, the Hermano is a decent cargo transporter with a specific niche in ferrying perishable goods. Decent in long-range travel along roads, it performs terribly in off-road or winter conditions.\n\nWhile there are better cargo transporters even in lower tiers, this truck can transport cargo in a frozen state, preventing spoilage. Due to the extra machinery, performance suffers and it should stay away from conflict zones.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passenger x1\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Hermano.description>El Hermano, un vehículo refrigerado especializado, es un transporte de carga aceptable con un nicho concreto: llevar mercancías perecederas. Rinde bien en viajes largos por caminos, pero muy mal fuera del camino o en invierno.\n\nAunque hay mejores transportes de carga incluso en niveles más bajos, este camión puede llevar la carga congelada, así que no se echa a perder. Por la maquinaria extra, su rendimiento se resiente y conviene mantenerlo lejos de las zonas de conflicto.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Pasajero x1\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Hermano.description>
+  <!-- EN: Cargo refrigeration -->
+  <VVE_Hermano.comps.CompRefrigerator.label>Refrigeración de la carga</VVE_Hermano.comps.CompRefrigerator.label>
+  <!-- EN: Enable or disable cargo refrigeration on this refrigerated truck. Refrigeration will stop items from spoiling, but will continuously use up fuel. -->
+  <VVE_Hermano.comps.CompRefrigerator.description>Activa o desactiva la refrigeración de la carga de este camión refrigerado. La refrigeración evita que las cosas se echen a perder, pero gasta combustible todo el tiempo.</VVE_Hermano.comps.CompRefrigerator.description>
+  <!-- EN: Engine -->
+  <VVE_Hermano.components.0.label>Motor</VVE_Hermano.components.0.label>
+  <!-- EN: Front left wheel -->
+  <VVE_Hermano.components.1.label>Rueda delantera izquierda</VVE_Hermano.components.1.label>
+  <!-- EN: Front right wheel -->
+  <VVE_Hermano.components.2.label>Rueda delantera derecha</VVE_Hermano.components.2.label>
+  <!-- EN: Back left wheel -->
+  <VVE_Hermano.components.3.label>Rueda trasera izquierda</VVE_Hermano.components.3.label>
+  <!-- EN: Back right wheel -->
+  <VVE_Hermano.components.4.label>Rueda trasera derecha</VVE_Hermano.components.4.label>
+  <!-- EN: Front left suspension -->
+  <VVE_Hermano.components.5.label>Suspensión delantera izquierda</VVE_Hermano.components.5.label>
+  <!-- EN: Front right suspension -->
+  <VVE_Hermano.components.6.label>Suspensión delantera derecha</VVE_Hermano.components.6.label>
+  <!-- EN: Back left suspension -->
+  <VVE_Hermano.components.7.label>Suspensión trasera izquierda</VVE_Hermano.components.7.label>
+  <!-- EN: Back right suspension -->
+  <VVE_Hermano.components.8.label>Suspensión trasera derecha</VVE_Hermano.components.8.label>
+  <!-- EN: Gearbox -->
+  <VVE_Hermano.components.9.label>Caja de cambios</VVE_Hermano.components.9.label>
+  <!-- EN: Left side panel -->
+  <VVE_Hermano.components.10.label>Panel lateral izquierdo</VVE_Hermano.components.10.label>
+  <!-- EN: Right side panel -->
+  <VVE_Hermano.components.11.label>Panel lateral derecho</VVE_Hermano.components.11.label>
+  <!-- EN: Left chemtank -->
+  <VVE_Hermano.components.12.label>Tanque de quimbustible izquierdo</VVE_Hermano.components.12.label>
+  <!-- EN: Front bumper -->
+  <VVE_Hermano.components.13.label>Parachoques delantero</VVE_Hermano.components.13.label>
+  <!-- EN: Rear bumper -->
+  <VVE_Hermano.components.14.label>Parachoques trasero</VVE_Hermano.components.14.label>
+  <!-- EN: Upholstery -->
+  <VVE_Hermano.components.15.label>Tapicería</VVE_Hermano.components.15.label>
+  <!-- EN: Dashboard -->
+  <VVE_Hermano.components.16.label>Tablero</VVE_Hermano.components.16.label>
+  <!-- EN: Steering wheel -->
+  <VVE_Hermano.components.17.label>Volante</VVE_Hermano.components.17.label>
+  <!-- EN: Alternator -->
+  <VVE_Hermano.components.18.label>Alternador</VVE_Hermano.components.18.label>
+  <!-- EN: Grill -->
+  <VVE_Hermano.components.19.label>Parrilla</VVE_Hermano.components.19.label>
+  <!-- EN: Roof -->
+  <VVE_Hermano.components.20.label>Techo</VVE_Hermano.components.20.label>
+  <!-- EN: driver -->
+  <VVE_Hermano.properties.roles.0.label>conductor</VVE_Hermano.properties.roles.0.label>
+  <!-- EN: passenger -->
+  <VVE_Hermano.properties.roles.1.label>pasajero</VVE_Hermano.properties.roles.1.label>
+  <!-- EN: Lightning -->
+  <VVE_Lightning.label>relámpago</VVE_Lightning.label>
+  <!-- EN: A fast general purpose transporter, the Lightning is an excellent road vehicle for getting an appreciable amount of cargo in a very small time frame. Incredibly fast on flat roads and will struggle on hills, snow or winter tiles.\n\nAs it is designed for speed, trips should always be planned for staying on roads and having extra fuel, which can occupy most of the extra cargo space. It has terrible fuel efficiency due to the performance, so plan accordingly.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passenger x1\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Lightning.description>El relámpago, un transporte rápido de uso general, es un excelente vehículo de carretera para llevar una buena cantidad de carga en muy poco tiempo. Es increíblemente rápido en caminos llanos y le cuesta en colinas, con nieve o en celdas en invierno.\n\nComo está diseñado para la velocidad, los viajes siempre se deben planear por caminos y con combustible extra, que puede ocupar casi todo el espacio de carga que le sobra. Por su rendimiento gasta muchísimo combustible, así que planifica en consecuencia.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Pasajero x1\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Lightning.description>
+  <!-- EN: Engine -->
+  <VVE_Lightning.components.0.label>Motor</VVE_Lightning.components.0.label>
+  <!-- EN: Front left wheel -->
+  <VVE_Lightning.components.1.label>Rueda delantera izquierda</VVE_Lightning.components.1.label>
+  <!-- EN: Front right wheel -->
+  <VVE_Lightning.components.2.label>Rueda delantera derecha</VVE_Lightning.components.2.label>
+  <!-- EN: Back left wheel -->
+  <VVE_Lightning.components.3.label>Rueda trasera izquierda</VVE_Lightning.components.3.label>
+  <!-- EN: Back right wheel -->
+  <VVE_Lightning.components.4.label>Rueda trasera derecha</VVE_Lightning.components.4.label>
+  <!-- EN: Front left suspension -->
+  <VVE_Lightning.components.5.label>Suspensión delantera izquierda</VVE_Lightning.components.5.label>
+  <!-- EN: Front right suspension -->
+  <VVE_Lightning.components.6.label>Suspensión delantera derecha</VVE_Lightning.components.6.label>
+  <!-- EN: Back left suspension -->
+  <VVE_Lightning.components.7.label>Suspensión trasera izquierda</VVE_Lightning.components.7.label>
+  <!-- EN: Back right suspension -->
+  <VVE_Lightning.components.8.label>Suspensión trasera derecha</VVE_Lightning.components.8.label>
+  <!-- EN: Gearbox -->
+  <VVE_Lightning.components.9.label>Caja de cambios</VVE_Lightning.components.9.label>
+  <!-- EN: Left side panel -->
+  <VVE_Lightning.components.10.label>Panel lateral izquierdo</VVE_Lightning.components.10.label>
+  <!-- EN: Right side panel -->
+  <VVE_Lightning.components.11.label>Panel lateral derecho</VVE_Lightning.components.11.label>
+  <!-- EN: Chemtank -->
+  <VVE_Lightning.components.12.label>Tanque de quimbustible</VVE_Lightning.components.12.label>
+  <!-- EN: Front bumper -->
+  <VVE_Lightning.components.13.label>Parachoques delantero</VVE_Lightning.components.13.label>
+  <!-- EN: Rear bumper -->
+  <VVE_Lightning.components.14.label>Parachoques trasero</VVE_Lightning.components.14.label>
+  <!-- EN: Upholstery -->
+  <VVE_Lightning.components.15.label>Tapicería</VVE_Lightning.components.15.label>
+  <!-- EN: Dashboard -->
+  <VVE_Lightning.components.16.label>Tablero</VVE_Lightning.components.16.label>
+  <!-- EN: Steering wheel -->
+  <VVE_Lightning.components.17.label>Volante</VVE_Lightning.components.17.label>
+  <!-- EN: Alternator -->
+  <VVE_Lightning.components.18.label>Alternador</VVE_Lightning.components.18.label>
+  <!-- EN: Hood -->
+  <VVE_Lightning.components.19.label>Capó</VVE_Lightning.components.19.label>
+  <!-- EN: Roof -->
+  <VVE_Lightning.components.20.label>Techo</VVE_Lightning.components.20.label>
+  <!-- EN: driver -->
+  <VVE_Lightning.properties.roles.0.label>conductor</VVE_Lightning.properties.roles.0.label>
+  <!-- EN: passenger -->
+  <VVE_Lightning.properties.roles.1.label>pasajero</VVE_Lightning.properties.roles.1.label>
+  <!-- EN: Louie -->
+  <VVE_Louie.label>Louie</VVE_Louie.label>
+  <!-- EN: An armoured transport aircraft, the Louie is a robust and agile mobile mode of transportation. Doesn’t require a landing strip and won’t fall apart at the first sign of fire.\n\nA relatively general purpose helicopter, it has both excellent cargo and passenger capacity. Has some armour for an aircraft, allowing it to deploy and extract from hot zones.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Pilot x1, Passenger x5\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Louie.description>El Louie, una aeronave de transporte blindada, es un medio de transporte robusto y ágil. No necesita pista de aterrizaje y no se desarma ante el primer disparo.\n\nEs un helicóptero de uso bastante general, con excelente capacidad tanto de carga como de pasajeros. Tiene algo de blindaje para ser una aeronave, lo que le permite dejar y sacar tropas de zonas en pleno combate.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Piloto x1, Pasajero x5\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Louie.description>
+  <!-- EN: Left landing skid -->
+  <VVE_Louie.components.0.label>Patín de aterrizaje izquierdo</VVE_Louie.components.0.label>
+  <!-- EN: Right landing skid -->
+  <VVE_Louie.components.1.label>Patín de aterrizaje derecho</VVE_Louie.components.1.label>
+  <!-- EN: Left horizontal stabilizer -->
+  <VVE_Louie.components.2.label>Estabilizador horizontal izquierdo</VVE_Louie.components.2.label>
+  <!-- EN: Right horizontal stabilizer -->
+  <VVE_Louie.components.3.label>Estabilizador horizontal derecho</VVE_Louie.components.3.label>
+  <!-- EN: Engine -->
+  <VVE_Louie.components.4.label>Motor</VVE_Louie.components.4.label>
+  <!-- EN: Fuel intake -->
+  <VVE_Louie.components.5.label>Toma de combustible</VVE_Louie.components.5.label>
+  <!-- EN: Transmission -->
+  <VVE_Louie.components.6.label>Transmisión</VVE_Louie.components.6.label>
+  <!-- EN: Rudder -->
+  <VVE_Louie.components.7.label>Timón</VVE_Louie.components.7.label>
+  <!-- EN: Left side panel -->
+  <VVE_Louie.components.8.label>Panel lateral izquierdo</VVE_Louie.components.8.label>
+  <!-- EN: Right side panel -->
+  <VVE_Louie.components.9.label>Panel lateral derecho</VVE_Louie.components.9.label>
+  <!-- EN: Chemtank -->
+  <VVE_Louie.components.10.label>Tanque de quimbustible</VVE_Louie.components.10.label>
+  <!-- EN: Rotor mast -->
+  <VVE_Louie.components.11.label>Mástil del rotor</VVE_Louie.components.11.label>
+  <!-- EN: Upholstery -->
+  <VVE_Louie.components.12.label>Tapicería</VVE_Louie.components.12.label>
+  <!-- EN: Dashboard -->
+  <VVE_Louie.components.13.label>Tablero</VVE_Louie.components.13.label>
+  <!-- EN: Gearbox -->
+  <VVE_Louie.components.14.label>Caja de cambios</VVE_Louie.components.14.label>
+  <!-- EN: Servos -->
+  <VVE_Louie.components.15.label>Servos</VVE_Louie.components.15.label>
+  <!-- EN: pilot -->
+  <VVE_Louie.properties.roles.0.label>piloto</VVE_Louie.properties.roles.0.label>
+  <!-- EN: passenger -->
+  <VVE_Louie.properties.roles.1.label>pasajero</VVE_Louie.properties.roles.1.label>
+  <!-- EN: Marshal -->
+  <VVE_Marshal.label>mariscal</VVE_Marshal.label>
+  <!-- EN: A general main battle tank, the Marshal is an improved combat vehicle that performs well in any engagement. Performs better in less favourable terrain with all sides armoured, the thinnest plating being at the rear near the engine.\n\nMinimal armour improvements compared to previous tier tanks, instead it has a more powerful main gun and a secondary gun. Can fire while moving, as it requires one driver and two gunners; one for each weapon system.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Machine gunner x1\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Marshal.description>El mariscal, un tanque de batalla principal de uso general, es un vehículo de combate mejorado que rinde bien en cualquier enfrentamiento. Rinde mejor en terrenos menos favorables y está blindado por todos lados; el blindaje más delgado está atrás, junto al motor.\n\nApenas mejora el blindaje de los tanques del nivel anterior; a cambio, tiene un cañón principal más potente y un arma secundaria. Puede disparar mientras se mueve, porque lleva un conductor y dos artilleros, uno para cada sistema de armas.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Artillero x1, Ametrallador x1\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Marshal.description>
+  <!-- EN: smokepop -->
+  <VVE_Marshal.comps.CompReloadableWithVerbs.chargeNoun>bomba de humo</VVE_Marshal.comps.CompReloadableWithVerbs.chargeNoun>
+  <!-- EN: Engine -->
+  <VVE_Marshal.components.0.label>Motor</VVE_Marshal.components.0.label>
+  <!-- EN: Left track -->
+  <VVE_Marshal.components.1.label>Oruga izquierda</VVE_Marshal.components.1.label>
+  <!-- EN: Right track -->
+  <VVE_Marshal.components.2.label>Oruga derecha</VVE_Marshal.components.2.label>
+  <!-- EN: Front left drive sprocket -->
+  <VVE_Marshal.components.3.label>Rueda motriz delantera izquierda</VVE_Marshal.components.3.label>
+  <!-- EN: Front right drive sprocket -->
+  <VVE_Marshal.components.4.label>Rueda motriz delantera derecha</VVE_Marshal.components.4.label>
+  <!-- EN: Back left drive sprocket -->
+  <VVE_Marshal.components.5.label>Rueda motriz trasera izquierda</VVE_Marshal.components.5.label>
+  <!-- EN: Back right drive sprocket -->
+  <VVE_Marshal.components.6.label>Rueda motriz trasera derecha</VVE_Marshal.components.6.label>
+  <!-- EN: Gearbox -->
+  <VVE_Marshal.components.7.label>Caja de cambios</VVE_Marshal.components.7.label>
+  <!-- EN: Front armor plating -->
+  <VVE_Marshal.components.8.label>Blindaje frontal</VVE_Marshal.components.8.label>
+  <!-- EN: Left armor plating -->
+  <VVE_Marshal.components.9.label>Blindaje izquierdo</VVE_Marshal.components.9.label>
+  <!-- EN: Right armor plating -->
+  <VVE_Marshal.components.10.label>Blindaje derecho</VVE_Marshal.components.10.label>
+  <!-- EN: Rear armor plating -->
+  <VVE_Marshal.components.11.label>Blindaje trasero</VVE_Marshal.components.11.label>
+  <!-- EN: Chemtank -->
+  <VVE_Marshal.components.12.label>Tanque de quimbustible</VVE_Marshal.components.12.label>
+  <!-- EN: Dashboard -->
+  <VVE_Marshal.components.13.label>Tablero</VVE_Marshal.components.13.label>
+  <!-- EN: Steering apparatus -->
+  <VVE_Marshal.components.14.label>Mecanismo de dirección</VVE_Marshal.components.14.label>
+  <!-- EN: Alternator -->
+  <VVE_Marshal.components.15.label>Alternador</VVE_Marshal.components.15.label>
+  <!-- EN: Roof -->
+  <VVE_Marshal.components.16.label>Techo</VVE_Marshal.components.16.label>
+  <!-- EN: driver -->
+  <VVE_Marshal.properties.roles.0.label>conductor</VVE_Marshal.properties.roles.0.label>
+  <!-- EN: gunner -->
+  <VVE_Marshal.properties.roles.1.label>artillero</VVE_Marshal.properties.roles.1.label>
+  <!-- EN: machine gunner -->
+  <VVE_Marshal.properties.roles.2.label>ametrallador</VVE_Marshal.properties.roles.2.label>
+  <!-- EN: A defensive smokescreen. When activated, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. Has three charges and will require a chemfuel reload after they are spent. Right click to reload. -->
+  <VVE_Marshal.comps.CompReloadableWithVerbs.commandDescriptions.0>Una cortina de humo defensiva. Al activarla, suelta una nube de humo que tapa los disparos entrantes e impide que las torretas fijen el blanco. Tiene tres cargas y, cuando se gastan, hay que recargarla con quimbustible. Clic derecho para recargar.</VVE_Marshal.comps.CompReloadableWithVerbs.commandDescriptions.0>
+  <!-- EN: Main turret -->
+  <VVE_Marshal.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Torreta principal</VVE_Marshal.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Mounted turret -->
+  <VVE_Marshal.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Torreta montada</VVE_Marshal.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+  <!-- EN: pop smoke -->
+  <VVE_Marshal.comps.CompReloadableWithVerbs.verbs.Verb_Smokepop.label>lanzar bomba de humo</VVE_Marshal.comps.CompReloadableWithVerbs.verbs.Verb_Smokepop.label>
+  <!-- EN: Nomad -->
+  <VVE_Nomad.label>nómada</VVE_Nomad.label>
+  <!-- EN: An armoured all-rounder vehicle, the Nomad performs remarkably well in all categories with an excellent cargo and passenger capacity. Performs well in any and all terrain, with some minor issues in the cold.\n\nA relatively general purpose tier 3, effectively being a lightly armoured APC. While it excels in off road capabilities and works well in all situations, other vehicles perform even better on roads or in specialized tasks.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passenger x3\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Nomad.description>El nómada, un vehículo blindado versátil, rinde muy bien en todo, con excelente capacidad de carga y de pasajeros. Se desenvuelve bien en cualquier terreno, con algunos problemas menores en el frío.\n\nEs un vehículo de nivel 3 de uso bastante general; en la práctica, un transporte blindado de personal con blindaje ligero. Aunque destaca fuera del camino y funciona bien en cualquier situación, otros vehículos rinden todavía mejor en los caminos o en tareas especializadas.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Pasajero x3\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Nomad.description>
+  <!-- EN: Engine -->
+  <VVE_Nomad.components.0.label>Motor</VVE_Nomad.components.0.label>
+  <!-- EN: Front left wheel -->
+  <VVE_Nomad.components.1.label>Rueda delantera izquierda</VVE_Nomad.components.1.label>
+  <!-- EN: Front right wheel -->
+  <VVE_Nomad.components.2.label>Rueda delantera derecha</VVE_Nomad.components.2.label>
+  <!-- EN: Back left wheel -->
+  <VVE_Nomad.components.3.label>Rueda trasera izquierda</VVE_Nomad.components.3.label>
+  <!-- EN: Back right wheel -->
+  <VVE_Nomad.components.4.label>Rueda trasera derecha</VVE_Nomad.components.4.label>
+  <!-- EN: Front left suspension -->
+  <VVE_Nomad.components.5.label>Suspensión delantera izquierda</VVE_Nomad.components.5.label>
+  <!-- EN: Front right suspension -->
+  <VVE_Nomad.components.6.label>Suspensión delantera derecha</VVE_Nomad.components.6.label>
+  <!-- EN: Back left suspension -->
+  <VVE_Nomad.components.7.label>Suspensión trasera izquierda</VVE_Nomad.components.7.label>
+  <!-- EN: Back right suspension -->
+  <VVE_Nomad.components.8.label>Suspensión trasera derecha</VVE_Nomad.components.8.label>
+  <!-- EN: Gearbox -->
+  <VVE_Nomad.components.9.label>Caja de cambios</VVE_Nomad.components.9.label>
+  <!-- EN: Left side panel -->
+  <VVE_Nomad.components.10.label>Panel lateral izquierdo</VVE_Nomad.components.10.label>
+  <!-- EN: Right side panel -->
+  <VVE_Nomad.components.11.label>Panel lateral derecho</VVE_Nomad.components.11.label>
+  <!-- EN: Front panel -->
+  <VVE_Nomad.components.12.label>Panel frontal</VVE_Nomad.components.12.label>
+  <!-- EN: Chemtank -->
+  <VVE_Nomad.components.13.label>Tanque de quimbustible</VVE_Nomad.components.13.label>
+  <!-- EN: Front bumper -->
+  <VVE_Nomad.components.14.label>Parachoques delantero</VVE_Nomad.components.14.label>
+  <!-- EN: Rear bumper -->
+  <VVE_Nomad.components.15.label>Parachoques trasero</VVE_Nomad.components.15.label>
+  <!-- EN: Upholstery -->
+  <VVE_Nomad.components.16.label>Tapicería</VVE_Nomad.components.16.label>
+  <!-- EN: Dashboard -->
+  <VVE_Nomad.components.17.label>Tablero</VVE_Nomad.components.17.label>
+  <!-- EN: Steering wheel -->
+  <VVE_Nomad.components.18.label>Volante</VVE_Nomad.components.18.label>
+  <!-- EN: Alternator -->
+  <VVE_Nomad.components.19.label>Alternador</VVE_Nomad.components.19.label>
+  <!-- EN: Hood -->
+  <VVE_Nomad.components.20.label>Capó</VVE_Nomad.components.20.label>
+  <!-- EN: Roof -->
+  <VVE_Nomad.components.21.label>Techo</VVE_Nomad.components.21.label>
+  <!-- EN: driver -->
+  <VVE_Nomad.properties.roles.0.label>conductor</VVE_Nomad.properties.roles.0.label>
+  <!-- EN: passenger -->
+  <VVE_Nomad.properties.roles.1.label>pasajero</VVE_Nomad.properties.roles.1.label>
+  <!-- EN: Paladin -->
+  <VVE_Paladin.label>paladín</VVE_Paladin.label>
+  <!-- EN: A general purpose armoured personnel carrier, the Paladin is a fast and hardy troop transport. Decent cargo holds, reinforced armour plating, all-terrain capability and a smoke grenade turret for screening troop deployment. The major downsides are no tracks for better terrain navigation and thinner plating on the rear.\n\nCompared to previous generations, this APC is designed to quickly drop infantry off at a desired location and quickly retreat. It can act as temporary cover but ideally it should be able to deploy its cargo and bring it home safely.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Passenger x6\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Paladin.description>El paladín, un transporte blindado de personal de uso general, es un transporte de tropas rápido y resistente. Tiene bodegas de carga aceptables, blindaje reforzado, capacidad todoterreno y una torreta de granadas de humo para cubrir el despliegue de las tropas. Sus mayores desventajas son que no tiene orugas para moverse mejor por el terreno y que el blindaje trasero es más delgado.\n\nA diferencia de las generaciones anteriores, este transporte blindado de personal está diseñado para dejar rápido a la infantería en el lugar elegido y retirarse rápido. Puede servir de cobertura temporal, pero lo ideal es que despliegue su carga y la traiga de vuelta a casa sana y salva.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Artillero x1, Pasajero x6\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Paladin.description>
+  <!-- EN: Engine -->
+  <VVE_Paladin.components.0.label>Motor</VVE_Paladin.components.0.label>
+  <!-- EN: First left wheel -->
+  <VVE_Paladin.components.1.label>Primera rueda izquierda</VVE_Paladin.components.1.label>
+  <!-- EN: Second left wheel -->
+  <VVE_Paladin.components.2.label>Segunda rueda izquierda</VVE_Paladin.components.2.label>
+  <!-- EN: Third left wheel -->
+  <VVE_Paladin.components.3.label>Tercera rueda izquierda</VVE_Paladin.components.3.label>
+  <!-- EN: Fourth left wheel -->
+  <VVE_Paladin.components.4.label>Cuarta rueda izquierda</VVE_Paladin.components.4.label>
+  <!-- EN: First right wheel -->
+  <VVE_Paladin.components.5.label>Primera rueda derecha</VVE_Paladin.components.5.label>
+  <!-- EN: Second right wheel -->
+  <VVE_Paladin.components.6.label>Segunda rueda derecha</VVE_Paladin.components.6.label>
+  <!-- EN: Third right wheel -->
+  <VVE_Paladin.components.7.label>Tercera rueda derecha</VVE_Paladin.components.7.label>
+  <!-- EN: Fourth right wheel -->
+  <VVE_Paladin.components.8.label>Cuarta rueda derecha</VVE_Paladin.components.8.label>
+  <!-- EN: First left suspension -->
+  <VVE_Paladin.components.9.label>Primera suspensión izquierda</VVE_Paladin.components.9.label>
+  <!-- EN: Second left suspension -->
+  <VVE_Paladin.components.10.label>Segunda suspensión izquierda</VVE_Paladin.components.10.label>
+  <!-- EN: Third left suspension -->
+  <VVE_Paladin.components.11.label>Tercera suspensión izquierda</VVE_Paladin.components.11.label>
+  <!-- EN: Fourth left suspension -->
+  <VVE_Paladin.components.12.label>Cuarta suspensión izquierda</VVE_Paladin.components.12.label>
+  <!-- EN: First right suspension -->
+  <VVE_Paladin.components.13.label>Primera suspensión derecha</VVE_Paladin.components.13.label>
+  <!-- EN: Second right suspension -->
+  <VVE_Paladin.components.14.label>Segunda suspensión derecha</VVE_Paladin.components.14.label>
+  <!-- EN: Third right suspension -->
+  <VVE_Paladin.components.15.label>Tercera suspensión derecha</VVE_Paladin.components.15.label>
+  <!-- EN: Fourth right suspension -->
+  <VVE_Paladin.components.16.label>Cuarta suspensión derecha</VVE_Paladin.components.16.label>
+  <!-- EN: Gearbox -->
+  <VVE_Paladin.components.17.label>Caja de cambios</VVE_Paladin.components.17.label>
+  <!-- EN: Front armor plating -->
+  <VVE_Paladin.components.18.label>Blindaje frontal</VVE_Paladin.components.18.label>
+  <!-- EN: Left armor plating -->
+  <VVE_Paladin.components.19.label>Blindaje izquierdo</VVE_Paladin.components.19.label>
+  <!-- EN: Right armor plating -->
+  <VVE_Paladin.components.20.label>Blindaje derecho</VVE_Paladin.components.20.label>
+  <!-- EN: Rear armor plating -->
+  <VVE_Paladin.components.21.label>Blindaje trasero</VVE_Paladin.components.21.label>
+  <!-- EN: Chemtank -->
+  <VVE_Paladin.components.22.label>Tanque de quimbustible</VVE_Paladin.components.22.label>
+  <!-- EN: Dashboard -->
+  <VVE_Paladin.components.23.label>Tablero</VVE_Paladin.components.23.label>
+  <!-- EN: Steering apparatus -->
+  <VVE_Paladin.components.24.label>Mecanismo de dirección</VVE_Paladin.components.24.label>
+  <!-- EN: Alternator -->
+  <VVE_Paladin.components.25.label>Alternador</VVE_Paladin.components.25.label>
+  <!-- EN: Roof -->
+  <VVE_Paladin.components.26.label>Techo</VVE_Paladin.components.26.label>
+  <!-- EN: driver -->
+  <VVE_Paladin.properties.roles.0.label>conductor</VVE_Paladin.properties.roles.0.label>
+  <!-- EN: gunner -->
+  <VVE_Paladin.properties.roles.1.label>artillero</VVE_Paladin.properties.roles.1.label>
+  <!-- EN: passenger -->
+  <VVE_Paladin.properties.roles.2.label>pasajero</VVE_Paladin.properties.roles.2.label>
+  <!-- EN: Main turret -->
+  <VVE_Paladin.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Torreta principal</VVE_Paladin.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Springbok -->
+  <VVE_Springbok.label>springbok</VVE_Springbok.label>
+  <!-- EN: A general all-rounder vehicle, the Springbok performs well in all categories with a good cargo and passenger capacity. The old, robust build and loud engine negatively affect its fuel efficiency and visibility. Best suited on flat roads and will struggle somewhat on hills, snow or winter tiles.\n\nA slightly worse performer compared to tier 2 vehicles, it is instead a stylish vehicle to drive and will provide a mood boost to all passengers.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Passenger x3\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Springbok.description>El springbok, un vehículo versátil de uso general, rinde bien en todo, con buena capacidad de carga y de pasajeros. Su construcción vieja y robusta y su motor ruidoso empeoran su eficiencia de combustible y lo hacen más visible. Rinde mejor en caminos llanos y le cuesta un poco en colinas, con nieve o en celdas en invierno.\n\nRinde un poco peor que los vehículos de nivel 2, pero a cambio es un vehículo con estilo y mejora el ánimo de todos los pasajeros.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Pasajero x3\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Springbok.description>
+  <!-- EN: Engine -->
+  <VVE_Springbok.components.0.label>Motor</VVE_Springbok.components.0.label>
+  <!-- EN: Front left wheel -->
+  <VVE_Springbok.components.1.label>Rueda delantera izquierda</VVE_Springbok.components.1.label>
+  <!-- EN: Front right wheel -->
+  <VVE_Springbok.components.2.label>Rueda delantera derecha</VVE_Springbok.components.2.label>
+  <!-- EN: Back left wheel -->
+  <VVE_Springbok.components.3.label>Rueda trasera izquierda</VVE_Springbok.components.3.label>
+  <!-- EN: Back right wheel -->
+  <VVE_Springbok.components.4.label>Rueda trasera derecha</VVE_Springbok.components.4.label>
+  <!-- EN: Front left suspension -->
+  <VVE_Springbok.components.5.label>Suspensión delantera izquierda</VVE_Springbok.components.5.label>
+  <!-- EN: Front right suspension -->
+  <VVE_Springbok.components.6.label>Suspensión delantera derecha</VVE_Springbok.components.6.label>
+  <!-- EN: Back left suspension -->
+  <VVE_Springbok.components.7.label>Suspensión trasera izquierda</VVE_Springbok.components.7.label>
+  <!-- EN: Back right suspension -->
+  <VVE_Springbok.components.8.label>Suspensión trasera derecha</VVE_Springbok.components.8.label>
+  <!-- EN: Gearbox -->
+  <VVE_Springbok.components.9.label>Caja de cambios</VVE_Springbok.components.9.label>
+  <!-- EN: Left side panel -->
+  <VVE_Springbok.components.10.label>Panel lateral izquierdo</VVE_Springbok.components.10.label>
+  <!-- EN: Right side panel -->
+  <VVE_Springbok.components.11.label>Panel lateral derecho</VVE_Springbok.components.11.label>
+  <!-- EN: Chemtank -->
+  <VVE_Springbok.components.12.label>Tanque de quimbustible</VVE_Springbok.components.12.label>
+  <!-- EN: Front bumper -->
+  <VVE_Springbok.components.13.label>Parachoques delantero</VVE_Springbok.components.13.label>
+  <!-- EN: Rear bumper -->
+  <VVE_Springbok.components.14.label>Parachoques trasero</VVE_Springbok.components.14.label>
+  <!-- EN: Upholstery -->
+  <VVE_Springbok.components.15.label>Tapicería</VVE_Springbok.components.15.label>
+  <!-- EN: Dashboard -->
+  <VVE_Springbok.components.16.label>Tablero</VVE_Springbok.components.16.label>
+  <!-- EN: Steering wheel -->
+  <VVE_Springbok.components.17.label>Volante</VVE_Springbok.components.17.label>
+  <!-- EN: Alternator -->
+  <VVE_Springbok.components.18.label>Alternador</VVE_Springbok.components.18.label>
+  <!-- EN: Hood -->
+  <VVE_Springbok.components.19.label>Capó</VVE_Springbok.components.19.label>
+  <!-- EN: Roof -->
+  <VVE_Springbok.components.20.label>Techo</VVE_Springbok.components.20.label>
+  <!-- EN: driver -->
+  <VVE_Springbok.properties.roles.0.label>conductor</VVE_Springbok.properties.roles.0.label>
+  <!-- EN: passenger -->
+  <VVE_Springbok.properties.roles.1.label>pasajero</VVE_Springbok.properties.roles.1.label>
+  <!-- EN: Udar -->
+  <VVE_Udar.label>Udar</VVE_Udar.label>
+  <!-- EN: A dedicated artillery unit, the Udar is a long-range siege weapon that can be operated by a two-man crew for faster loading speeds. Small and inefficient fuel reserves are its limiting factor, as it can drive through any terrain without issue.\n\nA priority target and defenseless by itself or in close range, especially with its thin rear plating, a well-defended Udar can lay down quick barrages of mortar shells and reposition out of danger.\n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x2\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Chemfuel -->
+  <VVE_Udar.description>El Udar, una unidad de artillería especializada, es un arma de asedio de largo alcance que puede manejar una tripulación de dos personas para cargar más rápido. Lo que lo limita son sus reservas de combustible, pequeñas e ineficientes, porque puede atravesar cualquier terreno sin problemas.\n\nEs un objetivo prioritario, indefenso por sí solo o a corta distancia, sobre todo por su delgado blindaje trasero; pero un Udar bien defendido puede lanzar rápidas descargas de obuses de mortero y volver a ponerse fuera de peligro.\n\n&lt;color=#bb8f04&gt;Tripulación:&lt;/color&gt; Conductor x1, Artillero x2\n&lt;color=#bb8f04&gt;Tipo de combustible:&lt;/color&gt; Quimbustible</VVE_Udar.description>
+  <!-- EN: Engine -->
+  <VVE_Udar.components.0.label>Motor</VVE_Udar.components.0.label>
+  <!-- EN: Left track -->
+  <VVE_Udar.components.1.label>Oruga izquierda</VVE_Udar.components.1.label>
+  <!-- EN: Right track -->
+  <VVE_Udar.components.2.label>Oruga derecha</VVE_Udar.components.2.label>
+  <!-- EN: Front left drive sprocket -->
+  <VVE_Udar.components.3.label>Rueda motriz delantera izquierda</VVE_Udar.components.3.label>
+  <!-- EN: Front right drive sprocket -->
+  <VVE_Udar.components.4.label>Rueda motriz delantera derecha</VVE_Udar.components.4.label>
+  <!-- EN: Back left drive sprocket -->
+  <VVE_Udar.components.5.label>Rueda motriz trasera izquierda</VVE_Udar.components.5.label>
+  <!-- EN: Back right drive sprocket -->
+  <VVE_Udar.components.6.label>Rueda motriz trasera derecha</VVE_Udar.components.6.label>
+  <!-- EN: Gearbox -->
+  <VVE_Udar.components.7.label>Caja de cambios</VVE_Udar.components.7.label>
+  <!-- EN: Front armor plating -->
+  <VVE_Udar.components.8.label>Blindaje frontal</VVE_Udar.components.8.label>
+  <!-- EN: Left armor plating -->
+  <VVE_Udar.components.9.label>Blindaje izquierdo</VVE_Udar.components.9.label>
+  <!-- EN: Right armor plating -->
+  <VVE_Udar.components.10.label>Blindaje derecho</VVE_Udar.components.10.label>
+  <!-- EN: Rear armor plating -->
+  <VVE_Udar.components.11.label>Blindaje trasero</VVE_Udar.components.11.label>
+  <!-- EN: Chemtank -->
+  <VVE_Udar.components.12.label>Tanque de quimbustible</VVE_Udar.components.12.label>
+  <!-- EN: Dashboard -->
+  <VVE_Udar.components.13.label>Tablero</VVE_Udar.components.13.label>
+  <!-- EN: Steering apparatus -->
+  <VVE_Udar.components.14.label>Mecanismo de dirección</VVE_Udar.components.14.label>
+  <!-- EN: Alternator -->
+  <VVE_Udar.components.15.label>Alternador</VVE_Udar.components.15.label>
+  <!-- EN: Roof -->
+  <VVE_Udar.components.16.label>Techo</VVE_Udar.components.16.label>
+  <!-- EN: driver -->
+  <VVE_Udar.properties.roles.0.label>conductor</VVE_Udar.properties.roles.0.label>
+  <!-- EN: gunner -->
+  <VVE_Udar.properties.roles.1.label>artillero</VVE_Udar.properties.roles.1.label>
+  <!-- EN: Main turret -->
+  <VVE_Udar.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Torreta principal</VVE_Udar.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+</LanguageData>

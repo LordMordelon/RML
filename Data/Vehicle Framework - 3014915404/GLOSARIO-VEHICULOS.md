@@ -114,3 +114,19 @@ Hermano **Hermano**, Lightning **relámpago**, Louie **Louie**, Marshal **marisc
 | skyseekers / nauticals / travelers / roadragers | **buscacielos** / **náuticos** / **viajeros** / **furiosos del asfalto** | propuesta | Los memes |
 | sunday driver | **conductor dominguero** | propuesta | Precepto de aceleración |
 | Gameplay effect | **Efecto de juego** | RML | |
+
+### Tier 3
+
+| Inglés | Español | Origen | Notas |
+|---|---|---|---|
+| … wreck | **restos de …** | RML | Como los de VFE - Props and Decor: «restos de auto clásico», «restos de superdeportivo» |
+| classic cars / supercars / big rigs | **autos clásicos** / **superdeportivos** / **tráileres** | propuesta | Las investigaciones |
+| multiple launch rocket system | **lanzacohetes múltiple** | propuesta | |
+| siege pod | **cápsula de asedio** | RML | |
+| booster (del Goliat) | **cohete impulsor** | propuesta | *Thruster* sigue siendo «propulsor» |
+| smokepop / pop smoke | **bomba de humo** / **lanzar bomba de humo** | oficial | |
+| blindsmoke | **humo cegador** | propuesta | |
+| chain gun | **cañón automático** | propuesta | |
+| machine gunner / swarm gunner | **ametrallador** / **artillero de enjambre** | propuesta | Puestos de la tripulación |
+| turbo shaft / blast shield / grill | **turboeje** / **escudo antiexplosiones** / **parrilla** | propuesta | Piezas |
+| Feeling classy | **con mucha clase** | propuesta | El pensamiento del springbok |
