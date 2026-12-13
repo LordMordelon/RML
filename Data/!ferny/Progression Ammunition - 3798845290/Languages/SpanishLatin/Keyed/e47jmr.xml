@@ -8,14 +8,24 @@
   <PA_OnlyColonistsUseAmmo>Solo los colonos usan munición</PA_OnlyColonistsUseAmmo>
   <!-- EN: If enabled, non-colonists will not need ammunition to shoot. -->
   <PA_OnlyColonistsUseAmmoDesc>Si está activado, quienes no sean colonos no necesitarán munición para disparar.</PA_OnlyColonistsUseAmmoDesc>
+  <!-- EN: Ranged AI pawns can bring backup weapons -->
+  <PA_CanAIPawnsBringBackupWeapons>Los PNJ con armas a distancia pueden llevar armas de respaldo</PA_CanAIPawnsBringBackupWeapons>
+  <!-- EN: Ranged AI pawns that run out of ammo can scavenge for weapons nearby -->
+  <PA_CanAIPawnsScavengeForWeapons>Los PNJ con armas a distancia que se quedan sin munición pueden buscar armas cerca</PA_CanAIPawnsScavengeForWeapons>
   <!-- EN: Show ammunition gizmo only while drafted -->
   <PA_ShowOnlyDrafted>Mostrar el botón de munición solo al estar reclutado</PA_ShowOnlyDrafted>
   <!-- EN: Refill buildings have infinite refills -->
   <PA_RefillBuildingsAreInfinite>Las construcciones de recarga tienen recargas infinitas</PA_RefillBuildingsAreInfinite>
   <!-- EN: If disabled, refill buildings have limited amount of refills, and need to be restocked using craftable refill packs of the corresponding ammo type. -->
   <PA_RefillBuildingsAreInfiniteDesc>Si está desactivado, las construcciones de recarga tienen una cantidad limitada de recargas y hay que reabastecerlas con recargas fabricables del tipo de munición correspondiente.</PA_RefillBuildingsAreInfiniteDesc>
+  <!-- EN: Weapon chargers have infinite refills -->
+  <PA_WeaponChargersAreInfinite>Los cargadores de armas tienen recargas infinitas</PA_WeaponChargersAreInfinite>
   <!-- EN: Automatically use refill packs -->
   <PA_AutoRefillWithConsumable>Usar recargas automáticamente</PA_AutoRefillWithConsumable>
+  <!-- EN: Automatically reload inventory weapons -->
+  <PA_AutoReloadInventoryWeapons>Recargar automáticamente las armas del inventario</PA_AutoReloadInventoryWeapons>
+  <!-- EN: When enabled, pawns will automatically reload weapons in their inventory when their ammo falls below the weapon&apos;s reload threshold. -->
+  <PA_AutoReloadInventoryWeaponsDesc>Si está activado, las armas del inventario se recargan solas cuando su munición baja del umbral de recarga del arma.</PA_AutoReloadInventoryWeaponsDesc>
   <!-- EN: Automatically add refill buildings to scenarios -->
   <PA_AddRefillBuildingsToScenarios>Añadir automáticamente construcciones de recarga a los escenarios</PA_AddRefillBuildingsToScenarios>
   <!-- EN: Scenarios that start you with ranged weapons also give you one uninstalled refill building for each ammo type those weapons use. -->
@@ -54,6 +64,8 @@
   <PA_NoRechargerAvailable>No se puede recargar: no se encontró ninguna construcción de recarga de {0} libre.</PA_NoRechargerAvailable>
   <!-- EN: refilling at {0}. -->
   <PA_ReportReloadingAtBuilding>recargando en {0}.</PA_ReportReloadingAtBuilding>
+  <!-- EN: scavenging corpse of {0}. -->
+  <PA_ReportEquipFromCorpse>rebuscando en el cadáver de {0}.</PA_ReportEquipFromCorpse>
   <!-- EN: arrow -->
   <PA_AmmoType_Arrow>flechas</PA_AmmoType_Arrow>
   <!-- EN: ammo -->
