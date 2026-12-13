@@ -121,8 +121,8 @@ De más grande a más chico, con su glosario (números después del paso 0):
 - [ ] Fortified Features Framework — 512 (3.797 palabras; `GLOSARIO-FFF.md`)
 - [ ] Zoology Realistic Animal Overhaul — 445 (1.939 palabras)
 - [ ] Custom Weapons Expanded — 440 (4.418 palabras; `GLOSARIO-CWE.md`)
-- [ ] DMS Expedition — 207 (3.130 palabras; `GLOSARIO-EXPEDITION.md`)
-- [ ] Vanilla Expanded Framework — 177 (1.295 palabras)
+- [x] DMS Expedition — 207 y 68 del paso 1 ✅ 10d1aa30 (glosario al día)
+- [x] Vanilla Expanded Framework — 177 y 3 del paso 1 ✅ 66bf84a2
 - [x] Atmosphere Overhaul — 80 y 3 del paso 1 ✅ 7c6430de (glosario al día)
 - [x] SimpleBabyCarry — 47 y 46 del paso 1 ✅ 7aaa7f04 (falta la decisión 5)
 - [x] Pharmacist Represcribed ✅ a023f4dc
@@ -145,7 +145,7 @@ De más grande a más chico, con su glosario (números después del paso 0):
       8d18da50, WVC Work Modes ✅ 5f14adb3; los que solo trajo la extracción: VRE Genie ✅ 96b22ff7, VRE Sanguophage ✅
       a94d1582, VRE Saurid ✅ 3ab744b2, Asteroid Grounds ✅ 3fce859e, Hussar ✅ 942b9332, solo comillas ✅ c813bcfe
 
-Todo lo marcado está subido (13-dic). Quedan, de más chico a más grande: VEF, Expedition, CWE, Zoology y FFF.
+Todo lo marcado está subido (13-dic). Quedan, de más chico a más grande: CWE, Zoology y FFF.
 Ascension (15), AncientCorps (22), Buffs 'n Nerfs (364) y Combat Extended (5.086) ya tenían esos `TODO` antes de esta
 extracción y no son parte de este plan.
 
@@ -170,37 +170,39 @@ extracción y no son parte de este plan.
    saldrían con el mismo nombre en el juego («portabebés de algodón»). ¿Se deja «portabebés de tela» o se cambia?
    Por ahora quedó como estaba.
 
-## Próxima sesión (13-dic-2026)
+## Próxima sesión (13-dic-2026, después de VEF y Expedition)
 
-**Objetivo:** terminar el paso 2 con los cinco mods grandes que faltan, cada uno con sus textos nuevos **y** los del
+**Objetivo:** terminar el paso 2 con los tres mods grandes que faltan, cada uno con sus textos nuevos **y** los del
 paso 1 (inglés cambiado bajo español viejo) en el mismo commit.
 
-**Estado:** `master` de RML al día con GitHub (último commit de traducción: 7c6430de, Atmosphere). Lo hecho está
-marcado arriba con su hash. En la carpeta quedan sin commitear solo los cinco mods de abajo (con lo recuperado en el
-paso 0) y este plan.
+**Estado:** `master` de RML al día con GitHub. VEF (66bf84a2) y Expedition (10d1aa30) hechos y subidos. En la carpeta
+quedan sin commitear solo CWE, Zoology y FFF.
 
-**Al empezar (Claude), de más chico a más grande, contados el 13-dic:**
+**Al empezar (Claude):**
 
 | Mod | `TODO` | Palabras | Paso 1 |
 |---|---|---|---|
-| Vanilla Expanded Framework (2023507013) | 177 | 1.295 | 3 |
-| DMS Expedition (3689879335) | 207 | 3.130 | 68 |
 | Custom Weapons Expanded (3560528949) | 440 | 4.418 | 2 (RedDot: «Mejora la precisión, sobre todo a corta distancia.») |
 | Zoology (3679396881) | 445 | 1.939 | 138 |
 | Fortified Features Framework (3498575851) | 512 | 3.797 | 0 (ojo: «readiness» en FFF.UI.TransferReady, aviso del glosario) |
 
-Caben unos dos o tres por sesión: VEF y Expedition en la primera; CWE y Zoology en otra; FFF en otra.
+Uno o dos por sesión: CWE sola o con Zoology; FFF en otra. FFF recibió de Expedition la parte de misiles: usar los
+términos de `GLOSARIO-EXPEDITION.md` además del suyo.
 
-Cómo, por mod: `traducir.py tabla <id>` → llenar con el glosario del mod y `Herramientas/oficial/buscar.py` →
-`aplicar`. Los del paso 1 salen de `traducir.py comprobar` (sección 4): cada uno se reescribe contra el inglés nuevo y
-se aplica con `traducir.py corregir`, poniendo como texto viejo el valor **entero tal como está en el archivo** (así no
-falla por `&quot;` contra comillas rectas). Un commit por mod, `git pull` y push (Angel autorizó subir lo terminado).
+Cómo, por mod: `traducir.py tabla <id>` → escribir las traducciones a mano en un `.py` de la carpeta temporal
+(diccionario clave → texto) y copiarlas a la tabla → `aplicar`. Una clave que está en dos archivos (`label` de un
+`SitePartDef` y de un `MapGeneratorDef`) se llena en la primera pasada en uno solo: volver a `aplicar` con esas.
+Los del paso 1 salen de `traducir.py comprobar` (sección 4): se reescribe el texto entero contra el inglés nuevo y se
+aplica con `traducir.py corregir`, con el valor **entero tal como está en el archivo** como texto viejo. Un commit por
+mod, `git pull` y push (Angel autorizó subir lo terminado).
 
 Trampas vistas en esta tanda:
 - Nombres internos que el extractor ofrece como texto (`sceneGrab.name` de shaders, nodos `discoveryMethod` de
   misiones): van **iguales al inglés**; en `TODO` el juego usaría «TODO» como nombre.
 - En las tablas, las reglas de gramática van con `-&gt;`, no `->`.
-- `comprobar` (5) avisa como «desaparecidos» textos de varias líneas que no cambiaron: mirar el diff antes de creerle.
+- `comprobar` (5) avisa como «desaparecidos» textos de varias líneas que no cambiaron, y también los valores viejos
+  que uno reescribió con `corregir`: mirar el diff antes de creerle.
+- `traducir.py revisar` marca «GRAVE cambió el número de renglones» cuando la extracción sumó textos: es esperado.
 
 **Decisiones de Angel:** la 4 (RimPacts, 131.213 palabras) y la 5 (portabebés de tela), en «Decisiones para Angel».
 Recomendación para la 4: un plan propio por partes, primero lo general (diplomacia y cartas) y después las razas que
