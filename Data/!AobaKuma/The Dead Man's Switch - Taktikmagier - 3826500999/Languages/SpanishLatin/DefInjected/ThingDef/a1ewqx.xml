@@ -42,7 +42,7 @@
   <DMST_Turret_Sentry.comps.CompMechPowerCell.labelOverride>Energía de la batería</DMST_Turret_Sentry.comps.CompMechPowerCell.labelOverride>
   <!-- EN: broom -->
   <DMST_MagierBroom.label>escoba</DMST_MagierBroom.label>
-  <!-- EN: An anti-materiel rifle converted from the standard-issue Mech Semiauto Rifle. It is more practical than the tactical brooms magiers use in training; its one shortcoming is that it cannot sweep the floor. Forged from tungsteel alloy and psychic matter, it is engraved with precise sigils that turn psychic power into repulsion. Passively they use psychic power to lighten the rifle, and when actively triggered they can even carry the wielder on a long flight.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; only psycasters (a psylink and psychic sensitivity) can wield it. In a psycaster&apos;s hands its mass and movement penalty are divided by 1 + their psychic sensitivity. The wielder gains the psycast &quot;broom flight&quot;. -->
+  <!-- EN: An anti-materiel rifle converted from the standard-issue Mech Semiauto Rifle. It is more practical than the tactical brooms magiers use in training; its one shortcoming is that it cannot sweep the floor. Forged from tungsteel alloy and psychic matter, it is engraved with precise sigils that turn psychic power into repulsion. Passively they use psychic power to lighten the rifle, and when actively triggered they can even carry the wielder on a long flight.\n\n&lt;color=#E5E54C&gt;Gameplay effect:&lt;/color&gt; only psycasters (a psylink and psychic sensitivity) can wield it. In a psycaster&apos;s hands its mass and movement penalty are divided by 1 + their psychic sensitivity. The wielder gains the psycast &quot;broom flight&quot;, and can fly to another location on the world map, paying in neural heat for each tile flown. -->
   <DMST_MagierBroom.description>Un fusil antimaterial convertido a partir del fusil semiautomático meca de dotación estándar. Es más práctico que las escobas tácticas que usan los magiers en el entrenamiento; su único defecto es que no sirve para barrer el piso. Forjado en aleación de tungstanio y materia psíquica, lleva grabados unos sellos precisos que convierten el poder psíquico en repulsión. De forma pasiva usan el poder psíquico para aligerar el fusil, y al activarlos pueden incluso llevar a quien lo empuña en un vuelo largo.\n\n&lt;color=#E5E54C&gt;Efecto en el juego:&lt;/color&gt; solo los psicoemisores (con psicoenlace y sensibilidad psíquica) pueden empuñarla. En manos de un psicoemisor, su masa y su penalización al movimiento se dividen por 1 + su sensibilidad psíquica. Quien la empuña obtiene la psicoemisión «vuelo en escoba».</DMST_MagierBroom.description>
   <!-- EN: stock -->
   <DMST_MagierBroom.tools.0.label>culata</DMST_MagierBroom.tools.0.label>
@@ -50,6 +50,10 @@
   <DMST_MagierBroom.tools.1.label>cañón</DMST_MagierBroom.tools.1.label>
   <!-- EN: broom -->
   <DMST_MagierBroom.verbs.Verb_Shoot.label>escoba</DMST_MagierBroom.verbs.Verb_Shoot.label>
+  <!-- EN: broom flier (leaving) -->
+  <DMST_BroomFlightLeaving.label>volador en escoba (saliendo)</DMST_BroomFlightLeaving.label>
+  <!-- EN: broom flier (incoming) -->
+  <DMST_BroomFlightIncoming.label>volador en escoba (llegando)</DMST_BroomFlightIncoming.label>
   <!-- EN: sentry construct gun -->
   <DMST_Gun_SentryConstruct.label>arma del constructo centinela</DMST_Gun_SentryConstruct.label>
   <!-- EN: The weapon half of an assembled sentry construct. It has no magazine to speak of - rounds condense out of the same crystallised entropy that holds the frame together, and stop when that runs out. -->

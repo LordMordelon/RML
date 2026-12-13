@@ -24,6 +24,12 @@
   <DMST_ManualLearned>{PAWN_labelShort} aprendió {SPELL} de un manual de campo.</DMST_ManualLearned>
   <!-- EN: Teaches {SPELL} (psylink level {LEVEL} needed). About {HOURS} hours of reading. -->
   <DMST_ManualTeaches>Enseña {SPELL} (se necesita nivel de psicoenlace {LEVEL}). Unas {HOURS} horas de lectura.</DMST_ManualTeaches>
+  <!-- EN: {PAWN_labelShort}: {PERCENT} read -->
+  <DMST_ManualProgress>{PAWN_labelShort}: {PERCENT} leído</DMST_ManualProgress>
+  <!-- EN: {PAWN_labelShort} cannot learn {SPELL} from this manual: it needs psylink level {LEVEL}, and {PAWN_pronoun} has level {CURRENT}. -->
+  <DMST_ManualPsylinkTooLow>{PAWN_labelShort} no puede aprender {SPELL} de este manual: necesita nivel de psicoenlace {LEVEL} y tiene {CURRENT}.</DMST_ManualPsylinkTooLow>
+  <!-- EN: {PAWN_labelShort} already knows {SPELL}; this manual has nothing more to teach {PAWN_objective}. -->
+  <DMST_ManualAlreadyKnown>{PAWN_labelShort} ya conoce {SPELL}; este manual no tiene nada más que enseñarle.</DMST_ManualAlreadyKnown>
   <!-- EN: {PAWN_labelShort}&apos;s magier sigil folded space and carried {PAWN_objective} back to the colony. -->
   <DMST_SigilRecalled>El sello de magier de {PAWN_labelShort} plegó el espacio y l{PAWN_gender ? o : a} llevó de vuelta a la colonia.</DMST_SigilRecalled>
   <!-- EN: {PAWN_labelShort} vanished: a magier sigil folded space around {PAWN_objective}. -->
@@ -42,4 +48,12 @@
   <DMST_CamouflageOverheatedDesc>Sobrecalentado: el camuflaje sigue desactivado hasta que el calor neural baje del {0} del límite.</DMST_CamouflageOverheatedDesc>
   <!-- EN: Other clothing on the torso makes hiding build up {0} neural heat per second. The camouflage fails at {1} of the limit. -->
   <DMST_CamouflageHeatDesc>Con otra ropa en el torso, ocultarse acumula {0} de calor neural por segundo. El camuflaje falla al {1} del límite.</DMST_CamouflageHeatDesc>
+  <!-- EN: Every {MIN}-{MAX} days the {FLEET} assign a mission, as long as they are not hostile and no earlier mission is still outstanding. Declining a mission costs {DECLINED} goodwill with them; failing an accepted one costs {FAILED}. -->
+  <DMST_FleetMissionsSummary>Cada {MIN}-{MAX} días llega una misión de {FLEET}, siempre que no haya hostilidad y no quede pendiente una misión anterior. Rechazar una misión cuesta {DECLINED} de buena voluntad con esa facción; fallar una aceptada cuesta {FAILED}.</DMST_FleetMissionsSummary>
+  <!-- EN: Fleet orders: declining this mission costs {DECLINED} goodwill with {FLEET_name}, and failing it once accepted costs {FAILED}. Dismissing the offer or letting it lapse counts as declining. -->
+  <DMST_FleetMissionTerms>Órdenes de la flota: rechazar esta misión cuesta {DECLINED} de buena voluntad con {FLEET_name}, y fallarla una vez aceptada cuesta {FAILED}. Descartar la oferta o dejar que venza cuenta como rechazarla.</DMST_FleetMissionTerms>
+  <!-- EN: Fleet orders: {QUEST} -->
+  <DMST_FleetMissionLetterLabel>Órdenes de la flota: {QUEST}</DMST_FleetMissionLetterLabel>
+  <!-- EN: {FLEET_name} has sent down new orders: {QUEST}. -->
+  <DMST_FleetMissionLetterText>{FLEET_name} envió nuevas órdenes: {QUEST}.</DMST_FleetMissionLetterText>
 </LanguageData>
