@@ -228,6 +228,8 @@
   <PWU_ExperimentalSuffix> (experimental)</PWU_ExperimentalSuffix>
   <!-- EN:  (requires restart) -->
   <PWU_RestartRequiredSuffix> (requiere reiniciar)</PWU_RestartRequiredSuffix>
+  <!-- EN:  (unavailable) -->
+  <PWU_UnavailableSuffix> (no disponible)</PWU_UnavailableSuffix>
   <!-- EN: First trait costs an AI persona core -->
   <PWU_FirstTraitCostsPersonaCore>El primer rasgo cuesta un núcleo de IA</PWU_FirstTraitCostsPersonaCore>
   <!-- EN: When enabled (default), adding the first trait to a base weapon installs an AI persona core, which is refunded when the last trait is removed and the weapon reverts to base. When disabled, the first trait added and the last trait removed are priced like any other change: advanced components (scaled by weapon quality per the table below), which are never refunded. -->
@@ -270,6 +272,8 @@
   <PWU_TechprintCount>Tecnoplanos necesarios: {0}</PWU_TechprintCount>
   <!-- EN: Number of {0} techprints required to complete the research, on top of its research point cost. Setting this to 0 removes the techprint requirement entirely and stops traders from stocking the print. Takes effect immediately, no restart needed. -->
   <PWU_TechprintCountDesc>Cantidad de tecnoplanos de {0} necesarios para completar la investigación, además de su costo en puntos de investigación. Si lo estableces en 0, se elimina por completo el requisito de tecnoplanos y los comerciantes dejan de venderlos. Se aplica de inmediato, sin necesidad de reiniciar.</PWU_TechprintCountDesc>
+  <!-- EN: Another mod has removed the {0} techprint from the game, so the research will not require one. -->
+  <PWU_TechprintCountUnavailableDesc>Otro mod quitó del juego el tecnoplano de {0}, así que la investigación no lo necesitará.</PWU_TechprintCountUnavailableDesc>
   <!-- EN: Require minimum skill -->
   <PWU_SkillCheckEnable>Exigir habilidad mínima</PWU_SkillCheckEnable>
   <!-- EN: Require a skill before a weapon&apos;s persona can be customized. Choose whose skill is checked, which skill, and what is required below. -->
