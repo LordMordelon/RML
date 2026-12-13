@@ -65,3 +65,17 @@ hay que buscarlo en todos los archivos de la carpeta, no solo en uno.
 | low / abundant / supplemental oxygen | **oxígeno bajo** / **oxígeno abundante** / **oxígeno suplementario** | «lata de oxígeno suplementario» |
 | heated floor mat | **alfombra calefactora** | |
 | weather engine / vanilla derivation | **motor del clima** / **derivado del juego base** | |
+
+## Agregados el 13-dic-2026 (actualización del 12-dic)
+
+| Inglés | Español | Nota |
+|---|---|---|
+| vent duct / hidden vent duct | **conducto de ventilación** / **conducto de ventilación oculto** | «duct grid» = **red de conductos** |
+| wall / floor vent grille | **rejilla de ventilación de pared** / **de suelo** | |
+| roof vent cowl | **sombrerete de ventilación de techo** | |
+| wall fan / duct fan | **ventilador de pared** / **ventilador de conducto** | |
+| mountain ventilation shaft | **pozo de ventilación de montaña** | «service the shaft» = **mantener el pozo**; «opening» = **boca** |
+| natural draught | **tiro natural** | |
+| abseiling (raid) | **descolgarse** («asalto por el pozo») | |
+| tinnitus | **tinnitus** | |
+| constructed roof / rock roof | **techo construido** / **techo de roca** | «techo construido» es oficial |

@@ -1,5 +1,121 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <!-- EN: Duct air: {0}, {1} hPa, {2} m³/s, oxygen {3} -->
+  <AO_DuctAir>Aire del conducto: {0}, {1} hPa, {2} m³/s, oxígeno {3}</AO_DuctAir>
+  <!-- EN: Not connected to a duct -->
+  <AO_DuctNotConnected>No está conectado a un conducto</AO_DuctNotConnected>
+  <!-- EN: No airflow -->
+  <AO_DuctGrilleIdle>Sin flujo de aire</AO_DuctGrilleIdle>
+  <!-- EN: Drawing in {0} m³/s -->
+  <AO_DuctGrilleIn>Aspirando {0} m³/s</AO_DuctGrilleIn>
+  <!-- EN: Blowing out {0} m³/s -->
+  <AO_DuctGrilleOut>Soplando {0} m³/s</AO_DuctGrilleOut>
+  <!-- EN: Duct fan speed -->
+  <AO_DuctFanSpeed>Velocidad del ventilador de conducto</AO_DuctFanSpeed>
+  <!-- EN: How hard the duct fan pumps air. -->
+  <AO_DuctFanSpeedTip>Con cuánta fuerza bombea aire el ventilador de conducto.</AO_DuctFanSpeedTip>
+  <!-- EN: {0}% -->
+  <AO_DuctFanSpeedBar>{0}%</AO_DuctFanSpeedBar>
+  <!-- EN: Reverse -->
+  <AO_DuctFanReverse>Invertir</AO_DuctFanReverse>
+  <!-- EN: Turn the fan to push the other way. -->
+  <AO_DuctFanReverseDesc>Gira el ventilador para que empuje hacia el otro lado.</AO_DuctFanReverseDesc>
+  <!-- EN: No duct to push along -->
+  <AO_DuctFanNoDuct>No hay conducto por donde empujar</AO_DuctFanNoDuct>
+  <!-- EN: Pressure difference {0} Pa, flow {1} m³/s -->
+  <AO_DuctFanReadout>Diferencia de presión {0} Pa, flujo {1} m³/s</AO_DuctFanReadout>
+  <!-- EN: Deconstruct vent ducts -->
+  <AO_DesignatorDeconstructDuct>Desmontar conductos de ventilación</AO_DesignatorDeconstructDuct>
+  <!-- EN: Deconstruct vent ducts. -->
+  <AO_DesignatorDeconstructDuctDesc>Desmonta conductos de ventilación.</AO_DesignatorDeconstructDuctDesc>
+  <!-- EN: Deconstruct hidden vent ducts -->
+  <AO_DesignatorDeconstructHiddenDuct>Desmontar conductos de ventilación ocultos</AO_DesignatorDeconstructHiddenDuct>
+  <!-- EN: Deconstruct hidden vent ducts. -->
+  <AO_DesignatorDeconstructHiddenDuctDesc>Desmonta conductos de ventilación ocultos.</AO_DesignatorDeconstructHiddenDuctDesc>
+  <!-- EN: Closed -->
+  <AO_DuctGrilleClosed>Cerrada</AO_DuctGrilleClosed>
+  <!-- EN: No constructed roof over it: shut -->
+  <AO_CowlNoRoof>Sin techo construido encima: cerrado</AO_CowlNoRoof>
+  <!-- EN: Through the roof: no airflow -->
+  <AO_CowlIdle>A través del techo: sin flujo de aire</AO_CowlIdle>
+  <!-- EN: Through the roof: drawing in {0} m³/s -->
+  <AO_CowlIn>A través del techo: aspirando {0} m³/s</AO_CowlIn>
+  <!-- EN: Through the roof: venting {0} m³/s -->
+  <AO_CowlOut>A través del techo: expulsando {0} m³/s</AO_CowlOut>
+  <!-- EN: Needs a constructed roof -->
+  <AO_CowlNeedsRoof>Necesita un techo construido</AO_CowlNeedsRoof>
+  <!-- EN: Cannot vent into vacuum -->
+  <AO_CowlNoVacuum>No puede ventilar hacia el vacío</AO_CowlNoVacuum>
+  <!-- EN: Blowing outside air at {0} m/s -->
+  <AO_ShaftForced>Soplando aire de afuera a {0} m/s</AO_ShaftForced>
+  <!-- EN: Open: natural draught only -->
+  <AO_ShaftPassive>Abierto: solo tiro natural</AO_ShaftPassive>
+  <!-- EN: Every cell needs a rock roof -->
+  <AO_ShaftNeedsRock>Cada celda necesita un techo de roca</AO_ShaftNeedsRock>
+  <!-- EN: Closed -->
+  <AO_ShaftModeClosed>Cerrado</AO_ShaftModeClosed>
+  <!-- EN: Open (natural ventilation) -->
+  <AO_ShaftModeOpen>Abierto (ventilación natural)</AO_ShaftModeOpen>
+  <!-- EN: Fan on -->
+  <AO_ShaftModeFan>Ventilador encendido</AO_ShaftModeFan>
+  <!-- EN: Switch between closed, natural ventilation and fan on. -->
+  <AO_ShaftModeDesc>Cambia entre cerrado, ventilación natural y ventilador encendido.</AO_ShaftModeDesc>
+  <!-- EN: Closed -->
+  <AO_ShaftClosed>Cerrado</AO_ShaftClosed>
+  <!-- EN: No power: natural draught only -->
+  <AO_ShaftNoPower>Sin energía: solo tiro natural</AO_ShaftNoPower>
+  <!-- EN: Open -->
+  <AO_DuctGrilleToggle>Abrir</AO_DuctGrilleToggle>
+  <!-- EN: Open or close the grille. -->
+  <AO_DuctGrilleToggleDesc>Abre o cierra la rejilla.</AO_DuctGrilleToggleDesc>
+  <!-- EN: Plain ducts -->
+  <AO_DuctGridPlain>Conductos comunes</AO_DuctGridPlain>
+  <!-- EN: Hidden ducts -->
+  <AO_DuctGridHidden>Conductos ocultos</AO_DuctGridHidden>
+  <!-- EN: Choose which duct grid it connects to. -->
+  <AO_DuctGridDesc>Elige a qué red de conductos se conecta.</AO_DuctGridDesc>
+  <!-- EN: Service shaft -->
+  <AO_ShaftInspect>Mantener el pozo</AO_ShaftInspect>
+  <!-- EN: Send a colonist into the shaft to clear out debris and service the barriers at its opening on the mountaintop. -->
+  <AO_ShaftInspectDesc>Manda a un colono por el pozo a sacar los escombros y reparar las barreras de su boca en la cima de la montaña.</AO_ShaftInspectDesc>
+  <!-- EN: Service the shaft -->
+  <AO_ShaftInspectOption>Mantener el pozo</AO_ShaftInspectOption>
+  <!-- EN: No colonist can go -->
+  <AO_ShaftInspectNoOne>Ningún colono puede ir</AO_ShaftInspectNoOne>
+  <!-- EN: Recall colonist -->
+  <AO_ShaftRecall>Llamar al colono</AO_ShaftRecall>
+  <!-- EN: Stop the servicing and call the colonist back now. No debris is cleared and the barriers are not repaired. -->
+  <AO_ShaftRecallDesc>Detiene el mantenimiento y hace volver al colono ahora. No se sacan los escombros ni se reparan las barreras.</AO_ShaftRecallDesc>
+  <!-- EN: Someone is inside the shaft -->
+  <AO_ShaftOccupied>Hay alguien dentro del pozo</AO_ShaftOccupied>
+  <!-- EN: Jammed until repaired -->
+  <AO_ShaftJammed>Atascado hasta que se repare</AO_ShaftJammed>
+  <!-- EN: Raiders are abseiling down the shaft -->
+  <AO_ShaftAssaultActive>Los asaltantes se están descolgando por el pozo</AO_ShaftAssaultActive>
+  <!-- EN: {0} is servicing the shaft ({1} left) -->
+  <AO_ShaftInspecting>{0} está manteniendo el pozo (falta {1})</AO_ShaftInspecting>
+  <!-- EN: Last serviced {0} ago -->
+  <AO_ShaftLastInspection>Último mantenimiento hace {0}</AO_ShaftLastInspection>
+  <!-- EN: Shaft serviced -->
+  <AO_ShaftInspectionDoneLabel>Pozo mantenido</AO_ShaftInspectionDoneLabel>
+  <!-- EN: {0} came back from servicing the shaft with some debris caught in its screen: -->
+  <AO_ShaftInspectionDoneText>{0} volvió de mantener el pozo con algunos escombros que se habían quedado en la malla:</AO_ShaftInspectionDoneText>
+  <!-- EN: {0} came back from servicing the shaft. The screen was clean, with nothing caught in it. -->
+  <AO_ShaftInspectionNothing>{0} volvió de mantener el pozo. La malla estaba limpia, sin nada atrapado.</AO_ShaftInspectionNothing>
+  <!-- EN: The barriers at the opening had been broken. {0} repaired them. -->
+  <AO_ShaftProtectionRepaired>Las barreras de la boca estaban rotas. {0} las reparó.</AO_ShaftProtectionRepaired>
+  <!-- EN: {0} came back down the shaft early. -->
+  <AO_ShaftInspectionRecalled>{0} bajó del pozo antes de tiempo.</AO_ShaftInspectionRecalled>
+  <!-- EN: Shaft abseiling raid -->
+  <AO_ShaftAssaultLabel>Asalto por el pozo</AO_ShaftAssaultLabel>
+  <!-- EN: Raiders from {0} are abseiling down the ventilation shaft! They threw rocks down first and jammed the fan. -->
+  <AO_ShaftAssaultText>¡Asaltantes de {0} se están descolgando por el pozo de ventilación! Primero tiraron piedras y atascaron el ventilador.</AO_ShaftAssaultText>
+  <!-- EN: They are throwing smoke grenades down. -->
+  <AO_ShaftAssaultSmoke>Están tirando granadas de humo.</AO_ShaftAssaultSmoke>
+  <!-- EN: They are throwing smoke grenades and toxic gas down. -->
+  <AO_ShaftAssaultToxic>Están tirando granadas de humo y gas tóxico.</AO_ShaftAssaultToxic>
+  <!-- EN: The ventilation shaft is repaired and works again. -->
+  <AO_ShaftUnjammed>El pozo de ventilación está reparado y vuelve a funcionar.</AO_ShaftUnjammed>
   <!-- EN: Outlet: {0} (aims at {1}), efficiency {2} -->
   <AO_FacilityOutlet>Salida: {0} (apunta a {1}), eficiencia {2}</AO_FacilityOutlet>
   <!-- EN: Evaporating: drying power {0}, water use {1} units/day -->

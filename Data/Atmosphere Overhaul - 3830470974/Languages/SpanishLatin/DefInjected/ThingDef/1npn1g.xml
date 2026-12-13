@@ -12,6 +12,10 @@
   <AO_HouseholdFan.label>ventilador doméstico</AO_HouseholdFan.label>
   <!-- EN: A small electric fan that circulates air in the direction it faces. Its output can be adjusted, and it can be turned by hand. -->
   <AO_HouseholdFan.description>Un pequeño ventilador eléctrico que mueve el aire hacia donde mira. Su potencia se puede ajustar, y se puede girar a mano.</AO_HouseholdFan.description>
+  <!-- EN: wall fan -->
+  <AO_WallFan.label>ventilador de pared</AO_WallFan.label>
+  <!-- EN: An exhaust fan set into a wall. It counts as a wall, and people cannot pass it. While running, it moves air through the wall in the direction it faces. Switched off, it seals like a wall. -->
+  <AO_WallFan.description>Un ventilador extractor empotrado en un muro. Cuenta como muro y no se puede pasar por él. Encendido, mueve el aire a través del muro en la dirección hacia la que apunta. Apagado, sella como un muro.</AO_WallFan.description>
   <!-- EN: wind-up fan -->
   <AO_WindUpFan.label>ventilador de cuerda</AO_WindUpFan.label>
   <!-- EN: A small mainspring-driven fan. A full winding runs it for 180 seconds. Colonists assigned to basic tasks can automatically rewind it when empty. -->
@@ -24,6 +28,34 @@
   <AO_Turbojet.label>turborreactor</AO_Turbojet.label>
   <!-- EN: A chemfuel-powered jet engine with a separate intake and three-cell exhaust. Exhaust is extremely hot and oxygen-poor. Keep the intake and exhaust clear. -->
   <AO_Turbojet.description>Un motor a reacción que funciona con quimbustible, con una toma de aire aparte y un escape de tres celdas. El escape es extremadamente caliente y pobre en oxígeno. Mantén despejadas la toma y el escape.</AO_Turbojet.description>
+  <!-- EN: vent duct -->
+  <AO_VentDuct.label>conducto de ventilación</AO_VentDuct.label>
+  <!-- EN: A vent duct made of thin sheet iron. It carries air between vent grilles and can run under walls and floors. -->
+  <AO_VentDuct.description>Un conducto de ventilación de chapa de hierro delgada. Lleva el aire entre las rejillas de ventilación y puede pasar por debajo de muros y suelos.</AO_VentDuct.description>
+  <!-- EN: hidden vent duct -->
+  <AO_HiddenVentDuct.label>conducto de ventilación oculto</AO_HiddenVentDuct.label>
+  <!-- EN: A concealed vent duct. It is tougher than a regular vent duct, but slower to build and also more expensive. It forms a grid of its own and never joins the regular ducts. -->
+  <AO_HiddenVentDuct.description>Un conducto de ventilación oculto. Es más resistente que un conducto común, pero más lento de construir y también más caro. Forma su propia red y nunca se une a los conductos comunes.</AO_HiddenVentDuct.description>
+  <!-- EN: wall vent grille -->
+  <AO_WallVentGrille.label>rejilla de ventilación de pared</AO_WallVentGrille.label>
+  <!-- EN: A grille mounted on a wall. It lets air in and out of the vent duct running through that wall, and can be opened and closed. -->
+  <AO_WallVentGrille.description>Una rejilla montada en un muro. Deja entrar y salir el aire del conducto de ventilación que pasa por ese muro, y se puede abrir y cerrar.</AO_WallVentGrille.description>
+  <!-- EN: floor vent grille -->
+  <AO_FloorVentGrille.label>rejilla de ventilación de suelo</AO_FloorVentGrille.label>
+  <!-- EN: A grille set into the floor over a vent duct. It lets air in and out of the duct under it, and can be opened and closed. -->
+  <AO_FloorVentGrille.description>Una rejilla puesta en el suelo sobre un conducto de ventilación. Deja entrar y salir el aire del conducto de abajo, y se puede abrir y cerrar.</AO_FloorVentGrille.description>
+  <!-- EN: roof vent cowl -->
+  <AO_RoofVentCowl.label>sombrerete de ventilación de techo</AO_RoofVentCowl.label>
+  <!-- EN: An unpowered ventilator mounted on a constructed roof. It lets air from the room below rise out and outside air come in and mix. When the wind blows, its mushroom-shaped turbine draws the air out faster. A vent duct below can connect to it, so a duct system can exhaust through the roof. It can be opened and closed. -->
+  <AO_RoofVentCowl.description>Un ventilador sin energía montado en un techo construido. Deja que el aire de la habitación de abajo suba y salga, y que el aire de afuera entre y se mezcle. Cuando sopla el viento, su turbina con forma de hongo saca el aire más rápido. Se le puede conectar un conducto de ventilación por debajo, para que una red de conductos ventile a través del techo. Se puede abrir y cerrar.</AO_RoofVentCowl.description>
+  <!-- EN: mountain ventilation shaft -->
+  <AO_VentilationShaft.label>pozo de ventilación de montaña</AO_VentilationShaft.label>
+  <!-- EN: A shaft drilled up through the overhead rock to the outside, with a large fan at its foot. Powered, its fan blows outside air straight out from the middle of each side, and the air comes back around the corners in a loop. Without power it still lets warm air rise out and evens out pressure with the outside, more slowly. It can also be closed, and a colonist can climb up to inspect its opening on the mountaintop. It can only be built under a rock roof, and drilling it upward takes a long time. -->
+  <AO_VentilationShaft.description>Un pozo perforado hacia arriba a través de la roca hasta el exterior, con un gran ventilador en la base. Con energía, su ventilador sopla aire de afuera en línea recta desde el centro de cada lado, y el aire vuelve por las esquinas en un circuito. Sin energía igual deja que el aire caliente suba y salga, e iguala la presión con el exterior, más despacio. También se puede cerrar, y un colono puede subir a revisar su boca en la cima de la montaña. Solo se puede construir bajo un techo de roca, y perforarlo hacia arriba lleva mucho tiempo.</AO_VentilationShaft.description>
+  <!-- EN: duct fan -->
+  <AO_DuctFan.label>ventilador de conducto</AO_DuctFan.label>
+  <!-- EN: An electric fan in a section of vent duct. It pushes air along the duct in the direction it faces, so the ducts ventilate better. -->
+  <AO_DuctFan.description>Un ventilador eléctrico en un tramo de conducto de ventilación. Empuja el aire por el conducto en la dirección hacia la que apunta, para que los conductos ventilen mejor.</AO_DuctFan.description>
   <!-- EN: Doppler weather radar -->
   <AO_DopplerWeatherRadar.label>radar meteorológico Doppler</AO_DopplerWeatherRadar.label>
   <!-- EN: A rotating radar dish under a weatherproof dome that tracks wind, cloud and rain far beyond the colony. While at least one is powered on any of your maps, the world map shows the planet&apos;s weather layers (winds, pressure, humidity, temperature, clouds, precipitation, ocean currents) and the height selector. Needs open sky. Can link to a nearby multi-analyzer. -->
@@ -50,8 +82,8 @@
   <AO_GasReleaseSpot.description>Un lugar de almacenamiento para una pila de tanques de gas. Gasta los tanques solo, al ritmo y la presión meta elegidos, y suelta el gas en todas direcciones.</AO_GasReleaseSpot.description>
   <!-- EN: heated floor mat -->
   <AO_HeatedFloorMat.label>alfombra calefactora</AO_HeatedFloorMat.label>
-  <!-- EN: A thin electric heating mat laid on the ground. It warms the floor under it to the set temperature and gives some heat to the air above, and the floor in turn keeps warming it. Anything except walls and doors can be built over or placed on it. -->
-  <AO_HeatedFloorMat.description>Una alfombra calefactora eléctrica y delgada que se pone en el suelo. Calienta el suelo de abajo hasta la temperatura fijada y le da algo de calor al aire de arriba, y el suelo a su vez la sigue calentando. Se puede construir o poner cualquier cosa encima, salvo muros y puertas.</AO_HeatedFloorMat.description>
+  <!-- EN: An electric heating mat laid on the ground. It warms the floor under it to the set temperature, and the floor warms the air above. Anything can be built over or placed on it. -->
+  <AO_HeatedFloorMat.description>Una alfombra calefactora eléctrica que se pone en el suelo. Calienta el suelo de abajo hasta la temperatura fijada, y el suelo calienta el aire de arriba. Se puede construir o poner cualquier cosa encima.</AO_HeatedFloorMat.description>
   <!-- EN: water -->
   <AO_Water.label>agua</AO_Water.label>
   <!-- EN: Clean liquid water, 250 g per unit. Collected by dehumidifiers and as condensate from air compressors; used by humidifiers. -->
@@ -90,8 +122,8 @@
   <AO_Irrigator.comps.CompRefuelable.outOfFuelMessage>Necesita agua</AO_Irrigator.comps.CompRefuelable.outOfFuelMessage>
   <!-- EN: supplemental oxygen can -->
   <AO_SupplementalOxygenCan.label>lata de oxígeno suplementario</AO_SupplementalOxygenCan.label>
-  <!-- EN: A small disposable can of pressurised oxygen with a mouthpiece. Breathing from it lets the body take in oxygen as if the air held a good deal more for the next few hours, and it quickly eases hypoxia. -->
-  <AO_SupplementalOxygenCan.description>Una pequeña lata desechable de oxígeno a presión con boquilla. Respirar de ella le permite al cuerpo absorber oxígeno durante las horas siguientes como si el aire tuviera bastante más, y alivia rápido la hipoxia.</AO_SupplementalOxygenCan.description>
+  <!-- EN: A small disposable can of pressurised oxygen with a mouthpiece. For a few hours after breathing from it, the effect is as if the air held plenty of oxygen, and it quickly eases hypoxia. -->
+  <AO_SupplementalOxygenCan.description>Una pequeña lata desechable de oxígeno a presión con boquilla. Durante unas horas después de respirar de ella, el efecto es como si el aire tuviera mucho oxígeno, y alivia rápido la hipoxia.</AO_SupplementalOxygenCan.description>
   <!-- EN: Breathe from {0} -->
   <AO_SupplementalOxygenCan.ingestible.ingestCommandString>Respirar de {0}</AO_SupplementalOxygenCan.ingestible.ingestCommandString>
   <!-- EN: Breathing from {0}. -->
