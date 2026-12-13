@@ -36,7 +36,7 @@ el género («Me hirieron de gravedad», no «Estoy muy herido»).
 | parental bond | vínculo parental | propuesta | |
 | protective instinct | instinto protector | propuesta | |
 | adrenaline | adrenalina | RML | |
-| sore back | espalda adolorida | propuesta | Las cuatro etapas: «fatiga por cargar», «espalda algo adolorida», «espalda adolorida», «espalda muy adolorida» |
+| sore back / stiff back / back pain | espalda adolorida / espalda rígida / dolor de espalda | propuesta | Las etapas: «fatiga por cargar», «espalda rígida», «dolor de espalda» (cambiaron en el inglés el 12-dic-2026; «espalda muy adolorida» quedó en el UNUSED.xml); «(espalda adolorida)» junto al nombre |
 
 ## Prendas
 
