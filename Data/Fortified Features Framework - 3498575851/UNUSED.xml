@@ -5,14 +5,30 @@
   <entry class="Keyed" node="FFF_Alert_FacilityLockdown_Warning">Cierre de emergencia de la instalación iniciado. El lugar quedará sellado en breve: saca a todos de ahí.</entry>
   <entry class="Keyed" node="FFF_Alert_PawnMissing_Desc">{0} seguía dentro de la instalación cuando fue sellada y ahora está desaparecido; se da por perdido.</entry>
   <entry class="Keyed" node="FFF_Alert_PawnMissing_Label">{0} desaparecido</entry>
+  <entry class="Keyed" node="FFF_ArmThermiteDevice">Armar dispositivo</entry>
+  <entry class="Keyed" node="FFF_Substation_HackedLabel">Fuera de línea (apagada)</entry>
+  <entry class="Keyed" node="FFF_Substation_HackedMsg">{HACKER_labelShort} apagó {SUBJECT_label}.</entry>
+  <entry class="Keyed" node="FFF_Substation_HackPrompt">Hackear para apagar</entry>
   <entry class="Keyed" node="FFF_Substation_TurnOn">Restaurar la energía de la subestación</entry>
   <entry class="Keyed" node="FFF_Substation_TurnOnDesc">Reinicia manualmente esta subestación. No requiere prueba de habilidad: lo peligroso es apagarla.</entry>
   <entry class="Keyed" node="FFF.Autofacturer.WorkerDone">{0} completado</entry>
-  <entry class="Keyed" node="FFF.DeactivatedMech_Disable">desactivar mecanoide</entry>
   <entry class="Keyed" node="FFF.Drone.AllowedArea">Área permitida</entry>
   <entry class="Keyed" node="FFF.MechModification.PawnInfoTip">Abrir la información de la meca.</entry>
   <entry class="Keyed" node="FFF.Pressure">Vacío por debajo de: {0}</entry>
   <entry class="Keyed" node="FFF.Reason.BodysizeNotSupported">tamaño corporal no compatible (necesita:{0})</entry>
   <entry class="Keyed" node="FFF.ScenPart_SelectPrefabDef">seleccionar estructura</entry>
   <entry class="Keyed" node="FFF.WillDeployAt">Intervalo de despliegue: {0}</entry>
+  <entry class="ThingDef" node="FFF_Example_Bullet_TurretAP.label" original="armor-piercing turret bullet">bala perforante de torreta</entry>
+  <entry class="ThingDef" node="FFF_Example_Bullet_TurretShot.label" original="turret buckshot">perdigones de torreta</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.description" original="Armor-piercing rounds. Longer reach, tighter grouping.">Proyectiles perforantes. Más alcance y menos dispersión.</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.label" original="AP">AP</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.description" original="Heavy close-range rounds. Short reach, slow to line up.">Proyectiles pesados de corto alcance. Poco alcance y lentos para apuntar.</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.label" original="buckshot">perdigones</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.description" original="Vanilla EMP rounds.">Proyectiles PEM del juego base.</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.label" original="EMP">PEM</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.description" original="Example turret gun with switchable ammunition.">Arma de torreta de ejemplo con munición intercambiable.</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.label" original="ammo-switch turret gun">arma de torreta con cambio de munición</entry>
+  <entry class="ThingDef" node="FFF_Example_Gun_AmmoSwitchTurret.verbs.Verb_LaunchProjectile_AmmoSwitch.label" original="ammo-switch turret gun">arma de torreta con cambio de munición</entry>
+  <entry class="ThingDef" node="FFF_Example_Turret_AmmoSwitch.description" original="Example turret whose gun can switch between ammunition types. Dev-spawn only.">Torreta de ejemplo cuya arma puede cambiar entre tipos de munición. Solo se puede generar en modo desarrollador.</entry>
+  <entry class="ThingDef" node="FFF_Example_Turret_AmmoSwitch.label" original="ammo-switch turret (example)">torreta con cambio de munición (ejemplo)</entry>
 </UnusedTranslations>

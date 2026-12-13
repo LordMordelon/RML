@@ -77,3 +77,37 @@ Por eso «EMP» vuelve a ser **«PEM»**, como «granadas PEM» del juego (ver
 | beveled / curved wall corner | **esquina de muro biselada** / **curva** |
 | wall end (octagonal / tapered) | **remate de muro** (**octogonal** / **en punta**) |
 | ammo-switch turret | **torreta con cambio de munición** |
+
+## Aeronaves, plataformas marítimas y vuelo por el mundo (actualización del 12-dic-2026)
+
+Llegó con la parte de misiles que pasó desde Expedition: para misiles, radares y defensa aérea manda
+[GLOSARIO-EXPEDITION.md](../!AobaKuma/The%20Dead%20Man's%20Switch%20-%20Expedition%20-%203689879335/GLOSARIO-EXPEDITION.md).
+Lo nuevo, todo propuesta salvo lo marcado:
+
+| Inglés | Español | Notas |
+|---|---|---|
+| aircraft / aerocraft / UAV | **aeronave** / **aeronaves** / **dron** | *UAV* como el *drone* de arriba |
+| airframe (de una aeronave) | **fuselaje** | Como el del misil. La pestaña: «Fuselaje» |
+| hardpoint | **punto de montaje** | Como «puntos de montaje de armas» de DMS |
+| sortie | **salida** | «Planificar una salida de dron…», «salida número {2}» |
+| loiter | **merodear** | Como la munición merodeadora |
+| runway / runway head / runway lane | **pista** / **cabecera de la pista** / **franja de la pista** | |
+| takeoff run / climb-out area | **carrera de despegue** / **zona de ascenso** | |
+| VTOL pad / hangar pad | **plataforma VTOL** / **plataforma de hangar** | |
+| park | **estacionar** | Como la nave |
+| overhaul | **revisión a fondo** / **revisar a fondo** | |
+| data link / ground control station / control channel | **enlace de datos** / **estación de control en tierra** / **canal de control** | |
+| gun pod / strafing run | **góndola de cañón** / **pasada de ametrallamiento** | La pasada, como en DMS |
+| close air support | **apoyo aéreo cercano** | Como en DMS |
+| recovery (net) | **recuperación** (**red**) | |
+| relocate (un edificio) | **trasladar** / **traslado** | La tarea: «empujar edificios a su nuevo lugar» |
+| sea platform / platform pillar / open air | **plataforma marítima** / **pilar de plataforma** / **cielo abierto** | El terreno vacío sobre el mar es «cielo abierto» |
+| world flight / flier | **vuelo por el mundo** / **volador** | |
+| psychic entropy / psylink | **calor neural** / **psicoenlace** | oficial |
+| Hold fire | **Cese al fuego** | oficial |
+| draft / undraft | **reclutar** / **licenciar** | oficial |
+| deploy / stow (equipo de un vehículo) | **desplegar** / **replegar** | |
+| silo hatch | **compuerta del silo** | |
+| fire mission | **misión de fuego** | Como en DMS |
+| engagement | **enfrentamiento** | Como en Expedition |
+| docking clamp | **abrazadera de atraque** | Como en Expedition; «sujetar gravinave» |

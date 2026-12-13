@@ -24,6 +24,12 @@
   <FFF_MechCapsule_Colossal.label>meca desactivado (colosal)</FFF_MechCapsule_Colossal.label>
   <!-- EN: A deactivated mechanoid in hibernation mode. A mechanitor can attempt to hack and control it. -->
   <FFF_MechCapsule_Colossal.description>Un mecanoide desactivado en modo de hibernación. Un mecanizador puede intentar hackearlo y controlarlo.</FFF_MechCapsule_Colossal.description>
+  <!-- EN: flier (leaving) -->
+  <FFF_WorldFlightLeaving.label>volador (saliendo)</FFF_WorldFlightLeaving.label>
+  <!-- EN: flier (incoming) -->
+  <FFF_WorldFlightIncoming.label>volador (llegando)</FFF_WorldFlightIncoming.label>
+  <!-- EN: flier -->
+  <FFF_WorldFlightActive.label>volador</FFF_WorldFlightActive.label>
   <!-- EN: Export tool -->
   <FFF_ExportTool_PawnGroup.description>Herramienta de exportación</FFF_ExportTool_PawnGroup.description>
   <!-- EN: Pawn group tool -->
@@ -42,32 +48,10 @@
   <FFF_ExportTool_ManTurret.label>Herramienta de torreta tripulada</FFF_ExportTool_ManTurret.label>
   <!-- EN: flare shell -->
   <FFF_FlareShell.label>proyectil de bengala</FFF_FlareShell.label>
-  <!-- EN: armor-piercing turret bullet -->
-  <FFF_Example_Bullet_TurretAP.label>bala perforante de torreta</FFF_Example_Bullet_TurretAP.label>
-  <!-- EN: turret buckshot -->
-  <FFF_Example_Bullet_TurretShot.label>perdigones de torreta</FFF_Example_Bullet_TurretShot.label>
-  <!-- EN: ammo-switch turret gun -->
-  <FFF_Example_Gun_AmmoSwitchTurret.label>arma de torreta con cambio de munición</FFF_Example_Gun_AmmoSwitchTurret.label>
-  <!-- EN: Example turret gun with switchable ammunition. -->
-  <FFF_Example_Gun_AmmoSwitchTurret.description>Arma de torreta de ejemplo con munición intercambiable.</FFF_Example_Gun_AmmoSwitchTurret.description>
-  <!-- EN: ammo-switch turret gun -->
-  <FFF_Example_Gun_AmmoSwitchTurret.verbs.Verb_LaunchProjectile_AmmoSwitch.label>arma de torreta con cambio de munición</FFF_Example_Gun_AmmoSwitchTurret.verbs.Verb_LaunchProjectile_AmmoSwitch.label>
-  <!-- EN: AP -->
-  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.label>AP</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.label>
-  <!-- EN: Armor-piercing rounds. Longer reach, tighter grouping. -->
-  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.description>Proyectiles perforantes. Más alcance y menos dispersión.</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.0.description>
-  <!-- EN: buckshot -->
-  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.label>perdigones</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.label>
-  <!-- EN: Heavy close-range rounds. Short reach, slow to line up. -->
-  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.description>Proyectiles pesados de corto alcance. Poco alcance y lentos para apuntar.</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.1.description>
-  <!-- EN: EMP -->
-  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.label>PEM</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.label>
-  <!-- EN: Vanilla EMP rounds. -->
-  <FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.description>Proyectiles PEM del juego base.</FFF_Example_Gun_AmmoSwitchTurret.comps.CompAmmoSwitch.ammos.2.description>
-  <!-- EN: ammo-switch turret (example) -->
-  <FFF_Example_Turret_AmmoSwitch.label>torreta con cambio de munición (ejemplo)</FFF_Example_Turret_AmmoSwitch.label>
-  <!-- EN: Example turret whose gun can switch between ammunition types. Dev-spawn only. -->
-  <FFF_Example_Turret_AmmoSwitch.description>Torreta de ejemplo cuya arma puede cambiar entre tipos de munición. Solo se puede generar en modo desarrollador.</FFF_Example_Turret_AmmoSwitch.description>
+  <!-- EN: intercept debris -->
+  <FFF_InterceptDebrisChunk.label>restos de intercepción</FFF_InterceptDebrisChunk.label>
+  <!-- EN: scattered metal scrap -->
+  <FFF_Filth_MetalScrap.label>chatarra dispersa</FFF_Filth_MetalScrap.label>
   <!-- EN: facility interior wall -->
   <FFF_Wall_A.label>muro interior de instalación</FFF_Wall_A.label>
   <!-- EN: A reinforced concrete structural wall with a composite coating, commonly found in underground facilities. It was built to carry the structure around it, and is effectively indestructible. -->
