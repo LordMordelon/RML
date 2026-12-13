@@ -215,3 +215,22 @@ Aprobadas por Angel y aplicadas el mismo día: las etiquetas en minúscula; EMP 
 | Underbarrel Knife | cuchillo bajo el cañón (el rasgo; el módulo sigue «cuchillo» mientras su inglés diga «Knife») |
 | slot / assimilation / module ritual | ranura / asimilación / ritual de módulos |
 | bladelink / biocode | vínculo de hoja / biocodificación |
+
+## Módulos de Alpha Armoury, cargas y cuerdas de arco (actualización del 12-dic-2026)
+
+Los módulos de Alpha Armoury repiten los rasgos de arma de ese mod: se usan sus nombres
+([Alpha Armoury](../!Sarg%20Bjornson/Alpha%20Armoury%20-%203622294464/)), salvo donde no siguen la oficial o este glosario.
+
+| Inglés | Español | |
+|---|---|---|
+| payload (de flecha) / string (de arco) | **carga** / **cuerda**: «carga incendiaria», «cuerda de hipertejido» | ranuras «Carga» y «Cuerda» |
+| bowstring fabric | textiles para cuerdas de arco (sustantivo: «textil») | como la categoría oficial *fabric* |
+| … rounds (de Alpha Armoury) | **proyectiles …**: «proyectiles criogénicos», «proyectiles voltaicos» | Alpha Armoury dice «rondas» |
+| potato cannon | cañón de papas | oficial *potatoes* = «papas»; Alpha Armoury dice «patatas» |
+| chemfuel | quimbustible | oficial; Alpha Armoury dice «biocombustible» |
+| shard / deadlife shell | esquirla / obús de necrovita | oficiales |
+| skip (field) | (campo de) teletransportación | oficial (`Skip`) |
+| Peacekeeper stun launcher | lanzador de aturdimiento pacificador | «pacificadora», como la escopeta de DetVisor |
+| broadshield launcher | lanzador de escudo amplio | como Alpha Armoury |
+| … slayer | exterminador de …: «exterminador de insectoides» | |
+| erosion medication / grid tentacle | medicamento erosivo / tentáculo reticular | Cinders: el arma *Gourd* es «calabaza erosiva» |

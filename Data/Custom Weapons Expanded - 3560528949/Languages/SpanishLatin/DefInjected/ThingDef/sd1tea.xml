@@ -8,6 +8,10 @@
   <CWE_Module_SonicStunner.label>aturdidor sónico montado</CWE_Module_SonicStunner.label>
   <!-- EN: An ultra-sonic wave personal defense device. Utilizing an advanced high-power projector dish it creates an intense pulse of sound that disorients and stuns targets, rendering them unable to move for a short while. The sound pulses are ineffective against anything except humans, animals and mechanoids. -->
   <CWE_Module_SonicStunner.description>Un dispositivo de defensa personal de ondas ultrasónicas. Mediante un proyector parabólico avanzado de alta potencia genera un pulso de sonido intenso que desorienta y aturde a los objetivos, dejándolos incapaces de moverse durante un breve lapso.</CWE_Module_SonicStunner.description>
+  <!-- EN: Peacekeeper stun launcher -->
+  <CWE_Module_PeacekeeperStunLauncher.label>lanzador de aturdimiento pacificador</CWE_Module_PeacekeeperStunLauncher.label>
+  <!-- EN: An underbarrel launcher that fires stun grenades. -->
+  <CWE_Module_PeacekeeperStunLauncher.description>Un lanzador bajo el cañón que dispara granadas aturdidoras.</CWE_Module_PeacekeeperStunLauncher.description>
   <!-- EN: Myth Dust Launcher -->
   <CWE_Module_MysticDust_Launcher.label>lanzador de polvo mítico</CWE_Module_MysticDust_Launcher.label>
   <!-- EN: Launch a myth dust grenade. \n\nThis type of mystic dust micro-mechanism is target-programmed to attack nearby precision electronic equipment. Unlike EMP attacks, all mechanoid exposed to the dust cloud will be continuously paralyzed until the cloud dissipates.Except respiratory-related implants, other bionic bodies are unaffected. This provides soldiers with a brief window of opportunity for evacuation or assault. -->
@@ -36,10 +40,6 @@
   <CWE_Module_MicroshardFeeder.label>alimentador de microfragmentos</CWE_Module_MicroshardFeeder.label>
   <!-- EN: High-rate microshard feed boosts volume; each shard hits softer. -->
   <CWE_Module_MicroshardFeeder.description>La alimentación de microfragmentos a alta cadencia aumenta el volumen de fuego; cada fragmento impacta con menos fuerza.</CWE_Module_MicroshardFeeder.description>
-  <!-- EN: Detonation Primer -->
-  <CWE_Module_DetonationPrimer.label>fulminante de detonación</CWE_Module_DetonationPrimer.label>
-  <!-- EN: Embedded primers bias the cascade toward micro-detonations; fewer, harder pulses. -->
-  <CWE_Module_DetonationPrimer.description>Unos fulminantes incrustados inclinan la cascada hacia las microdetonaciones; menos pulsos, pero más fuertes.</CWE_Module_DetonationPrimer.description>
   <!-- EN: Implosion Seed Core -->
   <CWE_Module_ImplosionSeedCore.label>núcleo semilla de implosión</CWE_Module_ImplosionSeedCore.label>
   <!-- EN: Seeds each shard with an instability nucleus that favors implosive cascades on critical mass. -->
@@ -446,6 +446,334 @@
   <CWE_CircuitModuleTemplate.description>Un circuito modular de mejora diseñado para aumentar el rendimiento de un arma. Da distintas combinaciones de mejoras al daño, la velocidad de recarga, la cadencia de fuego y la capacidad de munición.</CWE_CircuitModuleTemplate.description>
   <!-- EN: Contact Energy Batteries -->
   <CWE_Bullet_ContactBeam_Diffraction.label>baterías de energía de contacto</CWE_Bullet_ContactBeam_Diffraction.label>
+  <!-- EN: rapid medication -->
+  <CWE_Module_Cinder_RapidMedication.label>medicamento rápido</CWE_Module_Cinder_RapidMedication.label>
+  <!-- EN: erosion medication -->
+  <CWE_Module_Cinder_ErosionMedication.label>medicamento erosivo</CWE_Module_Cinder_ErosionMedication.label>
+  <!-- EN: strengthening medication -->
+  <CWE_Module_Cinder_StrengtheningMedication.label>medicamento fortalecedor</CWE_Module_Cinder_StrengtheningMedication.label>
+  <!-- EN: tentacle sword blade -->
+  <CWE_Module_Cinder_LongTentacleBlade.label>hoja de espada de tentáculo</CWE_Module_Cinder_LongTentacleBlade.label>
+  <!-- EN: uncontrollable tentacle blade -->
+  <CWE_Module_Cinder_UncontrollableTentacleBlade.label>hoja de tentáculo incontrolable</CWE_Module_Cinder_UncontrollableTentacleBlade.label>
+  <!-- EN: grid tentacle -->
+  <CWE_Module_Cinder_GridTentacle.label>tentáculo reticular</CWE_Module_Cinder_GridTentacle.label>
+  <!-- EN: Tentacle -->
+  <CWE_Cinder_ErosionMedicationProjectile.label>tentáculo</CWE_Cinder_ErosionMedicationProjectile.label>
+  <!-- EN: frost bullet -->
+  <AArmoury_Frost_Bullet_CWE.label>bala de escarcha</AArmoury_Frost_Bullet_CWE.label>
+  <!-- EN: mini-rockets -->
+  <CWE_Module_AlphaArmoury_MiniRocket.label>minicohetes</CWE_Module_AlphaArmoury_MiniRocket.label>
+  <!-- EN: This weapon fires dangerous mini-rockets with an explosive payload. Less damaging than bullets, but affecting a greater area. -->
+  <CWE_Module_AlphaArmoury_MiniRocket.description>Esta arma dispara peligrosos minicohetes con carga explosiva. Hacen menos daño que las balas, pero afectan un área mayor.</CWE_Module_AlphaArmoury_MiniRocket.description>
+  <!-- EN: sonic amplifier -->
+  <CWE_Module_AlphaArmoury_Sonic.label>amplificador sónico</CWE_Module_AlphaArmoury_Sonic.label>
+  <!-- EN: Instead of bullets, this gun fires bursts of compressed sound, causing blunt damage. -->
+  <CWE_Module_AlphaArmoury_Sonic.description>En lugar de balas, esta arma dispara ráfagas de sonido comprimido que causan daño contundente.</CWE_Module_AlphaArmoury_Sonic.description>
+  <!-- EN: cryo rounds -->
+  <CWE_Module_AlphaArmoury_Cryo.label>proyectiles criogénicos</CWE_Module_AlphaArmoury_Cryo.label>
+  <!-- EN: This weapon fires ammunition that contains cryogenic chemicals. It will cause frostbite. -->
+  <CWE_Module_AlphaArmoury_Cryo.description>Esta arma dispara munición que contiene sustancias químicas criogénicas. Causa congelación.</CWE_Module_AlphaArmoury_Cryo.description>
+  <!-- EN: fertilizer canisters -->
+  <CWE_Module_AlphaArmoury_FertilizerCanisters.label>botes de fertilizante</CWE_Module_AlphaArmoury_FertilizerCanisters.label>
+  <!-- EN: This weapon fires fertilizer canisters that will turn soil into tilled soil. -->
+  <CWE_Module_AlphaArmoury_FertilizerCanisters.description>Esta arma dispara botes de fertilizante que convierten la tierra en tierra labrada.</CWE_Module_AlphaArmoury_FertilizerCanisters.description>
+  <!-- EN: corrosive burst -->
+  <CWE_Module_AlphaArmoury_Corrosive.label>ráfaga corrosiva</CWE_Module_AlphaArmoury_Corrosive.label>
+  <!-- EN: This weapon fires a pressurized blast of corrosive acid that deals increased damage to armor. -->
+  <CWE_Module_AlphaArmoury_Corrosive.description>Esta arma dispara un chorro presurizado de ácido corrosivo que hace más daño a la armadura.</CWE_Module_AlphaArmoury_Corrosive.description>
+  <!-- EN: potato cannon -->
+  <CWE_Module_AlphaArmoury_PotatoCannon.label>cañón de papas</CWE_Module_AlphaArmoury_PotatoCannon.label>
+  <!-- EN: This weapon fires... potatoes... Not very useful offensively, but it is a great way to, well, plant potatoes. Note that potatoes need terrain with more than 70% fertility. -->
+  <CWE_Module_AlphaArmoury_PotatoCannon.description>Esta arma dispara... papas... No sirve de mucho para atacar, pero es una gran forma de, bueno, plantar papas. Ten en cuenta que las papas necesitan un terreno con más de 70% de fertilidad.</CWE_Module_AlphaArmoury_PotatoCannon.description>
+  <!-- EN: incendiary launcher -->
+  <CWE_Module_AlphaArmoury_IncendiaryLauncher.label>lanzador incendiario</CWE_Module_AlphaArmoury_IncendiaryLauncher.label>
+  <!-- EN: This weapon fires incendiary canisters. -->
+  <CWE_Module_AlphaArmoury_IncendiaryLauncher.description>Esta arma dispara botes incendiarios.</CWE_Module_AlphaArmoury_IncendiaryLauncher.description>
+  <!-- EN: EMP launcher -->
+  <CWE_Module_AlphaArmoury_EMPLauncher.label>lanzador PEM</CWE_Module_AlphaArmoury_EMPLauncher.label>
+  <!-- EN: This weapon fires EMP canisters. -->
+  <CWE_Module_AlphaArmoury_EMPLauncher.description>Esta arma dispara botes PEM.</CWE_Module_AlphaArmoury_EMPLauncher.description>
+  <!-- EN: toxbomb launcher -->
+  <CWE_Module_AlphaArmoury_ToxLauncherMain.label>lanzador de bombas tóxicas</CWE_Module_AlphaArmoury_ToxLauncherMain.label>
+  <!-- EN: This weapon fires toxic gas canisters. -->
+  <CWE_Module_AlphaArmoury_ToxLauncherMain.description>Esta arma dispara botes de gas tóxico.</CWE_Module_AlphaArmoury_ToxLauncherMain.description>
+  <!-- EN: flamethrower -->
+  <CWE_Module_AlphaArmoury_Flamethrower.label>lanzallamas</CWE_Module_AlphaArmoury_Flamethrower.label>
+  <!-- EN: This launcher ignites its incendiary shells as soon as they leave the gun, releasing a huge cone of fire that burns everything in its path. -->
+  <CWE_Module_AlphaArmoury_Flamethrower.description>Este lanzador enciende sus proyectiles incendiarios apenas salen del arma y suelta un enorme cono de fuego que quema todo a su paso.</CWE_Module_AlphaArmoury_Flamethrower.description>
+  <!-- EN: laser capacitor -->
+  <CWE_Module_AlphaArmoury_Laser.label>condensador láser</CWE_Module_AlphaArmoury_Laser.label>
+  <!-- EN: Instead of bullets, this gun fires laser shots. -->
+  <CWE_Module_AlphaArmoury_Laser.description>En lugar de balas, esta arma dispara tiros láser.</CWE_Module_AlphaArmoury_Laser.description>
+  <!-- EN: coil lance conversion -->
+  <CWE_Module_AlphaArmoury_CoilLance.label>conversión a lanza de bobina</CWE_Module_AlphaArmoury_CoilLance.label>
+  <!-- EN: Instead of bullets or charge shots, this sniper has been modified to electromagnetically accelerate piercing metal shards to enormous speeds. These will pierce through enemies. -->
+  <CWE_Module_AlphaArmoury_CoilLance.description>En lugar de balas o disparos de carga, este fusil de francotirador fue modificado para acelerar electromagnéticamente esquirlas de metal perforantes a velocidades enormes. Atraviesan a los enemigos.</CWE_Module_AlphaArmoury_CoilLance.description>
+  <!-- EN: acidic repeater -->
+  <CWE_Module_AlphaArmoury_AcidicRepeater.label>repetidor ácido</CWE_Module_AlphaArmoury_AcidicRepeater.label>
+  <!-- EN: Instead of gamma ray laser bursts, this repeater will produce a bunch of extremely dangerous acidic blasts. -->
+  <CWE_Module_AlphaArmoury_AcidicRepeater.description>En lugar de ráfagas láser de rayos gamma, este repetidor produce una serie de descargas ácidas extremadamente peligrosas.</CWE_Module_AlphaArmoury_AcidicRepeater.description>
+  <!-- EN: cryo cannon -->
+  <CWE_Module_AlphaArmoury_FrostRepeater.label>cañón criogénico</CWE_Module_AlphaArmoury_FrostRepeater.label>
+  <!-- EN: Instead of gamma ray laser bursts, this repeater will fire a single frost ray that will damage everything on its path. -->
+  <CWE_Module_AlphaArmoury_FrostRepeater.description>En lugar de ráfagas láser de rayos gamma, este repetidor dispara un único rayo de escarcha que daña todo a su paso.</CWE_Module_AlphaArmoury_FrostRepeater.description>
+  <!-- EN: plasma cannon -->
+  <CWE_Module_AlphaArmoury_PlasmaCannon.label>cañón de plasma</CWE_Module_AlphaArmoury_PlasmaCannon.label>
+  <!-- EN: Instead of gamma ray laser bursts, this repeater will fire a single plasma ray that will damage everything on its path. -->
+  <CWE_Module_AlphaArmoury_PlasmaCannon.description>En lugar de ráfagas láser de rayos gamma, este repetidor dispara un único rayo de plasma que daña todo a su paso.</CWE_Module_AlphaArmoury_PlasmaCannon.description>
+  <!-- EN: chakram launcher -->
+  <CWE_Module_AlphaArmoury_Chakram.label>lanzador de chakrams</CWE_Module_AlphaArmoury_Chakram.label>
+  <!-- EN: Instead of bullets, this sniper fires extremely dangerous plasteel chakram that propel themselves via nano-skip fields. These chakram have extremely high armor penetration and deal gruesome cuts. -->
+  <CWE_Module_AlphaArmoury_Chakram.description>En lugar de balas, este fusil de francotirador dispara chakrams de plastiacero extremadamente peligrosos que se impulsan con nanocampos de teletransportación. Tienen una penetración de armadura altísima y causan cortes atroces.</CWE_Module_AlphaArmoury_Chakram.description>
+  <!-- EN: thermal blasts -->
+  <CWE_Module_AlphaArmoury_ThermalBlasts.label>descargas térmicas</CWE_Module_AlphaArmoury_ThermalBlasts.label>
+  <!-- EN: Instead of bullets, this gun fires concentrated thermal blasts that cause instant heatstroke in its targets. Useless against non-flammable enemies such as mechanoids. -->
+  <CWE_Module_AlphaArmoury_ThermalBlasts.description>En lugar de balas, esta arma dispara descargas térmicas concentradas que causan un golpe de calor instantáneo a sus objetivos. No sirven contra enemigos que no arden, como los mecanoides.</CWE_Module_AlphaArmoury_ThermalBlasts.description>
+  <!-- EN: needle projectiles -->
+  <CWE_Module_AlphaArmoury_NeedleProjectiles.label>proyectiles de aguja</CWE_Module_AlphaArmoury_NeedleProjectiles.label>
+  <!-- EN: Instead of bullets, this weapon will fire a rapid burst of small needles, coated with a paralytic poison. -->
+  <CWE_Module_AlphaArmoury_NeedleProjectiles.description>En lugar de balas, esta arma dispara una ráfaga rápida de agujas pequeñas, cubiertas con un veneno paralizante.</CWE_Module_AlphaArmoury_NeedleProjectiles.description>
+  <!-- EN: tesla coil -->
+  <CWE_Module_AlphaArmoury_Tesla.label>bobina tesla</CWE_Module_AlphaArmoury_Tesla.label>
+  <!-- EN: Instead of charge shots, this rifle can fire a cascade of chaining electromagnetic energy that can stun and disable mechanoids, while at the same time unleashing energy that can burn through organic targets. -->
+  <CWE_Module_AlphaArmoury_Tesla.description>En lugar de disparos de carga, este fusil puede disparar una cascada de energía electromagnética en cadena que aturde e inutiliza a los mecanoides y, al mismo tiempo, libera energía que quema a los objetivos orgánicos.</CWE_Module_AlphaArmoury_Tesla.description>
+  <!-- EN: nerve spiker -->
+  <CWE_Module_AlphaArmoury_NerveSpiker.label>lanzapúas nervioso</CWE_Module_AlphaArmoury_NerveSpiker.label>
+  <!-- EN: This weapon has been modified with a crossbow-like device that throws rough spikes embedded with a paralytic biotoxin. -->
+  <CWE_Module_AlphaArmoury_NerveSpiker.description>Esta arma fue modificada con un dispositivo parecido a una ballesta que lanza púas toscas impregnadas con una biotoxina paralizante.</CWE_Module_AlphaArmoury_NerveSpiker.description>
+  <!-- EN: thumper rounds -->
+  <CWE_Module_AlphaArmoury_Thumper.label>proyectiles de impacto</CWE_Module_AlphaArmoury_Thumper.label>
+  <!-- EN: Instead of pellets, this shotgun fires breaching explosive concussions bombs that are extremely effective against walls and structures, but do much less damage to small targets. -->
+  <CWE_Module_AlphaArmoury_Thumper.description>En lugar de perdigones, esta escopeta dispara bombas explosivas de conmoción para abrir brechas, muy eficaces contra muros y estructuras, pero que hacen mucho menos daño a objetivos pequeños.</CWE_Module_AlphaArmoury_Thumper.description>
+  <!-- EN: net gun -->
+  <CWE_Module_AlphaArmoury_NetGun.label>lanzarredes</CWE_Module_AlphaArmoury_NetGun.label>
+  <!-- EN: This launcher fires tangled nets to entangle and immobilize targets.\n\n-Negates the forced miss radius of this weapon. -->
+  <CWE_Module_AlphaArmoury_NetGun.description>Este lanzador dispara redes que enredan e inmovilizan a los objetivos.\n\n- Anula el radio de fallo forzado de esta arma.</CWE_Module_AlphaArmoury_NetGun.description>
+  <!-- EN: syringer gun -->
+  <CWE_Module_AlphaArmoury_SyringerGun.label>lanzajeringas</CWE_Module_AlphaArmoury_SyringerGun.label>
+  <!-- EN: This rifle has been modified to fire mutagenic syringes that can cause random harmful mutations on their targets. -->
+  <CWE_Module_AlphaArmoury_SyringerGun.description>Este fusil fue modificado para disparar jeringas mutagénicas que pueden causar mutaciones dañinas al azar en sus objetivos.</CWE_Module_AlphaArmoury_SyringerGun.description>
+  <!-- EN: shatter rounds -->
+  <CWE_Module_AlphaArmoury_ShatterRounds.label>proyectiles de fragmentación</CWE_Module_AlphaArmoury_ShatterRounds.label>
+  <!-- EN: This weapon fires shatter rounds that will create shrapnel upon impact. -->
+  <CWE_Module_AlphaArmoury_ShatterRounds.description>Esta arma dispara proyectiles de fragmentación que sueltan metralla al impactar.</CWE_Module_AlphaArmoury_ShatterRounds.description>
+  <!-- EN: shatter pellets -->
+  <CWE_Module_AlphaArmoury_ShatterPellets.label>perdigones de fragmentación</CWE_Module_AlphaArmoury_ShatterPellets.label>
+  <!-- EN: Instead of regular pellets, this shotgun fires shatter pellets that will create shrapnel upon impact. -->
+  <CWE_Module_AlphaArmoury_ShatterPellets.description>En lugar de perdigones normales, esta escopeta dispara perdigones de fragmentación que sueltan metralla al impactar.</CWE_Module_AlphaArmoury_ShatterPellets.description>
+  <!-- EN: electrified -->
+  <CWE_Module_AlphaArmoury_Electric.label>electrificado</CWE_Module_AlphaArmoury_Electric.label>
+  <!-- EN: This weapon fires microscopic mechanite charges that cause a bolt of lightning to impact their targets. -->
+  <CWE_Module_AlphaArmoury_Electric.description>Esta arma dispara cargas microscópicas de mecanitas que hacen caer un rayo sobre sus objetivos.</CWE_Module_AlphaArmoury_Electric.description>
+  <!-- EN: tachyonic feed -->
+  <CWE_Module_AlphaArmoury_TachyonicFeed.label>alimentación taquiónica</CWE_Module_AlphaArmoury_TachyonicFeed.label>
+  <!-- EN: Projectiles fired by this weapon will cause increased, scaling damage on moving targets. -->
+  <CWE_Module_AlphaArmoury_TachyonicFeed.description>Los proyectiles de esta arma hacen más daño a los objetivos en movimiento, y más cuanto más rápido se mueven.</CWE_Module_AlphaArmoury_TachyonicFeed.description>
+  <!-- EN: hemovoric -->
+  <CWE_Module_AlphaArmoury_Hemovoric.label>hemovórico</CWE_Module_AlphaArmoury_Hemovoric.label>
+  <!-- EN: Projectiles fired by this weapon will drain blood from their target and attempt to transfer it to the shooter. Which is obviously quite useless unless the shooter is a Sanguophage! -->
+  <CWE_Module_AlphaArmoury_Hemovoric.description>Los proyectiles de esta arma le sacan sangre a su objetivo e intentan pasársela al tirador. Lo que, claro, no sirve de nada a menos que el tirador sea un sanguífago.</CWE_Module_AlphaArmoury_Hemovoric.description>
+  <!-- EN: psychic -->
+  <CWE_Module_AlphaArmoury_Psychic.label>psíquico</CWE_Module_AlphaArmoury_Psychic.label>
+  <!-- EN: Projectiles fired by this weapon will absorb life power from their target and attempt to transfer it in the form of psyfocus to the shooter. Which is obviously quite useless unless the shooter is a psycaster! -->
+  <CWE_Module_AlphaArmoury_Psychic.description>Los proyectiles de esta arma absorben energía vital de su objetivo e intentan pasársela al tirador como psicofoco. Lo que, claro, no sirve de nada a menos que el tirador sea un psicoemisor.</CWE_Module_AlphaArmoury_Psychic.description>
+  <!-- EN: bullet splitting -->
+  <CWE_Module_AlphaArmoury_Splitting.label>división de balas</CWE_Module_AlphaArmoury_Splitting.label>
+  <!-- EN: Projectiles fired by this weapon will be duplicated at half strength. -->
+  <CWE_Module_AlphaArmoury_Splitting.description>Los proyectiles de esta arma se duplican, con la mitad de fuerza.</CWE_Module_AlphaArmoury_Splitting.description>
+  <!-- EN: healing gun -->
+  <CWE_Module_AlphaArmoury_HealingMinigun.label>arma curativa</CWE_Module_AlphaArmoury_HealingMinigun.label>
+  <!-- EN: This minigun fires mechanite needles filled with a powerful healing serum. They will heal their targets instead of harming them. -->
+  <CWE_Module_AlphaArmoury_HealingMinigun.description>Esta minigun dispara agujas de mecanitas llenas de un potente suero curativo. Curan a sus objetivos en lugar de herirlos.</CWE_Module_AlphaArmoury_HealingMinigun.description>
+  <!-- EN: lifesteal -->
+  <CWE_Module_AlphaArmoury_Lifesteal.label>robo de vida</CWE_Module_AlphaArmoury_Lifesteal.label>
+  <!-- EN: Projectiles fired by this weapon will drain health from their target and transfer it back to the wielder. -->
+  <CWE_Module_AlphaArmoury_Lifesteal.description>Los proyectiles de esta arma le quitan salud a su objetivo y se la devuelven al portador.</CWE_Module_AlphaArmoury_Lifesteal.description>
+  <!-- EN: chemburster -->
+  <CWE_Module_AlphaArmoury_Chemburster.label>quimiexplosivo</CWE_Module_AlphaArmoury_Chemburster.label>
+  <!-- EN: Bullets fired from this weapon have a microscopic ampoule of concentrated chemfuel. This will be injected into their targets and cause them to explode on death. -->
+  <CWE_Module_AlphaArmoury_Chemburster.description>Las balas de esta arma llevan una ampolla microscópica de quimbustible concentrado. Se inyecta en sus objetivos y los hace explotar al morir.</CWE_Module_AlphaArmoury_Chemburster.description>
+  <!-- EN: flux-charged -->
+  <CWE_Module_AlphaArmoury_Flux.label>cargado de flujo</CWE_Module_AlphaArmoury_Flux.label>
+  <!-- EN: Projectiles fired by this weapon will imbue their target with flux damage. Flux damage destabilizes a target’s bioelectric field, causing a short-range energy discharge that harms nearby creatures. -->
+  <CWE_Module_AlphaArmoury_Flux.description>Los proyectiles de esta arma cargan a su objetivo con daño de flujo. El daño de flujo desestabiliza el campo bioeléctrico del objetivo y causa una descarga de energía de corto alcance que hiere a las criaturas cercanas.</CWE_Module_AlphaArmoury_Flux.description>
+  <!-- EN: voltaic rounds -->
+  <CWE_Module_AlphaArmoury_Voltaic.label>proyectiles voltaicos</CWE_Module_AlphaArmoury_Voltaic.label>
+  <!-- EN: This weapon fires rounds with a stored electrical charge, which will paralize and cause heart attacks in targets. -->
+  <CWE_Module_AlphaArmoury_Voltaic.description>Esta arma dispara proyectiles con una carga eléctrica almacenada, que paraliza a los objetivos y les causa ataques al corazón.</CWE_Module_AlphaArmoury_Voltaic.description>
+  <!-- EN: target locator -->
+  <CWE_Module_AlphaArmoury_TargetLocator.label>localizador de objetivos</CWE_Module_AlphaArmoury_TargetLocator.label>
+  <!-- EN: This weapon will do almost no damage, but will inject its target with a nano-beacon that will make other guns impact much harder. -->
+  <CWE_Module_AlphaArmoury_TargetLocator.description>Esta arma casi no hace daño, pero le inyecta a su objetivo una nanobaliza que hace que las demás armas le peguen mucho más fuerte.</CWE_Module_AlphaArmoury_TargetLocator.description>
+  <!-- EN: repair gun -->
+  <CWE_Module_AlphaArmoury_RepairGun.label>arma de reparación</CWE_Module_AlphaArmoury_RepairGun.label>
+  <!-- EN: This weapon will do no damage, and will instead repair buildings it is fired at. -->
+  <CWE_Module_AlphaArmoury_RepairGun.description>Esta arma no hace daño: en su lugar, repara los edificios a los que se le dispara.</CWE_Module_AlphaArmoury_RepairGun.description>
+  <!-- EN: bee-bee gun -->
+  <CWE_Module_AlphaArmoury_BeeBeeGun.label>lanzaabejas</CWE_Module_AlphaArmoury_BeeBeeGun.label>
+  <!-- EN: This weapon will fire bees instead of bullets. Ok... -->
+  <CWE_Module_AlphaArmoury_BeeBeeGun.description>Esta arma dispara abejas en lugar de balas. Bueno...</CWE_Module_AlphaArmoury_BeeBeeGun.description>
+  <!-- EN: bubble burster -->
+  <CWE_Module_AlphaArmoury_BubbleBurster.label>revientaburbujas</CWE_Module_AlphaArmoury_BubbleBurster.label>
+  <!-- EN: This weapon will fire a burst of short range acidic bubbles. -->
+  <CWE_Module_AlphaArmoury_BubbleBurster.description>Esta arma dispara una ráfaga de burbujas ácidas de corto alcance.</CWE_Module_AlphaArmoury_BubbleBurster.description>
+  <!-- EN: entropy rounds -->
+  <CWE_Module_AlphaArmoury_EntropyRounds.label>proyectiles de entropía</CWE_Module_AlphaArmoury_EntropyRounds.label>
+  <!-- EN: Projectiles fired by this weapon will convert their wielder&apos;s neural heat into extra psychic damage. Every shot that hits will reduce this heat by 1. -->
+  <CWE_Module_AlphaArmoury_EntropyRounds.description>Los proyectiles de esta arma convierten el calor neural de su portador en daño psíquico adicional. Cada disparo que acierta reduce ese calor en 1.</CWE_Module_AlphaArmoury_EntropyRounds.description>
+  <!-- EN: self-skip field -->
+  <CWE_Module_AlphaArmoury_SelfSkipField.label>campo de autoteletransportación</CWE_Module_AlphaArmoury_SelfSkipField.label>
+  <!-- EN: This weapon generates a localized skip field that allows its user to self-skip.\n\nAbility details: No charges, 4800 ticks cooldown (around 2 hours). 21 tiles range in line of sight. -->
+  <CWE_Module_AlphaArmoury_SelfSkipField.description>Esta arma genera un campo de teletransportación localizado que le permite a su usuario teletransportarse.\n\nDetalles de la habilidad: sin cargas, 4800 ticks de enfriamiento (unas 2 horas). Alcance de 21 celdas en línea de visión.</CWE_Module_AlphaArmoury_SelfSkipField.description>
+  <!-- EN: skip field -->
+  <CWE_Module_AlphaArmoury_SkipField.label>campo de teletransportación</CWE_Module_AlphaArmoury_SkipField.label>
+  <!-- EN: This weapon generates a localized skip field that allows its user to skip a target away.\n\nAbility details: No charges, 4800 ticks cooldown (around 2 hours). 21 tiles range in line of sight. -->
+  <CWE_Module_AlphaArmoury_SkipField.description>Esta arma genera un campo de teletransportación localizado que le permite a su usuario teletransportar lejos a un objetivo.\n\nDetalles de la habilidad: sin cargas, 4800 ticks de enfriamiento (unas 2 horas). Alcance de 21 celdas en línea de visión.</CWE_Module_AlphaArmoury_SkipField.description>
+  <!-- EN: invisibility field -->
+  <CWE_Module_AlphaArmoury_InvisibilityField.label>campo de invisibilidad</CWE_Module_AlphaArmoury_InvisibilityField.label>
+  <!-- EN: This weapon generates a field of psychic invisibility that will conceal its user for a time.\n\nAbility details: No charges, 30000 ticks cooldown (half a day). Lasts 4 hours. -->
+  <CWE_Module_AlphaArmoury_InvisibilityField.description>Esta arma genera un campo de invisibilidad psíquica que oculta a su usuario por un tiempo.\n\nDetalles de la habilidad: sin cargas, 30000 ticks de enfriamiento (medio día). Dura 4 horas.</CWE_Module_AlphaArmoury_InvisibilityField.description>
+  <!-- EN: detonation -->
+  <CWE_Module_AlphaArmoury_Detonation.label>detonación</CWE_Module_AlphaArmoury_Detonation.label>
+  <!-- EN: This weapon generates ultra heated gasses that can be released in the form of a powerful explosion. It will not harm the wielder.\n\nAbility details: No charges, 30000 ticks cooldown (half a day). Affects 2 tiles around the wielder with 50 Bomb damage. -->
+  <CWE_Module_AlphaArmoury_Detonation.description>Esta arma genera gases sobrecalentados que pueden liberarse en forma de una potente explosión. No hiere al portador.\n\nDetalles de la habilidad: sin cargas, 30000 ticks de enfriamiento (medio día). Afecta 2 celdas alrededor del portador con 50 de daño de bomba.</CWE_Module_AlphaArmoury_Detonation.description>
+  <!-- EN: satiating -->
+  <CWE_Module_AlphaArmoury_Satiating.label>saciante</CWE_Module_AlphaArmoury_Satiating.label>
+  <!-- EN: This weapon psychically suppresses the wielder&apos;s appetite. -->
+  <CWE_Module_AlphaArmoury_Satiating.description>Esta arma suprime psíquicamente el apetito del portador.</CWE_Module_AlphaArmoury_Satiating.description>
+  <!-- EN: sharpshooter’s focus -->
+  <CWE_Module_AlphaArmoury_SharpshootersFocus.label>concentración de tirador</CWE_Module_AlphaArmoury_SharpshootersFocus.label>
+  <!-- EN: This weapon is so easy to handle and wield that it will increase the wielder&apos;s shooting skill just by having it equipped.\n\n- Shooting skill +4. -->
+  <CWE_Module_AlphaArmoury_SharpshootersFocus.description>Esta arma es tan fácil de manejar que sube la habilidad de tiro del portador con solo tenerla equipada.\n\n- Tiro +4.</CWE_Module_AlphaArmoury_SharpshootersFocus.description>
+  <!-- EN: adrenal rush -->
+  <CWE_Module_AlphaArmoury_AdrenalRush.label>subidón de adrenalina</CWE_Module_AlphaArmoury_AdrenalRush.label>
+  <!-- EN: This weapon floods the wielder with a surge of combat stimulants upon landing a kill, briefly heightening reflexes and movement speed.\n\n- Move Speed x1.25 for 4 hours after a kill.\n\n- Melee Dodge Chance x1.25 for 4 hours after a kill.\n\n- Ranged Dodge Chance +25% for 4 hours after a kill. -->
+  <CWE_Module_AlphaArmoury_AdrenalRush.description>Esta arma inunda al portador de estimulantes de combate al matar, lo que aumenta por un rato sus reflejos y su velocidad de movimiento.\n\n- Velocidad de movimiento x1,25 durante 4 horas después de matar.\n\n- Probabilidad de esquivar golpes CaC x1,25 durante 4 horas después de matar.\n\n- Probabilidad de esquivar disparos +25% durante 4 horas después de matar.</CWE_Module_AlphaArmoury_AdrenalRush.description>
+  <!-- EN: radiant core -->
+  <CWE_Module_AlphaArmoury_RadiantCore.label>núcleo radiante</CWE_Module_AlphaArmoury_RadiantCore.label>
+  <!-- EN: This weapon is powered by a faulty vanometric power source that will occasionally produce bursts of dirty radiation, affecting its wielder with toxic buildup.\n\n- Toxic Buildup +10% Severity after a kill. -->
+  <CWE_Module_AlphaArmoury_RadiantCore.description>Esta arma funciona con una fuente de energía vanométrica defectuosa que de vez en cuando suelta ráfagas de radiación sucia y le causa acumulación tóxica al portador.\n\n- Acumulación tóxica +10% de gravedad después de matar.</CWE_Module_AlphaArmoury_RadiantCore.description>
+  <!-- EN: orgasmatron core -->
+  <CWE_Module_AlphaArmoury_Orgasmatron.label>núcleo orgasmatrón</CWE_Module_AlphaArmoury_Orgasmatron.label>
+  <!-- EN: This weapon infuses projectiles with blissful bio-feedback, leaving targets dazed, flushed, and oddly satisfied, but also sluggy. -->
+  <CWE_Module_AlphaArmoury_Orgasmatron.description>Esta arma impregna sus proyectiles de una biorretroalimentación placentera que deja a los objetivos aturdidos, sonrojados y extrañamente satisfechos, pero también lentos.</CWE_Module_AlphaArmoury_Orgasmatron.description>
+  <!-- EN: oversized -->
+  <CWE_Module_AlphaArmoury_Oversized.label>sobredimensionada</CWE_Module_AlphaArmoury_Oversized.label>
+  <!-- EN: This weapon is oversized, making it slower to aim, heavier, and more dangerous in close combat. -->
+  <CWE_Module_AlphaArmoury_Oversized.description>Esta arma es más grande de lo normal: tarda más en apuntar, pesa más y es más peligrosa en combate cuerpo a cuerpo.</CWE_Module_AlphaArmoury_Oversized.description>
+  <!-- EN: undersized -->
+  <CWE_Module_AlphaArmoury_Undersized.label>subdimensionada</CWE_Module_AlphaArmoury_Undersized.label>
+  <!-- EN: This weapon is undersized, making it faster to aim, lighter, and less dangerous in close combat. -->
+  <CWE_Module_AlphaArmoury_Undersized.description>Esta arma es más chica de lo normal: tarda menos en apuntar, pesa menos y es menos peligrosa en combate cuerpo a cuerpo.</CWE_Module_AlphaArmoury_Undersized.description>
+  <!-- EN: reinforced frame -->
+  <CWE_Module_AlphaArmoury_ReinforcedFrame.label>armazón reforzado</CWE_Module_AlphaArmoury_ReinforcedFrame.label>
+  <!-- EN: This weapon has been reinforced with a plasteel carapace increasing its resilience. -->
+  <CWE_Module_AlphaArmoury_ReinforcedFrame.description>Esta arma fue reforzada con una carcasa de plastiacero que la hace más resistente.</CWE_Module_AlphaArmoury_ReinforcedFrame.description>
+  <!-- EN: insectoid slayer -->
+  <CWE_Module_AlphaArmoury_InsectKiller.label>exterminador de insectoides</CWE_Module_AlphaArmoury_InsectKiller.label>
+  <!-- EN: This gun is especially damaging to insectoids, ripping them apart with a dangerous acid. -->
+  <CWE_Module_AlphaArmoury_InsectKiller.description>Esta arma hace un daño especial a los insectoides: los destroza con un ácido peligroso.</CWE_Module_AlphaArmoury_InsectKiller.description>
+  <!-- EN: entity slayer -->
+  <CWE_Module_AlphaArmoury_AnomalyKiller.label>exterminador de entidades</CWE_Module_AlphaArmoury_AnomalyKiller.label>
+  <!-- EN: This gun is especially damaging to anomalous entities, ripping them apart with a dangerous acid. -->
+  <CWE_Module_AlphaArmoury_AnomalyKiller.description>Esta arma hace un daño especial a las entidades anómalas: las destroza con un ácido peligroso.</CWE_Module_AlphaArmoury_AnomalyKiller.description>
+  <!-- EN: revolver scope -->
+  <CWE_Module_AlphaArmoury_RevolverScope.label>mira de revólver</CWE_Module_AlphaArmoury_RevolverScope.label>
+  <!-- EN: This revolver is outfitted with a scope, allowing it to fire farther. -->
+  <CWE_Module_AlphaArmoury_RevolverScope.description>Este revólver lleva una mira que le permite disparar más lejos.</CWE_Module_AlphaArmoury_RevolverScope.description>
+  <!-- EN: double-tap cylinder -->
+  <CWE_Module_AlphaArmoury_DoubleTap.label>tambor de doble disparo</CWE_Module_AlphaArmoury_DoubleTap.label>
+  <!-- EN: Turns the revolver’s single-shot action into a short burst, trading some accuracy for faster suppression. -->
+  <CWE_Module_AlphaArmoury_DoubleTap.description>Convierte el disparo único del revólver en una ráfaga corta: cambia algo de precisión por una supresión más rápida.</CWE_Module_AlphaArmoury_DoubleTap.description>
+  <!-- EN: sludge spewer -->
+  <CWE_Module_AlphaArmoury_Sludge.label>escupidor de lodo</CWE_Module_AlphaArmoury_Sludge.label>
+  <!-- EN: This weapon can project a spray of acidic slug. The sludge will stick to targets and burn them, and turn terrain into insect sludge. -->
+  <CWE_Module_AlphaArmoury_Sludge.description>Esta arma rocía un chorro de lodo ácido. El lodo se pega a los objetivos y los quema, y convierte el terreno en residuo de insecto.</CWE_Module_AlphaArmoury_Sludge.description>
+  <!-- EN: &quot;Holy hand&quot; launcher -->
+  <CWE_Module_AlphaArmoury_HolyLauncher.label>lanzador de "mano santa"</CWE_Module_AlphaArmoury_HolyLauncher.label>
+  <!-- EN: This weapon has an attached grenade launcher that fires &quot;holy hand&quot; grenades, filled with nanite inhibitors that will destabilize reanimated shamblers. It seems to have been intentionally adorned with religious motifs, though whether this was meant as a joke or taken seriously is unclear. Once fired, it must be reloaded using bioferrite. -->
+  <CWE_Module_AlphaArmoury_HolyLauncher.description>Esta arma lleva un lanzagranadas acoplado que dispara granadas de "mano santa", llenas de inhibidores de nanitas que desestabilizan a los caminantes reanimados. Parece que la adornaron a propósito con motivos religiosos, aunque no queda claro si fue en broma o en serio. Después de disparar, hay que recargarlo con bioferrita.</CWE_Module_AlphaArmoury_HolyLauncher.description>
+  <!-- EN: deadlife launcher -->
+  <CWE_Module_AlphaArmoury_DeadlifeLauncher.label>lanzador de necrovita</CWE_Module_AlphaArmoury_DeadlifeLauncher.label>
+  <!-- EN: This weapon has an attached deadlife launcher. Once fired, it must be reloaded using a deadlife shell. -->
+  <CWE_Module_AlphaArmoury_DeadlifeLauncher.description>Esta arma lleva un lanzador de necrovita acoplado. Después de disparar, hay que recargarlo con un obús de necrovita.</CWE_Module_AlphaArmoury_DeadlifeLauncher.description>
+  <!-- EN: fleshmelter launcher -->
+  <CWE_Module_AlphaArmoury_FleshMelter.label>lanzador fundecarne</CWE_Module_AlphaArmoury_FleshMelter.label>
+  <!-- EN: This weapon has an attached fleshmelter launcher. Once fired, it must be reloaded using a shard. -->
+  <CWE_Module_AlphaArmoury_FleshMelter.description>Esta arma lleva un lanzador fundecarne acoplado. Después de disparar, hay que recargarlo con una esquirla.</CWE_Module_AlphaArmoury_FleshMelter.description>
+  <!-- EN: hellsphere launcher -->
+  <CWE_Module_AlphaArmoury_HellsphereLauncher.label>lanzador de esfera infernal</CWE_Module_AlphaArmoury_HellsphereLauncher.label>
+  <!-- EN: This weapon has an attached hellsphere launcher. Once fired, it must be reloaded using advanced components. -->
+  <CWE_Module_AlphaArmoury_HellsphereLauncher.description>Esta arma lleva un lanzador de esfera infernal acoplado. Después de disparar, hay que recargarlo con componentes avanzados.</CWE_Module_AlphaArmoury_HellsphereLauncher.description>
+  <!-- EN: rotstink launcher -->
+  <CWE_Module_AlphaArmoury_RotstinkLauncher.label>lanzador de hedor de putrefacción</CWE_Module_AlphaArmoury_RotstinkLauncher.label>
+  <!-- EN: This weapon has an attached rotstink launcher. Once fired, it must be reloaded using steel. -->
+  <CWE_Module_AlphaArmoury_RotstinkLauncher.description>Esta arma lleva un lanzador de hedor de putrefacción acoplado. Después de disparar, hay que recargarlo con acero.</CWE_Module_AlphaArmoury_RotstinkLauncher.description>
+  <!-- EN: magma launcher -->
+  <CWE_Module_AlphaArmoury_MagmaLauncher.label>lanzador de magma</CWE_Module_AlphaArmoury_MagmaLauncher.label>
+  <!-- EN: This weapon has an attached magma grenade launcher. Once fired, it must be reloaded using a lot of steel. Magma grenades won&apos;t work on water. -->
+  <CWE_Module_AlphaArmoury_MagmaLauncher.description>Esta arma lleva un lanzagranadas de magma acoplado. Después de disparar, hay que recargarlo con mucho acero. Las granadas de magma no funcionan en el agua.</CWE_Module_AlphaArmoury_MagmaLauncher.description>
+  <!-- EN: archotegg launcher -->
+  <CWE_Module_AlphaArmoury_ArchoteggLauncher.label>lanzador arqueohuevo</CWE_Module_AlphaArmoury_ArchoteggLauncher.label>
+  <!-- EN: This weapon ███cluck ███▌▌egg 0101▌▌feather-collapse ▌▌[TIME] inexhaustible nesting [REDACTED] GRAVITY ▌▌do not ███shell fractals███do not███[ERROR].\n\nThe ███cosmic YOLK ███fracture █cluck▌▌FEATHER cascade ███INITIATE █▌▌▌GOLDEN BEAK██▌▌NULL ██DESTINY ████ERROR. -->
+  <CWE_Module_AlphaArmoury_ArchoteggLauncher.description>Esta arma ███cloc ███▌▌huevo 0101▌▌colapso-de-plumas ▌▌[TIEMPO] anidación inagotable [CENSURADO] GRAVEDAD ▌▌no ███fractales de cáscara███no███[ERROR].\n\nLa ███YEMA cósmica ███fractura █cloc▌▌cascada de PLUMAS ███INICIAR █▌▌▌PICO DORADO██▌▌NULO ██DESTINO ████ERROR.</CWE_Module_AlphaArmoury_ArchoteggLauncher.description>
+  <!-- EN: acid launcher -->
+  <CWE_Module_AlphaArmoury_AcidLauncher.label>lanzador de ácido</CWE_Module_AlphaArmoury_AcidLauncher.label>
+  <!-- EN: This weapon has an attached acid grenade launcher. Once fired, it must be reloaded using components. -->
+  <CWE_Module_AlphaArmoury_AcidLauncher.description>Esta arma lleva un lanzagranadas de ácido acoplado. Después de disparar, hay que recargarlo con componentes.</CWE_Module_AlphaArmoury_AcidLauncher.description>
+  <!-- EN: shrapnel launcher -->
+  <CWE_Module_AlphaArmoury_ShrapnelLauncher.label>lanzador de metralla</CWE_Module_AlphaArmoury_ShrapnelLauncher.label>
+  <!-- EN: This weapon has an attached shrapnel grenade launcher. Once fired, it must be reloaded using steel. -->
+  <CWE_Module_AlphaArmoury_ShrapnelLauncher.description>Esta arma lleva un lanzagranadas de metralla acoplado. Después de disparar, hay que recargarlo con acero.</CWE_Module_AlphaArmoury_ShrapnelLauncher.description>
+  <!-- EN: swarm launcher -->
+  <CWE_Module_AlphaArmoury_SwarmLauncher.label>lanzador de enjambre</CWE_Module_AlphaArmoury_SwarmLauncher.label>
+  <!-- EN: This weapon has an attached rocket swarm launcher. Once fired, it must be reloaded using advanced components. -->
+  <CWE_Module_AlphaArmoury_SwarmLauncher.description>Esta arma lleva un lanzador de enjambre de cohetes acoplado. Después de disparar, hay que recargarlo con componentes avanzados.</CWE_Module_AlphaArmoury_SwarmLauncher.description>
+  <!-- EN: mine deployer -->
+  <CWE_Module_AlphaArmoury_MineDeployer.label>desplegador de minas</CWE_Module_AlphaArmoury_MineDeployer.label>
+  <!-- EN: This weapon has an attached mine launcher. Once fired, it must be reloaded using steel. -->
+  <CWE_Module_AlphaArmoury_MineDeployer.description>Esta arma lleva un lanzador de minas acoplado. Después de disparar, hay que recargarlo con acero.</CWE_Module_AlphaArmoury_MineDeployer.description>
+  <!-- EN: caltrop launcher -->
+  <CWE_Module_AlphaArmoury_Caltrops.label>lanzador de abrojos</CWE_Module_AlphaArmoury_Caltrops.label>
+  <!-- EN: This weapon has an attached caltrop launcher. Once fired, it can be reloaded using steel. -->
+  <CWE_Module_AlphaArmoury_Caltrops.description>Esta arma lleva un lanzador de abrojos acoplado. Después de disparar, se puede recargar con acero.</CWE_Module_AlphaArmoury_Caltrops.description>
+  <!-- EN: barricade deployer -->
+  <CWE_Module_AlphaArmoury_BarricadeDeployer.label>desplegador de barricadas</CWE_Module_AlphaArmoury_BarricadeDeployer.label>
+  <!-- EN: This weapon has an attached barricade deployer. Once fired, it can be reloaded using steel. -->
+  <CWE_Module_AlphaArmoury_BarricadeDeployer.description>Esta arma lleva un desplegador de barricadas acoplado. Después de disparar, se puede recargar con acero.</CWE_Module_AlphaArmoury_BarricadeDeployer.description>
+  <!-- EN: pesticide canisters -->
+  <CWE_Module_AlphaArmoury_PesticideCanisters.label>botes de pesticida</CWE_Module_AlphaArmoury_PesticideCanisters.label>
+  <!-- EN: This weapon has an attachment to fire pesticide canisters. They will destroy all blighted plants in a large area. Can be reloaded using chemfuel. -->
+  <CWE_Module_AlphaArmoury_PesticideCanisters.description>Esta arma lleva un accesorio para disparar botes de pesticida, que destruyen todas las plantas plagadas en un área grande. Se puede recargar con quimbustible.</CWE_Module_AlphaArmoury_PesticideCanisters.description>
+  <!-- EN: dehydrator grenades -->
+  <CWE_Module_AlphaArmoury_DehydratorGrenades.label>granadas deshidratadoras</CWE_Module_AlphaArmoury_DehydratorGrenades.label>
+  <!-- EN: This weapon has an attachment to fire dehydrator grenades. They will dry terrain, similar to a moisture pump. Can be reloaded using 10 components. Very expensive, but beats having to wait ages for a moisture pump! -->
+  <CWE_Module_AlphaArmoury_DehydratorGrenades.description>Esta arma lleva un accesorio para disparar granadas deshidratadoras, que secan el terreno como una bomba de humedad. Se puede recargar con 10 componentes. Es muy caro, ¡pero es mejor que esperar una eternidad a una bomba de humedad!</CWE_Module_AlphaArmoury_DehydratorGrenades.description>
+  <!-- EN: broadshield launcher -->
+  <CWE_Module_AlphaArmoury_ShieldLauncher.label>lanzador de escudo amplio</CWE_Module_AlphaArmoury_ShieldLauncher.label>
+  <!-- EN: This weapon has an attached broadshield launcher. Once fired, it must be reloaded using advanced components. -->
+  <CWE_Module_AlphaArmoury_ShieldLauncher.description>Esta arma lleva un lanzador de escudo amplio acoplado. Después de disparar, hay que recargarlo con componentes avanzados.</CWE_Module_AlphaArmoury_ShieldLauncher.description>
+  <!-- EN: anti-tox launcher -->
+  <CWE_Module_AlphaArmoury_AntiToxLauncher.label>lanzador antitoxinas</CWE_Module_AlphaArmoury_AntiToxLauncher.label>
+  <!-- EN: This weapon has an attached anti-tox grenade launcher. Once fired, it must be reloaded using steel. Grenades reduce toxic buildup by 20%. -->
+  <CWE_Module_AlphaArmoury_AntiToxLauncher.description>Esta arma lleva un lanzagranadas antitoxinas acoplado. Después de disparar, hay que recargarlo con acero. Las granadas reducen la acumulación tóxica en un 20%.</CWE_Module_AlphaArmoury_AntiToxLauncher.description>
+  <!-- EN: grapple gun -->
+  <CWE_Module_AlphaArmoury_GrappleGun.label>pistola de anclaje</CWE_Module_AlphaArmoury_GrappleGun.label>
+  <!-- EN: This weapon has a grapple launcher. It can be fired at an enemy target, pulling them toward the wielder, or at an empty tile, propelling the wielder toward that tile. Once fired, it must be reloaded using steel. -->
+  <CWE_Module_AlphaArmoury_GrappleGun.description>Esta arma lleva un lanzador de garfio. Se puede disparar a un enemigo, para atraerlo hacia el portador, o a una celda vacía, para impulsar al portador hacia ella. Después de disparar, hay que recargarlo con acero.</CWE_Module_AlphaArmoury_GrappleGun.description>
+  <!-- EN: attached chainsaw -->
+  <CWE_Module_AlphaArmoury_Chainsaw.label>motosierra acoplada</CWE_Module_AlphaArmoury_Chainsaw.label>
+  <!-- EN: This weapon has an attached chainsaw, just like the Emperor intended. -->
+  <CWE_Module_AlphaArmoury_Chainsaw.description>Esta arma lleva una motosierra acoplada, tal como lo quiso el Emperador.</CWE_Module_AlphaArmoury_Chainsaw.description>
+  <!-- EN: toxic sprayer -->
+  <CWE_Module_AlphaArmoury_ToxicSprayer.label>rociador tóxico</CWE_Module_AlphaArmoury_ToxicSprayer.label>
+  <!-- EN: This weapon has a close quarters sprayer that will create a toxic mist when used in melee range. -->
+  <CWE_Module_AlphaArmoury_ToxicSprayer.description>Esta arma lleva un rociador de corta distancia que suelta una niebla tóxica al usarla en combate cuerpo a cuerpo.</CWE_Module_AlphaArmoury_ToxicSprayer.description>
+  <!-- EN: acid sprayer -->
+  <CWE_Module_AlphaArmoury_AcidSprayer.label>rociador de ácido</CWE_Module_AlphaArmoury_AcidSprayer.label>
+  <!-- EN: This weapon has a close quarters sprayer that will create an acid mist when used in melee range. -->
+  <CWE_Module_AlphaArmoury_AcidSprayer.description>Esta arma lleva un rociador de corta distancia que suelta una niebla ácida al usarla en combate cuerpo a cuerpo.</CWE_Module_AlphaArmoury_AcidSprayer.description>
   <!-- EN: lantern light -->
   <CWE_LanternLight.label>luz de linterna</CWE_LanternLight.label>
   <!-- EN: charge gauss bullet -->
@@ -726,6 +1054,30 @@
   <!-- EN: A hardened, tight focus that concentrates energy on target for greater damage, with a slight near-field alignment penalty. 
             Muzzle for Energy guns. -->
   <CWE_Module_FocusedLanceCone.description>Un enfoque endurecido y estrecho que concentra la energía en el objetivo para infligir más daño, con una ligera penalización de alineación a corta distancia. \n            Bocacha para armas de energía.</CWE_Module_FocusedLanceCone.description>
+  <!-- EN: Incendiary Payload -->
+  <CWE_Module_IncendiaryPayload.label>carga incendiaria</CWE_Module_IncendiaryPayload.label>
+  <!-- EN: An arrow payload that bursts into flame on impact and ignites flammable terrain nearby. -->
+  <CWE_Module_IncendiaryPayload.description>Una carga para flechas que estalla en llamas al impactar y prende el terreno inflamable cercano.</CWE_Module_IncendiaryPayload.description>
+  <!-- EN: Explosive Payload -->
+  <CWE_Module_ExplosivePayload.label>carga explosiva</CWE_Module_ExplosivePayload.label>
+  <!-- EN: An arrow payload that produces a small blast on impact. -->
+  <CWE_Module_ExplosivePayload.description>Una carga para flechas que produce una pequeña explosión al impactar.</CWE_Module_ExplosivePayload.description>
+  <!-- EN: Smoke Payload -->
+  <CWE_Module_SmokePayload.label>carga de humo</CWE_Module_SmokePayload.label>
+  <!-- EN: An arrow payload that spreads a cloud of vision-blocking smoke around the impact. -->
+  <CWE_Module_SmokePayload.description>Una carga para flechas que esparce una nube de humo que tapa la vista alrededor del impacto.</CWE_Module_SmokePayload.description>
+  <!-- EN: Toxic Gas Payload -->
+  <CWE_Module_ToxicGasPayload.label>carga de gas tóxico</CWE_Module_ToxicGasPayload.label>
+  <!-- EN: An arrow payload that releases a cloud of toxic gas around the impact. -->
+  <CWE_Module_ToxicGasPayload.description>Una carga para flechas que suelta una nube de gas tóxico alrededor del impacto.</CWE_Module_ToxicGasPayload.description>
+  <!-- EN: EMP Payload -->
+  <CWE_Module_EMPPayload.label>carga PEM</CWE_Module_EMPPayload.label>
+  <!-- EN: An arrow payload that emits an EMP pulse on impact, disrupting vulnerable electronics nearby. -->
+  <CWE_Module_EMPPayload.description>Una carga para flechas que emite un pulso PEM al impactar y altera los aparatos electrónicos vulnerables cercanos.</CWE_Module_EMPPayload.description>
+  <!-- EN: Deadlife Payload -->
+  <CWE_Module_DeadlifePayload.label>carga de necrovita</CWE_Module_DeadlifePayload.label>
+  <!-- EN: An arrow payload that scatters deadlife dust on impact, raising nearby corpses as shamblers. -->
+  <CWE_Module_DeadlifePayload.description>Una carga para flechas que esparce polvo de necrovita al impactar y levanta como caminantes a los cadáveres cercanos.</CWE_Module_DeadlifePayload.description>
   <!-- EN: Light frame receiver -->
   <CWE_Module_Light_Receiver.label>mecanismos de armazón ligero</CWE_Module_Light_Receiver.label>
   <!-- EN: A light frame receiver reduces weapon weight at the cost of precision. -->
@@ -786,12 +1138,28 @@
   <CWE_Module_EMPInjectorBraid.description>Unos filamentos conductores siembran el disparo para producir ráfagas disruptivas contra la electrónica.        Cargador para armas tipo plasma.</CWE_Module_EMPInjectorBraid.description>
   <!-- EN: red dot scope -->
   <CWF_Module_RedDotScope.label>mira de punto rojo</CWF_Module_RedDotScope.label>
-  <!-- EN: A red dot sight with a bright aiming point. It simplifies aiming and improves accuracy at all effective ranges. -->
-  <CWF_Module_RedDotScope.description>Una mira de punto rojo con un punto de puntería brillante. Simplifica el apuntado y mejora la precisión en todas las distancias efectivas.</CWF_Module_RedDotScope.description>
+  <!-- EN: A red dot sight with a bright aiming point. It improves accuracy primarily at close range. -->
+  <CWF_Module_RedDotScope.description>Una mira de punto rojo con un punto de puntería brillante. Mejora la precisión, sobre todo a corta distancia.</CWF_Module_RedDotScope.description>
   <!-- EN: Eltex stock -->
   <CWE_Module_EltexStock.label>culata de eltex</CWE_Module_EltexStock.label>
   <!-- EN: A stock threaded with psychic focusing materials. While it enhances the wielder’s psychic sensitivity and neural heat dissipation -->
   <CWE_Module_EltexStock.description>Una culata entretejida con materiales de enfoque psíquico. Aumenta la sensibilidad psíquica del portador y la disipación del calor neural.</CWE_Module_EltexStock.description>
+  <!-- EN: Leather String -->
+  <CWE_Module_LeatherString.label>cuerda de cuero</CWE_Module_LeatherString.label>
+  <!-- EN: A twisted leather bowstring that improves shot power and steadiness. Tougher hides give better results. -->
+  <CWE_Module_LeatherString.description>Una cuerda de arco de cuero trenzado que mejora la potencia y la estabilidad del tiro. Los cueros más resistentes dan mejores resultados.</CWE_Module_LeatherString.description>
+  <!-- EN: Silenced String -->
+  <CWE_Module_SilencedString.label>cuerda silenciada</CWE_Module_SilencedString.label>
+  <!-- EN: A padded bowstring that muffles the snap of a shot, improving stealth while hunting. -->
+  <CWE_Module_SilencedString.description>Una cuerda de arco acolchada que amortigua el chasquido del disparo y mejora el sigilo al cazar.</CWE_Module_SilencedString.description>
+  <!-- EN: Silk String -->
+  <CWE_Module_SilkString.label>cuerda de seda</CWE_Module_SilkString.label>
+  <!-- EN: A fine, silk-style braid that steadies aim and lets the archer prepare shots faster at the cost of shot power. Its handling depends on the textile used. -->
+  <CWE_Module_SilkString.description>Una trenza fina, como de seda, que estabiliza la puntería y deja que el arquero prepare sus tiros más rápido, a costa de la potencia. Su manejo depende del textil que se use.</CWE_Module_SilkString.description>
+  <!-- EN: Hyperweave String -->
+  <CWE_Module_HyperweaveString.label>cuerda de hipertejido</CWE_Module_HyperweaveString.label>
+  <!-- EN: A resilient hyperweave bowstring that improves shot power and stability while keeping preparation quick. -->
+  <CWE_Module_HyperweaveString.description>Una cuerda de arco resistente, de hipertejido, que mejora la potencia y la estabilidad del tiro sin hacerlo más lento de preparar.</CWE_Module_HyperweaveString.description>
   <!-- EN: hair trigger -->
   <CWF_Module_HairTrigger.label>gatillo ultrasensible</CWF_Module_HairTrigger.label>
   <!-- EN: An ultra-sensitive trigger with minimal travel and an aggressive reset, enabling extremely rapid bursts. The feather-light break is harder to control, slightly degrading accuracy at all ranges. -->
