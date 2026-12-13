@@ -68,3 +68,14 @@ hay que buscarlo en todos los archivos de la carpeta, no solo en uno.
 | footprint | **área** | El área que ocupa una expansión planificada |
 | Thorn Hive | **Thorn Hive** | Nombre propio (pestaña de investigación y defs de prueba): no se traduce |
 | Vanilla interval | **intervalo del juego base** | Un texto de depuración |
+
+## Agregados el 13-dic-2026 (actualización del 12-dic)
+
+| Inglés | Español | Nota |
+|---|---|---|
+| glow pod | **vaina luminiscente** | Oficial |
+| ship chunk / cargo ship chunk | **escombro de nave** / **escombro de nave de carga** | Oficial |
+| growth vat / cryptosleep casket | **tanque de crecimiento** / **sarcófago de criptosueño** | Oficial |
+| burrow (walls) | **madriguera** (paredes de la madriguera) | |
+| join hive | **unirse a la colmena** | |
+| imprinted on | **tomó como su referente** | La reina joven al aceptar a un colono |
