@@ -284,8 +284,13 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_RD_MihoTemple`. Según el glosario: *trade caravan* va como «caravana mercante», *regular delivery* como «entrega
   regular» y *landing* como «desembarco»; *tile* va como «celda».
   Quedan 1.627 `TODO` en `Keyed` y 65 en `DefInjected` (`RptRaceDiplomacyDef`).
+- Parte Q (Passer y Yuran): hecha. 888 textos: 882 de `Keyed` de Passer (`Rpt_PS_`, `Rpt_RL_EvNxPs…`,
+  `Rpt_NX_OptPs…`, `Rpt_Set_RDG_Passer…`) y de Yuran (`Rpt_YR_`, `Rpt_LX_EvLxYr…`, `Rpt_LX_YuranOffering`,
+  `Rpt_RD_ScenYuranSnakeLabel`), y las fichas `Rpt_RD_Passer` y `Rpt_RD_YuranSnakeScenario`. El glosario suma 16 filas
+  (cargos, rangos y estados de Fukurou Express; etapas, títulos y miko de los Yuran; BlackSnake).
+  Quedan 745 `TODO` en `Keyed` y 59 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte Q: Passer
-y Yuran.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte R: Orostonia,
+Moyo, restos y cierre.

@@ -553,6 +553,22 @@ Se agregan acá a medida que aparezcan, con su origen.
 | Maru-Upper Mountain / Maru-lower Mountain / Deciphers / hunters | Maru de la Montaña Alta / Maru de la Montaña Baja / Descifradores / cazadores | propuesta | Parte P, Maru |
 | Sarira Archive / solver clerk / extra records / analysis records / dyed leather | Archivo Sarira / escribano cobrador / registros extra / registros de análisis / cuero teñido | propuesta | |
 | Decipher certificate / hunter's token / traditional trade partner / Lighthouse status / nameplate | certificado de Descifrador / ficha de cazador / socio de comercio tradicional / condición de Faro / placa con nombre | propuesta | |
+| Fukurou Express / delivery network / client / branch / branch director | Fukurou Express / red de reparto / cliente / sucursal / director de sucursal | propuesta | Parte Q, Passer; *Fukurou Express* y *Cooking Methods* quedan igual |
+| courier / Apprentice / Licensed / Veteran / Three-Star Courier | repartidor / Repartidor aprendiz / con licencia / veterano / Repartidor de tres estrellas | propuesta | Rango: «alcanzó el rango de…», no «se convirtió en» |
+| pioneer / pioneering / cargo appraiser / rescue worker / star-chart maker | pionero / apertura / tasador de carga / rescatista / cartógrafo estelar | propuesta | Los cinco cargos de la sucursal |
+| blacklist / report / removal / explain (a rumor) / give sweets | lista negra / denuncia / retiro / desmentir (explicar) / dar dulces | propuesta | |
+| retrieval crew / retrieval offensive / delivery record / trust floor | equipo de recuperación / ofensiva de recuperación / historial de repartos / confianza mínima | propuesta | |
+| busy-season proxy delivery / peak season / network paralyzed / pursuers | reparto de apoyo de temporada alta / temporada alta / red paralizada / perseguidores | propuesta | *season* aquí no es «estación» |
+| letter delivery / holiday / ghost story gathering / Owl Constellation / young Passer | reparto de cartas / día libre / reunión de historias de fantasmas / Constelación del Búho / cría de Passer | propuesta | |
+| transport pod / prospect / Stardust | cápsula de transporte / candidato / polvo estelar | propuesta | |
+| In-laws / Blood kin / One root | Parientes políticos / Parientes de sangre / Una sola raíz | propuesta | Parte Q, Yuran; etapas de los lazos de matrimonio |
+| Visitor / Worshipers / Offerer / Benefactor / Honored Guest / Amnesty | Visitante / Devotos / Oferente / Benefactor / Huésped de honor / Amnistía | propuesta | Títulos yuran |
+| lesser / Intermediate / highclass Miko / Gannushi / ordination / miko tour | Miko menor / Miko intermedia / Miko de alto rango / Gannushi / ordenación / gira de las miko | propuesta | |
+| worship / Token of trust / Yuran coins of circulation / branch shrine / Yuran Shrine | culto (rendir culto) / ficha de confianza / monedas yuran de circulación / santuario filial / santuario yuran | propuesta | |
+| ritual offering supply / Hanasake / Yuran cherry dango / matchmaking / son-in-law | suministro de ofrendas rituales / hanasake / dango de cerezo yuran / matrimonio concertado / yerno | propuesta | |
+| oracle / foretold offensive / seal stone / Clear weather prayer / lavish (festival) | oráculo / ofensiva anunciada / piedra del sello / oración por el buen tiempo / abundante | propuesta | |
+| BlackSnake / flower shrine / flower priestess / descent / curse / cult faction | BlackSnake / santuario de las flores / sacerdotisa de las flores / descenso / maldición / facción devota | propuesta | *BlackSnake* queda igual; es femenina |
+| ominous entities / disguised / revealed / exposed | entidades siniestras / disfrazada / revelada / descubierta | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
