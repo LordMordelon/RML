@@ -203,7 +203,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   «cápsula de escape» y *cooldown* como «enfriamiento», como dice `GLOSARIO.md`.
   Quedan 13.425 `TODO` en `Keyed` y 139 en `DefInjected` (`RptRaceDiplomacyDef`).
 
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-d`, sobre la parte C): parte D hecha, salvo el paso 0. Traducidos
+  940 textos de `Keyed` de Epona (`Rpt_N6_Ep…`, sucesos `Rpt_RL_EvNxEp…` y opciones con `Ep`) y de Lapin
+  (`Rpt_LP_`, sucesos y opciones con `Lp`), y las fichas `Rpt_RD_Epona` y `Rpt_RD_Lapin`. Términos nuevos en el
+  glosario; *gravship* quedó como «gravinave», como dice `GLOSARIO.md`. Los `{0}` de facción en frases sobre la
+  herencia se reescribieron para no darles género.
+  Quedan 12.485 `TODO` en `Keyed` y 135 en `DefInjected` (`RptRaceDiplomacyDef`).
+
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte D: Epona y
-Lapin.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte E: Milira y
+Moonjelly.

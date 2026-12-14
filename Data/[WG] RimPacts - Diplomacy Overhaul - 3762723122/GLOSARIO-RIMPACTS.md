@@ -369,6 +369,27 @@ Se agregan acá a medida que aparezcan, con su origen.
 | regular delivery / rebuild materials / vodka supply | entrega regular / materiales de reconstrucción / suministro de vodka | propuesta | |
 | refugees' memory / assault liquor reserve | memoria de los refugiados / reserva de licor de asalto | propuesta | |
 
+| Epona Kingdom / Holy King | Reino Epona (el Reino) / Rey Sagrado | propuesta | Parte D (14-dic-2026), Epona |
+| Order of the Unicorns / Robber Barony / robber baron | Orden de los Unicornios (la Orden) / Baronía Bandida Epona / barón bandido | propuesta | |
+| House Welch / Changyue / Varia / regent house | casa Welch / casa Changyue / casa Varia (la caída casa Varia) / casa regente | propuesta | «casa comercial Welch» para *Welch Trading House* |
+| old seal / false lord / pretender / title claim | sello antiguo / falso señor / pretendiente (noble) / reclamo de título | propuesta | |
+| IOU / Welch factory / Welch check / invested stake | pagaré / factoría Welch / freno de Welch / participación invertida | propuesta | *factory* y *trading post* de Welch: «factoría» |
+| patron / patronage / bannerman / summons / levy grievance | patrono / patronazgo / abanderado / convocatoria / agravio por la leva | propuesta | |
+| knighting seal / investiture trust baseline / investiture petition / knighthood | sello de investidura / base de confianza de investidura / petición de investidura / título de caballero | propuesta | |
+| royal favor / investiture merit / cleric / title ladder / rung | honor real / mérito de investidura / clérigo / escala de títulos / peldaño | propuesta | |
+| Church / inquisitor / Pepperite believer / Royal Service | Iglesia / inquisidor / creyente pepperita / Servicio Real | propuesta | |
+| alicorn powder / apothecary | polvo de alicornio / boticario | propuesta | |
+| Destrier / Unipen / Destrier riot / fief | Destrier / Unipen / disturbio Destrier / feudo | propuesta | Destrier y Unipen quedan en inglés |
+| restoration war / restoration raid | guerra de restauración / asalto de restauración | propuesta | |
+| Oath of Redemption / Oath of Salvation | Juramento de Redención | propuesta | El mod usa los dos nombres para lo mismo |
+| Carrot Knights / Lapin Empire Remnants / Lapin Turncoats | Caballeros de la Zanahoria / Remanentes del Imperio Lapin / Renegados Lapin | propuesta | Lapin |
+| marshal / Imperial Marshal / marshalate / corps | mariscal / Mariscal del Imperio / mariscalato / cuerpo | propuesta | «Cuerpo de {0}», «Antiguo cuerpo de {0}» |
+| Grenadiers / Voltigeurs / Artillery / Sappers | Granaderos / Voltígeros / Artillería / Zapadores | propuesta | Los cuatro cuerpos |
+| royalist / revolutionary line / grievance / rations | línea monárquica / línea revolucionaria / agravio / raciones | propuesta | |
+| purge war / join the purge / rally / stragglers | guerra de purga / sumarse a la purga / reagrupación / rezagados | propuesta | |
+| right of succession / declare the imperial succession | derecho de sucesión / declarar la sucesión imperial | propuesta | |
+| maid special forces / forbidden engineering | fuerzas especiales de doncellas / ingeniería prohibida | propuesta | |
+
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
 «{0} fue destruida» sino «Destruyeron a {0}»; no «{0} es nuestra rival» sino «Ahora somos rivales de
