@@ -339,6 +339,20 @@ Se agregan acá a medida que aparezcan, con su origen.
 | moonshine (TTancon) | licor clandestino | propuesta | |
 | seal merit | mérito de sello | propuesta | |
 | trade route income bonus stacking | combinación de bonificaciones de ingresos | propuesta | Ajuste del mod |
+| puppet state policy / slot / upkeep | política del estado títere / espacio / costo de cada cuadrun | propuesta | Parte B (14-dic-2026) |
+| aid headcount / aid equipment | tropas de ayuda / equipo de ayuda | propuesta | Parte B |
+| defense base tier | nivel de defensa base | propuesta | «Defensa base N{0}» en la etiqueta corta |
+| ransom / repatriation / envoys | rescate / repatriación / enviados | propuesta | Parte B |
+| smear campaign / informant / leak | campaña de desprestigio / informante / filtración | propuesta | Parte B |
+| war chest / purge / noble defector | fondo de guerra / purga / noble desertor | propuesta | Sucesos del estado títere |
+| rough pig union / triumphant battle squeal | unión rústica de cerdos / chillido de batalla triunfal | propuesta | Como en `Rpt_Set_RDG_Pigskin_Sum` |
+| shattered empire / punitive expedition | imperio fragmentado / expedición de castigo | propuesta | «el Imperio» cuando va solo |
+| traders guild / exotic goods trader | gremio de comerciantes / comerciante de bienes exóticos | propuesta | |
+| freeholder / knight / baron | terrateniente libre / caballero / barón | propuesta | Como VFE Empire |
+| permanently hostile | hostil para siempre | propuesta | |
+| race-specific diplomacy | diplomacia propia de cada raza | propuesta | Ajuste del mod |
+| Resistance / colonial army | la Resistencia / el ejército colonial | propuesta | Sucesos de MegaCorp y Cane |
+| requisition / toll / nameplate | requisa / peaje / placa con el nombre | propuesta | Opciones de sucesos |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
