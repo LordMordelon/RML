@@ -353,6 +353,21 @@ Se agregan acá a medida que aparezcan, con su origen.
 | race-specific diplomacy | diplomacia propia de cada raza | propuesta | Ajuste del mod |
 | Resistance / colonial army | la Resistencia / el ejército colonial | propuesta | Sucesos de MegaCorp y Cane |
 | requisition / toll / nameplate | requisa / peaje / placa con el nombre | propuesta | Opciones de sucesos |
+| colonization war / colonization stability | guerra de colonización / estabilidad de la colonización | propuesta | Parte C (14-dic-2026), Cane |
+| colony ship / landing / imperial subjects | nave colonial / aterrizaje / súbditos imperiales | propuesta | El aterrizaje de la nave no es el «desembarco» de las misiones del frente |
+| Imperial Resistance / safehouse / wanted level | Resistencia Imperial / piso franco / nivel de búsqueda | propuesta | «la resistencia» en minúscula cuando va sola, como en el inglés |
+| auxiliary / merit / auxiliary centurion / honorary colonist officer | auxiliar / mérito / centurión auxiliar / oficial colono honorario | propuesta | Rangos del servicio auxiliar |
+| combined sweep / regional cleansing / threat designation | limpieza conjunta / limpieza regional / declarar amenaza | propuesta | |
+| desertion wave / beachhead / underground | ola de deserción / cabeza de playa / clandestinidad | propuesta | |
+| expendable troops / levy | tropas desechables / leva, reclutado | propuesta | |
+| courier / comrade / brother in arms | mensajero / camarada / hermano de armas | propuesta | Etapas de la red de la resistencia |
+| Solidaritism / Solidaritist | solidarismo / solidarista | propuesta | En minúscula; «Comité Antisolidarista» con mayúscula |
+| Carabinieri / Mastino / Somniator / Resistenza | Carabinieri / Mastino / Somniator / Resistenza | propuesta | Nombres propios del mod de los Cane: quedan en su idioma |
+| canary scouts | canarios exploradores | propuesta | Los Cane que prueban el aire |
+| unification war / provisional government / reconstruction government | guerra de unificación / gobierno provisional / gobierno de reconstrucción | propuesta | Carnarodian |
+| reconstruction score / stage | puntaje de reconstrucción / etapa | propuesta | |
+| regular delivery / rebuild materials / vodka supply | entrega regular / materiales de reconstrucción / suministro de vodka | propuesta | |
+| refugees' memory / assault liquor reserve | memoria de los refugiados / reserva de licor de asalto | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
