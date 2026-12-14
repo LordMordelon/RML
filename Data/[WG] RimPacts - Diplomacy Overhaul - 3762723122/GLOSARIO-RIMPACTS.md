@@ -542,6 +542,17 @@ Se agregan acá a medida que aparezcan, con su origen.
 | Lantern Relief / relief party / Join the Relief / Relief Supply / Lantern Ledger / Community of the Light | Ayuda de las Linternas / grupo de ayuda / Sumarse a la ayuda / Suministro de ayuda / Registro de Linternas / Comunidad de la Luz | propuesta | |
 | Path of Staff / Path of Sword / Nameless Path / knight order / Guardian Sigil / Purifying Flame | Senda del Báculo / Senda de la Espada / Senda Sin Nombre / orden de caballería / Sello Guardián / Llama Purificadora | propuesta | |
 | Radiant Flare / Guardian Flare / Tower of Light / Corrector / Sanctuary / Astridite | Bengala Radiante / Bengala Guardiana / Torre de la Luz / Corrector / Santuario / astridita | propuesta | Uriel y Raphael quedan igual |
+| military ledger / Expose ledger / major offensive / hegemon / call a coalition / armored base | registro militar / Exponer el registro / gran ofensiva / hegemón / convocar una coalición / base blindada | propuesta | Parte P, Miho |
+| patron level / patron / senior / big / top patron / top donor / patron ledger | nivel de patrocinio / Mecenas / Mecenas mayor / Gran mecenas / Mecenas principal / mayor donante / registro de mecenas | propuesta | |
+| fox noble / high noble / fox satrap / sunflower embargo / smuggling route | noble zorro / alto noble / sátrapa zorro / embargo de girasoles / ruta de contrabando | propuesta | |
+| Miho military entity / Bingyue state church / Miho Third Empire / Blood Moon Temple | Entidad militar Miho / iglesia estatal de Bingyue / Tercer Imperio Miho / Templo de la Luna de Sangre | propuesta | Führer, Star Ring, Origin y Eltex quedan igual |
+| personal accident insurance / premium / claim / loss adjuster / lapsed | seguro de accidentes personales / prima / reclamo / perito / caducada | propuesta | |
+| ragtag army / merit / enlistment / promotion petition / purge order / Stamps | ejército de desarrapados / mérito / alistamiento / petición de ascenso / orden de purga / Sellos | propuesta | |
+| Rabbitish Empire / governorate / empress / edict / empire's gaze / lunar city stockpile | Imperio Rabbitish / gobernación / emperatriz / edicto / mirada del imperio / reserva de la ciudad lunar | propuesta | Parte P, Rabbie; *planetarium* y *Planetarium Tea* quedan igual |
+| wind trap / harvesting rights contract / spice expedition / spice levy / site pre-consultation | trampa de viento / contrato de derechos de cosecha / expedición de especia / tributo de especia / consulta previa del sitio | propuesta | Mirada: «recelosa», «atenta», «indiferente» |
+| Maru-Upper Mountain / Maru-lower Mountain / Deciphers / hunters | Maru de la Montaña Alta / Maru de la Montaña Baja / Descifradores / cazadores | propuesta | Parte P, Maru |
+| Sarira Archive / solver clerk / extra records / analysis records / dyed leather | Archivo Sarira / escribano cobrador / registros extra / registros de análisis / cuero teñido | propuesta | |
+| Decipher certificate / hunter's token / traditional trade partner / Lighthouse status / nameplate | certificado de Descifrador / ficha de cazador / socio de comercio tradicional / condición de Faro / placa con nombre | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no

@@ -276,8 +276,16 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   «diálogos de paz», *specialty goods* como «bienes de especialidad» y *supply disruption* como «sabotaje de
   suministros».
   Quedan 2.672 `TODO` en `Keyed` y 77 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-p`, sobre la parte O): parte P hecha, salvo el paso 0. Traducidos
+  1.045 textos de `Keyed` de Miho (`Rpt_MH_`, incluido `Rpt_MH_Br…`, `Rpt_LX_EvLxMh…`, `Rpt_LX_MihoUniform`), de Rabbie
+  (`Rpt_RB_`, `Rpt_NS_Rb…`, `Rpt_RL_EvNxRb…`, `Rpt_NX_TripBackNxRb…`, `Rpt_RD_ScenRabbie…`, `Rpt_Set_RDG_Rabbie…`) y de
+  Maru (`Rpt_MR_`, `Rpt_NS_Mr…`, `Rpt_RL_EvNxMr…`, `Rpt_NX_TripBackNxMr…`, `Rpt_RD_ScenMaru…`, `Rpt_Set_RDG_Maru…`), y las
+  fichas `Rpt_RD_Rabbie`, `Rpt_RD_Maru`, `Rpt_RD_MihoSrcMilitary`, `Rpt_RD_MihoFuri`, `Rpt_RD_MihoThirdEmpire` y
+  `Rpt_RD_MihoTemple`. Según el glosario: *trade caravan* va como «caravana mercante», *regular delivery* como «entrega
+  regular» y *landing* como «desembarco»; *tile* va como «celda».
+  Quedan 1.627 `TODO` en `Keyed` y 65 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte P: Miho,
-Rabbie y Maru.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte Q: Passer
+y Yuran.
