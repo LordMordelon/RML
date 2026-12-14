@@ -497,6 +497,16 @@ Se agregan acá a medida que aparezcan, con su origen.
 | feud / reverse scale / cooperation pledge / arms supply contract | rencilla / escama invertida / juramento de cooperación / contrato de suministro de armas | propuesta | Parte J, Far Easterner |
 | diplomatic offensive / frame-up / exposure / reconciliation drinks | ofensiva diplomática / montaje / denuncia / tragos de reconciliación | propuesta | |
 | gift of face / aid mission / allegiance / national power / Enlightenment Academy | regalo de prestigio / misión de ayuda / lealtad / poder nacional / Academia de la Ilustración | propuesta | |
+| Rorensian Imperial Diet / Diet / duchy / duke / landgrave / margrave | Dieta Imperial Rorensiana / Dieta / ducado / duque / landgrave / margrave | propuesta | Parte K, Roren |
+| Rorensian Goddess Church / Inquisitor / Episcopus / Holy Law 512 | Iglesia de la Diosa Rorensiana / Inquisidor / Episcopus / Ley Sagrada 512 | propuesta | |
+| levy / grievance / war of succession / hostage clause / betrothal / courtier | leva / agravio / guerra de sucesión / cláusula de rehenes / compromiso / cortesano | propuesta | |
+| (Un)sanctioned Parish / sanction review / self-ordain | Parroquia (no) reconocida / revisión de reconocimiento / autoordenarse | propuesta | |
+| holy water (sealed / unsealed) / persona cores / forbidden books / unsanctioned machine intelligence | agua bendita (sellada / sin sello) / núcleos de persona / libros prohibidos / inteligencia artificial no autorizada | propuesta | |
+| heresy verdict / crusade / purification / purifiers / penitent squad / take a side | veredicto de herejía / cruzada / purificación / purificadores / escuadrón penitente / tomar partido | propuesta | |
+| ascension notice / ascension rite / recovery envoy / Deliverer / prophesied doom / Three Powers | aviso de ascensión / rito de ascensión / enviado de recuperación / Libertador / perdición profetizada / Tres Poderes | propuesta | |
+| fief / lord / investiture / share (of a fief) / contribution ledger / spectator battles | feudo / señor / investidura / parte / registro de aportes / batallas como espectador | propuesta | Parte K, Mariponica; *Encomienda*, *Custodios* y *Magna Group* quedan |
+| conquest war / protection contract / protection fee / security contract / response force | guerra de conquista / contrato de protección / tarifa de protección / contrato de seguridad / fuerza de respuesta | propuesta | |
+| tribute level Light / Normal / Heavy / yield / native / revolt / leak conquest plan | nivel de tributo Ligero / Normal / Pesado / rendimiento / nativo / revuelta / filtrar el plan de conquista | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no

@@ -246,8 +246,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_RD_GoblinSavageTribe`, `Rpt_RD_GoblinSavageMedieval`, `Rpt_RD_GoblinCivilTribe`, `Rpt_RD_GoblinCivilMedieval`
   y `Rpt_RD_GoblinScenario`. El ritual *Ignite goblin beacon* queda en inglés, como los demás rituales de mods.
   Quedan 6.815 `TODO` en `Keyed` y 95 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-k`, sobre la parte J): parte K hecha, salvo el paso 0. Traducidos
+  863 textos de `Keyed` de Roren (`Rpt_N6_Ro…`, sucesos y opciones con `Ro`, el escenario de la vanguardia) y de
+  Mariponica (`Rpt_MP_`, sucesos y opciones con `Mp`), y las fichas `Rpt_RD_Roren` y `Rpt_RD_MariponicaCustodios`.
+  Las claves que mezclan Legion y Mariponica (`Rpt_N6_LgcRkMp`, `Rpt_N6_LgcScMpHand`, `Rpt_RL_EvNxLgMpDemand…`,
+  `Rpt_NX_OptLgMp…`) quedan para la parte N. *Encomienda*, *Custodios* y *Magna Group* quedan como nombres.
+  Quedan 5.952 `TODO` en `Keyed` y 91 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte K: Roren y
-Mariponica.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte L: MoeLotl y
+Vivi.
