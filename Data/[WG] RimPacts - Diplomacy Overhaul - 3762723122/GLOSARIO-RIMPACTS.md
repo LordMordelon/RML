@@ -390,6 +390,21 @@ Se agregan acá a medida que aparezcan, con su origen.
 | right of succession / declare the imperial succession | derecho de sucesión / declarar la sucesión imperial | propuesta | |
 | maid special forces / forbidden engineering | fuerzas especiales de doncellas / ingeniería prohibida | propuesta | |
 
+| liberation crusade / Conclave / council | cruzada de liberación / Cónclave / consejo | propuesta | Parte E (14-dic-2026), Milira |
+| assignment / duty / crusade powers | encargo / deber / poderes de cruzada | propuesta | |
+| tyranny score / tyranny judgment / accusation | puntaje de tiranía / juicio de tiranía / acusación | propuesta | |
+| liberated government / liberated-state governor | gobierno liberado / gobernador de estado liberado | propuesta | |
+| endless war / truce / mediate | guerra sin fin / tregua / mediar | propuesta | Cradle, Abyssal Coalition y los nombres de objetos del mod Milira quedan en inglés |
+| worship / Awe / Angelic Cult / descent / heresy | adoración / asombro / culto angélico / descenso / herejía | propuesta | |
+| holy site / pilgrim caravan / tribute collector / offering | lugar sagrado / caravana de peregrinos / recaudador de ofrendas / ofrenda | propuesta | |
+| Ground Supply Cooperation / quarter day | cooperación de suministros terrestre / día de cuadrun | propuesta | |
+| Vanguard Command / Troop Dispatch / Forward Base / Council Voice | Mando de vanguardia / Envío de tropas / Base de avanzada / Voz en el consejo | propuesta | |
+| hegemon / Kin first | hegemón / «Primero los nuestros» | propuesta | Como en el resto del mod |
+| Lunazel / Wisejelly / Consum jelly / Tentaku / Tengoog / Tenzabi | sin traducir | propuesta | Nombres del mod Moonjelly, Parte E |
+| seal / unseal / reseal | sellado / liberar / volver a sellar | propuesta | *seal* aquí no es el animal |
+| leaked gear / licensed gear / gear recovery | equipo filtrado / equipo con licencia / recuperación de equipo | propuesta | |
+| selection trial / pilot / citizen / term | prueba de selección / piloto / ciudadano / periodo | propuesta | |
+
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
 «{0} fue destruida» sino «Destruyeron a {0}»; no «{0} es nuestra rival» sino «Ahora somos rivales de

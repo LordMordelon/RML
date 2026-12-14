@@ -210,7 +210,13 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   herencia se reescribieron para no darles género.
   Quedan 12.485 `TODO` en `Keyed` y 135 en `DefInjected` (`RptRaceDiplomacyDef`).
 
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-e`, sobre la parte D): parte E hecha, salvo el paso 0. Traducidos
+  1.011 textos de `Keyed` de Milira (`Rpt_ML_`, `Rpt_NS_Ml…`, sucesos `Rpt_RL_EvNxMl…`, `Rpt_LX_EvLxMl…`) y de
+  Moonjelly (`Rpt_MJ_`, sucesos y opciones con `Mj`), y las fichas `Rpt_RD_Milira` y `Rpt_RD_Moonjelly`. Los nombres
+  de los mods Milira y Moonjelly (facciones, objetos, rangos) quedan en inglés, como dice el glosario.
+  Quedan 11.474 `TODO` en `Keyed` y 131 en `DefInjected` (`RptRaceDiplomacyDef`).
+
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte E: Milira y
-Moonjelly.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte F: TTancon y
+Kiiro.
