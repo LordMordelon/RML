@@ -270,8 +270,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_RD_Legion.scenarioLetterVariants` queda para la parte R. Según el glosario: *casus belli* queda igual,
   *contract* va como «contrato», *suppressed* como «suprimido» y *permanently hostile* como «hostil para siempre».
   Quedan 3.426 `TODO` en `Keyed` y 79 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-o`, sobre la parte N): parte O hecha, salvo el paso 0. Traducidos
+  754 textos de `Keyed` de Wolfein (`Rpt_WF_`, `Rpt_RL_EvNxWf…`, `Rpt_NX_OptWf…`, `Rpt_LX_EvLxWf…`, `Rpt_RD_ScenWolfein…`)
+  y de Monolyn (`Rpt_MN_`, `Rpt_LX_EvLxMo…`), y la ficha `Rpt_RD_Wolfein`. Según el glosario: *peace talks* va como
+  «diálogos de paz», *specialty goods* como «bienes de especialidad» y *supply disruption* como «sabotaje de
+  suministros».
+  Quedan 2.672 `TODO` en `Keyed` y 77 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte O: Wolfein y
-Monolyn.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte P: Miho,
+Rabbie y Maru.
