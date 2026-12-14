@@ -232,8 +232,16 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   de Kijin (`Rpt_KJ_`, sucesos y opciones con `Kj`), y las fichas `Rpt_RD_Admarian` y `Rpt_RD_Kijin`. Los nombres de
   las facciones Admarian (*Araman Empire*, *Tributary States…*, *…Rebels*) quedan en inglés.
   Quedan 8.842 `TODO` en `Keyed` y 117 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-i`, sobre la parte H): parte I hecha, salvo el paso 0. Traducidos
+  1.100 textos de `Keyed` de Ratkin (`Rpt_RK_`, `Rpt_N6_Rk…`, sucesos y opciones con `Rk`, el fin de la guerra civil,
+  la Asamblea Nacional del Asentamiento Arenoso) y de Atar (`Rpt_AT_`, sucesos y opciones con `At`, el escenario
+  `Rpt_RD_ScenAtar`), y las fichas `Rpt_RD_AtarScenario`, `Rpt_RD_RatkinCommune`, `Rpt_RD_RatkinPMC`,
+  `Rpt_RD_RatkinSandy`, `Rpt_RD_RatkinJerboa` y `Rpt_RD_RatkinRkdu`. `Rpt_N6_LgcRk…` queda para la parte N (Legion),
+  `Rpt_N6_RoRk…` para la K (Roren), y `Rpt_MH_BrRejoinAt`, `Rpt_NX_NeedSpyAt` y `Rpt_YR_OracleDoneAt` para la P, la R
+  y la Q. *Helios Fortress* y *Oberonia Aurea* quedan en inglés, como en la versión anterior.
+  Quedan 7.742 `TODO` en `Keyed` y 105 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte I: Ratkin y
-Atar.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte J: Goblin y
+Far Easterner.
