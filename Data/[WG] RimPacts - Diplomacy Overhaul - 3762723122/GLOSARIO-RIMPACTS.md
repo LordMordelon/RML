@@ -466,6 +466,26 @@ Se agregan acá a medida que aparezcan, con su origen.
 | envoy party / petition / token / seal | comitiva de enviados / petición / prenda / sello | propuesta | Kijin |
 | food aid / den / bounty / purge | ayuda alimentaria / guarida / recompensa / purga | propuesta | Kijin |
 | monumental statue / broadcast / royal or noble background | estatua monumental / transmisión / origen real o noble | propuesta | Kijin |
+| Ratkin PMC / Ratkin Commune | PMC Ratkin / Comuna Ratkin | propuesta | Parte I (14-dic-2026), Ratkin |
+| Sandy Settlement / Desert Jerboa Gang / Democratic Union | Asentamiento Arenoso / Banda del Jerbo del Desierto / Unión Democrática | propuesta | |
+| National Assembly / special zone / frontier / seat | Asamblea Nacional / zona especial / frontera / escaño | propuesta | |
+| motion / agenda / lobby for, against / hawks | moción / tabla / presionar a favor, en contra / halcones | propuesta | |
+| arrears ledger / principal relief / national levy / national code | libro de deudas atrasadas / alivio del capital / leva nacional / código nacional | propuesta | |
+| gang purge / ground front / tunnel incursion / fence, fenced goods | purga de bandas / frente de tierra / ataque por túnel / reducidor, bienes reducidos | propuesta | |
+| unification war / temporary truce / Final Reckoning / gone underground | guerra de unificación / tregua temporal / Ajuste de Cuentas Final / paso a la clandestinidad | propuesta | |
+| cell network / uprising / heretic hunt / base food | red de células / alzamiento / caza de herejes / comida base | propuesta | |
+| contract money / auction / bid / credit / breach | dinero del contrato / subasta / oferta / crédito / incumplimiento | propuesta | PMC |
+| out of control / call-up / subcontractor branch | fuera de control / convocatoria / rama subcontratista | propuesta | |
+| Ideals or Profit / olive branch / patronage | Ideales o ganancia / rama de olivo / patrocinio | propuesta | |
+| company vault / liaison / withdrawal (the retreat) / revolutionary funds | bóveda de la compañía / enlace / retirada / fondos revolucionarios | propuesta | |
+| standing contract / settlement (day) / quota | contrato permanente / (día de) liquidación / cuota | propuesta | No es «asentamiento» |
+| feudal supply / underground food purchase | suministro feudal / compra clandestina de comida | propuesta | |
+| city-state / guard / pardon / exile / runaway / fugitive hunter | ciudad-estado / guardia / indulto / exilio / fuga / cazador de fugitivos | propuesta | |
+| homecoming / territory / encroachment / hot lands | regreso a casa / territorio / invasión / tierras cálidas | propuesta | |
+| survey request / survey log / support points / imperial contribution / harmony introduction | solicitud de estudio / bitácora de estudio / puntos de apoyo / aporte imperial / presentación de armonía | propuesta | Oberonia Aurea |
+| endless war / jousting tournament / dog tags / peppermint candy | guerra sin fin / torneo de justas / placas de identificación / caramelos de menta | propuesta | |
+| flame front / crater mining / regular supply contract / joint action, joint offensive | frente de llamas / minería de cráter / contrato de suministro regular / acción conjunta, ofensiva conjunta | propuesta | Parte I, Atar |
+| fortress rescue / target designation / remnants of flame / magma spider thread / volcano ore | rescate de la fortaleza / elección de objetivo / restos de llama / hilo de araña de magma / mineral volcánico | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
