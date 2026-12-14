@@ -240,8 +240,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_N6_RoRk…` para la K (Roren), y `Rpt_MH_BrRejoinAt`, `Rpt_NX_NeedSpyAt` y `Rpt_YR_OracleDoneAt` para la P, la R
   y la Q. *Helios Fortress* y *Oberonia Aurea* quedan en inglés, como en la versión anterior.
   Quedan 7.742 `TODO` en `Keyed` y 105 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-j`, sobre la parte I): parte J hecha, salvo el paso 0. Traducidos
+  927 textos de `Keyed` de Goblin (`Rpt_N6_Gb…`, `Rpt_GB_`, sucesos y opciones con `Gb`, el escenario
+  `Rpt_RD_ScenGoblin`) y de Far Easterner (`Rpt_FE_`, sucesos y opciones con `Fe`), y las fichas
+  `Rpt_RD_GoblinSavageTribe`, `Rpt_RD_GoblinSavageMedieval`, `Rpt_RD_GoblinCivilTribe`, `Rpt_RD_GoblinCivilMedieval`
+  y `Rpt_RD_GoblinScenario`. El ritual *Ignite goblin beacon* queda en inglés, como los demás rituales de mods.
+  Quedan 6.815 `TODO` en `Keyed` y 95 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte J: Goblin y
-Far Easterner.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte K: Roren y
+Mariponica.

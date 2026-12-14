@@ -486,6 +486,17 @@ Se agregan acá a medida que aparezcan, con su origen.
 | endless war / jousting tournament / dog tags / peppermint candy | guerra sin fin / torneo de justas / placas de identificación / caramelos de menta | propuesta | |
 | flame front / crater mining / regular supply contract / joint action, joint offensive | frente de llamas / minería de cráter / contrato de suministro regular / acción conjunta, ofensiva conjunta | propuesta | Parte I, Atar |
 | fortress rescue / target designation / remnants of flame / magma spider thread / volcano ore | rescate de la fortaleza / elección de objetivo / restos de llama / hilo de araña de magma / mineral volcánico | propuesta | |
+| exploits / boss / high boss / meat lord | hazañas / jefe / gran jefe / señor de la carne | propuesta | Parte J, Goblin |
+| savage goblin band / civilized goblins / hobgoblin / lesser goblin / thin goblin | banda goblin salvaje / goblins civilizados / hobgoblin / goblin menor / goblin flaco | propuesta | |
+| raiding party / squad / ambush / intel / ransom | partida de asalto / escuadrón / emboscada / información / rescate | propuesta | |
+| example (made an example of) / protection fee / bargain, haggling | escarmiento / pago de protección / acuerdo, regateo | propuesta | |
+| tribute demand / beacon muster / submission demand | exigencia de tributo / convocatoria con baliza / exigencia de sumisión | propuesta | |
+| hunting party / hunting coalition / bounty hunters / Goblin Hunters / Rose Knights | partida de caza / coalición de caza / cazarrecompensas / Cazadores de Goblins / Caballeros de la Rosa | propuesta | |
+| raid war / toll contract / tribute pact / tribute chain / beggar band | guerra de saqueo / contrato de peaje / pacto de tributo / cadena de tributo / banda de mendigos | propuesta | |
+| brokerage / chokepoint / settlement day | mediación / paso estrecho / día de liquidación | propuesta | |
+| feud / reverse scale / cooperation pledge / arms supply contract | rencilla / escama invertida / juramento de cooperación / contrato de suministro de armas | propuesta | Parte J, Far Easterner |
+| diplomatic offensive / frame-up / exposure / reconciliation drinks | ofensiva diplomática / montaje / denuncia / tragos de reconciliación | propuesta | |
+| gift of face / aid mission / allegiance / national power / Enlightenment Academy | regalo de prestigio / misión de ayuda / lealtad / poder nacional / Academia de la Ilustración | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
