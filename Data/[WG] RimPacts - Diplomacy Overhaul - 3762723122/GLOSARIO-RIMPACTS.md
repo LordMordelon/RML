@@ -404,6 +404,28 @@ Se agregan acá a medida que aparezcan, con su origen.
 | seal / unseal / reseal | sellado / liberar / volver a sellar | propuesta | *seal* aquí no es el animal |
 | leaked gear / licensed gear / gear recovery | equipo filtrado / equipo con licencia / recuperación de equipo | propuesta | |
 | selection trial / pilot / citizen / term | prueba de selección / piloto / ciudadano / periodo | propuesta | |
+| turf / zone (TTancon) | territorio | propuesta | Los dos son lo mismo; «guerra de territorio», «disputa de territorio» |
+| boss / godfather / second boss | jefe / padrino / segundo jefe | propuesta | |
+| action leader / capo | capo | propuesta | Los dos son lo mismo |
+| staff / consigliere | consigliere | propuesta | |
+| fixer | ejecutor | propuesta | «make an example» → «dar un escarmiento» |
+| Soldato / soldati | soldato / soldati | propuesta | Italiano, como en el inglés |
+| chart (TTancon) | organigrama | propuesta | |
+| protection money / hush money / blood money / blood price | dinero de protección / dinero por silencio / dinero de sangre / precio de sangre | propuesta | |
+| drinks tab / drink debt | cuenta de tragos / deuda de tragos | propuesta | |
+| original business ledger / organization ledger / blood ledger | libro de cuentas original / registro de la organización / libro de sangre | propuesta | |
+| rat / rat rumor / informant | soplón / rumor de soplón / informante | propuesta | |
+| Day of Reckoning | Día del Ajuste de Cuentas | propuesta | |
+| an offer they can't refuse | una oferta que no puede rechazar | propuesta | |
+| leverage | puntos de presión / con qué presionar | propuesta | |
+| execute (a target) / mark a traitor / lose face | liquidar / marcar a un traidor / perder prestigio | propuesta | |
+| family meeting / agenda / proposal | reunión de la familia / tema / propuesta | propuesta | |
+| hitman | sicario | propuesta | |
+| Kiiro seclusion place | lugar de retiro Kiiro | propuesta | El acto de *seclusion* es «aislamiento» |
+| wandering band / home village / invader ledger | banda errante / aldea hogar / registro de invasores | propuesta | |
+| messenger progress / greeting messenger | avance del mensajero / mensajero de saludo | propuesta | |
+| schoolhouse / learning points | escuela / puntos de enseñanza | propuesta | |
+| schizonepeta mixed herbs | hierbas mixtas de schizonepeta | propuesta | «Schizonepeta» queda como en el mod Kiiro |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
