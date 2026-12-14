@@ -525,6 +525,14 @@ Se agregan acá a medida que aparezcan, con su origen.
 | herd / wandering herd / settled herd / new paradise / Chief / Matriarch / herd's path | manada / manada errante / manada asentada / paraíso nuevo / Jefe / Matriarca / camino de la manada | propuesta | Parte M, Bori |
 | ivy tea / anti-insect expedition / insect threat / insect hive / sticky grenade / extermination funds | té de hiedra / expedición contra insectos / amenaza de insectos / nido de insectos / granada adhesiva / fondos para el exterminio | propuesta | |
 | Wisera restoration share / dividend / overtime order / survey duty / Wisteria Corporation | participación de restauración de Wisera / dividendo / orden de horas extra / servicio de estudio / Corporación Glicina | propuesta | |
+| Legion / Aegis Corporation / Mars Cult / mindchip / doctrine drift | Legión / Corporación Aegis / Culto de Marte / chip mental (Chip Mental) / deriva doctrinal | propuesta | Parte N, Legion |
+| Advanced/Standard Corporate Warbonds / Velatol / ration / own refining | Bonos de Guerra Corporativos Avanzados/Estándar / Velatol / ración / refinado propio | propuesta | *Velatol* queda en inglés |
+| unreturned unit / return review / detachment / expeditionary fleet / recall writ / Halo officer | unidad sin regreso / revisión de regreso / destacamento / flota expedicionaria / citación de regreso / oficial Halo | propuesta | |
+| service score / contract reconstruction / Executive Order 188 / supply depot / suppression campaign / reforming | puntaje de servicio / reconstrucción por contrato / Orden Ejecutiva 188 / depósito de suministros / campaña de supresión / en reorganización | propuesta | |
+| Military Police / Drill Sergeant / research observation team / false flag / screening request / operation orders | Policía Militar / Sargento Instructor / equipo de observación de investigación / bandera falsa / pedido de control / órdenes de operación | propuesta | |
+| Cleanup Devil / AOC Group / AOC Planet Audit Support Team / AOC Operations Support Team / AOC Fallers | Diablo de la Limpieza / Grupo AOC / Equipo de Apoyo a la Auditoría Planetaria AOC / Equipo de Apoyo a Operaciones AOC / Rezagados AOC | propuesta | Parte N, AOC |
+| HQ / flagship / mothership / recall order / purge site / dumping / Anvil Team | sede central / nave insignia / nave nodriza / orden de regreso / sitio de purga / botar basura / Equipo Yunque | propuesta | |
+| AOC Rotalty Service Points / AOC Trash / toxic wastepack / audit grade / forbidden facility / audit team leader | Puntos de Servicio Rotalty AOC / basura AOC / paquete de residuos tóxicos / nota de la auditoría / instalación prohibida / quien dirige el equipo de auditoría | propuesta | sin género para el jefe del equipo |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
