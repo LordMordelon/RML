@@ -515,6 +515,16 @@ Se agregan acá a medida que aparezcan, con su origen.
 | Vivi Federation / threat ledger / threat mark / counterattack expedition / reparation / cohesion | Federación Vivi / registro de amenazas / marca de amenaza / expedición de contraataque / reparación / cohesión | propuesta | Parte L, Vivi |
 | honey trade clause / honey dues / federation nest / new nest / federation council / guard cooperation pact | cláusula del comercio de miel / cuota de miel / nido federado / nido nuevo / consejo de la federación / pacto de cooperación de la guardia | propuesta | |
 | Royal Vivi / royal jelly / everflower / vivi hatchery / titanic hornet / sow discord | Vivi Real / jalea real / flor eterna / criadero de vivi / avispón titánico / sembrar discordia | propuesta | |
+| Anty Hive / Hive outpost / Hive cluster / Hive aggregation / breeding ground / Mutants | Colmena Anty / puesto de avanzada de la Colmena / cúmulo de la Colmena / agregación de la Colmena / criadero / Mutantes | propuesta | Parte M, Anty |
+| Anty Symbiotic-Hive / Anty Invasion-Hive / Mutant Hive / Transition Refleum | Colmena Simbiótica Anty / Colmena de Invasión Anty / Colmena Mutante / Transition Refleum | propuesta | *Refleum* queda en inglés |
+| chocolate truce / Anty Ceasefire Exchange Group / Special diplomat / war game / real war | tregua de chocolate / Grupo de Intercambio del Alto el Fuego Anty / Diplomático especial / juego de guerra / guerra real | propuesta | |
+| Aphid / Aphid extract / Recyclecore / corpse delivery contract / Plenty / levy | Pulgón / extracto de Pulgón / Recyclecore / contrato de entrega de cadáveres / abundancia / leva | propuesta | |
+| Medal of Hive / scout landing / main-force drop / deciding day / swarming / planet takeover | Medalla de la Colmena / desembarco de exploradores / caída de la fuerza principal / día de definición / enjambre / toma del planeta | propuesta | |
+| Century War / Hundred Years' War / truce fund / preemptive strike / reprisal drop / reclaim offensive | Guerra del Siglo / Guerra de los Cien Años / fondo de tregua / ataque preventivo / caída de represalia / ofensiva de recuperación | propuesta | Parte M, Anty y Bori |
+| Younghyundae / Chiffon / Dingo / Aris / Wisera | Younghyundae / Chiffon / Dingo / Aris / Wisera | propuesta | quedan en inglés |
+| herd / wandering herd / settled herd / new paradise / Chief / Matriarch / herd's path | manada / manada errante / manada asentada / paraíso nuevo / Jefe / Matriarca / camino de la manada | propuesta | Parte M, Bori |
+| ivy tea / anti-insect expedition / insect threat / insect hive / sticky grenade / extermination funds | té de hiedra / expedición contra insectos / amenaza de insectos / nido de insectos / granada adhesiva / fondos para el exterminio | propuesta | |
+| Wisera restoration share / dividend / overtime order / survey duty / Wisteria Corporation | participación de restauración de Wisera / dividendo / orden de horas extra / servicio de estudio / Corporación Glicina | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no

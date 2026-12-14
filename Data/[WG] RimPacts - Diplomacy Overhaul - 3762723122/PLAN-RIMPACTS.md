@@ -258,8 +258,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_LX_EvLxMo…` es de Monolyn, no de MoeLotl, y queda para la parte O. Las variantes de carta de escenario
   (`scenarioLetterVariants`) siguen pendientes para la parte R.
   Quedan 5.185 `TODO` en `Keyed` y 87 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-m`, sobre la parte L): parte M hecha, salvo el paso 0. Traducidos
+  957 textos de `Keyed` de Anty (`Rpt_AN_`, `Rpt_RL_EvNxAn…`, `Rpt_NX_OptAn…`, `Rpt_Set_RDG_Anty`), de la guerra
+  Anty y Bori (`Rpt_AB_`) y de Bori (`Rpt_BO_`, `Rpt_LX_EvLxBo…`, `Rpt_LX_EvLxBr…`), y las fichas `Rpt_RD_Anty` y
+  `Rpt_RD_BoriWisteriaScenario`. `Rpt_MH_Br…` es de Miho y queda para la parte P. *settler* va como «colonizador»
+  y *outpost* como «puesto de avanzada», según el glosario.
+  Quedan 4.228 `TODO` en `Keyed` y 83 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte M: Anty y
-Bori.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte N: Legion y
+AOC.
