@@ -446,6 +446,26 @@ Se agregan acá a medida que aparezcan, con su origen.
 | pro-mint / anti-mint / taste ledger | promenta / antimenta / registro de gustos | propuesta | Mincho |
 | Mincho Pact / elders&apos; council | Pacto Mincho / consejo de ancianos | propuesta | Mincho |
 | poultice | cataplasma | propuesta | |
+| Araman Empire / Tributary States of the Araman Empire / Araman Empire Rebels | sin traducir (nombres de facciones de otro mod); «el imperio», «los rebeldes» | propuesta | Admarian |
+| Council of Elders / house elders / succession candidate | Consejo de Ancianos / ancianos de las casas / candidato a la sucesión | propuesta | Admarian |
+| vassal house / Imperial House / pride | casa vasalla / Casa Imperial / orgullo | propuesta | Admarian |
+| Temperance / Complacency / Pride / Downfall | Templanza / Complacencia / Orgullo / Caída | propuesta | Etapas de orgullo |
+| Government Conversion / War of Succession | Conversión de Gobierno / Guerra de Sucesión | propuesta | |
+| Sahina band / Sahina share | banda Sahina / proporción de Sahina | propuesta | Sahina, Sekar y Jinae quedan como nombres |
+| branch / line (rebeldes) | rama / línea | propuesta | Laicos o religiosos, autoritarios o democráticos |
+| fief contract / levy duty / autonomy / protection tax | contrato de feudo / deber de leva / autonomía / impuesto de protección | propuesta | |
+| Emir / Pasha / Governor | Emir / Pachá / Gobernador | propuesta | Títulos Admarian |
+| guardian of the faith / Call of Faith / holy site | guardián de la fe / Llamado de la Fe / lugar sagrado | propuesta | |
+| pilgrimage / pilgrim / pilgrim procession / alms | peregrinación / peregrino / procesión de peregrinos / limosna | propuesta | |
+| blood debt / blood price / honor duel / champion | deuda de sangre / precio de sangre / duelo de honor / campeón | propuesta | |
+| Law of Hospitality / Tent of Hospitality / Disgrace of Hospitality | Ley de la Hospitalidad / Carpa de la Hospitalidad / Deshonra de la Hospitalidad | propuesta | |
+| Atonement of Greening / penitent | Expiación del Reverdecer / penitente | propuesta | |
+| imperial fugitive / pardon | fugitivo del imperio / indulto | propuesta | |
+| scattered kijin / kijin outlaws / Kijin View | kijin dispersos / forajidos kijin / «Ver Kijin» | propuesta | Kijin |
+| royal house / acknowledge / reunite | casa real / reconocer / reunirse (reunificación) | propuesta | Kijin |
+| envoy party / petition / token / seal | comitiva de enviados / petición / prenda / sello | propuesta | Kijin |
+| food aid / den / bounty / purge | ayuda alimentaria / guarida / recompensa / purga | propuesta | Kijin |
+| monumental statue / broadcast / royal or noble background | estatua monumental / transmisión / origen real o noble | propuesta | Kijin |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no

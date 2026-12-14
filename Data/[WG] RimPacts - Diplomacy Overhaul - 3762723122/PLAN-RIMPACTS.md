@@ -227,8 +227,13 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Mi`/`Mc`), y las fichas `Rpt_RD_Haeyang`, `Rpt_RD_HaeyangFleet` y `Rpt_RD_HaeyangCivil`. `Rpt_MP_LineWithHy` y
   `Rpt_MP_NoHy` quedan para la parte K (Mariponica). Los nombres de objetos de Haeyang quedan en inglés.
   Quedan 9.829 `TODO` en `Keyed` y 121 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-h`, sobre la parte G): parte H hecha, salvo el paso 0. Traducidos
+  987 textos de `Keyed` de Admarian (`Rpt_N6_Ad…`, sucesos y opciones con `Ad`, el escenario `Rpt_RD_ScenAdmarian`) y
+  de Kijin (`Rpt_KJ_`, sucesos y opciones con `Kj`), y las fichas `Rpt_RD_Admarian` y `Rpt_RD_Kijin`. Los nombres de
+  las facciones Admarian (*Araman Empire*, *Tributary States…*, *…Rebels*) quedan en inglés.
+  Quedan 8.842 `TODO` en `Keyed` y 117 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte H: Admarian y
-Kijin.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte I: Ratkin y
+Atar.
