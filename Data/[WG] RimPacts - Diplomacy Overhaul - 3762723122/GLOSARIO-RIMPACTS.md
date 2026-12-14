@@ -507,6 +507,14 @@ Se agregan acá a medida que aparezcan, con su origen.
 | fief / lord / investiture / share (of a fief) / contribution ledger / spectator battles | feudo / señor / investidura / parte / registro de aportes / batallas como espectador | propuesta | Parte K, Mariponica; *Encomienda*, *Custodios* y *Magna Group* quedan |
 | conquest war / protection contract / protection fee / security contract / response force | guerra de conquista / contrato de protección / tarifa de protección / contrato de seguridad / fuerza de respuesta | propuesta | |
 | tribute level Light / Normal / Heavy / yield / native / revolt / leak conquest plan | nivel de tributo Ligero / Normal / Pesado / rendimiento / nativo / revuelta / filtrar el plan de conquista | propuesta | |
+| MoeLotl Dynasty / first princess White Peony / second princess Purple Papilio / clan unrest | Dinastía MoeLotl / primera princesa Peonía Blanca / segunda princesa Papilio Púrpura / descontento de los clanes | propuesta | Parte L, MoeLotl; *jianghu* y *LotlQi* quedan |
+| Corpse Puppet Sect / Crimson Blood Sect / righteous sects / righteous and heretical path | Secta de los Títeres de Cadáver / Secta de la Sangre Carmesí / sectas justas / camino justo y camino herético | propuesta | |
+| heterodox deed / denunciation coalition / proclamation / knights-errant / dark mark | acto heterodoxo / coalición de denuncia / proclama / caballeros andantes / marca oscura | propuesta | |
+| court merit / standing / petition / hearing / wanted order / amnesty edict / auxiliary | mérito en la corte / prestigio / petición / audiencia / orden de captura / edicto de amnistía / auxiliar | propuesta | Rangos: Vagabundo, Indultado, Reinscrito en el registro, Rehabilitado |
+| disciple / pay respects / friendly duel / dueling ground / realm / Xuanhu Guard / zombie procession | discípulo / presentar sus respetos / duelo amistoso / campo de duelo / reino / Guardia Xuanhu / procesión de zombis | propuesta | |
+| Vivi Federation / threat ledger / threat mark / counterattack expedition / reparation / cohesion | Federación Vivi / registro de amenazas / marca de amenaza / expedición de contraataque / reparación / cohesión | propuesta | Parte L, Vivi |
+| honey trade clause / honey dues / federation nest / new nest / federation council / guard cooperation pact | cláusula del comercio de miel / cuota de miel / nido federado / nido nuevo / consejo de la federación / pacto de cooperación de la guardia | propuesta | |
+| Royal Vivi / royal jelly / everflower / vivi hatchery / titanic hornet / sow discord | Vivi Real / jalea real / flor eterna / criadero de vivi / avispón titánico / sembrar discordia | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
