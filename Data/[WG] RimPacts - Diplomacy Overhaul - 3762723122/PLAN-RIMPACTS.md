@@ -216,7 +216,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   de los mods Milira y Moonjelly (facciones, objetos, rangos) quedan en inglés, como dice el glosario.
   Quedan 11.474 `TODO` en `Keyed` y 131 en `DefInjected` (`RptRaceDiplomacyDef`).
 
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-f`, sobre la parte E): parte F hecha, salvo el paso 0. Traducidos
+  856 textos de `Keyed` de TTancon (`Rpt_N6_Tt…`, sucesos `Rpt_RL_EvNxTt…` y opciones con `Tt`) y de Kiiro (`Rpt_KI_`,
+  sucesos `Rpt_LX_EvLxKi…`), y las fichas `Rpt_RD_TTanconFamily` y `Rpt_RD_TTanconPurged`. *Turf* y *zone* son el
+  mismo «territorio»; *action leader* y *capo* son el mismo «capo». Se corrigió «lugar de aislamiento de los Kiiro»
+  por «lugar de retiro Kiiro» en `Rpt_Set_RDG_Milira_Sum` (parte E), como en el resto.
+  Quedan 10.618 `TODO` en `Keyed` y 127 en `DefInjected` (`RptRaceDiplomacyDef`).
+
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte F: TTancon y
-Kiiro.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte G: Haeyang y
+Mincho.
