@@ -426,6 +426,26 @@ Se agregan acá a medida que aparezcan, con su origen.
 | messenger progress / greeting messenger | avance del mensajero / mensajero de saludo | propuesta | |
 | schoolhouse / learning points | escuela / puntos de enseñanza | propuesta | |
 | schizonepeta mixed herbs | hierbas mixtas de schizonepeta | propuesta | «Schizonepeta» queda como en el mod Kiiro |
+| Haeyang Fleet / civilian colonies / View Fleet | Flota Haeyang («la Flota») / colonias civiles / «Ver Flota» | propuesta | |
+| Magna Group / all-race gear | el Magna Group / equipo para todas las razas | propuesta | Magna queda como nombre |
+| intellectual labor contract / equipment order | contrato de trabajo intelectual / pedido de equipo | propuesta | |
+| Fleet logistics pact / quarterly purchase order | pacto de logística de la Flota / pedido de compra por cuadrun | propuesta | |
+| supply contract / self-rule | contrato de suministro / autogobierno | propuesta | |
+| saltwater / freshwater / polluted | agua salada / agua dulce / contaminado | propuesta | Los nombres de objetos (*canned haeyang-…*, *human powder*, *Polluted*) quedan en inglés |
+| sponsored ship / hull / complement / shipboard duty | barco patrocinado / casco / dotación / servicio a bordo | propuesta | |
+| Corvette / Destroyer / Cruiser | Corbeta / Destructor / Crucero | propuesta | |
+| Escort / Landing / Sonar / Defense (misiones) | Escolta / Desembarco / Sonar / Defensa | propuesta | |
+| landing offensive / landing battle / reprisal | ofensiva de desembarco / batalla de desembarco / represalia | propuesta | |
+| sonar warning / stage | alerta de sonar / nivel | propuesta | Aquí *stage* es «nivel», no «etapa» |
+| launch / sunk / laid up | botadura (botar) / hundido / misión detenida | propuesta | |
+| name carried on | nombre heredado | propuesta | |
+| wealth review | revisión de riqueza | propuesta | |
+| marines / Marine chief | infantes de marina / Jefe de infantería de marina | propuesta | |
+| the Fleet&apos;s touch / abandon-ship order | el toque de la Flota / orden de abandonar el barco | propuesta | |
+| spread / consigned spread | reparto / reparto por encargo | propuesta | Mincho |
+| pro-mint / anti-mint / taste ledger | promenta / antimenta / registro de gustos | propuesta | Mincho |
+| Mincho Pact / elders&apos; council | Pacto Mincho / consejo de ancianos | propuesta | Mincho |
+| poultice | cataplasma | propuesta | |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
