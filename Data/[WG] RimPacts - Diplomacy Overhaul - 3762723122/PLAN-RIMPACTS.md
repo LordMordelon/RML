@@ -264,8 +264,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_RD_BoriWisteriaScenario`. `Rpt_MH_Br…` es de Miho y queda para la parte P. *settler* va como «colonizador»
   y *outpost* como «puesto de avanzada», según el glosario.
   Quedan 4.228 `TODO` en `Keyed` y 83 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-n`, sobre la parte M): parte N hecha, salvo el paso 0. Traducidos
+  802 textos de `Keyed` de Legion (`Rpt_N6_Lgc…`, `Rpt_RL_EvNxLg…`, `Rpt_NX_OptLg…`, `Rpt_RD_ScenLegion…`) y de AOC
+  (`Rpt_AO_`, `Rpt_RL_EvNxAo…`, `Rpt_NX_OptAo…`, `Rpt_Set_RDG_AOC…`), y las fichas `Rpt_RD_Legion` y `Rpt_RD_AOC`.
+  `Rpt_RD_Legion.scenarioLetterVariants` queda para la parte R. Según el glosario: *casus belli* queda igual,
+  *contract* va como «contrato», *suppressed* como «suprimido» y *permanently hostile* como «hostil para siempre».
+  Quedan 3.426 `TODO` en `Keyed` y 79 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte N: Legion y
-AOC.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte O: Wolfein y
+Monolyn.
