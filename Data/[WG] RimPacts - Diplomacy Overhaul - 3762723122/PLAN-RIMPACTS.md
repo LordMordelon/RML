@@ -252,8 +252,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   Las claves que mezclan Legion y Mariponica (`Rpt_N6_LgcRkMp`, `Rpt_N6_LgcScMpHand`, `Rpt_RL_EvNxLgMpDemand…`,
   `Rpt_NX_OptLgMp…`) quedan para la parte N. *Encomienda*, *Custodios* y *Magna Group* quedan como nombres.
   Quedan 5.952 `TODO` en `Keyed` y 91 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-l`, sobre la parte K): parte L hecha, salvo el paso 0. Traducidos
+  767 textos de `Keyed` de MoeLotl (`Rpt_AX_`, `Rpt_N6_Mo…`, sucesos y opciones con `Mo`) y de Vivi (`Rpt_VV2_`,
+  `Rpt_NS_Vv…`, sucesos con `Vv`, los escenarios `Rpt_RD_ScenVivi…`), y las fichas `Rpt_RD_MoeLotl` y `Rpt_RD_Vivi`.
+  `Rpt_LX_EvLxMo…` es de Monolyn, no de MoeLotl, y queda para la parte O. Las variantes de carta de escenario
+  (`scenarioLetterVariants`) siguen pendientes para la parte R.
+  Quedan 5.185 `TODO` en `Keyed` y 87 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte L: MoeLotl y
-Vivi.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte M: Anty y
+Bori.
