@@ -196,8 +196,14 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   los `Rpt_NX_HideFoundLabelNx…` con código. Los sucesos de los pielcerdiles (`Rpt_LX_EvLxPg…`) entraron aquí porque
   no tienen parte propia. Términos nuevos en el glosario.
   Quedan 14.315 `TODO` en `Keyed` y 141 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-c`, sobre la parte B): parte C hecha, salvo el paso 0. Traducidos
+  890 textos de `Keyed` de Cane (`Rpt_CN_`, `Rpt_CN2_`, sucesos `Rpt_RL_EvNxCn…`, opciones y viajes con `Cn`) y de
+  Carnarodian (`Rpt_KN_`, sucesos `Rpt_RL_EvKn…`, `Rpt_RL_BgFed`), y la ficha `Rpt_RD_Cane` (la de Carnarodian ya
+  estaba). Términos nuevos en el glosario; *raid* quedó como «asalto», *shuttle* como «transbordador», *drop pod* como
+  «cápsula de escape» y *cooldown* como «enfriamiento», como dice `GLOSARIO.md`.
+  Quedan 13.425 `TODO` en `Keyed` y 139 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte C: Cane y
-Carnarodian.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte D: Epona y
+Lapin.
