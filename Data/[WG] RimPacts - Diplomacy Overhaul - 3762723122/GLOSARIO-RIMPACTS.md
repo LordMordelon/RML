@@ -569,6 +569,25 @@ Se agregan acá a medida que aparezcan, con su origen.
 | oracle / foretold offensive / seal stone / Clear weather prayer / lavish (festival) | oráculo / ofensiva anunciada / piedra del sello / oración por el buen tiempo / abundante | propuesta | |
 | BlackSnake / flower shrine / flower priestess / descent / curse / cult faction | BlackSnake / santuario de las flores / sacerdotisa de las flores / descenso / maldición / facción devota | propuesta | *BlackSnake* queda igual; es femenina |
 | ominous entities / disguised / revealed / exposed | entidades siniestras / disfrazada / revelada / descubierta | propuesta | |
+| Lighthouse / refugee's landfall (Refugee's Haven) / Cartel surface division / abyssal fleet | el Faro / desembarcadero de los refugiados / división de superficie del Cártel / flota abisal | propuesta | Parte R, Moyo. El Faro de los Moyo es su ciudad; no tiene que ver con la «condición de Faro» de los Maru |
+| flood slum / upper level / middle level / lower level / home level / escape route | barrio inundado / nivel superior / nivel medio / nivel inferior / nivel de origen / ruta de escape | propuesta | *middle* aquí es «medio», no «intermedia» |
+| rescue operation / breakthrough / blockade alert / landers / support supplies / contact | operación de rescate / ruptura / alerta del bloqueo / desembarcados / suministros de apoyo / contacto | propuesta | |
+| ties / exodus signal / Lighthouse council / defector / enforcers / barnacle sweep | vínculos / señal de éxodo / Consejo del Faro / desertor / ejecutores / limpieza de percebes | propuesta | |
+| client grade: New / Regular / Preferred / Exclusive client | grado de cliente: Cliente nuevo / Cliente habitual / Cliente preferente / Cliente exclusivo | propuesta | *Regular client* no es «Regular» |
+| business record / damage claim / delivery order / supply convoy / field test / issued gear | historial comercial / reclamo por daños / pedido de reparto / convoy de suministros / prueba de campo / equipo entregado | propuesta | |
+| flagship / raid momentum / muster / sunk / coastal defense / defense aid | buque insignia / impulso de asalto / concentración / hundido / defensa costera / ayuda para la defensa | propuesta | En el mar es «buque», no «nave» |
+| Lighthouse deserters / The Wanderer / wandering sword / food stealing / favor / grudge / outcast / hadal Moyo | desertores del Faro / «The Wanderer» / espada errante / robo de comida / favor / rencor / desterrado / Moyo hadal | propuesta | Escenarios de Moyo; *The Wanderer* queda en inglés |
+| Geltech / flak bodyarmor(cartel) / flak helmet(cartel) / nihilium / Deep Blue / Bluemed / blue serum | sin traducir (objetos de otro mod que RML no traduce); *laminar weapon* va como «arma laminar» | propuesta | |
+| Federal / Constitutional government / Representative / civil war / war chest | gobierno Federal / gobierno Constitucional / Representante / guerra civil / arcas de guerra | propuesta | Parte R, Orostonia. *Federalist* también va como «Federal». La raza y la ficha quedan como *Orostonian*; la ventana es «Ver Orostonia» |
+| backing / backing points (sponsorship points) / backing rank / switch sides | apoyo / puntos de apoyo / rango de apoyo / cambiar de bando | propuesta | *sponsorship points* son los mismos puntos de apoyo |
+| Collaborator / Patron / Sworn ally | Colaborador / Mecenas / Aliado jurado | propuesta | Rangos de apoyo |
+| war funds / attack request / policy recommendation / colony building help / supply request / war tension | fondos de guerra / pedido de ataque / recomendación de política / ayuda para construir una colonia / pedido de suministros / tensión de guerra | propuesta | |
+| liaison / front-line informant / join while spectating / outside wars settled | enlace / informante en el frente / sumarse como espectador / se cerraron las guerras externas | propuesta | |
+| election / campaign / candidate / incumbent / challenger / pledge / endorse / campaign funds / vote share / rally | elección / campaña / candidatura / en el cargo / aspirante / promesa / respaldar / fondos de campaña / porcentaje de votos / mitin | propuesta | «candidatura» para no marcar el género de un `{0}` |
+| standing (regular) delivery / industrial material / employment agency / gunship / crash-landed bomber | entrega regular / material industrial / agencia de empleo / cañonera / bombardero estrellado | propuesta | |
+| world war camps / pp (percentage points) | bloques (de la guerra mundial) / pp (puntos porcentuales) | propuesta | |
+| fierce neanderthal tribe / rough outlander union / traders guild | tribu neandertal feroz / unión de forasteros ruda / gremio de comerciantes | propuesta | Fichas de las facciones del juego base, en minúscula como las demás |
+| chemfuel | quimbustible | GLOSARIO.md | Nunca «combustible químico»; se corrigieron 4 textos viejos de los Anty en la parte R |
 
 **Género de las facciones.** Un `{0}` con el nombre de una facción puede ser masculino o femenino
 («el Imperio…», «la Unión…»), así que no se le pega un adjetivo o participio con género: no
