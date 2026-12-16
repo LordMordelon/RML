@@ -284,8 +284,24 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   `Rpt_RD_MihoTemple`. Según el glosario: *trade caravan* va como «caravana mercante», *regular delivery* como «entrega
   regular» y *landing* como «desembarco»; *tile* va como «celda».
   Quedan 1.627 `TODO` en `Keyed` y 65 en `DefInjected` (`RptRaceDiplomacyDef`).
+- Parte Q (Passer y Yuran): hecha. 888 textos: 882 de `Keyed` de Passer (`Rpt_PS_`, `Rpt_RL_EvNxPs…`,
+  `Rpt_NX_OptPs…`, `Rpt_Set_RDG_Passer…`) y de Yuran (`Rpt_YR_`, `Rpt_LX_EvLxYr…`, `Rpt_LX_YuranOffering`,
+  `Rpt_RD_ScenYuranSnakeLabel`), y las fichas `Rpt_RD_Passer` y `Rpt_RD_YuranSnakeScenario`. El glosario suma 16 filas
+  (cargos, rangos y estados de Fukurou Express; etapas, títulos y miko de los Yuran; BlackSnake).
+  Quedan 745 `TODO` en `Keyed` y 59 en `DefInjected` (`RptRaceDiplomacyDef`).
+- Parte R (Orostonia, Moyo, restos y cierre): hecha. 761 textos: 745 de `Keyed` de Orostonia (`Rpt_NX_Os…`,
+  `Rpt_RL_EvNxOs…`, `Rpt_LX_EvLxOs…`, `Rpt_RD_ScenOrostonian…`, `Rpt_RD_OsScenText`, `Rpt_Set_RDG_Orostonian…`), de Moyo
+  (`Rpt_MY_`, `Rpt_RL_EvNxMy…`, `Rpt_NX_OptMy…`, `Rpt_Set_RDG_Moyo…`) y sueltos (`Rpt_RA_Bg_EnlightenSchool`,
+  `Rpt_LX_…Megacorp`, `Rpt_N6_…`), y 16 de las fichas `Rpt_RD_FarEasterner` (acciones 1 y 2), `Rpt_RD_OberoniaViolacea`,
+  `Rpt_RD_Orostonian`, `Rpt_RD_Moyo`, `Rpt_RD_TribeNeanderthal`, `Rpt_RD_OutlanderRough` y `Rpt_RD_TradersGuild`. El
+  glosario suma 19 filas (Faro, niveles, rescates, Cártel y flota abisal de los Moyo; apoyo, rangos, elecciones y
+  entregas de Orostonia; términos de juego como «pp» y «bloques»). Se corrigieron 4 textos viejos de los Anty que
+  decían «combustible químico» en vez de «quimbustible».
+  Quedan 0 `TODO` en `Keyed` y 43 en `DefInjected`: son todos `scenarioLetterVariants` (incluidos los de
+  `Rpt_RD_Legion`), campos que guardan una clave de `Keyed` y se dejan en `TODO` a propósito, como en el punto 5 de
+  PLAN-AOBAKUMA.md. El juego lee la clave y busca el texto en `Keyed`, que ya está traducido.
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte Q: Passer
-y Yuran.
+La traducción está completa (partes A a R). En el PC queda: el paso 0 si el mod de Steam cambió, probar el mod en
+el juego y subirlo al Workshop. Los términos marcados «propuesta» en el glosario se pueden revisar en esa prueba.
