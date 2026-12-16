@@ -188,7 +188,16 @@ empieza por agregarle `--filtro <regex>` (solo las claves que la cumplen), con s
   sueltas, etc.; algunos son de razas, como `Rpt_RS_` y `Rpt_AC_YR_`) y todos los `DefInjected` salvo la ficha de
   cada raza (63). Términos nuevos en el glosario. El paso 0 (mirar `timeupdated` en Steam) queda para el PC.
   Quedan 14.932 `TODO` en `Keyed` y 141 en `DefInjected` (`RptRaceDiplomacyDef`).
+- 14-dic-2026 (en la nube, rama `rimpacts-parte-b`, sobre la parte A): parte B hecha, salvo el paso 0. Traducidos
+  617 textos: sucesos diplomáticos y políticas del estado títere (`Rpt_IM_`, 193), las facciones del juego base
+  (`Rpt_VN_`, 117) y lo compartido de los archivos de razas (307: opciones y viajes `Rpt_NX_`, `Rpt_LX_`, ajustes y
+  rasgos `Rpt_RD_`, pestañas `Rpt_NS_`, tres de `Rpt_RL_`). Lo compartido se eligió por nombre de clave, sin el
+  código de ninguna raza; quedaron para sus razas `Rpt_RL_BgFed` (Carnarodian), los sucesos `Rpt_LX_EvLxBr…` (Bori) y
+  los `Rpt_NX_HideFoundLabelNx…` con código. Los sucesos de los pielcerdiles (`Rpt_LX_EvLxPg…`) entraron aquí porque
+  no tienen parte propia. Términos nuevos en el glosario.
+  Quedan 14.315 `TODO` en `Keyed` y 141 en `DefInjected` (`RptRaceDiplomacyDef`).
 
 ## Próxima sesión
 
-En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte B: lo general 2.
+En el PC: el paso 0 (si el mod de Steam cambió, volver a extraer antes de seguir). Después, la parte C: Cane y
+Carnarodian.
