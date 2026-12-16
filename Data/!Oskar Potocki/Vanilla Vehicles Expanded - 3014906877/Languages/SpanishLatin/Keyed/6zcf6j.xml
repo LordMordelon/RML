@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Acceleration: sunday driver precept -->
+  <VVE_AccelerationSundayDriver>Aceleración: precepto conductor dominguero</VVE_AccelerationSundayDriver>
+  <!-- EN: Acceleration: high precept -->
+  <VVE_AccelerationHigh>Aceleración: precepto alta</VVE_AccelerationHigh>
+  <!-- EN: Max speed: increased precept -->
+  <VVE_MaxSpeed_Increased>Velocidad máxima: precepto aumentada</VVE_MaxSpeed_Increased>
+  <!-- EN: Handbrake deals damage -->
+  <VVE_HandbrakeDealsDamage>El freno de mano causa daño</VVE_HandbrakeDealsDamage>
+  <!-- EN: Acceleration rate: {0}
+Current speed: {1} c/s -->
+  <VVE_StatsReport_AccelerationRate>Aceleración: {0}\nVelocidad actual: {1} c/s</VVE_StatsReport_AccelerationRate>
+  <!-- EN: {VEHICLE_nameDef} will not have enough room to decelerate and will need to use the handbrake. This will cause damage to the tires. -->
+  <VVE_HandbrakeWarning>{VEHICLE_nameDef} no tendrá espacio suficiente para frenar y tendrá que usar el freno de mano. Esto dañará los neumáticos.</VVE_HandbrakeWarning>
+  <!-- EN: Open -->
+  <VVE_Open>Abrir</VVE_Open>
+  <!-- EN: Close -->
+  <VVE_Close>Cerrar</VVE_Close>
+  <!-- EN: Designate the garage door to be opened. -->
+  <VVE_OpenDescription>Marca la puerta de garaje para que se abra.</VVE_OpenDescription>
+  <!-- EN: Designate the garage door to be closed. -->
+  <VVE_CloseDescription>Marca la puerta de garaje para que se cierre.</VVE_CloseDescription>
+  <!-- EN: Open the auto garage door. -->
+  <VVE_OpenDescription_AutoDoor>Abre la puerta de garaje automática.</VVE_OpenDescription_AutoDoor>
+  <!-- EN: Close the auto garage door. -->
+  <VVE_CloseDescription_AutoDoor>Cierra la puerta de garaje automática.</VVE_CloseDescription_AutoDoor>
+  <!-- EN: Vehicle is blocking garage. -->
+  <VVE_VehicleObstructingClosingGarage>Un vehículo bloquea el garaje.</VVE_VehicleObstructingClosingGarage>
+  <!-- EN: Tier -->
+  <VVE_VehicleTier>Nivel</VVE_VehicleTier>
+  <!-- EN: Tier 0 -->
+  <VVE_Tier0>Nivel 0</VVE_Tier0>
+  <!-- EN: Tier 1 -->
+  <VVE_Tier1>Nivel 1</VVE_Tier1>
+  <!-- EN: Tier 2 -->
+  <VVE_Tier2>Nivel 2</VVE_Tier2>
+  <!-- EN: Tier 3 -->
+  <VVE_Tier3>Nivel 3</VVE_Tier3>
+  <!-- EN: Tier 3 -->
+  <VVE_Tier4>Nivel 3</VVE_Tier4>
+  <!-- EN: Tier 0 vehicles are the most basic and easiest to access. They don&apos;t require resources to be constructed, or research project to be researched, or neither. -->
+  <VVE_Tier0Desc>Los vehículos de nivel 0 son los más básicos y los más fáciles de conseguir. No piden recursos para construirse, ni un proyecto de investigación, o ninguna de las dos cosas.</VVE_Tier0Desc>
+  <!-- EN: Tier 1 vehicles require a basic research project and a low resource cost in order to be constructed. They are inefficient, not ideal, have a lot of drawbacks, but they are cheap and available early in the game. -->
+  <VVE_Tier1Desc>Los vehículos de nivel 1 piden un proyecto de investigación básico y pocos recursos para construirse. Son ineficientes, poco ideales y tienen muchas desventajas, pero son baratos y están disponibles temprano en la partida.</VVE_Tier1Desc>
+  <!-- EN: Tier 2 vehicles are locked behind more specialised research projects and require resources that are only available later in the game. Tier 2 is considered to be the &apos;baseline&apos; of all vehicles. -->
+  <VVE_Tier2Desc>Los vehículos de nivel 2 se desbloquean con proyectos de investigación más especializados y piden recursos que solo se consiguen más adelante en la partida. El nivel 2 se considera la «base» de todos los vehículos.</VVE_Tier2Desc>
+  <!-- EN: Tier 3 vehicles are only obtainable if a specific condition is met - for example, they are first found in their wrecked form and restored. They require late game resources and generally serve a very specific purpose. -->
+  <VVE_Tier3Desc>Los vehículos de nivel 3 solo se consiguen si se cumple una condición concreta: por ejemplo, primero se encuentran destrozados y se restauran. Piden recursos de final de partida y por lo general cumplen una función muy concreta.</VVE_Tier3Desc>
+  <!-- EN: Tier 4 vehicles are not able to be constructed by the player, but they can still be found, purchased or otherwise spawned. They generally represent technology beyond of what&apos;s achievable in the Rimworld setting. -->
+  <VVE_Tier4Desc>Los vehículos de nivel 4 no se pueden construir, pero igual se pueden encontrar, comprar u obtener de otra forma. Por lo general representan una tecnología más allá de lo que se puede lograr en el universo de RimWorld.</VVE_Tier4Desc>
+  <!-- EN: Restore wreck -->
+  <VVE_RestoreWreck>Restaurar restos</VVE_RestoreWreck>
+  <!-- EN: Deliver necessary vehicle components to restore this wreck completely, turning it into a working vehicle. -->
+  <VVE_RestoreWreckDesc>Trae los componentes de vehículo necesarios para restaurar por completo estos restos y convertirlos en un vehículo que funcione.</VVE_RestoreWreckDesc>
+  <!-- EN: {0} not yet found and restored -->
+  <VVE_WreckNotRestored>{0}: todavía no se encontró ni se restauró</VVE_WreckNotRestored>
+  <!-- EN: {0} cannot be researched until you find and restore a wreck of that vehicle. -->
+  <VVE_CannotBeResearched>{0} no se puede investigar hasta que encuentres y restaures los restos de ese vehículo.</VVE_CannotBeResearched>
+  <!-- EN: Reload {0} with {AMMO_label} -->
+  <VVE_Reload>Recargar {0} con {AMMO_label}</VVE_Reload>
+  <!-- EN: Can&apos;t reload {0} with {1} (not enough {1}) -->
+  <VVE_CannotReloadNotEnoughAmmo>No se puede recargar {0} con {1} (no hay suficiente {1})</VVE_CannotReloadNotEnoughAmmo>
+  <!-- EN: Can&apos;t reload {0} with {1} (full ammo) -->
+  <VVE_CannotReloadFullAmmo>No se puede recargar {0} con {1} (munición llena)</VVE_CannotReloadFullAmmo>
+</LanguageData>

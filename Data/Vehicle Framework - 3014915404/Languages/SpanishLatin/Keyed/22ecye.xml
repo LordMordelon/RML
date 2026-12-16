@@ -1,0 +1,1090 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Amount of tiles traveled in 1 day. -->
+  <VF_Caravan_MoveSpeed>Celdas recorridas en 1 día.</VF_Caravan_MoveSpeed>
+  <!-- EN: Dismounted -->
+  <VF_Caravan_Dismounted>Desmontada</VF_Caravan_Dismounted>
+  <!-- EN: Cargo -->
+  <VF_Caravan_Cargo>Carga</VF_Caravan_Cargo>
+  <!-- EN: Sailing -->
+  <VF_Sailing>Navegando</VF_Sailing>
+  <!-- EN: Show Properties -->
+  <VF_ShowVehicleProperties>Mostrar propiedades</VF_ShowVehicleProperties>
+  <!-- EN: Multiplier from road: {0} -->
+  <VF_MultiplierFromRoad>Multiplicador por camino: {0}</VF_MultiplierFromRoad>
+  <!-- EN: Multiplier from off road: {0} -->
+  <VF_MultiplierFromOffRoad>Multiplicador fuera del camino: {0}</VF_MultiplierFromOffRoad>
+  <!-- EN: Items to Take -->
+  <VF_DockToCaravan>Objetos que llevar</VF_DockToCaravan>
+  <!-- EN: Biome impassable for this vehicle. -->
+  <VF_ImpassableBiome>Bioma intransitable para este vehículo.</VF_ImpassableBiome>
+  <!-- EN: Caravaning disabled. -->
+  <VF_CaravanDisabled>Caravanas desactivadas.</VF_CaravanDisabled>
+  <!-- EN: Unable to move. -->
+  <VF_CaravanCantMove>No se puede mover.</VF_CaravanCantMove>
+  <!-- EN: Unable to reach map edge. -->
+  <VF_CaravanCantReachExit>No puede llegar al borde del mapa.</VF_CaravanCantReachExit>
+  <!-- EN: Cannot merge aerial vehicles. -->
+  <VF_CantMergeAerialVehicle>No se pueden juntar vehículos aéreos.</VF_CantMergeAerialVehicle>
+  <!-- EN: Recover vehicles -->
+  <VF_RecoverVehicles>Recuperar vehículos</VF_RecoverVehicles>
+  <!-- EN: Stash vehicles -->
+  <VF_CommandDisembark>Guardar vehículos</VF_CommandDisembark>
+  <!-- EN: Leave all vehicles behind and go on foot.  Vehicles will remain on the world map for up to 20-30 days. -->
+  <VF_CommandDisembarkDesc>Deja atrás todos los vehículos y sigue a pie. Los vehículos se quedan en el mapa del mundo hasta 20-30 días.</VF_CommandDisembarkDesc>
+  <!-- EN: Repair Vehicles -->
+  <VF_ToggleRepairVehicle>Reparar vehículos</VF_ToggleRepairVehicle>
+  <!-- EN: Rest and perform repairs on vehicles inside the caravan -->
+  <VF_ToggleRepairVehicleDesc>Descansa y repara los vehículos de la caravana</VF_ToggleRepairVehicleDesc>
+  <!-- EN: Cannot disembark, tile is impassable for colonists. -->
+  <VF_CommandDisembarkImpassableBiome>No se puede bajar: la celda es intransitable para los colonos.</VF_CommandDisembarkImpassableBiome>
+  <!-- EN: Cannot attack {0} while docked. -->
+  <VF_CommandAttackDockDisable>No se puede atacar {0} mientras está atracado.</VF_CommandAttackDockDisable>
+  <!-- EN: Cannot trade with {0}. Must dock boat first -->
+  <VF_CommandTradeDockDisable>No se puede comerciar con {0}. Primero hay que atracar el barco</VF_CommandTradeDockDisable>
+  <!-- EN: Not enough space on ships to house all pawns. -->
+  <VF_CaravanMustHaveEnoughSpaceOnShip>No hay espacio suficiente en los barcos para todos los personajes.</VF_CaravanMustHaveEnoughSpaceOnShip>
+  <!-- EN: Not enough Pawns selected to set sail. Need {0} -->
+  <VF_CaravanMustHaveEnoughPawnsToOperate>No hay suficientes personajes seleccionados para zarpar. Se necesitan {0}</VF_CaravanMustHaveEnoughPawnsToOperate>
+  <!-- EN: Must have at least 1 vehicle selected in order to choose a route. -->
+  <VF_CaravanMustHaveAtLeastOneVehicle>Hay que seleccionar al menos 1 vehículo para elegir una ruta.</VF_CaravanMustHaveAtLeastOneVehicle>
+  <!-- EN: Form Vehicle Caravan -->
+  <VF_CommandFormVehicleCaravan>Formar caravana de vehículos</VF_CommandFormVehicleCaravan>
+  <!-- EN: Form caravan with vehicles included. -->
+  <VF_CommandFormVehicleCaravanDesc>Forma una caravana que incluye vehículos.</VF_CommandFormVehicleCaravanDesc>
+  <!-- EN: Reform Vehicle Caravan -->
+  <VF_CommandReformVehicleCaravan>Reformar caravana de vehículos</VF_CommandReformVehicleCaravan>
+  <!-- EN: Reform vehicle caravan with vehicles selected. -->
+  <VF_CommandReformVehicleCaravanDesc>Reforma la caravana de vehículos con los vehículos seleccionados.</VF_CommandReformVehicleCaravanDesc>
+  <!-- EN: VehicleDefs -->
+  <VF_RoutePlannerToggleVehicleDefs>VehicleDefs</VF_RoutePlannerToggleVehicleDefs>
+  <!-- EN: Vehicles -->
+  <VF_RoutePlannerToggleVehicles>vehículos</VF_RoutePlannerToggleVehicles>
+  <!-- EN: Disabled -->
+  <NotAllowed>Desactivado</NotAllowed>
+  <!-- EN: Colonist Driven -->
+  <DriverNeeded>Lo conduce un colono</DriverNeeded>
+  <!-- EN: AI Driven -->
+  <NoDriverNeeded>Lo conduce la IA</NoDriverNeeded>
+  <!-- EN: Other -->
+  <Misc>Varios</Misc>
+  <!-- EN: Transport -->
+  <Transport>Transporte</Transport>
+  <!-- EN: Trader -->
+  <Trader>Comerciante</Trader>
+  <!-- EN: Combat -->
+  <Combat>Combate</Combat>
+  <!-- EN: Hybrid -->
+  <Hybrid>híbrido</Hybrid>
+  <!-- EN: Manual -->
+  <Manual>Manual</Manual>
+  <!-- EN: Opportunistic -->
+  <Opportunistic>Oportunista</Opportunistic>
+  <!-- EN: Automatic -->
+  <Automatic>Automático</Automatic>
+  <!-- EN: None -->
+  <VF_VehicleTracksNone>Ninguno</VF_VehicleTracksNone>
+  <!-- EN: Vanilla -->
+  <VF_VehicleTracksVanilla>Vanilla</VF_VehicleTracksVanilla>
+  <!-- EN: Full -->
+  <VF_VehicleTracksFull>Completo</VF_VehicleTracksFull>
+  <!-- EN: Prioritize -->
+  <VF_RoadType_Prioritize>Priorizar</VF_RoadType_Prioritize>
+  <!-- EN: Avoid -->
+  <VF_RoadType_Avoid>Evitar</VF_RoadType_Avoid>
+  <!-- EN: Board as {0}  [{1}] -->
+  <VF_BoardVehicle>Subir como {0}  [{1}]</VF_BoardVehicle>
+  <!-- EN: Board {0} -->
+  <VF_BoardVehicleGroup>Subir a {0}</VF_BoardVehicleGroup>
+  <!-- EN: Cannot board {0}. {1} -->
+  <VF_BoardVehicleGroupFail>No se puede subir a {0}. {1}</VF_BoardVehicleGroupFail>
+  <!-- EN: Too many selected -->
+  <VF_BoardFailureTooMany>Demasiados seleccionados</VF_BoardFailureTooMany>
+  <!-- EN: {0} is incapable of violence -->
+  <VF_BoardFailureNonCombatant>{0} es incapaz de violencia</VF_BoardFailureNonCombatant>
+  <!-- EN: Onboard {0} -->
+  <VF_ActivityIconOnBoardShip>A bordo de {0}</VF_ActivityIconOnBoardShip>
+  <!-- EN: Ram {0} -->
+  <VF_IsIncapableOfRamming>Embestir a {0}</VF_IsIncapableOfRamming>
+  <!-- EN: {0} cannot reach this area. -->
+  <VF_CannotMoveToCell>{0} no puede llegar a esta zona.</VF_CannotMoveToCell>
+  <!-- EN: Land Vehicle Here -->
+  <VF_LandVehicleHere>Aterrizar aquí</VF_LandVehicleHere>
+  <!-- EN: Land in {0} at edge of map. -->
+  <VF_LandVehicleEdge>Aterrizar en {0}, en el borde del mapa.</VF_LandVehicleEdge>
+  <!-- EN: Land in {0} in center. -->
+  <VF_LandVehicleCenter>Aterrizar en {0}, en el centro.</VF_LandVehicleCenter>
+  <!-- EN: Land in {0} and choose landing spot. -->
+  <VF_LandVehicleTargetedLanding>Aterrizar en {0} y elegir el lugar de aterrizaje.</VF_LandVehicleTargetedLanding>
+  <!-- EN: Attack {0}: Choose Landing -->
+  <VF_AttackAndTargetLanding>Atacar {0}: elegir el aterrizaje</VF_AttackAndTargetLanding>
+  <!-- EN: Strafe -->
+  <VF_StrafeRun>Ametrallar</VF_StrafeRun>
+  <!-- EN: Recon -->
+  <VF_AerialReconSite>Reconocimiento</VF_AerialReconSite>
+  <!-- EN: Can&apos;t enter vehicle. Forbidden by ideoligion. -->
+  <VF_CantEnterVehicle_IdeoligionForbids>No puede entrar al vehículo. Su ideoligión lo prohíbe.</VF_CantEnterVehicle_IdeoligionForbids>
+  <!-- EN: Vehicle Framework -->
+  <VehicleFramework>Vehicle Framework</VehicleFramework>
+  <!-- EN: Vehicles -->
+  <VF_Vehicles>vehículos</VF_Vehicles>
+  <!-- EN: Load cargo -->
+  <VF_LoadCargo>Cargar</VF_LoadCargo>
+  <!-- EN: Load into {0_labelShort} -->
+  <VF_HaulPawnToVehicle>Cargar en {0_labelShort}</VF_HaulPawnToVehicle>
+  <!-- EN: Carry {0_labelShort} to {1_labelShort} -->
+  <VF_CarryToVehicle>Llevar a {0_labelShort} a {1_labelShort}</VF_CarryToVehicle>
+  <!-- EN: Rescue {0_labelShort} to {1_labelShort} -->
+  <VF_RescueToVehicle>Rescatar a {0_labelShort} en {1_labelShort}</VF_RescueToVehicle>
+  <!-- EN: Cannot load {0_labelShort} in {1_labelShort} -->
+  <VF_CantLoadInVehicle>No se puede cargar a {0_labelShort} en {1_labelShort}</VF_CantLoadInVehicle>
+  <!-- EN: No seat available. -->
+  <VF_NoRoleAvailable>No hay asientos libres.</VF_NoRoleAvailable>
+  <!-- EN: Unload everyone -->
+  <VF_DisembarkAllPawns>Bajar a todos</VF_DisembarkAllPawns>
+  <!-- EN: Unload {0} -->
+  <VF_DisembarkSinglePawn>Bajar a {0}</VF_DisembarkSinglePawn>
+  <!-- EN: Forward -->
+  <VF_GearForward>Adelante</VF_GearForward>
+  <!-- EN: Reverse -->
+  <VF_GearReverse>Reversa</VF_GearReverse>
+  <!-- EN: Unable to exit vehicle. No valid cells to exit onto. -->
+  <VF_DisembarkNoExit>No se puede salir del vehículo. No hay celdas válidas donde bajar.</VF_DisembarkNoExit>
+  <!-- EN: {0} is being upgraded. -->
+  <VF_DisabledByVehicleUpgrading>{0} se está mejorando.</VF_DisabledByVehicleUpgrading>
+  <!-- EN: Stop -->
+  <VF_StopVehicle>Detener</VF_StopVehicle>
+  <!-- EN: Turn off -->
+  <VF_UndraftVehicle>Apagar</VF_UndraftVehicle>
+  <!-- EN: Drafts vehicle allowing it to move. This will consume fuel if applicable even if the vehicle is idle. -->
+  <VF_DraftVehicleDesc>Arranca el vehículo para que se pueda mover. Si usa combustible, lo gasta aunque esté detenido.</VF_DraftVehicleDesc>
+  <!-- EN: Stop the vehicle immediately. -->
+  <VF_StopVehicleDesc>Detiene el vehículo de inmediato.</VF_StopVehicleDesc>
+  <!-- EN: Undrafts vehicle, disabling the consumption of fuel and disallowing movement. -->
+  <VF_UndraftVehicleDesc>Apaga el vehículo: deja de gastar combustible y no se puede mover.</VF_UndraftVehicleDesc>
+  <!-- EN: Refuel {0}x {1} -->
+  <VF_RefuelFromInventoryCount>Reabastecer {0}x {1}</VF_RefuelFromInventoryCount>
+  <!-- EN: Refuel {0} using fuel stored in cargo. -->
+  <VF_RefuelFromInventoryDesc>Reabastece {0} con el combustible de la carga.</VF_RefuelFromInventoryDesc>
+  <!-- EN: {0} is already fully fueled. -->
+  <VF_VehicleFullyFueled>{0} ya tiene el combustible lleno.</VF_VehicleFullyFueled>
+  <!-- EN: No fuel in {0}. -->
+  <VF_NoFuelInVehicle>No hay combustible en {0}.</VF_NoFuelInVehicle>
+  <!-- EN: Cannot refuel {0} while inflight. -->
+  <VF_CantRefuelWhileFlying>No se puede reabastecer {0} en vuelo.</VF_CantRefuelWhileFlying>
+  <!-- EN: Fuel: {0} -->
+  <VF_VehicleFuelCost>Combustible: {0}</VF_VehicleFuelCost>
+  <!-- EN: Transfer to vehicle -->
+  <VF_TransferToVehicle_Order>Pasar al vehículo</VF_TransferToVehicle_Order>
+  <!-- EN: Transfer selected thing(s) to the target vehicle&apos;s cargo. -->
+  <VF_TransferToVehicle_Order_Desc>Pasa lo seleccionado a la carga del vehículo elegido.</VF_TransferToVehicle_Order_Desc>
+  <!-- EN: Cancel transfer -->
+  <VF_TransferToVehicle_Cancel>Cancelar el traspaso</VF_TransferToVehicle_Cancel>
+  <!-- EN: Cancel transfer of selected thing(s) to any vehicle&apos;s cargo. -->
+  <VF_TransferToVehicle_Cancel_Desc>Cancela el traspaso de lo seleccionado a la carga de cualquier vehículo.</VF_TransferToVehicle_Cancel_Desc>
+  <!-- EN: Random Vehicle -->
+  <VF_RandomVehicle>Vehículo al azar</VF_RandomVehicle>
+  <!-- EN: Show All Items On Map -->
+  <VF_ShowAllItemsOnMap>Mostrar todos los objetos del mapa</VF_ShowAllItemsOnMap>
+  <!-- EN: Reset All Palettes -->
+  <VF_ResetColorPalettes>Restablecer todas las paletas</VF_ResetColorPalettes>
+  <!-- EN: Are you sure you want to reset all saved palettes back to default settings? This action cannot be undone. -->
+  <VF_ResetColorPalettesConfirmation>¿Seguro que quieres devolver todas las paletas guardadas a sus valores predeterminados? No se puede deshacer.</VF_ResetColorPalettesConfirmation>
+  <!-- EN: Rotate vehicle -->
+  <VF_RotateVehicleRendering>Girar el vehículo</VF_RotateVehicleRendering>
+  <!-- EN: Save Palette -->
+  <VF_SaveColorPalette>Guardar paleta</VF_SaveColorPalette>
+  <!-- EN: Color 1 -->
+  <VF_ColorOne>Color 1</VF_ColorOne>
+  <!-- EN: Color 2 -->
+  <VF_ColorTwo>Color 2</VF_ColorTwo>
+  <!-- EN: Color 3 -->
+  <VF_ColorThree>Color 3</VF_ColorThree>
+  <!-- EN: Hex -->
+  <VF_ColorPickerHex>Hex</VF_ColorPickerHex>
+  <!-- EN: Job Settings -->
+  <VF_JobSettings>Ajustes de trabajos</VF_JobSettings>
+  <!-- EN: Produced: {0} -->
+  <VF_VehicleAgeReadout>Fabricado: {0}</VF_VehicleAgeReadout>
+  <!-- EN: Cargo: {0} -->
+  <VF_StatsReport_CargoWeight>Carga: {0}</VF_StatsReport_CargoWeight>
+  <!-- EN: Deployed -->
+  <VF_StatsReport_Deployed>Desplegado</VF_StatsReport_Deployed>
+  <!-- EN: Crew -->
+  <VF_CrewCount>Tripulación</VF_CrewCount>
+  <!-- EN: Number of crew and passengers that can fit inside of this vehicle. -->
+  <VF_CrewCountDesc>Cuántos tripulantes y pasajeros caben en este vehículo.</VF_CrewCountDesc>
+  <!-- EN: Vehicle can be painted through color menu. -->
+  <VF_PaintableDesc>El vehículo se puede pintar desde el menú de colores.</VF_PaintableDesc>
+  <!-- EN: Upgradeable -->
+  <VF_Upgradeable>Mejorable</VF_Upgradeable>
+  <!-- EN: Vehicle can be modifed through an upgrade tree -->
+  <VF_UpgradeableDesc>El vehículo se puede modificar con un árbol de mejoras</VF_UpgradeableDesc>
+  <!-- EN: Fuel Type -->
+  <VF_FuelType>Tipo de combustible</VF_FuelType>
+  <!-- EN: What resource this vehicle consumes in order to operate. -->
+  <VF_FuelTypeDesc>El recurso que gasta este vehículo para funcionar.</VF_FuelTypeDesc>
+  <!-- EN: Cancel the upgrade that is in progress for {0}. -->
+  <VF_CancelUpgrade>Cancela la mejora en curso de {0}.</VF_CancelUpgrade>
+  <!-- EN: Road area -->
+  <VF_RoadZoneExpand>Zona de caminos</VF_RoadZoneExpand>
+  <!-- EN: Create an area where vehicles will prioritize or avoid moving through.
+
+&apos;Prioritize&apos; areas applied on the edge of the map will designate where vehicle caravans should enter from. -->
+  <VF_RoadZoneExpandDesc>Crea una zona por la que los vehículos prefieren pasar o que evitan.\n\nLas zonas «Priorizar» en el borde del mapa marcan por dónde deben entrar las caravanas de vehículos.</VF_RoadZoneExpandDesc>
+  <!-- EN: Clear road area -->
+  <VF_RoadZoneClear>Borrar zona de caminos</VF_RoadZoneClear>
+  <!-- EN: Removes road zone. Vehicles will no longer have modified movement over the area. -->
+  <VF_RoadZoneClearDesc>Quita la zona de caminos. Los vehículos ya no cambian su forma de moverse por ella.</VF_RoadZoneClearDesc>
+  <!-- EN: Assign or clear name. -->
+  <VF_RenameVehicleTooltip>Poner o quitar el nombre.</VF_RenameVehicleTooltip>
+  <!-- EN: Paint vehicle -->
+  <VF_RecolorTooltip>Pintar el vehículo</VF_RecolorTooltip>
+  <!-- EN: Click to Confirm Destination -->
+  <VF_DoubleClickShuttleTarget>Haz clic para confirmar el destino</VF_DoubleClickShuttleTarget>
+  <!-- EN: Cycle colors between each other.\n\nColorOne &gt; ColorTwo &gt; ColorThree -->
+  <VF_SwapColors>Rota los colores entre sí.\n\nColor 1 &gt; Color 2 &gt; Color 3</VF_SwapColors>
+  <!-- EN: Fish -->
+  <VF_StartFishing>Pescar</VF_StartFishing>
+  <!-- EN: Gather fish from the water. -->
+  <VF_StartFishingDesc>Saca peces del agua.</VF_StartFishingDesc>
+  <!-- EN: No colonists onboard that are capable of fishing. -->
+  <VF_NoFishermenTooltip>No hay a bordo ningún colono capaz de pescar.</VF_NoFishermenTooltip>
+  <!-- EN: No fish at this location. -->
+  <VF_NoFishAtSpot>No hay peces en este lugar.</VF_NoFishAtSpot>
+  <!-- EN: Explosive -->
+  <VF_ExplosiveComponent>explosivo</VF_ExplosiveComponent>
+  <!-- EN: Edit Pawn Overlay -->
+  <VF_EditPawnOverlayRendererTooltip>Editar la superposición del personaje</VF_EditPawnOverlayRendererTooltip>
+  <!-- EN: Click for detailed information. -->
+  <VF_ComponentClickMoreInfoTooltip>Haz clic para ver la información detallada.</VF_ComponentClickMoreInfoTooltip>
+  <!-- EN: Deploy -->
+  <VF_Deploy>Desplegar</VF_Deploy>
+  <!-- EN: Undeploy -->
+  <VF_Undeploy>Replegar</VF_Undeploy>
+  <!-- EN: Deploy vehicle to enable use of turrets. -->
+  <VF_DeployDescription>Despliega el vehículo para poder usar las torretas.</VF_DeployDescription>
+  <!-- EN: Must be deployed. -->
+  <VF_MustBeDeployed>Tiene que estar desplegado.</VF_MustBeDeployed>
+  <!-- EN: Must be undeployed. -->
+  <VF_MustBeUndeployed>Tiene que estar replegado.</VF_MustBeUndeployed>
+  <!-- EN: Cannot fire while moving. -->
+  <VF_VehicleRestriction_Stationary>No puede disparar en movimiento.</VF_VehicleRestriction_Stationary>
+  <!-- EN: {0} needs repairs. -->
+  <VF_TurretComponentDisabled>{0} necesita reparaciones.</VF_TurretComponentDisabled>
+  <!-- EN: Patterns -->
+  <VF_Patterns>Patrones</VF_Patterns>
+  <!-- EN: Skins -->
+  <VF_Skins>Aspectos</VF_Skins>
+  <!-- EN: Zoom -->
+  <VF_PatternZoom>Escala</VF_PatternZoom>
+  <!-- EN: Scale the pattern up or down. -->
+  <VF_PatternZoomTooltip>Agranda o achica el patrón.</VF_PatternZoomTooltip>
+  <!-- EN: Displacement X -->
+  <VF_PatternDisplacementX>Desplazamiento X</VF_PatternDisplacementX>
+  <!-- EN: Displacement Y -->
+  <VF_PatternDisplacementY>Desplazamiento Y</VF_PatternDisplacementY>
+  <!-- EN: Moves texture along the horizontal axis. -->
+  <VF_PatternDisplacementXTooltip>Mueve la textura por el eje horizontal.</VF_PatternDisplacementXTooltip>
+  <!-- EN: Moves texture along the vertical axis. -->
+  <VF_PatternDisplacementYTooltip>Mueve la textura por el eje vertical.</VF_PatternDisplacementYTooltip>
+  <!-- EN: Electricity -->
+  <VF_Electricity>Electricidad</VF_Electricity>
+  <!-- EN: Toggle connecting to the power grid. -->
+  <VF_ElectricFlick>Conectar o desconectar de la red eléctrica.</VF_ElectricFlick>
+  <!-- EN: When on top of a power conduit, this connects to the power grid and transfers energy to recharge its battery.
+
+Currently connected: {0} -->
+  <VF_ElectricFlickDesc>Sobre un conducto eléctrico, se conecta a la red y toma energía para recargar su batería.\n\nConectado ahora: {0}</VF_ElectricFlickDesc>
+  <!-- EN: Cannot move. {0} needs more fuel. -->
+  <VF_OutOfFuel>No se puede mover. {0} necesita más combustible.</VF_OutOfFuel>
+  <!-- EN: Autofill -->
+  <VF_AutoAssign>Llenar solo</VF_AutoAssign>
+  <!-- EN: Assigned -->
+  <VF_Assigned>Asignados</VF_Assigned>
+  <!-- EN: Apply -->
+  <VF_ApplyButton>Aplicar</VF_ApplyButton>
+  <!-- EN: Colonists -->
+  <VF_Colonists>Colonos</VF_Colonists>
+  <!-- EN: Clear -->
+  <VF_ClearSeats>Vaciar</VF_ClearSeats>
+  <!-- EN: Remove -->
+  <VF_RemoveFromRole>Quitar</VF_RemoveFromRole>
+  <!-- EN: Add -->
+  <VF_AddToRole>Añadir</VF_AddToRole>
+  <!-- EN: Click to enter the planning mode for Vehicles where you can select specific vehicles you own, and plan your journey. Pathing is adjusted based on the vehicles selected. -->
+  <VF_RoutePlannerButtonTip>Haz clic para entrar al modo de planificación de vehículos, donde puedes elegir vehículos tuyos y planificar el viaje. La ruta se ajusta según los vehículos elegidos.</VF_RoutePlannerButtonTip>
+  <!-- EN: Select vehicles -->
+  <VF_SelectVehiclesForPlanner>Elegir vehículos</VF_SelectVehiclesForPlanner>
+  <!-- EN: Start route -->
+  <VF_StartVehicleRoutePlanner>Empezar ruta</VF_StartVehicleRoutePlanner>
+  <!-- EN: Confirm name -->
+  <VF_OkName>Confirmar nombre</VF_OkName>
+  <!-- EN: Remove name -->
+  <VF_RemoveName>Quitar nombre</VF_RemoveName>
+  <!-- EN: Unable to launch with Flight Speed = 0 -->
+  <VF_NoFlightSpeed>No puede despegar con velocidad de vuelo = 0</VF_NoFlightSpeed>
+  <!-- EN: Cannot launch while {0} is moving. -->
+  <VF_CannotLaunchWhileMoving>No se puede despegar mientras {0} está en movimiento.</VF_CannotLaunchWhileMoving>
+  <!-- EN: {0} cannot launch without being able to move. -->
+  <VF_CannotLaunchImmobile>{0} no puede despegar si no se puede mover.</VF_CannotLaunchImmobile>
+  <!-- EN: {0} cannot launch at an angle. -->
+  <VF_CannotLaunchRotated>{0} no puede despegar en diagonal.</VF_CannotLaunchRotated>
+  <!-- EN: {0} cannot launch while over-encumbered. -->
+  <VF_CannotLaunchOverEncumbered>{0} no puede despegar con sobrecarga.</VF_CannotLaunchOverEncumbered>
+  <!-- EN: Cargo -->
+  <VF_TabCargo>Carga</VF_TabCargo>
+  <!-- EN: Pawns -->
+  <VF_TabPassengers>Personajes</VF_TabPassengers>
+  <!-- EN: Health -->
+  <VF_TabComponents>Estado</VF_TabComponents>
+  <!-- EN: Customize -->
+  <VF_TabUpgrades>Personalizar</VF_TabUpgrades>
+  <!-- EN: Health -->
+  <VF_ComponentHealth>Estado</VF_ComponentHealth>
+  <!-- EN: Efficiency -->
+  <VF_ComponentEfficiency>Eficiencia</VF_ComponentEfficiency>
+  <!-- EN: Armor -->
+  <VF_ComponentArmor>Blindaje</VF_ComponentArmor>
+  <!-- EN: Depth -->
+  <VF_Depth>Profundidad</VF_Depth>
+  <!-- EN: Internal -->
+  <VF_Depth_Internal>Interno</VF_Depth_Internal>
+  <!-- EN: External -->
+  <VF_Depth_External>Externo</VF_Depth_External>
+  <!-- EN: Undefined -->
+  <VF_Depth_Undefined>Indefinido</VF_Depth_Undefined>
+  <!-- EN: Stats Effected -->
+  <VF_EfficiencyEffector>Estadísticas afectadas</VF_EfficiencyEffector>
+  <!-- EN: Base armor rating: {0} -->
+  <VF_BaseArmorRating>Blindaje base: {0}</VF_BaseArmorRating>
+  <!-- EN: No return trip -->
+  <VF_NoFuelReturnTrip>Sin viaje de vuelta</VF_NoFuelReturnTrip>
+  <!-- EN: Out of range -->
+  <VF_NotEnoughFuel>Fuera de alcance</VF_NotEnoughFuel>
+  <!-- EN: {0} is incapable of space flight. -->
+  <VF_NoSpaceFlight>{0} no puede viajar al espacio.</VF_NoSpaceFlight>
+  <!-- EN: Cancel landing in this map? Aerial vehicle will be kicked out to the world map. -->
+  <VF_ConfirmationCancelLanding>¿Cancelar el aterrizaje en este mapa? El vehículo aéreo saldrá al mapa del mundo.</VF_ConfirmationCancelLanding>
+  <!-- EN: Not enough seats -->
+  <VF_PawnsLeftBehindConfirm>No hay asientos suficientes</VF_PawnsLeftBehindConfirm>
+  <!-- EN: Leave -->
+  <VF_PawnsLeftBehindConfirmDesc>Irse</VF_PawnsLeftBehindConfirmDesc>
+  <!-- EN: Cargo -->
+  <VF_Cargo>Carga</VF_Cargo>
+  <!-- EN: Properties -->
+  <VF_Properties>Propiedades</VF_Properties>
+  <!-- EN: Launch Properties -->
+  <VF_LauncherProperties>Propiedades de despegue</VF_LauncherProperties>
+  <!-- EN: Fuel -->
+  <VF_FueledTravelPropertes>Combustible</VF_FueledTravelPropertes>
+  <!-- EN: Max Workers per Job -->
+  <VF_JobLimitations>Máximo de trabajadores por trabajo</VF_JobLimitations>
+  <!-- EN: {0} Crash Landed -->
+  <VF_IncidentCrashedSiteLabel_Crashing>{0} se estrelló</VF_IncidentCrashedSiteLabel_Crashing>
+  <!-- EN: {1} Shot Down {0} -->
+  <VF_IncidentCrashedSiteLabel_ShotDown>{1} derribó {0}</VF_IncidentCrashedSiteLabel_ShotDown>
+  <!-- EN: \n\nReason:\n {0} -->
+  <VF_IncidentReasonLister>\n\nMotivo:\n {0}</VF_IncidentReasonLister>
+  <!-- EN: {0} has crashed. -->
+  <VF_IncidentCrashedSite_Crashing>{0} se estrelló.</VF_IncidentCrashedSite_Crashing>
+  <!-- EN: {0} has been shot down by {1}. -->
+  <VF_IncidentCrashedSite_ShotDown>{1} derribó {0}.</VF_IncidentCrashedSite_ShotDown>
+  <!-- EN: Ran out of fuel -->
+  <VF_IncidentCrashedSiteReason_OutOfFuel>Se quedó sin combustible</VF_IncidentCrashedSiteReason_OutOfFuel>
+  <!-- EN: Lost all flight control -->
+  <VF_IncidentCrashedSiteReason_FlightControl>Perdió todo el control de vuelo</VF_IncidentCrashedSiteReason_FlightControl>
+  <!-- EN: Reinforcements -->
+  <VF_ReinforcementsArrivedLabel>Refuerzos</VF_ReinforcementsArrivedLabel>
+  <!-- EN: {0} has arrived with reinforcements to investigate the crash site. -->
+  <VF_ReinforcementsArrived>{0} llegó con refuerzos para investigar el lugar del accidente.</VF_ReinforcementsArrived>
+  <!-- EN: Boat Sunk -->
+  <VF_BoatSunk>Barco hundido</VF_BoatSunk>
+  <!-- EN: {0} has sunk to the depths of the ocean. -->
+  <VF_BoatSunkDesc>{0} se hundió en las profundidades del océano.</VF_BoatSunkDesc>
+  <!-- EN: {0} has sunk to the depths of the ocean. 
+
+It has taken the following pawns down with it:
+{1} -->
+  <VF_BoatSunkWithPawnsDesc>{0} se hundió en las profundidades del océano. \n\nSe llevó consigo a estos personajes:\n{1}</VF_BoatSunkWithPawnsDesc>
+  <!-- EN: These colonists are sitting idly in a vehicle:\n{0}\n\nYou should probably find them something productive to do. -->
+  <VF_IdleInVehicle>Estos colonos están sentados sin hacer nada en un vehículo:\n{0}\n\nDeberías buscarles algo productivo que hacer.</VF_IdleInVehicle>
+  <!-- EN: Must have a palette selected to save over. -->
+  <VF_MustSelectColorPalette>Hay que elegir una paleta para guardar encima.</VF_MustSelectColorPalette>
+  <!-- EN: {0_labelShort} is unable to move. -->
+  <VF_VehicleUnableToMove>{0_labelShort} no se puede mover.</VF_VehicleUnableToMove>
+  <!-- EN: {0_labelShort} is deployed and unable to move. -->
+  <VF_VehicleImmobileDeployed>{0_labelShort} está desplegado y no se puede mover.</VF_VehicleImmobileDeployed>
+  <!-- EN: Failed to add {0} to {1}. No more space available. -->
+  <VF_HandlerNotEnoughRoom>No se pudo añadir a {0} a {1}. No queda espacio.</VF_HandlerNotEnoughRoom>
+  <!-- EN: Cannot move. Needs more crew in order to operate. -->
+  <VF_NotEnoughToOperate>No se puede mover. Necesita más tripulación para funcionar.</VF_NotEnoughToOperate>
+  <!-- EN: Cannot draft while {0} is upgrading. -->
+  <VF_UpgradeInProgress>No se puede arrancar mientras {0} se está mejorando.</VF_UpgradeInProgress>
+  <!-- EN: Not enough colonists to operate {0_labelShort}. -->
+  <VF_NotEnoughCrew>No hay colonos suficientes para manejar {0_labelShort}.</VF_NotEnoughCrew>
+  <!-- EN: Not enough colonists in {0_labelShort} to operate {1}. -->
+  <VF_NotEnoughCrewFor>No hay colonos suficientes en {0_labelShort} para manejar {1}.</VF_NotEnoughCrewFor>
+  <!-- EN: {0_labelShort} cannot reach destination. Not enough space. -->
+  <VF_CannotFit>{0_labelShort} no puede llegar al destino. No hay espacio suficiente.</VF_CannotFit>
+  <!-- EN: {0_labelShort} cannot reach destination. -->
+  <VF_NoPathForVehicle>{0_labelShort} no puede llegar al destino.</VF_NoPathForVehicle>
+  <!-- EN: {0} is incapable of fulfilling this role. -->
+  <VF_IncapableStatusForRole>{0} no puede cumplir este puesto.</VF_IncapableStatusForRole>
+  <!-- EN: {0} cannot be added to cargo. -->
+  <VF_CannotAddToCargo>{0} no se puede añadir a la carga.</VF_CannotAddToCargo>
+  <!-- EN: Name invalid for Vehicle. -->
+  <VF_InvalidName>Nombre no válido para el vehículo.</VF_InvalidName>
+  <!-- EN: No food in {0} with Pawns onboard. -->
+  <VF_OutOfFood>No hay comida en {0} y lleva personajes a bordo.</VF_OutOfFood>
+  <!-- EN: No ammo loaded. -->
+  <VF_NoAmmoLoadedTurret>No hay munición cargada.</VF_NoAmmoLoadedTurret>
+  <!-- EN: No ammo available in inventory. -->
+  <VF_NoAmmoAvailable>No hay munición disponible en el inventario.</VF_NoAmmoAvailable>
+  <!-- EN: {0} is no longer able to operate their role for the vehicle caravan. -->
+  <VF_VehicleCaravanMentalBreakMovementRole>{0} ya no puede cumplir su puesto en la caravana de vehículos.</VF_VehicleCaravanMentalBreakMovementRole>
+  <!-- EN: {0} has boarded the {1} and is ready for departure. -->
+  <VF_PawnBoardedFormingCaravan>{0} subió a {1} y está listo para partir.</VF_PawnBoardedFormingCaravan>
+  <!-- EN: Not enough pawns for {0}. -->
+  <VF_CantAssignVehicle>No hay personajes suficientes para {0}.</VF_CantAssignVehicle>
+  <!-- EN: Failed to assign seats. {0} -->
+  <VF_AssignFailure>No se pudieron asignar los asientos. {0}</VF_AssignFailure>
+  <!-- EN: Packing Spot was not found for Vehicle caravan. It is recommended you place a Packing Spot from Misc. -->
+  <VF_PackingSpotNotFound>No se encontró un lugar de embalaje para la caravana de vehículos. Se recomienda poner uno, desde Varios.</VF_PackingSpotNotFound>
+  <!-- EN: Force to Leave -->
+  <VF_ForceLeaveCaravan>Obligar a partir</VF_ForceLeaveCaravan>
+  <!-- EN: Force Vehicle Caravan to leave the map. Will skip loading whatever items are not currently onboard -->
+  <VF_ForceLeaveCaravanDesc>Obliga a la caravana de vehículos a salir del mapa. No carga los objetos que todavía no estén a bordo</VF_ForceLeaveCaravanDesc>
+  <!-- EN: Crew is preparing to leave. -->
+  <VF_ForceLeaveConfirmation>La tripulación se prepara para partir.</VF_ForceLeaveConfirmation>
+  <!-- EN: Caravan process has been terminated. No vehicles remain. -->
+  <VF_CaravanTerminatedNoVehicles>Se canceló la formación de la caravana. No queda ningún vehículo.</VF_CaravanTerminatedNoVehicles>
+  <!-- EN: Cannot plan route for both Sea and Land vehicles. Paths will not register. -->
+  <VF_LandAndSeaRoutePlannerRestriction>No se puede planificar una ruta para vehículos marítimos y terrestres a la vez. Las rutas no se registrarán.</VF_LandAndSeaRoutePlannerRestriction>
+  <!-- EN: Are you sure you want to leave Vehicles behind? Vehicles left behind: {0} -->
+  <VF_LeaveVehicleBehindCaravan>¿Seguro que quieres dejar vehículos atrás? Vehículos que se quedan: {0}</VF_LeaveVehicleBehindCaravan>
+  <!-- EN: Must assign enough colonists to man vehicle. -->
+  <VF_MustAssignEnoughToVehicle>Hay que asignar colonos suficientes para manejar el vehículo.</VF_MustAssignEnoughToVehicle>
+  <!-- EN: {0} has arrived at their destination. -->
+  <VF_AerialVehicleArrived>{0} llegó a su destino.</VF_AerialVehicleArrived>
+  <!-- EN: {0} has left the map. -->
+  <VF_AerialVehicleLeft>{0} salió del mapa.</VF_AerialVehicleLeft>
+  <!-- EN: Unable to launch, conditions are not suitable. -->
+  <VF_AerialVehicleLaunchNotValid>No puede despegar: las condiciones no son adecuadas.</VF_AerialVehicleLaunchNotValid>
+  <!-- EN: Cannot launch. Out of Fuel. -->
+  <VF_LaunchOutOfFuel>No puede despegar. Sin combustible.</VF_LaunchOutOfFuel>
+  <!-- EN: Maximum nodes for {0}&apos;s flight path has been reached. -->
+  <VF_FlightPathMaxNodes>Se alcanzó el máximo de puntos de la ruta de vuelo de {0}.</VF_FlightPathMaxNodes>
+  <!-- EN: A landing destination must be chosen. -->
+  <VF_MustTargetLanding>Hay que elegir un destino de aterrizaje.</VF_MustTargetLanding>
+  <!-- EN: DevMode -->
+  <VF_DevMode>Modo desarrollador</VF_DevMode>
+  <!-- EN: Logging -->
+  <VF_DevMode_Logging>Registro</VF_DevMode_Logging>
+  <!-- EN: Troubleshooting -->
+  <VF_DevMode_Troubleshooting>Solución de problemas</VF_DevMode_Troubleshooting>
+  <!-- EN: Visual Help -->
+  <VF_DevMode_Drawers>Ayuda visual</VF_DevMode_Drawers>
+  <!-- EN: Pathing -->
+  <VF_DevMode_Pathing>Rutas</VF_DevMode_Pathing>
+  <!-- EN: Show Most Recent News -->
+  <VF_DevMode_ShowRecentNews>Mostrar las novedades más recientes</VF_DevMode_ShowRecentNews>
+  <!-- EN: Quick Test Menu -->
+  <VF_DevMode_OpenQuickTestSettings>Menú de prueba rápida</VF_DevMode_OpenQuickTestSettings>
+  <!-- EN: Graph Editor -->
+  <VF_DevMode_GraphEditor>Editor de gráficos</VF_DevMode_GraphEditor>
+  <!-- EN: Reset All Settings -->
+  <VF_DevMode_ResetAll>Restablecer toda la configuración</VF_DevMode_ResetAll>
+  <!-- EN: Reset {0} -->
+  <VF_DevMode_ResetVehicle>Restablecer {0}</VF_DevMode_ResetVehicle>
+  <!-- EN: Reset All Vehicles -->
+  <VF_DevMode_ResetAllVehicles>Restablecer todos los vehículos</VF_DevMode_ResetAllVehicles>
+  <!-- EN: Reset Page -->
+  <VF_DevMode_ResetPage>Restablecer la página</VF_DevMode_ResetPage>
+  <!-- EN: Are you sure you want to reset all settings to original values? If you were locked out of the Mod Settings from an exception, you will need to restart after the reset. -->
+  <VF_DevMode_ResetAllConfirmation>¿Seguro que quieres devolver toda la configuración a sus valores originales? Si un error te dejó sin acceso a los ajustes del mod, tendrás que reiniciar después.</VF_DevMode_ResetAllConfirmation>
+  <!-- EN: Log debug information. -->
+  <VF_DevMode_DebugLogging>Registrar información de depuración.</VF_DevMode_DebugLogging>
+  <!-- EN: Enable message logging to output specific values and pieces of information useful for debugging Vehicles. Use only if you&apos;re making a Vehicle add-on. -->
+  <VF_DevMode_DebugLoggingTooltip>Escribe en el registro valores e información útiles para depurar los vehículos. Úsalo solo si estás haciendo un complemento de vehículos.</VF_DevMode_DebugLoggingTooltip>
+  <!-- EN: Log Thread Activity -->
+  <VF_DevMode_LogThreadActivity>Registrar la actividad del hilo</VF_DevMode_LogThreadActivity>
+  <!-- EN: Log ongoing async actions on the dedicated thread of the current map in view. -->
+  <VF_DevMode_LogThreadActivityTooltip>Registra las acciones asíncronas en curso en el hilo dedicado del mapa que se está viendo.</VF_DevMode_LogThreadActivityTooltip>
+  <!-- EN: Draft Any Vehicle -->
+  <VF_DevMode_DebugDraftAnyVehicle>Arrancar cualquier vehículo</VF_DevMode_DebugDraftAnyVehicle>
+  <!-- EN: Be able to draft and move any vehicle regardless of passengers. Useful for empty boats in deep water or if you want to expedite testing. -->
+  <VF_DevMode_DebugDraftAnyVehicleTooltip>Permite arrancar y mover cualquier vehículo sin importar los pasajeros. Sirve para barcos vacíos en aguas profundas o para probar más rápido.</VF_DevMode_DebugDraftAnyVehicleTooltip>
+  <!-- EN: Instant Aerial Launch -->
+  <VF_DevMode_DebugInstantSendOff>Despegue aéreo instantáneo</VF_DevMode_DebugInstantSendOff>
+  <!-- EN: Instantly send aerial vehicles to the map, skipping animations and any other misc. wait time. -->
+  <VF_DevMode_DebugInstantSendOffTooltip>Envía al instante los vehículos aéreos al mapa, sin animaciones ni otras esperas.</VF_DevMode_DebugInstantSendOffTooltip>
+  <!-- EN: Shoot Any Turret -->
+  <VF_DevMode_DebugShootAnyTurret>Disparar cualquier torreta</VF_DevMode_DebugShootAnyTurret>
+  <!-- EN: Be able to shoot any turret regardless if the turret is being operated. -->
+  <VF_DevMode_DebugShootAnyTurretTooltip>Permite disparar cualquier torreta aunque nadie la maneje.</VF_DevMode_DebugShootAnyTurretTooltip>
+  <!-- EN: Spawn Vehicle Buildings (god mode) -->
+  <VF_DevMode_DebugSpawnVehiclesGodMode>Generar vehículos como edificios (modo Dios)</VF_DevMode_DebugSpawnVehiclesGodMode>
+  <!-- EN: Vehicle blueprints being placed in godmode will spawn the Building variant as opposed to generating a VehiclePawn for spawning. -->
+  <VF_DevMode_DebugSpawnVehiclesGodModeTooltip>Los planos de vehículos puestos en modo Dios generan la variante de edificio en vez de un VehiclePawn.</VF_DevMode_DebugSpawnVehiclesGodModeTooltip>
+  <!-- EN: Draw UpgradeTree Grid -->
+  <VF_DevMode_DebugDrawUpgradeNodeGrid>Dibujar la cuadrícula del UpgradeTree</VF_DevMode_DebugDrawUpgradeNodeGrid>
+  <!-- EN: Draw UpgradeTree grid for placement on (x,y) axis. -->
+  <VF_DevMode_DebugDrawUpgradeNodeGridTooltip>Dibuja la cuadrícula del UpgradeTree para ubicar los nodos en los ejes (x,y).</VF_DevMode_DebugDrawUpgradeNodeGridTooltip>
+  <!-- EN: Draw Hitbox -->
+  <VF_DevMode_DebugDrawHitbox>Dibujar la zona de impacto</VF_DevMode_DebugDrawHitbox>
+  <!-- EN: Draw vehicle&apos;s hitbox by highlighting the map cells the vehicle occupies. -->
+  <VF_DevMode_DebugDrawHitboxTooltip>Dibuja la zona de impacto del vehículo resaltando las celdas del mapa que ocupa.</VF_DevMode_DebugDrawHitboxTooltip>
+  <!-- EN: Draw VehicleTracks -->
+  <VF_DevMode_DebugDrawVehicleTracks>Dibujar las VehicleTracks</VF_DevMode_DebugDrawVehicleTracks>
+  <!-- EN: Draw cells occupied by vehicle&apos;s &quot;VehicleTracks&quot; which mark what cells will end up being damaged per move action. -->
+  <VF_DevMode_DebugDrawVehicleTracksTooltip>Dibuja las celdas que ocupan las "VehicleTracks" del vehículo, que marcan qué celdas se dañan con cada movimiento.</VF_DevMode_DebugDrawVehicleTracksTooltip>
+  <!-- EN: Draw Vehicle Bumpers -->
+  <VF_DevMode_DebugDrawBumpers>Dibujar los parachoques del vehículo</VF_DevMode_DebugDrawBumpers>
+  <!-- EN: Draw cells immediately in front of vehicle that will indicate when the vehicle &quot;bumps&quot; into something and halts pathing. -->
+  <VF_DevMode_DebugDrawBumpersTooltip>Dibuja las celdas justo delante del vehículo que indican cuándo "choca" con algo y detiene su ruta.</VF_DevMode_DebugDrawBumpersTooltip>
+  <!-- EN: Draw Lord Meeting Point -->
+  <VF_DevMode_DebugDrawLordMeetingPoint>Dibujar el punto de reunión</VF_DevMode_DebugDrawLordMeetingPoint>
+  <!-- EN: Highlights the cell where the Form Vehicle Caravan meeting point has been set. -->
+  <VF_DevMode_DebugDrawLordMeetingPointTooltip>Resalta la celda donde se fijó el punto de reunión para formar la caravana de vehículos.</VF_DevMode_DebugDrawLordMeetingPointTooltip>
+  <!-- EN: Draw Flee Points -->
+  <VF_DevMode_DebugDrawFleePoints>Dibujar los puntos de huida</VF_DevMode_DebugDrawFleePoints>
+  <!-- EN: Draw pawns&apos; attempts to flee from incoming vehicle collisions. -->
+  <VF_DevMode_DebugDrawFleePointsTooltip>Dibuja los intentos de los personajes de huir de los vehículos que se les vienen encima.</VF_DevMode_DebugDrawFleePointsTooltip>
+  <!-- EN: Draw Debug Grid -->
+  <VF_DevMode_DebugDrawGrid>Dibujar la cuadrícula de depuración</VF_DevMode_DebugDrawGrid>
+  <!-- EN: Draws debug grid values for the selected type. -->
+  <VF_DevMode_DebugDrawGridTooltip>Dibuja los valores de la cuadrícula de depuración del tipo elegido.</VF_DevMode_DebugDrawGridTooltip>
+  <!-- EN: Local Pathing -->
+  <VF_DevMode_DebugPathfinderDebugging>Rutas locales</VF_DevMode_DebugPathfinderDebugging>
+  <!-- EN: Open menu for debugging various outputs of pathfinding (both cell based and region based) -->
+  <VF_DevMode_DebugPathfinderDebuggingTooltip>Abre el menú para depurar los resultados del buscador de rutas (por celdas y por regiones)</VF_DevMode_DebugPathfinderDebuggingTooltip>
+  <!-- EN: World Pathing -->
+  <VF_DevMode_DebugWorldPathfinderDebugging>Rutas en el mundo</VF_DevMode_DebugWorldPathfinderDebugging>
+  <!-- EN: Open menu for debugging WorldPathGrid for any VehicleDef. -->
+  <VF_DevMode_DebugWorldPathfinderDebuggingTooltip>Abre el menú para depurar el WorldPathGrid de cualquier VehicleDef.</VF_DevMode_DebugWorldPathfinderDebuggingTooltip>
+  <!-- EN: Draw Path Costs -->
+  <VF_DevMode_DebugDrawVehiclePathingCosts>Dibujar los costos de ruta</VF_DevMode_DebugDrawVehiclePathingCosts>
+  <!-- EN: Draw costs per cell/tile calculated from pathfinder. Shows accumulated path cost. -->
+  <VF_DevMode_DebugDrawVehiclePathingCostsTooltip>Dibuja el costo por celda que calcula el buscador de rutas. Muestra el costo acumulado de la ruta.</VF_DevMode_DebugDrawVehiclePathingCostsTooltip>
+  <!-- EN: Draw Pathfinder Search -->
+  <VF_DevMode_DebugDrawPathfinderSearch>Dibujar la búsqueda de rutas</VF_DevMode_DebugDrawPathfinderSearch>
+  <!-- EN: Draws Pathfinder search as it opens and closes nodes searching for a path.  Will also show chunk search if Hierarchal Pathfinding is enabled. Pathfinder is intentionally slowed down in order to clearly show the process, as the async search is too fast in most cases to view. -->
+  <VF_DevMode_DebugDrawPathfinderSearchTooltip>Dibuja la búsqueda del buscador de rutas mientras abre y cierra nodos buscando un camino. Si está activado el buscador jerárquico, también muestra la búsqueda por trozos. El buscador va más lento a propósito para que se vea el proceso: la búsqueda asíncrona casi siempre es demasiado rápida para verla.</VF_DevMode_DebugDrawPathfinderSearchTooltip>
+  <!-- EN: Enabled -->
+  <VF_VehicleEnabled>Activado</VF_VehicleEnabled>
+  <!-- EN: Disabled -->
+  <VF_VehicleDisabled>Desactivado</VF_VehicleDisabled>
+  <!-- EN: Player Only -->
+  <VF_VehiclePlayerOnly>Solo el jugador</VF_VehiclePlayerOnly>
+  <!-- EN: NPC Only -->
+  <VF_VehicleRaiderOnly>Solo los PNJ</VF_VehicleRaiderOnly>
+  <!-- EN: If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions. -->
+  <VF_EnableButtonTooltip>Si está desactivado, este vehículo no aparece en el juego, ni para el jugador ni para las facciones PNJ.</VF_EnableButtonTooltip>
+  <!-- EN: Control Type -->
+  <VF_MovementPermissions>Tipo de control</VF_MovementPermissions>
+  <!-- EN: Navigation -->
+  <VF_NavigationType>Navegación</VF_NavigationType>
+  <!-- EN: Navigation category for the World Map. Dictates when the Vehicle may move on the World Map. -->
+  <VF_NavigationTypeTooltip>La categoría de navegación en el mapa del mundo. Decide cuándo puede moverse el vehículo por el mapa del mundo.</VF_NavigationTypeTooltip>
+  <!-- EN: Can Assign Name -->
+  <VF_Nameable>Se le puede poner nombre</VF_Nameable>
+  <!-- EN: Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label. -->
+  <VF_NameableTooltip>Permite ponerle nombre a este vehículo. El nombre aparece sobre el vehículo y reemplaza a la etiqueta que se muestra.</VF_NameableTooltip>
+  <!-- EN: Combat Power -->
+  <VF_CombatPower>Poder de combate</VF_CombatPower>
+  <!-- EN: Combat points vehicle costs in order to generate in an event. -->
+  <VF_CombatPowerTooltip>Los puntos de combate que cuesta el vehículo para aparecer en un evento.</VF_CombatPowerTooltip>
+  <!-- EN: Caravan -->
+  <VF_CanCaravan>Caravana</VF_CanCaravan>
+  <!-- EN: Vehicle is able to be taken on caravans. -->
+  <VF_CanCaravanTooltip>El vehículo se puede llevar en caravanas.</VF_CanCaravanTooltip>
+  <!-- EN: Disabled. {0} -->
+  <VF_SaveableFieldDisabledConditionTooltip>Desactivado. {0}</VF_SaveableFieldDisabledConditionTooltip>
+  <!-- EN: Disabled. Compatible mod not in active mod list: {0} -->
+  <VF_DisabledSingleModDependencyTooltip>Desactivado. El mod compatible no está en la lista de mods activos: {0}</VF_DisabledSingleModDependencyTooltip>
+  <!-- EN: Disabled. Compatible mods not in active mod list: {0} -->
+  <VF_DisabledMultipleModsDependencyTooltip>Desactivado. Los mods compatibles no están en la lista de mods activos: {0}</VF_DisabledMultipleModsDependencyTooltip>
+  <!-- EN: Disabled for this Vehicle Type. -->
+  <VF_SaveableFieldDisabledTooltip>Desactivado para este tipo de vehículo.</VF_SaveableFieldDisabledTooltip>
+  <!-- EN: Setting is locked for this Vehicle. -->
+  <VF_SaveableFieldLockedTooltip>El ajuste está bloqueado para este vehículo.</VF_SaveableFieldLockedTooltip>
+  <!-- EN: Disabled for all Vehicles at this time. -->
+  <VF_DebugDisabledTooltip>Desactivado por ahora para todos los vehículos.</VF_DebugDisabledTooltip>
+  <!-- EN: Disabled in the mod settings. -->
+  <VF_GizmoDisabledTooltip>Desactivado en los ajustes del mod.</VF_GizmoDisabledTooltip>
+  <!-- EN: Pawn Damage -->
+  <VF_CollisionMultiplier>Daño a personajes</VF_CollisionMultiplier>
+  <!-- EN: Multiplier for damage applied to pawns being run over by vehicles. -->
+  <VF_CollisionMultiplierTooltip>Multiplicador del daño que reciben los personajes atropellados por vehículos.</VF_CollisionMultiplierTooltip>
+  <!-- EN: Vehicle Damage -->
+  <VF_CollisionVehicleMultiplier>Daño al vehículo</VF_CollisionVehicleMultiplier>
+  <!-- EN: Multiplier for damage applied to the vehicle when running over a pawn. -->
+  <VF_CollisionVehicleMultiplierTooltip>Multiplicador del daño que recibe el vehículo al atropellar a un personaje.</VF_CollisionVehicleMultiplierTooltip>
+  <!-- EN: Manhunter Targets -->
+  <VF_ManhunterTargetsVehicle>Blanco de cazahombres</VF_ManhunterTargetsVehicle>
+  <!-- EN: Manhunter animals will target this vehicle if any colonist is inside. If the vehicle is empty, it will not be targeted. -->
+  <VF_ManhunterTargetsVehicleTooltip>Los animales cazahombres atacan este vehículo si hay algún colono adentro. Si el vehículo está vacío, no lo atacan.</VF_ManhunterTargetsVehicleTooltip>
+  <!-- EN: EMP Stuns -->
+  <VF_EMPStuns>El PEM aturde</VF_EMPStuns>
+  <!-- EN: EMP weapons will temporarily disable this vehicle. -->
+  <VF_EMPStunsTooltip>Las armas PEM inutilizan este vehículo por un rato.</VF_EMPStunsTooltip>
+  <!-- EN: Can Adapt -->
+  <VF_CanAdaptToEMP>Se puede adaptar</VF_CanAdaptToEMP>
+  <!-- EN: Can adapt to emp damage and become temporarily immune from stuns. -->
+  <VF_CanAdaptToEMPTooltip>Puede adaptarse al daño PEM y quedar inmune al aturdimiento por un rato.</VF_CanAdaptToEMPTooltip>
+  <!-- EN: Vehicle has no stunnable components. -->
+  <VF_VehicleCannotStun>El vehículo no tiene componentes que se puedan aturdir.</VF_VehicleCannotStun>
+  <!-- EN: Can Fish -->
+  <VF_FishingEnabled>Puede pescar</VF_FishingEnabled>
+  <!-- EN: Enables fishing when stationary over water. -->
+  <VF_FishingEnabledTooltip>Permite pescar cuando está detenido sobre el agua.</VF_FishingEnabledTooltip>
+  <!-- EN: Max Workers -->
+  <VF_MaxWorkers>Máximo de trabajadores</VF_MaxWorkers>
+  <!-- EN: Off Road Multiplier -->
+  <VF_OffRoadMultiplier>Multiplicador fuera del camino</VF_OffRoadMultiplier>
+  <!-- EN: PathCost multiplier for traveling on roads. -->
+  <VF_OffRoadMultiplierTooltip>Multiplicador del PathCost al viajar por caminos.</VF_OffRoadMultiplierTooltip>
+  <!-- EN: Winter Speed Multiplier -->
+  <VF_WinterSpeedMultiplier>Multiplicador de velocidad en invierno</VF_WinterSpeedMultiplier>
+  <!-- EN: PathCost multiplier for traveling during winter. -->
+  <VF_WinterSpeedMultiplierTooltip>Multiplicador del PathCost al viajar en invierno.</VF_WinterSpeedMultiplierTooltip>
+  <!-- EN: World Speed Multiplier -->
+  <VF_WorldSpeedMultiplier>Multiplicador de velocidad en el mundo</VF_WorldSpeedMultiplier>
+  <!-- EN: Multiplier to MoveSpeed when on the world map in a caravan. -->
+  <VF_WorldSpeedMultiplierTooltip>Multiplicador de la MoveSpeed en el mapa del mundo, en una caravana.</VF_WorldSpeedMultiplierTooltip>
+  <!-- EN: Deploy Time -->
+  <VF_DeployTime>Tiempo de despliegue</VF_DeployTime>
+  <!-- EN: Discharge Rate -->
+  <VF_DischargePerTick>Velocidad de descarga</VF_DischargePerTick>
+  <!-- EN: Amount per tick in which battery loses its charge. -->
+  <VF_DischargePerTickTooltip>Lo que pierde la batería por tick.</VF_DischargePerTickTooltip>
+  <!-- EN: Charge Rate -->
+  <VF_TicksPerCharge>Velocidad de carga</VF_TicksPerCharge>
+  <!-- EN: Charge amount per tick applied to battery. -->
+  <VF_TicksPerChargeTooltip>Lo que se carga la batería por tick.</VF_TicksPerChargeTooltip>
+  <!-- EN: Not electric powered. -->
+  <VF_NotElectricPowered>No funciona con electricidad.</VF_NotElectricPowered>
+  <!-- EN: / day -->
+  <VF_PerDay>/ día</VF_PerDay>
+  <!-- EN: Fuel -->
+  <VF_Fuel>Combustible</VF_Fuel>
+  <!-- EN: Fuel Consumption Rate -->
+  <VF_FuelConsumptionRate>Consumo de combustible</VF_FuelConsumptionRate>
+  <!-- EN: Fuel consumed per day.  Idle vehicles consume 50% less fuel. -->
+  <VF_FuelConsumptionRateTooltip>El combustible que gasta por día. Los vehículos detenidos gastan 50% menos.</VF_FuelConsumptionRateTooltip>
+  <!-- EN: Fuel Capacity -->
+  <VF_FuelCapacity>Capacidad de combustible</VF_FuelCapacity>
+  <!-- EN: Amount of fuel that can be stored -->
+  <VF_FuelCapacityTooltip>La cantidad de combustible que puede guardar</VF_FuelCapacityTooltip>
+  <!-- EN: Fuel World % -->
+  <VF_FuelConsumptionRateWorldMultiplier>% de combustible en el mundo</VF_FuelConsumptionRateWorldMultiplier>
+  <!-- EN: Fuel consumption multiplier on the world map -->
+  <VF_FuelConsumptionRateWorldMultiplierTooltip>Multiplicador del consumo de combustible en el mapa del mundo</VF_FuelConsumptionRateWorldMultiplierTooltip>
+  <!-- EN: Auto Refuel % -->
+  <VF_AutoRefuelPercent>% para reabastecer</VF_AutoRefuelPercent>
+  <!-- EN: Colonists will attempt to refuel the vehicle when fuel gets below this percent. -->
+  <VF_AutoRefuelPercentTooltip>Los colonos intentan reabastecer el vehículo cuando el combustible baja de este porcentaje.</VF_AutoRefuelPercentTooltip>
+  <!-- EN: Fuel Level Configurable -->
+  <VF_TargetFuelConfigurable>Nivel de combustible configurable</VF_TargetFuelConfigurable>
+  <!-- EN: Max fuel level can be configured. -->
+  <VF_TargetFuelConfigurableTooltip>Se puede configurar el nivel máximo de combustible.</VF_TargetFuelConfigurableTooltip>
+  <!-- EN: Ambient Heat -->
+  <VF_AmbientHeat>Calor al ambiente</VF_AmbientHeat>
+  <!-- EN: Heat emitted when fuel is being consumed. -->
+  <VF_AmbientHeatTooltip>El calor que emite mientras gasta combustible.</VF_AmbientHeatTooltip>
+  <!-- EN: Recon Distance -->
+  <VF_ReconDistance>Distancia de reconocimiento</VF_ReconDistance>
+  <!-- EN: Distance in tiles the shuttle will be able to perform recon of a site or settlement. -->
+  <VF_ReconDistanceTooltip>A cuántas celdas puede el transbordador hacer el reconocimiento de un sitio o asentamiento.</VF_ReconDistanceTooltip>
+  <!-- EN: Fuel Consumption % -->
+  <VF_FuelConsumptionWorld>% de consumo de combustible</VF_FuelConsumptionWorld>
+  <!-- EN: Fuel consumption multiplier on the world map. -->
+  <VF_FuelConsumptionWorldTooltip>Multiplicador del consumo de combustible en el mapa del mundo.</VF_FuelConsumptionWorldTooltip>
+  <!-- EN: Fixed Max Distance -->
+  <VF_LaunchFixedMaxDistance>Distancia máxima fija</VF_LaunchFixedMaxDistance>
+  <!-- EN: Set a fixed max distance this vehicle can fly regardless of fuel level. -->
+  <VF_LaunchFixedMaxDistanceTooltip>Fija una distancia máxima de vuelo para este vehículo, sin importar el combustible.</VF_LaunchFixedMaxDistanceTooltip>
+  <!-- EN: None -->
+  <VF_LaunchFixedMaxDistanceDisabled>Ninguno</VF_LaunchFixedMaxDistanceDisabled>
+  <!-- EN: Control in Flight -->
+  <VF_ControlInFlight>Control en vuelo</VF_ControlInFlight>
+  <!-- EN: Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded. -->
+  <VF_ControlInFlightTooltip>Controla el vehículo aéreo mientras vuela. Permite cambiar la ruta en pleno vuelo, elegir dónde aterrizar después de cargar un mapa y ametrallar mapas que todavía no se cargaron.</VF_ControlInFlightTooltip>
+  <!-- EN: Can Roof Punch -->
+  <VF_CanRoofPunch>Puede atravesar techos</VF_CanRoofPunch>
+  <!-- EN: Vehicle can punch through roofs when landing. -->
+  <VF_CanRoofPunchTooltip>El vehículo puede atravesar los techos al aterrizar.</VF_CanRoofPunchTooltip>
+  <!-- EN: Space Faring -->
+  <VF_SpaceFlight>Viaje espacial</VF_SpaceFlight>
+  <!-- EN: Vehicle is capable of launching to and taking off from space objects. -->
+  <VF_SpaceFlightTooltip>El vehículo puede despegar hacia objetos espaciales y despegar desde ellos.</VF_SpaceFlightTooltip>
+  <!-- EN: Signal Jammer -->
+  <VF_SignalJamming>Inhibidor de señal</VF_SignalJamming>
+  <!-- EN: Vehicle is capable of jamming signals in order to visit certain orbital platforms. -->
+  <VF_SignalJammingTooltip>El vehículo puede interferir señales para visitar ciertas plataformas orbitales.</VF_SignalJammingTooltip>
+  <!-- EN: Rate of Climb -->
+  <VF_RateOfClimb>Velocidad de ascenso</VF_RateOfClimb>
+  <!-- EN: Amount the vehicle ascends per tick. -->
+  <VF_RateOfClimbTooltip>Lo que sube el vehículo por tick.</VF_RateOfClimbTooltip>
+  <!-- EN: Max Altitude -->
+  <VF_MaxAltitude>Altitud máxima</VF_MaxAltitude>
+  <!-- EN: Maximum altitude this vehicle can achieve when in flight. -->
+  <VF_MaxAltitudeTooltip>La altitud máxima que puede alcanzar este vehículo en vuelo.</VF_MaxAltitudeTooltip>
+  <!-- EN: Max Fall Rate -->
+  <VF_MaxFallRate>Velocidad máxima de caída</VF_MaxFallRate>
+  <!-- EN: Max amount this vehicle will descend when shot down or out of fuel. -->
+  <VF_MaxFallRateTooltip>Lo máximo que baja este vehículo cuando lo derriban o se queda sin combustible.</VF_MaxFallRateTooltip>
+  <!-- EN: Instant -->
+  <VF_Instant>Instantáneo</VF_Instant>
+  <!-- EN: Rotatable -->
+  <VF_Rotatable>Giratoria</VF_Rotatable>
+  <!-- EN: Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it&apos;s facing. -->
+  <VF_RotatableTooltip>Si la torreta puede girar para apuntar a su objetivo o si es fija y solo dispara hacia donde mira.</VF_RotatableTooltip>
+  <!-- EN: Magazine Capacity -->
+  <VF_MagazineCapacity>Capacidad del cargador</VF_MagazineCapacity>
+  <!-- EN: How many shots this turret can shoot before having to reload. -->
+  <VF_MagazineCapacityTooltip>Cuántos disparos puede hacer esta torreta antes de tener que recargar.</VF_MagazineCapacityTooltip>
+  <!-- EN: Min Range -->
+  <VF_MinRange>Alcance mínimo</VF_MinRange>
+  <!-- EN: The minimum range of this turret. -->
+  <VF_MinRangeTooltip>El alcance mínimo de esta torreta.</VF_MinRangeTooltip>
+  <!-- EN: Max Range -->
+  <VF_MaxRange>Alcance máximo</VF_MaxRange>
+  <!-- EN: The maximum range of this turret. -->
+  <VF_MaxRangeTooltip>El alcance máximo de esta torreta.</VF_MaxRangeTooltip>
+  <!-- EN: Warmup Time -->
+  <VF_WarmupTime>Tiempo de calentamiento</VF_WarmupTime>
+  <!-- EN: {0}s -->
+  <VF_WarmupTimeValue>{0} s</VF_WarmupTimeValue>
+  <!-- EN: Amount of time it takes for this turret to shoot. -->
+  <VF_WarmupTimeTooltip>Lo que tarda esta torreta en disparar.</VF_WarmupTimeTooltip>
+  <!-- EN: Reload Time -->
+  <VF_ReloadTime>Tiempo de recarga</VF_ReloadTime>
+  <!-- EN: {0}s -->
+  <VF_ReloadTimeValue>{0} s</VF_ReloadTimeValue>
+  <!-- EN: Amount of time it takes to reload this turret. -->
+  <VF_ReloadTimeTooltip>Lo que tarda en recargarse esta torreta.</VF_ReloadTimeTooltip>
+  <!-- EN: Rotation Speed -->
+  <VF_RotationSpeed>Velocidad de giro</VF_RotationSpeed>
+  <!-- EN: {0} deg/s -->
+  <VF_RotationSpeedValue>{0} grados/s</VF_RotationSpeedValue>
+  <!-- EN: How quickly this turret rotates to face its target. -->
+  <VF_RotationSpeedTooltip>Lo rápido que gira esta torreta hacia su objetivo.</VF_RotationSpeedTooltip>
+  <!-- EN: Firing Modes -->
+  <VF_FireModes>Modos de fuego</VF_FireModes>
+  <!-- EN: Rates of fire this turret can be set to. -->
+  <VF_FireModesTooltip>Las cadencias de fuego que se le pueden poner a esta torreta.</VF_FireModesTooltip>
+  <!-- EN: Rate of fire -->
+  <VF_RateOfFire>Cadencia de fuego</VF_RateOfFire>
+  <!-- EN: {0} rounds / minute -->
+  <VF_RateOfFireValue>{0} disparos / minuto</VF_RateOfFireValue>
+  <!-- EN: Shots per burst -->
+  <VF_ShotsPerBurst>Disparos por ráfaga</VF_ShotsPerBurst>
+  <!-- EN: Shot Group -->
+  <VF_ShotGroup>Agrupación de tiro</VF_ShotGroup>
+  <!-- EN: {0} cells -->
+  <VF_ShotGroupValue>{0} celdas</VF_ShotGroupValue>
+  <!-- EN: Main -->
+  <VF_MainSettings>Principal</VF_MainSettings>
+  <!-- EN: Search... -->
+  <VF_ListSearchText>Buscar...</VF_ListSearchText>
+  <!-- EN: Settings have been locked for this vehicle and cannot be modified. -->
+  <VF_SettingsDisabledTooltip>Los ajustes de este vehículo están bloqueados y no se pueden cambiar.</VF_SettingsDisabledTooltip>
+  <!-- EN: This vehicle cannot be upgraded. -->
+  <VF_NonUpgradeableSettingsTooltip>Este vehículo no se puede mejorar.</VF_NonUpgradeableSettingsTooltip>
+  <!-- EN: Change default pattern -->
+  <VF_RecolorDefaultMaskTooltip>Cambiar el patrón predeterminado</VF_RecolorDefaultMaskTooltip>
+  <!-- EN: World/Map Generation -->
+  <VF_WorldMapGen>Generación del mundo y del mapa</VF_WorldMapGen>
+  <!-- EN: Beach Size Multiplier -->
+  <VF_BeachGenMultiplier>Multiplicador del tamaño de las playas</VF_BeachGenMultiplier>
+  <!-- EN: Increase the amount of water on the coastline. -->
+  <VF_BeachGenMultiplierTooltip>Aumenta la cantidad de agua en la costa.</VF_BeachGenMultiplierTooltip>
+  <!-- EN: River Size Multiplier -->
+  <VF_RiverGenMultiplier>Multiplicador del tamaño de los ríos</VF_RiverGenMultiplier>
+  <!-- EN: Increase the width of rivers on maps. -->
+  <VF_RiverGenMultiplierTooltip>Aumenta el ancho de los ríos en los mapas.</VF_RiverGenMultiplierTooltip>
+  <!-- EN: Settlement Relocation -->
+  <VF_AdjustSettlementRadius>Reubicación de asentamientos</VF_AdjustSettlementRadius>
+  <!-- EN: Adjust settlements to nearby features for vehicle travel. -->
+  <VF_AdjustSettlementRadiusTooltip>Acerca los asentamientos a los accidentes geográficos cercanos para viajar en vehículo.</VF_AdjustSettlementRadiusTooltip>
+  <!-- EN: Coastal weight -->
+  <VF_AdjustCoastWeight>Peso de la costa</VF_AdjustCoastWeight>
+  <!-- EN: River weight -->
+  <VF_AdjustRiverWeight>Peso de los ríos</VF_AdjustRiverWeight>
+  <!-- EN: tiles -->
+  <VF_WorldTiles>celdas</VF_WorldTiles>
+  <!-- EN: General -->
+  <VF_SettingsGeneral>General</VF_SettingsGeneral>
+  <!-- EN: This action requires a restart to take effect. -->
+  <VF_WillRequireRestart>Esto requiere reiniciar para tener efecto.</VF_WillRequireRestart>
+  <!-- EN: Modifiable Settings -->
+  <VF_ModifiableSettings>Ajustes modificables</VF_ModifiableSettings>
+  <!-- EN: Toggle Modifiable Settings. Restarting with this disabled will bypass generation of modifiable settings.
+	
+Determines whether Vehicles should use values from the mod settings or Defs -->
+  <VF_ModifiableSettingsTooltip>Activa o desactiva los ajustes modificables. Si se reinicia con esto desactivado, no se generan los ajustes modificables.\n\nDecide si los vehículos usan los valores de los ajustes del mod o los de sus Defs</VF_ModifiableSettingsTooltip>
+  <!-- EN: Use RGB Shaders -->
+  <VF_CustomShaders>Usar shaders RGB</VF_CustomShaders>
+  <!-- EN: Enable use of custom shaders provided by the framework. -->
+  <VF_CustomShadersTooltip>Activa los shaders propios que trae el framework.</VF_CustomShadersTooltip>
+  <!-- EN: Allow Diagonal Rendering -->
+  <VF_DiagonalVehicleRendering>Permitir dibujo en diagonal</VF_DiagonalVehicleRendering>
+  <!-- EN: Vehicles that support diagonal rendering will do so when set to diagonal rotations (NorthEast, SouthEast, SouthWest, NorthWest) -->
+  <VF_DiagonalVehicleRenderingTooltip>Los vehículos que admiten dibujo en diagonal lo usan cuando miran en diagonal (noreste, sureste, suroeste, noroeste)</VF_DiagonalVehicleRenderingTooltip>
+  <!-- EN: Smooth Vehicle Paths -->
+  <VF_SmoothVehiclePathing>Suavizar las rutas de los vehículos</VF_SmoothVehiclePathing>
+  <!-- EN: Vehicle pathing will have an additional &quot;turn&quot; cost, preventing unnecessary zig zag patterns from shortest path. -->
+  <VF_SmoothVehiclePathingTooltip>Las rutas de los vehículos suman un costo por "giro", que evita los zigzags innecesarios de la ruta más corta.</VF_SmoothVehiclePathingTooltip>
+  <!-- EN: Use Hand Brakes -->
+  <VF_UseHandBrakes>Usar el freno de mano</VF_UseHandBrakes>
+  <!-- EN: Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health. -->
+  <VF_UseHandBrakesTooltip>Los vehículos usan el freno de mano cuando se les ordena detenerse: frenan más rápido a cambio de algo de salud.</VF_UseHandBrakesTooltip>
+  <!-- EN: Ignore Biomes on Roads -->
+  <VF_RoadBiomeCostPathing>Ignorar los biomas en los caminos</VF_RoadBiomeCostPathing>
+  <!-- EN: Vehicle Caravans moving over roads on the world map ignore biome path costs. -->
+  <VF_RoadBiomeCostPathingTooltip>Las caravanas de vehículos que van por caminos en el mapa del mundo ignoran el costo de ruta del bioma.</VF_RoadBiomeCostPathingTooltip>
+  <!-- EN: Multi-Pawn Jobs -->
+  <VF_MultiplePawnsPerJob>Trabajos con varios personajes</VF_MultiplePawnsPerJob>
+  <!-- EN: Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders. -->
+  <VF_MultiplePawnsPerJobTooltip>Permite que más de 1 personaje reserve y haga los trabajos de un vehículo. El máximo de personajes lo deciden los creadores de mods.</VF_MultiplePawnsPerJobTooltip>
+  <!-- EN: Use Burst -->
+  <VF_UseBurstLib>Usar Burst</VF_UseBurstLib>
+  <!-- EN: Load external burst library for better performance. -->
+  <VF_UseBurstLibTooltip>Carga la biblioteca externa Burst para un mejor rendimiento.</VF_UseBurstLibTooltip>
+  <!-- EN: RimWorld crashed while attempting to load Vehicle Framework&apos;s external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won&apos;t affect gameplay, the external burst library is only for performance. -->
+  <VF_BurstDisabledFromCrash>RimWorld se cerró por un error al intentar cargar la biblioteca externa Burst de Vehicle Framework. Se desactivó para evitar más cierres, pero se puede volver a activar en los ajustes del mod. No afecta la partida: la biblioteca Burst solo sirve para el rendimiento.</VF_BurstDisabledFromCrash>
+  <!-- EN: Graphics -->
+  <VF_GraphicsSettings>Gráficos</VF_GraphicsSettings>
+  <!-- EN: Performance -->
+  <VF_PerformanceSettings>Rendimiento</VF_PerformanceSettings>
+  <!-- EN: Passive Water Waves -->
+  <VF_PassiveWaterWaves>Olas pasivas en el agua</VF_PassiveWaterWaves>
+  <!-- EN: Generate passive waves when boat is idle. -->
+  <VF_PassiveWaterWavesTooltip>Genera olas pasivas cuando el barco está detenido.</VF_PassiveWaterWavesTooltip>
+  <!-- EN: Aerial Vehicle Effects -->
+  <VF_AerialVehicleEffects>Efectos de los vehículos aéreos</VF_AerialVehicleEffects>
+  <!-- EN: When aerial vehicles takeoff and land, spawn flecks and render overlay textures. -->
+  <VF_AerialVehicleEffectsTooltip>Cuando los vehículos aéreos despegan y aterrizan, genera partículas y dibuja texturas superpuestas.</VF_AerialVehicleEffectsTooltip>
+  <!-- EN: Melee Damage Multiplier -->
+  <VF_MeleeDamageMultiplier>Multiplicador de daño cuerpo a cuerpo</VF_MeleeDamageMultiplier>
+  <!-- EN: Ranged Damage Multiplier -->
+  <VF_RangedDamageMultiplier>Multiplicador de daño a distancia</VF_RangedDamageMultiplier>
+  <!-- EN: Explosive Damage Multiplier -->
+  <VF_ExplosiveDamageMultiplier>Multiplicador de daño explosivo</VF_ExplosiveDamageMultiplier>
+  <!-- EN: Vehicle Turrets -->
+  <VF_VehicleTurrets>Torretas de vehículos</VF_VehicleTurrets>
+  <!-- EN: Turret Overheating -->
+  <VF_TurretOverheatMechanics>Sobrecalentamiento de torretas</VF_TurretOverheatMechanics>
+  <!-- EN: Some turrets have overheat mechanics to prevent nonstop firing without consequences. Keep this enabled? -->
+  <VF_TurretOverheatMechanicsTooltip>Algunas torretas se sobrecalientan, para que no disparen sin parar y sin consecuencias. ¿Mantener esto activado?</VF_TurretOverheatMechanicsTooltip>
+  <!-- EN: Fishing -->
+  <VF_Fishing>Pesca</VF_Fishing>
+  <!-- EN: Fishing (Inactive) -->
+  <VF_FishingInactive>Pesca (inactiva)</VF_FishingInactive>
+  <!-- EN: Fishing Multiplier -->
+  <VF_FishingMultiplier>Multiplicador de pesca</VF_FishingMultiplier>
+  <!-- EN: Adjust the amount of fish gathered from fishing boat. -->
+  <VF_FishingMultiplierTooltip>Ajusta la cantidad de peces que saca un barco pesquero.</VF_FishingMultiplierTooltip>
+  <!-- EN: Fishing Skill -->
+  <VF_FishingSkill>Habilidad de pesca</VF_FishingSkill>
+  <!-- EN: How much exp is given by fishing on a boat -->
+  <VF_FishingSkillTooltip>Cuánta experiencia da pescar desde un barco</VF_FishingSkillTooltip>
+  <!-- EN: Aerial -->
+  <VF_AerialVehicles>Aéreos</VF_AerialVehicles>
+  <!-- EN: Draw Landing Spot -->
+  <VF_DrawLandingGhost>Dibujar el lugar de aterrizaje</VF_DrawLandingGhost>
+  <!-- EN: Draws a transparent &apos;blueprint&apos; where an aerial vehicle is landing. -->
+  <VF_DrawLandingGhostTooltip>Dibuja un «plano» transparente donde va a aterrizar un vehículo aéreo.</VF_DrawLandingGhostTooltip>
+  <!-- EN: Rockets Burn -->
+  <VF_RocketsBurnRadius>Los cohetes queman</VF_RocketsBurnRadius>
+  <!-- EN: Allow aerial vehicles which support this feature to burn all things within a small radius upon takeoff and landing. -->
+  <VF_RocketsBurnRadiusTooltip>Permite que los vehículos aéreos que lo admiten quemen todo en un radio pequeño al despegar y aterrizar.</VF_RocketsBurnRadiusTooltip>
+  <!-- EN: Dynamic Drawing -->
+  <VF_DynamicDrawing>Dibujo dinámico</VF_DynamicDrawing>
+  <!-- EN: Render aerial vehicles on the world map when zoomed in. -->
+  <VF_DynamicDrawingTooltip>Dibuja los vehículos aéreos en el mapa del mundo al acercar el zoom.</VF_DynamicDrawingTooltip>
+  <!-- EN: Deploy on Landing -->
+  <VF_DeployOnLanding>Desembarcar al aterrizar</VF_DeployOnLanding>
+  <!-- EN: When an aerial vehicle lands all pawns onboard will be unloaded. -->
+  <VF_DeployOnLandingTooltip>Cuando un vehículo aéreo aterriza, bajan todos los personajes que lleva a bordo.</VF_DeployOnLandingTooltip>
+  <!-- EN: Delay on Landing -->
+  <VF_DelayOnLanding>Esperar al aterrizar</VF_DelayOnLanding>
+  <!-- EN: When an aerial vehicle lands the deployment of all pawns will be delayed. -->
+  <VF_DelayOnLandingTooltip>Cuando un vehículo aéreo aterriza, el desembarco de los personajes se retrasa.</VF_DelayOnLandingTooltip>
+  <!-- EN: seconds -->
+  <VF_DelaySeconds>segundos</VF_DelaySeconds>
+  <!-- EN: Air Defenses -->
+  <VF_AirDefensesActive>Defensas aéreas</VF_AirDefensesActive>
+  <!-- EN: Certain world objects are able to utilize air defenses to shoot down nearby aircraft. -->
+  <VF_AirDefensesActiveTooltip>Algunos objetos del mundo pueden usar defensas aéreas para derribar aeronaves cercanas.</VF_AirDefensesActiveTooltip>
+  <!-- EN: Combat -->
+  <VF_CombatSettings>Combate</VF_CombatSettings>
+  <!-- EN: Reduce Explosions on Water -->
+  <VF_ShellExplosionsOnWater>Reducir las explosiones en el agua</VF_ShellExplosionsOnWater>
+  <!-- EN: Explosive shells over water have their explosion radius reduced and sound effect changed to a splash. -->
+  <VF_ShellExplosionsOnWaterTooltip>Los obuses explosivos sobre el agua tienen menos radio de explosión y suenan como un chapuzón.</VF_ShellExplosionsOnWaterTooltip>
+  <!-- EN: Run Over Pawns -->
+  <VF_RunOverPawns>Atropellar personajes</VF_RunOverPawns>
+  <!-- EN: Vehicles can run over pawns and apply blunt damage based on mass and speed. -->
+  <VF_RunOverPawnsTooltip>Los vehículos pueden atropellar personajes y causarles daño contundente según su masa y velocidad.</VF_RunOverPawnsTooltip>
+  <!-- EN: Friendly Fire Chance -->
+  <VF_ChanceToRunOverFriendlies>Probabilidad de fuego amigo</VF_ChanceToRunOverFriendlies>
+  <!-- EN: Chance to run over friendly pawns. -->
+  <VF_ChanceToRunOverFriendliesTooltip>La probabilidad de atropellar a personajes amigos.</VF_ChanceToRunOverFriendliesTooltip>
+  <!-- EN: Stats -->
+  <VF_VehicleStats>Estadísticas</VF_VehicleStats>
+  <!-- EN: Upgrades -->
+  <VF_Upgrades>Mejoras</VF_Upgrades>
+  <!-- EN: Override Draw Color -->
+  <VF_OverrideDrawColor>Reemplazar el color</VF_OverrideDrawColor>
+  <!-- EN: When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden. -->
+  <VF_OverrideDrawColorTooltip>Cuando se aplica una mejora que trae un patrón o un color, se reemplaza la pintura anterior.</VF_OverrideDrawColorTooltip>
+  <!-- EN: Copy -->
+  <ST_Copy>Copiar</ST_Copy>
+  <!-- EN: Paste -->
+  <ST_Paste>Pegar</ST_Paste>
+  <!-- EN: Delete -->
+  <ST_Delete>Borrar</ST_Delete>
+  <!-- EN: Animator -->
+  <ST_AnimationWindow>Animador</ST_AnimationWindow>
+  <!-- EN: Controller -->
+  <ST_ControllerWindow>Controlador</ST_ControllerWindow>
+  <!-- EN: Create New Clip... -->
+  <ST_CreateNewClip>Crear clip nuevo...</ST_CreateNewClip>
+  <!-- EN: Remove Properties -->
+  <ST_RemoveProperties>Quitar propiedades</ST_RemoveProperties>
+  <!-- EN: Add Key -->
+  <ST_AddKey>Añadir clave</ST_AddKey>
+  <!-- EN: Delete Key -->
+  <ST_RemoveKey>Borrar clave</ST_RemoveKey>
+  <!-- EN: Preview -->
+  <ST_PreviewAnimation>Vista previa</ST_PreviewAnimation>
+  <!-- EN: Enable/disable preview mode of entity&apos;s animation in-game -->
+  <ST_PreviewAnimationTooltip>Activa o desactiva la vista previa de la animación en el juego</ST_PreviewAnimationTooltip>
+  <!-- EN: Play the animation -->
+  <ST_PlayAnimationTooltip>Reproducir la animación</ST_PlayAnimationTooltip>
+  <!-- EN: Pause the animation -->
+  <ST_PauseAnimationTooltip>Pausar la animación</ST_PauseAnimationTooltip>
+  <!-- EN: Go to the beginning of the animation -->
+  <ST_SkipFrameBeginningTooltip>Ir al principio de la animación</ST_SkipFrameBeginningTooltip>
+  <!-- EN: Go to previous keyframe -->
+  <ST_SkipFramePreviousTooltip>Ir al fotograma clave anterior</ST_SkipFramePreviousTooltip>
+  <!-- EN: Go to next keyframe -->
+  <ST_SkipFrameNextTooltip>Ir al fotograma clave siguiente</ST_SkipFrameNextTooltip>
+  <!-- EN: Go to the end of the animation -->
+  <ST_SkipFrameEndTooltip>Ir al final de la animación</ST_SkipFrameEndTooltip>
+  <!-- EN: Add keyframe -->
+  <ST_AddKeyFrame>Añadir fotograma clave</ST_AddKeyFrame>
+  <!-- EN: Add event -->
+  <ST_AddAnimationEvent>Añadir evento</ST_AddAnimationEvent>
+  <!-- EN: Add Property -->
+  <ST_AddProperty>Añadir propiedad</ST_AddProperty>
+  <!-- EN: Injected -->
+  <ST_Injected>Inyectado</ST_Injected>
+  <!-- EN: UnsupportedType -->
+  <ST_UnsupportedType>Tipo no admitido</ST_UnsupportedType>
+  <!-- EN: No Function Selected -->
+  <ST_NoFunctionSelected>Ninguna función elegida</ST_NoFunctionSelected>
+  <!-- EN: No Controller Parameters -->
+  <ST_NoControllerParameters>Sin parámetros del controlador</ST_NoControllerParameters>
+  <!-- EN: Dopesheet -->
+  <ST_DopesheetTab>Hoja de tiempos</ST_DopesheetTab>
+  <!-- EN: Curves -->
+  <ST_CurvesTab>Curvas</ST_CurvesTab>
+  <!-- EN: Layers -->
+  <ST_Layers>Capas</ST_Layers>
+  <!-- EN: Parameters -->
+  <ST_Parameters>Parámetros</ST_Parameters>
+  <!-- EN: Conditions -->
+  <ST_Conditions>Condiciones</ST_Conditions>
+  <!-- EN: Create State -->
+  <ST_CreateState>Crear estado</ST_CreateState>
+  <!-- EN: Create Sub-State Machine -->
+  <ST_CreateSubState>Crear submáquina de estados</ST_CreateSubState>
+  <!-- EN: Make Transition -->
+  <ST_MakeTransition>Crear transición</ST_MakeTransition>
+  <!-- EN: Set as Layer Default State -->
+  <ST_SetStateDefault>Fijar como estado predeterminado de la capa</ST_SetStateDefault>
+  <!-- EN: Create new BlendTree in State -->
+  <ST_CreateBlendTree>Crear árbol de mezcla nuevo en el estado</ST_CreateBlendTree>
+  <!-- EN: Loop -->
+  <ST_Loop>Bucle</ST_Loop>
+  <!-- EN: Motion -->
+  <ST_MotionFile>Movimiento</ST_MotionFile>
+  <!-- EN: Speed -->
+  <ST_MotionSpeed>Velocidad</ST_MotionSpeed>
+  <!-- EN: Multiplier -->
+  <ST_MotionSpeedMultiplier>Multiplicador</ST_MotionSpeedMultiplier>
+  <!-- EN: Motion Time -->
+  <ST_MotionTime>Tiempo del movimiento</ST_MotionTime>
+  <!-- EN: Mirror -->
+  <ST_Mirror>Espejar</ST_Mirror>
+  <!-- EN: Cycle Offset -->
+  <ST_CycleOffset>Desfase del ciclo</ST_CycleOffset>
+  <!-- EN: Write Defaults -->
+  <ST_WriteDefaults>Escribir valores predeterminados</ST_WriteDefaults>
+  <!-- EN: Transitions -->
+  <ST_TransitionList>Transiciones</ST_TransitionList>
+  <!-- EN: Solo -->
+  <ST_TransitionSolo>Solo</ST_TransitionSolo>
+  <!-- EN: Mute -->
+  <ST_TransitionMute>Silenciar</ST_TransitionMute>
+  <!-- EN: Roping animals to vehicles. -->
+  <VF_FormingCaravanStatus_RopingAnimals>Llevando con soga a los animales hasta los vehículos.</VF_FormingCaravanStatus_RopingAnimals>
+  <!-- EN: Roping animals to vehicles. (waiting) -->
+  <VF_FormingCaravanStatus_RopingAnimals_Pause>Llevando con soga a los animales hasta los vehículos. (esperando)</VF_FormingCaravanStatus_RopingAnimals_Pause>
+  <!-- EN: Boarding. -->
+  <VF_FormingCaravanStatus_BoardVehicles>Subiendo.</VF_FormingCaravanStatus_BoardVehicles>
+  <!-- EN: Boarding. (waiting) -->
+  <VF_FormingCaravanStatus_BoardVehicles_Pause>Subiendo. (esperando)</VF_FormingCaravanStatus_BoardVehicles_Pause>
+  <!-- EN: Leaving. -->
+  <VF_FormingCaravanStatus_Leaving_Vehicles>Saliendo.</VF_FormingCaravanStatus_Leaving_Vehicles>
+  <!-- EN: Leaving. (waiting) -->
+  <VF_FormingCaravanStatus_Leaving_Vehicles_Pause>Saliendo. (esperando)</VF_FormingCaravanStatus_Leaving_Vehicles_Pause>
+  <!-- EN: Fishing from {0}. -->
+  <VF_FishingInVehicle>Pescando desde {0}.</VF_FishingInVehicle>
+  <!-- EN: Start Engine -->
+  <VF_draftLabel>Arrancar el motor</VF_draftLabel>
+  <!-- EN: Operational -->
+  <VF_healthLabel_Healthy>Operativo</VF_healthLabel_Healthy>
+  <!-- EN: Needs Repairs -->
+  <VF_healthLabel_Injured>Necesita reparaciones</VF_healthLabel_Injured>
+  <!-- EN: Inoperable -->
+  <VF_healthLabel_Immobile>Inoperable</VF_healthLabel_Immobile>
+  <!-- EN: Ruined -->
+  <VF_healthLabel_Dead>Destrozado</VF_healthLabel_Dead>
+  <!-- EN: Beached -->
+  <VF_healthLabel_Beached>Varado</VF_healthLabel_Beached>
+  <!-- EN: Generating Vehicle PathData -->
+  <VF_GeneratingPathData>Generando los datos de ruta de los vehículos</VF_GeneratingPathData>
+  <!-- EN: Generating PathGrids -->
+  <VF_GeneratingPathGrids>Generando las cuadrículas de ruta</VF_GeneratingPathGrids>
+  <!-- EN: Generating Vehicle Regions -->
+  <VF_GeneratingRegions>Generando las regiones de los vehículos</VF_GeneratingRegions>
+  <!-- EN: Reload -->
+  <VF_ReloadVehicleTurret>Recargar</VF_ReloadVehicleTurret>
+  <!-- EN: Toggle automatic targeting -->
+  <VF_ToggleAutoTargeting>Activar o desactivar el apuntado automático</VF_ToggleAutoTargeting>
+  <!-- EN: This determines whether the turret will automatically target enemies.  If enabled, any enemies within range will be engaged.
+
+Automatic targeting is currently {0}. -->
+  <VF_ToggleAutoTargetingDesc>Decide si la torreta apunta sola a los enemigos. Si está activado, ataca a cualquier enemigo que esté al alcance.\n\nEl apuntado automático está {0}.</VF_ToggleAutoTargetingDesc>
+  <!-- EN: AutoTargeting is not allowed for this turret. -->
+  <VF_AutoTargetingDisabled>Esta torreta no permite el apuntado automático.</VF_AutoTargetingDisabled>
+  <!-- EN: No usable ammo. -->
+  <VF_VehicleTurrets_NoAmmoToReload>No hay munición utilizable.</VF_VehicleTurrets_NoAmmoToReload>
+  <!-- EN: Set auto-reloading level for to {0}. -->
+  <VF_SetReloadLevel>Fijar el nivel de recarga automática en {0}.</VF_SetReloadLevel>
+  <!-- EN: Configure Ammo Level -->
+  <VF_SetReloadLevelTooltip>Configurar el nivel de munición</VF_SetReloadLevelTooltip>
+  <!-- EN: Upgrade -->
+  <VF_Upgrade>Mejorar</VF_Upgrade>
+  <!-- EN: Inaccessible, disabled from other upgrade. -->
+  <VF_DisabledFromOtherNode>Inaccesible: lo desactivó otra mejora.</VF_DisabledFromOtherNode>
+  <!-- EN: Missing prerequisites. -->
+  <VF_MissingPrerequisiteUpgrade>Faltan requisitos previos.</VF_MissingPrerequisiteUpgrade>
+  <!-- EN: Remove -->
+  <VF_RemoveUpgrade>Quitar</VF_RemoveUpgrade>
+</LanguageData>
