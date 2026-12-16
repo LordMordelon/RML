@@ -295,6 +295,21 @@ class Tabla(unittest.TestCase):
         self.assertIn("A.label\t", p)
         self.assertNotIn("C.description\t", p)
 
+    def test_filtro_por_clave(self):
+        # Todo el Keyed de un mod va en un archivo: --filtro deja solo las claves que cumplen la regex
+        p = T.plantilla({"a.xml": SIMPLE}, set(), filtro=r"^[AC]\.")
+        self.assertIn("A.label\t", p)
+        self.assertIn("C.description\t", p)
+        p = T.plantilla({"a.xml": SIMPLE}, set(), filtro=r"^C\.")
+        self.assertNotIn("A.label\t", p)
+        self.assertIn("C.description\t", p)
+        self.assertIn("# 4 palabras de ingles", p)  # el tope y la cuenta son solo de lo filtrado
+        # una lista va entera si su nombre cumple
+        p = T.plantilla({"r.xml": LISTA}, set(), filtro=r"^R\.")
+        self.assertIn("R.rulePack.rulesStrings", p)
+        self.assertNotIn("S.rulePack.rulesStrings", p)
+        self.assertNotIn("## archivo", T.plantilla({"a.xml": SIMPLE}, set(), filtro="^Z"))
+
     def test_sugerencias_de_rml(self):
         p = T.plantilla({"a.xml": SIMPLE}, set(), sugerencias={"steel beam": {"viga de acero": 3}})
         self.assertIn("# RML: viga de acero (3)", p)
